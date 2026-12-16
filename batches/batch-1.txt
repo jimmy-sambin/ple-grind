@@ -1,0 +1,4 @@
+wind-diaphragm-shear
+seismic-diaphragm-shear
+roof-deck-design
+fire-test-validation-memo

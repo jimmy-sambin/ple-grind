@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-06T21:28:41Z",
+  "harness": {
+    "name": "my-harness",
+    "model_api": "openai-compatible/deepseek-v4.1-flash:cloud",
+    "tree": "1543784b1d693f8dcd7f0959a7377201ebb884eab3516b926e7ee221744d90c2",
+    "files": {
+      ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
+      "README.md": "100644 16c622341f5fc78a465dc8027803355fee4c27fd",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100644 6ff3a26363ece6ed6d7a8ed1b3f2113440e27263",
+      "submission.yaml": "100644 0f3decf3bda2aca6bbc7c800989136bf1e08a70f",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "bce75a67a1dd768ca1c4c10bcfb6ad497f29c9e9",
+    "dirty": false
+  },
+  "tasks": {
+    "wind-diaphragm-shear": {
+      "run": "my-harness-20261206-164517",
+      "trial": "wind-diaphragm-shear__FjzmLoX",
+      "ended": "ok",
+      "reward": 0.24127,
+      "tree": "1543784b1d693f8dcd7f0959a7377201ebb884eab3516b926e7ee221744d90c2",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "9a4befab652edbaa0fd972e4c733cfcae7e0e6f4"
+      },
+      "final_message": "4790730308091734af4fef05bc8117bce6590358",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}

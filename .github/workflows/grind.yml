@@ -1,0 +1,35 @@
+name: grind
+
+on:
+  workflow_dispatch:
+    inputs:
+      wave:
+        description: 'Numero de vague (informatif)'
+        default: '1'
+
+jobs:
+  grind:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        batch: [1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Lancer le batch ${{ matrix.batch }}
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
+        run: bash grind-run.sh ${{ matrix.batch }}
+
+      - name: Publier les resultats
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultats-batch-${{ matrix.batch }}
+          path: |
+            ple-bench/runs/
+            my-harness/artifacts/
+          retention-days: 30
