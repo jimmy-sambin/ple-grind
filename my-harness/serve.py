@@ -28,6 +28,12 @@ from collections import Counter
 import openai
 import taskbridge
 
+try:
+    import ple_engine as _ple
+except Exception as _exc:                       # numpy absent du venv harness
+    _ple = None
+    _ple_err = str(_exc)
+
 MODEL = os.environ["MODEL_NAME"]
 # The model's reasoning level. REASONING_EFFORT overrides it. Gemini refuses max.
 # DeepSeek no longer defaults to max: measured on wind-diaphragm-shear, max
@@ -44,7 +50,10 @@ WRAP_UP = {
 }
 RESULT_CHARS = 20_000  # a longer tool result loses its middle
 # Seconds between retries once the SDK's own quick retries are exhausted.
-RETRY_WAITS = (5, 15, 30, 60, 120)
+# Rate limits (ollama.com free tier, several trials in parallel) need minutes:
+# a 429 window can outlast a short ladder and crash the whole harness (seen:
+# data-center-site-model died at 13 min with empty deliverables).
+RETRY_WAITS = (30, 60, 120, 240, 480, 600)
 # How endpoints word a 400 saying the conversation no longer fits the context
 # window: Claude, OpenAI and vLLM, Gemini, xAI.
 CONTEXT_FULL = re.compile(
@@ -171,6 +180,7 @@ def tool(name, description, **params):
 
 
 TOOLS = [
+    RUN_ANALYSIS_TOOL,
     tool(
         "bash",
         "Run a bash command (120 s limit) and return its exit code and output.",
@@ -187,6 +197,24 @@ TOOLS = [
 # Appended only when the task provides MCP servers (mail, calendar, docs). One
 # generic HTTP tool keeps the harness model-agnostic; url must sit under one of
 # the task's declared server URLs or taskbridge raises a TaskError.
+# Outil harness-side: le moteur exact s'execute dans LE VENV DU HARNESS
+# (numpy y est installe), pas dans le conteneur de tache (nu, Python 3.11 sans
+# numpy). L'agent extrait les parametres des documents et recupere les resultats.
+RUN_ANALYSIS_TOOL = tool(
+    "run_analysis",
+    "Run the shipped reference analysis engine (ple_engine) on task data "
+    "extracted from the project documents. task_data: the full task-data dict "
+    "(geometry, panels, wall_lines, chord_lines, zones, deck_catalogue, "
+    "chord_catalogue, wind, cp, patches, scenarios, fe, materials, limits) as "
+    "a JSON string. deck/chords/embeds: JSON dicts (zone_id->deck code, "
+    "chord line id->chord code, panel mark->embed count). tiedowns: JSON list "
+    "of panel marks with a tie-down. Returns per-scenario reported quantities "
+    "(unit shears at stations, wall-line reactions, chord forces, deflections, "
+    "line loads). Use the design criteria of the task to build task_data.",
+    task_data="string", deck="string", chords="string", embeds="string",
+    tiedowns="string",
+)
+
 MCP_TOOL = tool(
     "mcp_request",
     "Call a task MCP server (mail, calendar, documents, ...). The url must be "
@@ -278,6 +306,25 @@ async def run_tool(session, fn):
     if name == "bash":
       result = await session.exec(args["command"])
       return clip(f"exit code {result['exit_code']}\n{result['output']}")
+    if name == "run_analysis":
+      if _ple is None:
+        return f'error: ple_engine indisponible dans le venv harness ({_ple_err})'
+      try:
+        T = json.loads(args["task_data"])
+        design = _ple.Design(
+            json.loads(args["deck"]), json.loads(args["chords"]),
+            json.loads(args["embeds"]),
+            json.loads(args.get("tiedowns") or "[]"))
+        A = _ple.Analysis(T, design)
+        res = A.analyse()
+        out = {}
+        for sid, r in res.items():
+          out[sid] = {
+              k: (v.tolist() if hasattr(v, "tolist") else v)
+              for k, v in r.items() if k not in ("q", "bars", "reac")}
+        return clip(json.dumps(out))
+      except Exception as exc:
+        return f'error: run_analysis a echoue: {type(exc).__name__}: {str(exc)[:400]}'
     if name == "mcp_request":
       body = (args.get("body") or "").encode()
       result = await session.http(
@@ -370,7 +417,24 @@ async def shorten(session, messages):
 
 
 async def solve(session):
-  """Runs the minimal tool-calling loop on `session` until completion.
+  """Crash-safe wrapper: an unexpected exception must still deliver a partial
+  result (an empty deliverable scores more than a crashed harness)."""
+  try:
+    return await _solve(session)
+  except Exception as exc:
+    try:
+      await session.log(f'harness exception: {type(exc).__name__}: {str(exc)[:300]}')
+    except Exception:
+      pass
+    try:
+      partial = session.final_message or ''
+    except Exception:
+      partial = ''
+    return partial + '\n[harness error: delivered best-effort partial result]'
+
+
+async def _solve(session):
+  """Runs the tool-calling loop on `session` until completion.
 
   Args:
     session: Active `taskbridge.Session` for the task.

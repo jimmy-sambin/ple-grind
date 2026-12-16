@@ -1,2 +1,3 @@
 openai==3.26.1
+numpy
 websockets==15.0.1
