@@ -18,11 +18,12 @@ jobs:
       fail-fast: false
       matrix:
         batch: [1, 2, 3, 4, 5, 6, 7]
-    if: contains(fromJSON(format('[{0}]', github.event.inputs.batches || '1,2,3,4,5,6,7')), matrix.batch)
     steps:
       - uses: actions/checkout@v4
+        if: contains(fromJSON(format('[{0}]', github.event.inputs.batches || '1,2,3,4,5,6,7')), matrix.batch)
 
       - name: Liberer l espace disque du runner
+        if: contains(fromJSON(format('[{0}]', github.event.inputs.batches || '1,2,3,4,5,6,7')), matrix.batch)
         run: |
           echo "avant:"
           df -h / | tail -1
@@ -36,13 +37,14 @@ jobs:
           df -h / | tail -1
 
       - name: Lancer le batch ${{ matrix.batch }}
+        if: contains(fromJSON(format('[{0}]', github.event.inputs.batches || '1,2,3,4,5,6,7')), matrix.batch)
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
         run: bash grind-run.sh ${{ matrix.batch }}
 
       - name: Publier les resultats
-        if: always()
+        if: always() && contains(fromJSON(format('[{0}]', github.event.inputs.batches || '1,2,3,4,5,6,7')), matrix.batch)
         uses: actions/upload-artifact@v4
         with:
           name: resultats-batch-${{ matrix.batch }}
