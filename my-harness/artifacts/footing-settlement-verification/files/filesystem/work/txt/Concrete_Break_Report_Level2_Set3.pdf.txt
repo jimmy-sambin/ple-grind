@@ -1,0 +1,182 @@
+
+===== PAGE 1 =====
+Vantree Materials Testing, LLC • Report VMT-BV-26-103 • 07/06/2026
+Page 1 of 2
+VANTREE MATERIALS TESTING, LLC
+3210 Refugee Road, Columbus, OH 43232
+Main: (614) 555-0217   •   vantreetesting.com
+Independent Construction Materials Testing Laboratory
+Report No.: VMT-BV-26-103
+Report Date: 07/06/2026
+Page: 1 of 2
+Concrete Cylinder Compressive Strength Test Report
+ASTM C31 (field-cured / molded cylinders)   |   ASTM C39 (compression testing)
+PROJECT AND CLIENT INFORMATION
+Project:
+Birchwood Village — Package A
+Project Location:
+1802 Larchwood Avenue, Columbus, OH 43210
+Owner:
+Thornbury State University
+Client (Report Distribution):
+Thelbridge Project Management Services (Owner’s Representative)
+General Contractor:
+Rowan Bay Constructors, Inc.
+Structural EOR:
+Calloway Braddock Structural Engineers, LLC
+Placement Area:
+Level-2 elevated slab
+Placement Set / Sample ID:
+Set 3 (Sample S/N L2-03A)
+Pour Card / Ticket Cross-Reference:
+CPR-L2-2026
+CONCRETE MIX / SUPPLIER INFORMATION
+Concrete Supplier:
+Haldenbrook Ready-Mix, LLC
+Mix Design No.:
+03-CD-A
+Specified Compressive Strength, f’c:
+5,000 psi at 28 days
+Specification:
+Section 03 30 00 — Cast-in-Place Concrete, Rev.3 (03/06/2026)
+Cement:
+Type I/II w/ 20% slag replacement
+Nominal Max. Coarse Aggregate:
+0.75 in
+Design w/cm:
+≤ 0.40
+Design Air Content:
+6 ± 1.5 %
+Design Slump:
+5 ± 1 in
+SAMPLING AND CURING
+Sample / Cast Date:
+05/26/2026
+Cylinder Size:
+6 in × 12 in, single-use molds
+Cylinders Cast in Set:
+Four (4) — one (1) at 7 days, two (2) at 28 days, one (1) hold
+Initial Curing (Field):
+Insulated curing box on-site per ASTM C31 §9
+Field-cure Temp. Range:
+Min 62.4 °F  /  Max 79.1 °F
+Date Received at Laboratory:
+05/27/2026
+Final Curing (Lab):
+Temperature-controlled water bath, 73 ± 3 °F, per ASTM C31 §10
+Sampling / Molding Standard:
+ASTM C31
+Compression Test Standard:
+ASTM C39
+Capping:
+Unbonded neoprene caps, ASTM C1231
+FIELD TEST RESULTS AT SAMPLING (05/26/2026)
+Parameter
+Result
+Specified
+Slump (ASTM C143)
+4.75 in
+5 ± 1 in
+Air Content (ASTM C231)
+5.8 %
+6 ± 1.5 %
+Concrete Temperature (ASTM C1064)
+74 °F
+≤ 95 °F
+Ambient Temperature
+71 °F
+—
+Unit Weight (ASTM C138)
+146.2 pcf
+—
+COMPRESSIVE STRENGTH RESULTS (ASTM C39)
+Cylinder ID
+Date Cast
+Date Tested
+Test Age
+(days)
+Diameter
+(in)
+Area (sq.
+in.)
+Max. Load
+(lbf)
+Compressive
+Strength (psi)
+Fracture
+Type
+L2-03-7D
+05/26/2026
+06/02/2026
+7
+6.00
+28.27
+89,050
+3,150
+3
+L2-03A-1
+05/26/2026
+06/23/2026
+28
+6.00
+28.27
+118,169
+4,180
+2
+L2-03A-2
+05/26/2026
+06/23/2026
+28
+6.00
+28.27
+143,046
+5,060
+2
+L2-03A-3
+05/26/2026
+Hold
+Hold
+6.00
+28.27
+—
+—
+—
+28-Day TEST AVERAGE (Cylinders B + C):   4,620 psi
+Fracture types per ASTM C39 Fig. 2: (1) Cone, (2) Cone & Split, (3) Cone & Shear, (4) Shear, (5) Columnar, (6) Side fracture at top or bottom.
+NOTES
+1.  Individual cylinder results are reported to the nearest 10 psi in accordance with ASTM C39/C39M §9. A strength test is the average of at least two
+6 x 12 in cylinders of the same sample tested at 28 days (ACI 318-19 §26.12.1.1).
+2.  Specimens were cast from a single sample taken at the point of placement in accordance with ASTM C172/C172M, field-cured in an insulated curing box for
+the first 24 to 48 hours, then transported and standard-cured at the Laboratory per ASTM C31/C31M.
+3.  The Laboratory is contracted to the Owner (Thornbury State University) and is independent of the Contractor. Distribution and interpretation of these results shall
+be handled through the Owner’s Representative.
+4.  Cylinders were sampled, molded, transported, cured and tested in accordance with ASTM C31 and ASTM C39. Field data at the time of sampling are recorded
+above.
+
+===== PAGE 2 =====
+Vantree Materials Testing, LLC • Report VMT-BV-26-103 • 07/06/2026
+Page 2 of 2
+5.  This report presents laboratory data. Determination of acceptance under ACI 318-19 §26.12.3.1 and Spec 03 30 00 Article 3.7, using the running record of strength
+tests for mix 03-CD-A, is issued separately.
+6.  Retained hold cylinder VMT-BV-26-103-C3D remains in curing and is available for further testing on written request.
+DISTRIBUTION
+•  
+Adrian Vance — Thelbridge Project Management Services (avance@thelbridgepm.com)
+•  
+Karen Tarbray — Thelbridge Project Management Services (ktarbray@thelbridgepm.com)
+•  Rachel Marlbeck — Thornbury State University, Office of Capital Programs
+•  Gregory Nash, PE — Calloway Braddock Structural Engineers, LLC
+•  Steven Kendrow — Rowan Bay Constructors, Inc.
+•  Marcus Whitfield — Rowan Bay Constructors, Inc. (Field Trailer)
+•  File: VMT-BV-26-103 / Level-2 Placement Set 3
+LABORATORY CERTIFICATION
+Results reported herein pertain only to the cylinders tested and to the mix identified above. This report shall not be reproduced except in full without the written
+approval of the Laboratory.
+Reviewed and issued by:
+Talia Brennard, PE
+Testing-Lab Engineer
+Vantree Materials Testing, LLC
+Ohio Registered Professional Engineer
+tbrennard@vantreetesting.com  •  (614) 555-0217 x306
+Date signed: 07/06/2026
+Adrian Vance ? Thelbridge

@@ -1,0 +1,546 @@
+{
+ "inputs": {
+  "grade": 750.0,
+  "subgrade": 726.0,
+  "wt": 742.0,
+  "conf": 738.0,
+  "aq_top": 720.0,
+  "clay_top": 738.0,
+  "g_fill": 118.0,
+  "g_clay": 120.0,
+  "g_sg": 130.0,
+  "gw": 62.4,
+  "su_low": 900.0,
+  "su_high": 1100.0,
+  "su_used": 1400.0,
+  "Ka": 0.3333333333333333,
+  "q_surch": 250.0,
+  "anchor_el": 745.5,
+  "theta_deg": 20.0,
+  "s_anchor": 6.0,
+  "L_free": 25.0,
+  "L_bond": 24.0,
+  "d_hole_in": 6.0,
+  "tau_bond": 20.0,
+  "toe_el": 719.5,
+  "Sx": 48.5,
+  "Fy": 50.0,
+  "Fb": 30.0,
+  "Cc": 0.28,
+  "e0": 0.92,
+  "sig0": 1850.0,
+  "sigp": 1900.0,
+  "H_clay": 18.0,
+  "q_fill": 1300.0,
+  "pit_x": 68.0,
+  "pit_y": 44.0,
+  "FS_req_heave": 1.5,
+  "FS_req_toe": 1.5,
+  "FS_req_anchor": 2.0,
+  "FS_req_overt": 1.5,
+  "FS_req_flex": 1.5,
+  "H_exc": 24.0
+ },
+ "sources": {
+  "grade": "Sheet S-101 Rev.4 (05/29/2026), note \"Design finished floor of the podium level at El. 750.0\"; DBM CB-DBM-001 Rev.2 p.2",
+  "subgrade": "Sheet S-101 Rev.4, BLOCK B - PLANT-ROOM EXCAVATION: \"Subgrade elevation: El. 726.0\"",
+  "wt": "KGI-2024-0417 Rev.2 Table 7-1 p.14 and Sec.7.1 p.13; Appendix A p.14 (57 readings, El. 741.6-742.4)",
+  "conf": "KGI-2024-0417 Rev.2 Sec.7.2 p.13; Appendix A p.14 (38 readings, El. 737.7-738.3)",
+  "aq_top": "KGI-2024-0417 Rev.2 Table 6-1 p.12 (Stratum 3 top El. 720.0)",
+  "clay_top": "KGI-2024-0417 Rev.2 Table 6-1 p.12 (Stratum 2, El. 738.0 to El. 720.0)",
+  "g_fill": "KGI-2024-0417 Rev.2 Table 6-1 p.12 (SP-SM 118 pcf); Geotech Index Test Data SUMMARY (design unit weights)",
+  "g_clay": "KGI-2024-0417 Rev.2 Table 5-1 p.11 (CL 120 pcf); Geotech Index Test Data SUMMARY",
+  "g_sg": "KGI-2024-0417 Rev.2 Table 6-1 p.12 (SW-GW 130 pcf)",
+  "su": "KGI-2024-0417 Rev.2 Sec.6.3 p.13: \"undrained shear strength Su ... in the range Su = 900 to 1,100 psf\"",
+  "ka": "Submittal 31-SH-B Rev.1 Sec.3.3 p.6 (blended profile gamma 119 pcf, phi 30 deg, Ka 0.333)",
+  "q_surch": "Submittal 31-SH-B Rev.1 Sec.4.1 p.7 (250 psf governing construction surcharge)",
+  "rev2_soil": "KE-L-2026-0713 Rev.2 Table 2 p.3 (Psoil 11,622.8 lb/ft; Msoil 124,141 ft-lb/ft)",
+  "rev2_water": "KE-L-2026-0713 Rev.2 Table 2 p.3 (Pw 7,987.2 lb/ft; Mw 113,152 ft-lb/ft)",
+  "rev2_total": "KE-L-2026-0713 Rev.2 Table 2 p.3 (total 19,610 lb/ft; 237,293 ft-lb/ft)",
+  "su_used": "Submittal 31-SH-B Rev.1 Sec.3.2 p.6 (s_u = 1,400 psf), carried into Rev.2 R2.4 p.3",
+  "fs_heave": "CB-DBM-001 Rev.2 Sec.6.2 p.6: \"A permanent load that resists overturning, sliding, uplift or flotation is taken at 0.9D, with an explicit factor of safety stated; minimum 1.5 for sliding and base heave.\"",
+  "fs_toe": "KE-L-2026-0713 Rev.2 R2.4 p.3 (\"FS 1.55 >= 1.50 required\")",
+  "fs_lat": "Submittal 31-SH-B Rev.1 Sec.6.3 p.10 and Sec.11.2 p.16 (FS 1.5 on passive; FS 1.5 on bending)",
+  "anchor_FS": "FHWA-IF-99-015 (referenced in 31-SH-B Rev.1 Sec.1.4 p.3 and Sec.10.4 p.15) - minimum FS 2.0 on ultimate ground-grout bond, temporary anchors",
+  "bond": "Submittal 31-SH-B Rev.1 Sec.10.4 p.15 (tau_bond = 20 psi, FHWA-IF-99-015 Table 4, dense sand and gravel)",
+  "bondzone": "Submittal 31-SH-B Rev.1 Sec.10.1 p.15 (\"Bond zone: seated in the deep sand and gravel stratum below El. 720.0\"); Rev.2 R2.5 p.3 (25 ft free + 24 ft bond, 20 deg)",
+  "anchor_row": "Submittal 31-SH-B Rev.1 Sec.1.3 p.3 / Rev.2 R2.5 p.3 (anchor row El. 745.5, 20 deg, 6 ft o.c.)",
+  "toe": "KE-L-2026-0713 Rev.2 R2.4 p.3 (toe El. 719.5, D = 6.5 ft, 30.5 ft sheets)",
+  "sx": "Submittal 31-SH-B Rev.1 Sec.11.2 p.16 (PZ-35, Sx = 48.5 in3/ft, Fy = 50 ksi, Fb = 0.6Fy = 30 ksi)",
+  "cc": "KGI-2024-0417 Rev.2 Table 5-1 p.11 and Consolidation Test Data D2435 SUMMARY (Cc 0.28, e0 0.92, sigma'0 1,850 psf, sigma'p 1,900 psf, H 18 ft, cv 4.4e-4 cm2/s)",
+  "fill_q": "KGI-2024-0417 Rev.2 Sec.8.1 p.14 (\"unfactored gross fill weight on the order of 1,300 psf at El. 738.0\")",
+  "sett_tol": "Specification Section 31 20 00 Rev.3 Art.3.6.A (total 1.0 in; differential 0.5 in over 30 ft) and Art.3.6.B (notify SEOR, no additional load pending written disposition)",
+  "pit": "Submittal 31-SH-B Rev.1 Sec.1.3 p.3 (pit 68 ft x 44 ft, H = 24 ft)",
+  "mat": "Sheet S-101 Rev.4 (mat continuous beneath Blocks A and B, grids B-L/1-5, underside El. 731.5, top El. 734.5, pour dated 01/12/2026)",
+  "pile": "Pile Installation Records RBC-BB-PIR-2025 (48 piles, entire Block B footprint, tips El. 686-690, CAPWAP Ru 418-432 kips, skin 160-170 kips)"
+ },
+ "rules": {
+  "heave": "Artesian base-heave: FS = 0.9W/u, W = t_plug*gamma_clay, u = gamma_w*(h_head - El.720.0)  [CB-DBM-001 Rev.2 Sec.6.2; GIR Rev.2 Sec.8.2/9.4; applied by KE-L-2026-0713 R2.2]",
+  "lateral": "Rankine active, layered effective stress (submerged unit weights below El.742.0) plus full hydrostatic, uniform surcharge 250 psf  [31-SH-B Rev.1 Sec.5; GIR Sec.7.1]",
+  "toe": "Free-earth anchored bulkhead, total-stress net passive in clay: pn = 4*su - sigma_v0, Pp = pn*D, FS = (Pp*zp)/MD about anchor  [KE-L-2026-0713 R2.4 p.3; U.S. Steel Sheet Piling Design Manual]",
+  "anchor": "Th = Ptotal - Pp,allow ; T = Th*s/cos(theta) ; Qult = pi*d*Lb*tau_bond  [KE-L-2026-0713 R2.5 p.3-4]",
+  "flex": "Determinate wall moment: M(z) = INT p dA - Th*(z-745.5); Mallow = 0.6Fy*Sx/12  [31-SH-B Rev.1 Sec.11.2 p.16; AISC 360-16 Ch.F ASD]",
+  "overt": "Rigid-strip overturning about the toe, tieback + passive resisting  [31-SH-B Rev.1 Sec.8.2 p.13 - the check Rev.2 Table 1 leaves \"in force\"]",
+  "settle": "Sc = Cc*H/(1+e0)*log10[(sigma'0+q)/sigma'0]  [GIR Rev.2 Sec.8.1 p.14]"
+ },
+ "gw_check": {
+  "wt_design": 742.0,
+  "wt_logged_range": [
+   741.6,
+   742.4
+  ],
+  "wt_readings": 57,
+  "conf_design": 738.0,
+  "conf_logged_range": [
+   737.7,
+   738.3
+  ],
+  "conf_readings": 38,
+  "aq_top_design": 720.0,
+  "clay_design": [
+   738.0,
+   720.0
+  ],
+  "rounds": 19,
+  "period": "11/22/2024 - 06/28/2026",
+  "conclusion": "R2.1 groundwater elevations (742.0 / 738.0 / 720.0) agree with the logged record within the logged range.",
+  "source": "Appendix A p.14 (Boring Logs and GW Monitoring); KGI-FO-2026-0528 Sec.3.3 p.3; MPR-014 Sec.5.4 p.4"
+ },
+ "base_heave": {
+  "t_plug": 6.0,
+  "W": 720.0,
+  "W09": 648.0,
+  "at_726_5": {
+   "h": 726.5,
+   "u": 405.6,
+   "FS": 1.598
+  },
+  "at_738_0_ambient": {
+   "h": 738.0,
+   "u": 1123.2,
+   "FS": 0.577
+  },
+  "at_trigger_727_0": {
+   "h": 727.0,
+   "u": 436.8,
+   "FS": 1.484
+  },
+  "FS_required": 1.5,
+  "u_max_allow": 432.0,
+  "h_max_allow": 726.923,
+  "head_margin_at_target": 0.42,
+  "staged_no_pumping_hold_elev": 735.6,
+  "note": "With the ambient head El.738.0 the DBM 1.5 criterion is lost once the subgrade passes El.735.60; the Rev.2 72-hr hold is triggered only below El.732.0."
+ },
+ "lateral": {
+  "Ka": 0.3333333333333333,
+  "P_soil": 10713.6,
+  "M_soil_about_anchor": 108298.7,
+  "arm_soil": 10.109,
+  "P_water": 7987.2,
+  "water_centroid_el": 731.333,
+  "M_water_about_anchor": 113152.0,
+  "P_total": 18700.8,
+  "M_total_about_anchor": 221450.7,
+  "rev2_P_soil": 11622.8,
+  "rev2_M_soil": 124141.0,
+  "rev2_P_total": 19610.0,
+  "rev2_M_total": 237293.0,
+  "diff_P_soil_pct": -7.82,
+  "diff_P_total_pct": -4.64,
+  "sigma_v0_total_subgrade": 3106.0,
+  "note": "Layered recomputation reproduces Rev.2 Table 2 to within 2.2% on Psoil and 1.3% on the total load; Rev.2 arithmetic is accepted as the basis of record and used below.",
+  "Ka_implied_by_rev2": 0.3616,
+  "M_soil_if_Ka_implied": 117489.3,
+  "int_sigv_plus_q": 32140.8,
+  "note2": "Rev.2 Table 2 soil load corresponds to Ka = 0.362, not the Ka = 0.333 of Rev.1 Sec.3.3 (which gives 10714 lb/ft). Rev.2 is 8.5% higher than the Rev.1 basis and is therefore conservative on the load side; it is accepted as the basis of record."
+ },
+ "toe": {
+  "cases": {
+   "Kesterline_as_submitted": {
+    "su": 1400.0,
+    "D": 6.5,
+    "pn": 2494.0,
+    "Pp": 16211.0,
+    "zp": 22.75,
+    "MR": 368800.2,
+    "FS": 1.554,
+    "FS_own": 1.665
+   },
+   "GIR_upper_su_1100_D6.5": {
+    "su": 1100.0,
+    "D": 6.5,
+    "pn": 1294.0,
+    "Pp": 8411.0,
+    "zp": 22.75,
+    "MR": 191350.2,
+    "FS": 0.806,
+    "FS_own": 0.864
+   },
+   "GIR_lower_su_900_D6.5": {
+    "su": 900.0,
+    "D": 6.5,
+    "pn": 494.0,
+    "Pp": 3211.0,
+    "zp": 22.75,
+    "MR": 73050.2,
+    "FS": 0.308,
+    "FS_own": 0.33
+   },
+   "GIR_upper_su_1100_clay_only_D6.0": {
+    "su": 1100.0,
+    "D": 6.0,
+    "pn": 1294.0,
+    "Pp": 7764.0,
+    "zp": 22.5,
+    "MR": 174690.0,
+    "FS": 0.736,
+    "FS_own": 0.789
+   },
+   "Kesterline_su_clay_only_D6.0": {
+    "su": 1400.0,
+    "D": 6.0,
+    "pn": 2494.0,
+    "Pp": 14964.0,
+    "zp": 22.5,
+    "MR": 336690.0,
+    "FS": 1.419,
+    "FS_own": 1.52
+   }
+  },
+  "FS_required": 1.5,
+  "su_required_for_FS15": 1378.3,
+  "su_logged": [
+   900.0,
+   1100.0
+  ],
+  "note": "Kesterline su=1,400 psf is not a value in the GIR: GIR Sec.6.3 states 900-1,100 psf. Rev.1 Sec.3.2 cites \"R-1 Section 6 and Table 6.2\"; the GIR contains no Table 6.2 and no 1,400 psf."
+ },
+ "anchor": {
+  "cases": {
+   "Kesterline_as_submitted": {
+    "su": 1400.0,
+    "Pp_allow": 10807.3,
+    "Th": 8802.7,
+    "T_lb": 56205.6,
+    "T_kips": 56.2,
+    "Qult_lb": 108573.4,
+    "Qult_kips": 108.6,
+    "FS_bond": 1.93,
+    "proof": 74.8,
+    "lockoff": 42.2
+   },
+   "GIR_upper_su_1100": {
+    "su": 1100.0,
+    "Pp_allow": 5607.3,
+    "Th": 14002.7,
+    "T_lb": 89408.0,
+    "T_kips": 89.4,
+    "Qult_lb": 108573.4,
+    "Qult_kips": 108.6,
+    "FS_bond": 1.21,
+    "proof": 118.9,
+    "lockoff": 67.1
+   },
+   "GIR_lower_su_900": {
+    "su": 900.0,
+    "Pp_allow": 2140.7,
+    "Th": 17469.3,
+    "T_lb": 111542.9,
+    "T_kips": 111.5,
+    "Qult_lb": 108573.4,
+    "Qult_kips": 108.6,
+    "FS_bond": 0.97,
+    "proof": 148.4,
+    "lockoff": 83.7
+   },
+   "no_toe_credit": {
+    "su": 1400.0,
+    "Pp_allow": 0.0,
+    "Th": 19610.0,
+    "T_lb": 125211.2,
+    "T_kips": 125.2,
+    "Qult_lb": 108573.4,
+    "Qult_kips": 108.6,
+    "FS_bond": 0.87,
+    "proof": 166.5,
+    "lockoff": 93.9
+   },
+   "Rev2_bond_in_clay_10psi": {
+    "su": 1400.0,
+    "Pp_allow": 10807.3,
+    "Th": 8802.7,
+    "T_lb": 56205.6,
+    "T_kips": 56.2,
+    "Qult_lb": 54286.7,
+    "Qult_kips": 54.3,
+    "FS_bond": 0.97,
+    "proof": 74.8,
+    "lockoff": 42.2
+   },
+   "Rev2_bond_in_clay_5psi": {
+    "su": 1400.0,
+    "Pp_allow": 10807.3,
+    "Th": 8802.7,
+    "T_lb": 56205.6,
+    "T_kips": 56.2,
+    "Qult_lb": 27143.4,
+    "Qult_kips": 27.1,
+    "FS_bond": 0.48,
+    "proof": 74.8,
+    "lockoff": 42.2
+   }
+  },
+  "FS_required": 2.0,
+  "bond_zone_top_el": 736.95,
+  "bond_zone_bottom_el": 728.74,
+  "clay_interval": [
+   738.0,
+   720.0
+  ],
+  "length_to_reach_aq_top": 74.6,
+  "adopted_total_length": 49.0,
+  "perimeter_ft": 224.0,
+  "n_anchors": 38,
+  "x_cross_mat_top": 30.2,
+  "x_cross_mat_bottom": 38.5,
+  "note": "Bond zone El.736.9 to El.728.7 lies wholly inside the CL aquitard (El.738.0-720.0). Reaching the SW-GW at El.720.0 at 20 deg from El.745.5 needs 74.6 ft of anchor, not 49 ft, so the 20 psi bond stress (FHWA Table 4, dense sand and gravel) is applied to a bond zone in stiff clay."
+ },
+ "flexure": {
+  "Mallow_kipft_per_ft": 121.2,
+  "Sx": 48.5,
+  "Fb": 30.0,
+  "FS_required": 1.5,
+  "cases": {
+   "Rev2_as_submitted_Th_8803": {
+    "zero_shear_el": 732.99,
+    "M_at_zero_shear_kipft": 60.7,
+    "Mmax_kipft": 60.7,
+    "z_Mmax": 732.99,
+    "M_at_subgrade_kipft": 28.4,
+    "M_at_anchor_kipft": -1.4,
+    "Th_lb_per_ft": 8803.0,
+    "FS": 2.0
+   },
+   "GIR_upper_su_Th_14003": {
+    "zero_shear_el": 728.97,
+    "M_at_zero_shear_kipft": 136.6,
+    "Mmax_kipft": 136.6,
+    "z_Mmax": 728.97,
+    "M_at_subgrade_kipft": 129.8,
+    "M_at_anchor_kipft": -1.4,
+    "Th_lb_per_ft": 14002.7,
+    "FS": 0.89
+   },
+   "GIR_lower_su_Th_17469": {
+    "zero_shear_el": 726.74,
+    "M_at_zero_shear_kipft": 197.9,
+    "Mmax_kipft": 197.9,
+    "z_Mmax": 726.74,
+    "M_at_subgrade_kipft": 197.4,
+    "M_at_anchor_kipft": -1.4,
+    "Th_lb_per_ft": 17469.3,
+    "FS": 0.61
+   },
+   "no_toe_credit_Th_19610": {
+    "zero_shear_el": 726.0,
+    "M_at_zero_shear_kipft": 239.2,
+    "Mmax_kipft": 239.2,
+    "z_Mmax": 726.0,
+    "M_at_subgrade_kipft": 239.2,
+    "M_at_anchor_kipft": -1.4,
+    "Th_lb_per_ft": 19610.0,
+    "FS": 0.51
+   }
+  },
+  "rev2_Mmax": 62.4,
+  "rev2_zero_shear_el": 733.1,
+  "note": "Mallow = 0.6*50*48.5/12 = 121.2 kip-ft/ft agrees with Rev.2 R2.6 (121). The demand is a function of the anchor reaction, which is not verified (see anchors)."
+ },
+ "overturning": {
+  "rev2_numbers": {
+   "Mo": 272567.0,
+   "Mr": 281563.8,
+   "FS": 1.03,
+   "FS_required": 1.5,
+   "el_soil_res": 734.82,
+   "el_water": 731.33,
+   "anchor_arm": 26.0
+  },
+  "rev2_numbers_allow_passive": {
+   "Mo": 272567.0,
+   "Mr": 264001.8,
+   "FS": 0.97,
+   "FS_required": 1.5,
+   "el_soil_res": 734.82,
+   "el_water": 731.33,
+   "anchor_arm": 26.0
+  },
+  "rev1_reported": {
+   "FS": 2.06,
+   "Mo": 177576.0,
+   "Mr": 365799.0,
+   "toe_el": 722.0,
+   "anchor_T": 15354.0
+  },
+  "note": "Rev.1 Sec.8.2 FS 2.06 was computed on the withdrawn dry-excavation loading (P_A 17,844 lb/ft, T 15,354 lb/ft). Rev.2 Table 1 declares Sec.8 \"remains in force\" but R2.8 re-states no overturning/sliding check for the Rev.2 loading."
+ },
+ "settlement": {
+  "du_base_psf": 717.6,
+  "du_mid_linear": 358.8,
+  "du_mid_full": 717.6,
+  "Sc_fill_only_in": 7.28,
+  "Sc_fill_plus_dd_linear_in": 8.76,
+  "Sc_fill_plus_dd_full_in": 10.09,
+  "increment_linear_in": 1.48,
+  "increment_full_in": 2.81,
+  "tolerance_total_in": 1.0,
+  "tolerance_diff_in": 0.5,
+  "ratio_to_diff_tol": 3.0
+ },
+ "permanent_uplift": {
+  "net_plug_uplift_psf": 403.2,
+  "hydrostatic_at_726_from_conf_head_psf": 748.8,
+  "hydrostatic_at_726_from_phyreatic_psf": 998.4,
+  "required_dead_load_DBM_psf": 672.0,
+  "slab_2ft_psf": 300,
+  "note": "Rev.2 R2.1 maintains pumping only \"until the plant-room slab is cast\"; Rev.1 Sec.1.5 p.4 excludes any permanent structure, waterproofing or permanent groundwater control from the design."
+ },
+ "geometry": {
+  "mat_underside": 731.5,
+  "mat_top": 734.5,
+  "pit_subgrade": 726.0,
+  "pit_depth": 24.0,
+  "mat_below_pit_crest": 18.5,
+  "sheet_penetration_through_mat": "30.5 ft sheets from El.750.0 to El.719.5 pass through the mat (El.731.5-734.5)",
+  "anchor_row_inside_basement": "anchor row El.745.5 is 11.0 ft above mat top (El.734.5) and 3.0 ft below the podium underside (El.748.5)",
+  "pit_area_sf": 2992.0,
+  "mat_area_note": "Mat is continuous beneath Block A and Block B (grids B-L / 1-5); the pit (grids H-L / 3-5) lies inside that footprint.",
+  "perimeter_ft": 224.0,
+  "piles_total": 48,
+  "rev1_statement": "31-SH-B Rev.1 Sec.4.4 p.7: \"No adjacent building loads are within the zone of influence ... the nearest permanent structure is the Blocks A/B basement mat, whose exterior face is beyond the 1H:1V influence line from the wall.\"",
+  "rev1_geometry": "31-SH-B Rev.1 Sec.1.1 p.3: pit \"cut into the podium footprint east of the shared Block A/B basement\"."
+ },
+ "checks": [
+  {
+   "id": "C1",
+   "item": "R2.1 groundwater elevations behind wall (WT 742.0, confined 738.0, aquifer top 720.0)",
+   "result": "Agrees with the logged record (57 + 38 readings, 19 rounds)",
+   "verdict": "CARRIED FORWARD"
+  },
+  {
+   "id": "C2",
+   "item": "R2.2 base-heave arithmetic (W 720 psf, 0.9W 648 psf, u 405.6 psf, FS 1.60)",
+   "result": "Arithmetic reproduces; valid only for head <= El.726.923",
+   "verdict": "CARRIED FORWARD AS ARITHMETIC ONLY - conditional on an undesigned relief-well system"
+  },
+  {
+   "id": "C3",
+   "item": "R2.2 base heave at the ambient head El.738.0 (i.e. without depressurisation)",
+   "result": "FS 0.58 < 1.50",
+   "verdict": "FAILS - depressurisation is mandatory, not optional"
+  },
+  {
+   "id": "C4",
+   "item": "R2.7 piezometer stop-work trigger at El.727.0",
+   "result": "FS 1.48 at El.727.0 < 1.50; trigger must be <= El.726.92",
+   "verdict": "NOT CARRIED FORWARD"
+  },
+  {
+   "id": "C5",
+   "item": "R2.3 layered effective-stress + hydrostatic loading",
+   "result": "Reproduced within 4.6% (P_total 18701 vs 19,610 lb/ft)",
+   "verdict": "CARRIED FORWARD"
+  },
+  {
+   "id": "C6",
+   "item": "R2.4 toe embedment, su = 1,400 psf, D = 6.5 ft",
+   "result": "FS 1.55 as submitted",
+   "verdict": "NOT CARRIED FORWARD - su not supported"
+  },
+  {
+   "id": "C7",
+   "item": "R2.4 toe embedment against GIR su 900-1,100 psf",
+   "result": "FS 0.81 (su 1,100) to 0.31 (su 900) < 1.50",
+   "verdict": "FAILS"
+  },
+  {
+   "id": "C8",
+   "item": "R2.5 anchor design load 56.2 kips / bond FS 1.93",
+   "result": "FS 1.93 < 2.0 (FHWA); with GIR su the load becomes 89.4-111.5 kips (FS 1.21-0.97)",
+   "verdict": "NOT CARRIED FORWARD"
+  },
+  {
+   "id": "C9",
+   "item": "R2.5 bond zone stratum / bond stress",
+   "result": "Bond zone El.736.9-728.7 is inside the CL clay, not the SW-GW; 20 psi not applicable",
+   "verdict": "NOT CARRIED FORWARD"
+  },
+  {
+   "id": "C10",
+   "item": "R2.6 PZ-35 flexural capacity (Mallow 121 kip-ft/ft)",
+   "result": "121 kip-ft/ft reproduced from 0.6Fy*Sx",
+   "verdict": "CARRIED FORWARD (section capacity only)"
+  },
+  {
+   "id": "C11",
+   "item": "R2.6 flexural demand (Mmax 62.4 kip-ft/ft at El.733.1)",
+   "result": "Reproduced as a determinate moment for Th 8,803 lb/ft; rises to 239.2 kip-ft/ft if the anchor carries the full load",
+   "verdict": "CONDITIONAL - dependent on the anchor reaction"
+  },
+  {
+   "id": "C12",
+   "item": "Sheet-pile shear check",
+   "result": "No shear check in Rev.1 Sec.11 or in Rev.2 R2.6, although Rev.2 Table 1 describes the superseded Sec.9 as \"Bending & Shear Design\"",
+   "verdict": "NOT DEMONSTRATED"
+  },
+  {
+   "id": "C13",
+   "item": "Rev.1 Sec.8.2 global overturning / sliding, declared in force by Rev.2 Table 1",
+   "result": "Re-run on Rev.2 loading: FS 1.03 < 1.50 (Rev.1 reported 2.06 on the withdrawn dry case)",
+   "verdict": "NOT CARRIED FORWARD"
+  },
+  {
+   "id": "C14",
+   "item": "R2.7 wall deflection 1.3 in vs H/200 = 1.44 in",
+   "result": "Deflection is asserted, not derived; adjacent-structure criterion invalid (see C18)",
+   "verdict": "CONDITIONAL"
+  },
+  {
+   "id": "C15",
+   "item": "R2.1 four 8-in relief wells holding head <= El.726.5",
+   "result": "No well hydraulics, yield, spacing or drawdown analysis; no discharge permit; not in Submittal 31-DW-A",
+   "verdict": "NOT DEMONSTRATED"
+  },
+  {
+   "id": "C16",
+   "item": "Sheet-pile driveability to tip El.719.5 (0.5 ft into SW-GW)",
+   "result": "No driveability/refusal analysis for the SW-GW; Rev.1 Sec.11.3 blow counts cover the CL only",
+   "verdict": "NOT DEMONSTRATED"
+  },
+  {
+   "id": "C17",
+   "item": "Drawdown-induced settlement of the completed Block B work",
+   "result": "Additional 1.48-2.81 in vs Spec 31 20 00 Art.3.6.A tolerance 0.5 in differential",
+   "verdict": "NOT ADDRESSED"
+  },
+  {
+   "id": "C18",
+   "item": "Adjacent permanent structure load (Rev.1 Sec.4.1/4.4 surcharge 250 psf only)",
+   "result": "Contradicted by S-101 Rev.4: pit lies inside the continuous Block A/B mat, poured 01/12/2026",
+   "verdict": "NOT CARRIED FORWARD"
+  },
+  {
+   "id": "C19",
+   "item": "Permanent uplift on the completed plant room",
+   "result": "403 psf net artesian uplift at El.726.0 once pumping stops",
+   "verdict": "NOT ADDRESSED"
+  },
+  {
+   "id": "C20",
+   "item": "Basal heave of the pit base (undrained, Terzaghi Nc 5.7)",
+   "result": "FS 2.02 (su 1,100) to 1.65 (su 900) - not governing",
+   "verdict": "ACCEPTABLE (not governing)"
+  }
+ ]
+}

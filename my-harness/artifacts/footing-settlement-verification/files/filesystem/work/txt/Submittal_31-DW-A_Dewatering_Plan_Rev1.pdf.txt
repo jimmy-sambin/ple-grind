@@ -1,0 +1,355 @@
+
+===== PAGE 1 =====
+Submittal 31-DW-A Rev.1 — Dewatering and Groundwater Control Plan
+Birchwood Village Expansion — Package A
+Page 1
+ROWAN BAY CONSTRUCTORS, INC.
+General Contractor
+4400 Alum Creek Drive, Columbus, OH 43207
+Telephone (614) 555-0192   •   rowanbay.com
+SUBMITTAL TRANSMITTAL
+Project
+Birchwood Village Expansion Program — Package A
+Owner
+Thornbury State University
+Site
+1802 Larchwood Avenue, Columbus, Ohio 43210
+Submittal No.
+31-DW-A
+Revision
+Rev.1
+Date of Submittal
+06/04/2025
+Specification Reference
+Section 31 23 19 — Dewatering
+Submittal Title
+Dewatering and Groundwater Control Plan
+Submitted By
+Rowan Bay Constructors, Inc. (General Contractor)
+Prepared By
+Rowan Bay Constructors, Inc. (groundwater control by the Contractor)
+Sealed By
+Byron A. Halvard, PE — Ohio P.E. #E-58730
+Copies Transmitted
+Two (2) hard copies; one (1) electronic PDF
+Distribution
+EOR (Calloway Braddock); Owner's Rep (Thelbridge); AOR (Keil &
+Draycott); Owner (Thornbury State University)
+Prior Revision
+Rev.0 issued 05/23/2025 — resubmitted with clarifications to Article 1.2
+(Scope) and Article 4 (Limitations)
+Transmitted for review in accordance with the Contract Documents. Submitted on behalf of Rowan Bay
+Constructors, Inc. by:
+   Marcus Whitfield   
+Marcus Whitfield
+Superintendent, Rowan Bay Constructors, Inc.
+Date: 06/04/2025
+
+===== PAGE 2 =====
+Submittal 31-DW-A Rev.1 — Dewatering and Groundwater Control Plan
+Birchwood Village Expansion — Package A
+Page 2
+REVIEWER'S STAMP
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Structural Engineer of Record
+[ X ] REVIEWED — NO EXCEPTION TAKEN
+[   ] REVIEWED — MAKE CORRECTIONS NOTED
+[   ] REVISE AND RESUBMIT
+[   ] REJECTED
+[   ] FOR INFORMATION ONLY
+Review is for general conformance with the design intent of the Contract Documents only. Contractor
+remains responsible for means, methods, sequencing, dimensions, quantities and coordination with other
+trades.
+By:   Calloway Braddock Structural Engineers, LLC
+For:  Gregory Nash, PE — Ohio P.E. #E-63421
+Date: 06/12/2025
+Submittal: 31-DW-A    Project: Birchwood Village Pkg A
+
+===== PAGE 3 =====
+Submittal 31-DW-A Rev.1 — Dewatering and Groundwater Control Plan
+Birchwood Village Expansion — Package A
+Page 3
+DEWATERING AND GROUNDWATER CONTROL PLAN
+Birchwood Village Expansion Program — Package A
+Block A Basement Excavation
+Submittal No.: 31-DW-A
+Revision: Rev.1
+Date: 06/04/2025
+Prepared for: Rowan Bay Constructors, Inc.
+Prepared by: Rowan Bay Constructors, Inc. — 640 Marion Road, Columbus, OH 43207
+Sealed by: Byron A. Halvard, PE, Kesterline Engineering, PC (Ohio P.E. #E-58730)
+PART 1 — SCOPE
+1.1 General
+This document constitutes the dewatering and groundwater control plan required under Specification Section 31
+23 19 for construction of the Block A basement excavation on Package A of the Birchwood Village Expansion
+Program. It defines the design assumptions, method of dewatering, discharge arrangement, monitoring provisions
+and limitations of the temporary works.
+1.2 Scope of Work — Explicit
+This dewatering plan addresses dewatering of the Block A basement excavation only, to subgrade El. 730.0
+approximate. It does NOT extend to the separate deep excavation planned beneath Block B, which will be
+addressed by a separate delegated design.
+For the avoidance of doubt: no interior drawdown system is proposed for Block B under this plan; groundwater
+within the Block B enclosure will be managed by sump control of surface and construction water only. The Block
+B plant-room excavation is enclosed by a separate slurry cutoff wall keyed a minimum of 4 ft into the
+compressible clay stratum (toe at El. 722.0), covered under a separate submittal.
+The following are expressly outside the scope of this submittal:
+(a) Any excavation, cofferdam, cutoff wall or shoring system beneath, adjacent to, or in support of construction
+other than the Block A basement excavation defined above;
+(b) Any dewatering operation targeted at, or intended to relieve pressure in, the confined aquifer underlying the
+site (see Part 4 — Limitations);
+(c) Any groundwater control associated with the deeper subsurface work planned under Block B, which is being
+carried under a separate submittal package by others.
+Any subsequent excavation extending below approximate El. 730.0, or approaching the confined aquifer beneath
+the compressible clay aquitard, will require a separately-sealed dewatering and groundwater control analysis.
+Nothing in this submittal shall be relied upon to demonstrate stability of, or groundwater control for, work outside
+the Block A basement footprint defined in Article 1.1.
+1.3 Reference Documents
+• Geotechnical Investigation Report, Birchwood Village Package A, Kelbrook Geotechnical, Inc., Report No.
+KGI-2024-0417, Rev.2, 02/14/2025. (Referenced herein as "the Geotechnical Report.")
+
+===== PAGE 4 =====
+Submittal 31-DW-A Rev.1 — Dewatering and Groundwater Control Plan
+Birchwood Village Expansion — Package A
+Page 4
+• Structural Sheet S-102, Package A, Calloway Braddock Structural Engineers, LLC (basement mat plan and
+elevations).
+• Specification Section 31 23 19 — Dewatering.
+• Specification Section 31 20 00 — Earth Moving.
+PART 2 — SITE CONDITIONS
+2.1 Summary of Subsurface Profile
+The subsurface profile applicable to the Block A basement excavation is taken from the Geotechnical Report. The
+profile is summarized as follows:
+Stratum
+Approx. Elevation Range
+Description
+USCS
+Permeability
+Topsoil and
+non-engineered surface
+fill
+El. 750.0 to El. 746.0
+(variable)
+Removed prior to excavation
+—
+—
+Upper Sand
+El. 746.0 to El. 738.0
+Medium-dense clean to silty sand
+SP-SM
+Moderate
+Compressible Clay
+Aquitard
+El. 738.0 to El. 720.0
+Normally-consolidated, medium
+plasticity clay, 18 ft thick
+CL
+Low
+Confined Aquifer
+Below El. 720.0
+Dense sand and gravel
+SW-GW
+High
+2.2 Groundwater Regime
+Groundwater conditions applicable to the Block A basement excavation are as described in Section 7 of the
+Geotechnical Report and are summarized below.
+Design water table (upper sand): El. 742.0 ft. Shallow standpipe monitoring across the site from 11/22/2024
+through the period preceding this submittal has produced readings between El. 741.6 and El. 742.4, and El. 742.0
+is adopted as the design water table for the upper phreatic surface. Seepage at El. 741.8 to El. 742.2 has been
+observed at the perimeter of preliminary test pits in the upper sand.
+Confined piezometric head (deep aquifer): El. 738.0 ft. Deep piezometers screened in the dense sand and
+gravel below El. 720.0 have produced readings between El. 737.7 and El. 738.3, confirming a confined
+piezometric head at El. 738.0. This head is developed in the confined sand and gravel aquifer below El. 720.0 and
+is hydraulically separated from the upper sand by the intervening clay aquitard (El. 738.0 down to El. 720.0).
+Aquitard. The 18-ft-thick clay stratum between El. 738.0 and El. 720.0 acts as an aquitard between the shallow
+phreatic surface in the upper sand and the confined aquifer below. Its low mass permeability is such that, for the
+durations and hydraulic gradients associated with construction dewatering of the upper sand, no meaningful
+vertical hydraulic communication is developed across it.
+2.3 Design Values Adopted
+Parameter
+Value
+Design water table (upper sand)
+El. 742.0 ft
+Base of upper sand / top of aquitard
+El. 738.0 ft
+Top of confined aquifer (dense sand and gravel)
+El. 720.0 ft
+Confined piezometric head in deep aquifer
+El. 738.0 ft
+Target drawdown elevation, Block A excavation
+El. 728.0 ft
+
+===== PAGE 5 =====
+Submittal 31-DW-A Rev.1 — Dewatering and Groundwater Control Plan
+Birchwood Village Expansion — Package A
+Page 5
+Parameter
+Value
+Approximate subgrade, Block A basement excavation
+El. 730.0 ft
+Upper sand: total unit weight
+118 pcf
+Upper sand: representative permeability
+Moderate (SP-SM, medium-dense)
+Aquitard (CL): representative permeability
+Low
+Confined aquifer (SW-GW): representative permeability
+High
+PART 3 — METHOD OF DEWATERING
+3.1 Selected Method
+Dewatering of the Block A basement excavation shall be accomplished by a single-stage perimeter well-point
+system installed in the upper sand around the Block A basement footprint. Well points shall draw the upper
+phreatic surface down from El. 742.0 to a working elevation of El. 728.0 (approximately 2 ft below the design
+subgrade of El. 730.0) for the duration of below-grade construction within Block A.
+The well-point system is intended solely to relieve the shallow phreatic surface in the upper sand within the Block
+A footprint. It is not designed to, and does not, address the confined piezometric head in the deep aquifer (see Part
+4).
+3.2 Well-Point Layout
+Twenty-four (24) well points shall be installed around the perimeter of the Block A basement excavation,
+arranged approximately as follows:
+Perimeter Segment
+Length (approx.)
+Well-Point Spacing
+No. of Well Points
+North perimeter (Line 1)
+90 ft
+15 ft o.c.
+6
+East perimeter (Line G)
+90 ft
+15 ft o.c.
+6
+South perimeter (Line 4)
+90 ft
+15 ft o.c.
+6
+West perimeter (Line A)
+90 ft
+15 ft o.c.
+6
+Total
+24
+Well-point details:
+• Riser: 2-inch nominal Schedule 40 PVC, jetted-in.
+• Screen: 2-inch nominal PVC screen, slot 0.020 in, 5 ft length, seated between approximately El. 738.5 and El.
+733.5.
+• Filter pack: uniform silica sand, 20/40, placed to at least 1 ft above screen.
+• Header main: 6-inch nominal HDPE header, welded joints, laid at approximately El. 745, connected to well
+points via flexible swing-arm risers.
+• Pumps: two (2) Thompson 6 in diesel wellpoint pumps, one duty and one standby, sized for the combined
+discharge with 25% reserve capacity; automatic transfer on primary loss of vacuum or flow.
+• Vacuum: system designed for steady-state vacuum of 20 to 25 in Hg at the header main.
+Each well-point riser shall be capped with a shut-off valve at the header connection to allow individual isolation
+for maintenance without shutdown of the surrounding system.
+3.3 Startup and Steady-State Operation
+
+===== PAGE 6 =====
+Submittal 31-DW-A Rev.1 — Dewatering and Groundwater Control Plan
+Birchwood Village Expansion — Package A
+Page 6
+Startup shall commence not less than fourteen (14) calendar days prior to the beginning of below-grade
+excavation within Block A. Excavation shall not proceed until:
+(a) The observed drawdown at the interior of the Block A footprint has stabilized at or below El. 728.0 for not
+less than seventy-two (72) continuous hours, and
+(b) All three shallow observation piezometers (see Article 3.5) have produced readings within 0.3 ft of the
+target drawdown for two consecutive twice-daily reads.
+Steady-state pumping shall continue continuously (24 hours per day, 7 days per week) from startup through
+completion of the basement mat, exterior basement wall waterproofing, and backfill of the exterior wall to a level
+adequate to resist buoyancy of the mat under design head. Shutdown shall be executed by the Contractor only
+with written concurrence of the Owner's Representative.
+3.4 Discharge
+Discharge from the well-point pumps shall be routed to the campus storm sewer system, in accordance with the
+discharge permit obtained by the Contractor from the City of Columbus. Discharge routing is as follows:
+• Header main discharge → in-line flow meter and sediment trap → 8-inch HDPE lay-flat conveyance line →
+sediment control basin at Grid J-7 (approx. 40 ft × 20 ft × 4 ft deep, lined) → outfall pipe to existing storm
+manhole SM-14 at the northwest corner of the site.
+Design steady-state discharge is estimated at 55 gpm from the combined system (based on Sichardt-type radius of
+influence calculations for the upper sand with representative permeability of 5 × 10-3 cm/s). The discharge permit
+obtained by the Contractor is issued for peak flows up to 100 gpm.
+Water quality at the discharge point shall be checked twice weekly for turbidity and pH; results shall be recorded
+in the dewatering log required under Article 3.6.
+3.5 Monitoring — Shallow Piezometers
+Drawdown of the upper phreatic surface shall be monitored by three (3) shallow standpipe observation
+piezometers, installed within the Block A footprint prior to startup. Piezometer locations shall be selected to
+represent the interior response of the excavation:
+• OP-1: approximate center of Block A footprint.
+• OP-2: midway between the west perimeter well-point line and the geometric center.
+• OP-3: midway between the north perimeter well-point line and the geometric center.
+Each observation piezometer shall be a 2-inch PVC standpipe with a 5-ft screen set between approximately El.
+738 and El. 733, sanded around the screen and grouted above. Water levels shall be read twice daily during
+startup, once daily during steady-state operation, and hourly during any period when a duty pump is out of
+service.
+Readings shall be recorded in a dewatering log maintained by the Contractor's superintendent and made available
+to the Owner's Representative on request. The log shall record: date and time; pump status (duty/standby);
+observed water level at OP-1, OP-2, OP-3; system vacuum; header main discharge flow; discharge turbidity and
+pH (twice weekly); and any operational events (pump changeover, header repair, weather).
+3.6 Contingency
+Loss of drawdown at any of the three observation piezometers by more than 1.0 ft from the target El. 728.0,
+sustained for more than four (4) hours during active excavation or four (4) hours during any 24-hour period of
+steady-state operation, shall constitute a system exception. On any such exception the Contractor shall:
+(a) Immediately transfer to the standby pump and diagnose the duty pump;
+
+===== PAGE 7 =====
+Submittal 31-DW-A Rev.1 — Dewatering and Groundwater Control Plan
+Birchwood Village Expansion — Package A
+Page 7
+(b) Notify the Owner's Representative and the Structural Engineer of Record in writing within four (4) hours;
+and
+(c) Suspend any excavation activity within Block A until the drawdown target is re-established.
+PART 4 — LIMITATIONS
+4.1 Confined Aquifer
+Because the confined aquifer at El. 720.0 is separated from the upper sand by the CL aquitard El. 738.0 to El.
+720.0, dewatering by perimeter well points in the upper sand will not reduce the confined head. The confined
+piezometric head at El. 738.0 is developed in the deep sand and gravel below El. 720.0 and is sustained by a
+source of recharge that is hydraulically decoupled from the shallow phreatic surface targeted by this system.
+Any excavation extending toward or into the confined aquifer will require separate analysis. Such analysis shall
+address, at minimum: (a) the residual thickness of the clay aquitard beneath the excavation subgrade; (b) the
+weight of that residual plug relative to the confined uplift acting on its underside at El. 720.0; (c) the factor of
+safety against base heave; and (d) whether relief of the confined head, by means outside the scope of this
+submittal (e.g., deep relief wells screened in the sand and gravel), is required to establish an adequate factor of
+safety.
+Nothing in this submittal has been designed to, and nothing in this submittal shall be construed to, relieve the
+confined piezometric head.
+4.2 Adjacent and Subsequent Work
+This plan is limited to the Block A basement excavation defined in Article 1.2. It shall not be relied upon by
+others as the basis for:
+(a) Design of temporary shoring outside the Block A footprint;
+(b) Design of excavation support, cofferdams or cutoff walls beneath Block B or elsewhere on the site;
+(c) Any calculation that treats the excavation as dry, dewatered or relieved outside the extents shown in Article
+3.2 above;
+(d) Any design that assumes a reduction in the confined piezometric head below El. 738.0 at any location.
+Any delegated design outside the Block A basement footprint shall independently verify the groundwater
+conditions applicable to that work directly from the Geotechnical Report or from a separately-sealed
+hydrogeologic evaluation. The undersigned engineer's seal below applies only to the temporary works described
+in this submittal, within the scope defined in Article 1.2, and only for the Block A basement excavation.
+4.3 Duration
+This plan is prepared for the temporary construction duration of the Block A below-grade work. It does not
+constitute a permanent groundwater control system and does not address long-term dewatering. Permanent
+below-grade water management for the completed structure is addressed under separate design by the Architect
+of Record and Structural Engineer of Record (below-grade waterproofing and drainage details, see Package A
+architectural and structural documents).
+4.4 Weather and Recharge
+The upper sand phreatic surface in the vicinity of the excavation may respond to seasonal recharge from
+significant precipitation events. The 25% reserve pump capacity provided under Article 3.2 is intended to
+accommodate ordinary seasonal fluctuation. Extraordinary precipitation events (e.g., a 10-year 24-hour event)
+may require additional temporary measures to be added by the Contractor.
+
+===== PAGE 8 =====
+Submittal 31-DW-A Rev.1 — Dewatering and Groundwater Control Plan
+Birchwood Village Expansion — Package A
+Page 8
+PART 5 — SEAL AND SIGNATURE
+Prepared by:
+Kesterline Engineering, PC
+3220 Fisher Road, Columbus, OH 43204
+Dewatering subcontractor to Rowan Bay Constructors, Inc.
+Sealed by:
+[ Ohio Professional Engineer seal affixed in ink on the original ]
+Byron A. Halvard, P.E.
+State of Ohio — P.E. #E-58730
+Expires: 12/31/2026
+Byron A. Halvard, PE
+Principal Engineer, Kesterline Engineering, PC
+Ohio P.E. #E-58730
+Signature: /s/ Byron A. Halvard, PE  —  06/04/2025
+Date: 06/04/2025
+END OF SUBMITTAL 31-DW-A, Rev.1

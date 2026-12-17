@@ -1,0 +1,172 @@
+
+===== PAGE 1 =====
+Vantree Materials Testing, LLC   |   Report No. VMT-BV-26-102   |   Cylinder Compressive Strength Test   |   Page 1
+Vantree Materials Testing, LLC
+3210 Refugee Road, Columbus, OH 43232   |   Office: (614) 555-0217   |   vantreetesting.com
+Construction Materials Testing  •  Geotechnical  •  Special Inspections
+Licensed in: Ohio  •  Indiana  •  Kentucky  •  Pennsylvania  •  West Virginia
+Concrete Cylinder Compressive Strength Test (ASTM C39)
+Report No.: VMT-BV-26-102     Placement Set: Set 2     Date Issued: 07/06/2026
+PROJECT AND CLIENT INFORMATION
+PROJECT NAME
+Birchwood Village — Package A
+PROJECT LOCATION
+1802 Larchwood Avenue, Columbus, OH 43210
+OWNER / CLIENT
+Thornbury State University — Office of Capital Programs
+OWNER'S REPRESENTATIVE
+Thelbridge Project Management Services
+STRUCTURAL EOR
+Calloway Braddock Structural Engineers, LLC
+SAMPLED LOCATION
+Level-2 slab (podium level)
+CONTRACTOR
+Rowan Bay Constructors, Inc.
+CONCRETE / TICKET INFORMATION
+CONCRETE SUPPLIER
+Haldenbrook Ready-Mix, LLC
+MIX ID
+03-CD-A
+CONCRETE DESIGN STRENGTH (f'c)
+5,000 psi at 28 days
+SPECIFICATION REFERENCE
+Spec 03 30 00 Article 3.7 (ACI 318-19 §26.12.3.1)
+POUR CARD / TICKET
+CROSS-REFERENCE
+CPR-L2-2026 (Level-2 Placement & Cylinder Ticket Log)
+DATE CAST / SAMPLE DATE
+05/22/2026
+CYLINDER SAMPLING & MOLDING
+STANDARD
+ASTM C31 (field-molded, standard cure)
+COMPRESSIVE STRENGTH TEST
+STANDARD
+ASTM C39
+LABORATORY INFORMATION
+LABORATORY
+Vantree Materials Testing, LLC
+LABORATORY ADDRESS
+3210 Refugee Road, Columbus, OH 43232
+CONTRACTED TO
+Owner (Thornbury State University)
+RESPONSIBLE ENGINEER
+Talia Brennard, PE
+TECHNICIAN — MOLDING
+ACI-certified Field Testing Technician, Grade I
+RESPONSIBLE FOR TESTING
+Vantree laboratory staff, ACI Concrete Strength Testing Technician
+FIELD TEST RESULTS (at point of placement, 05/22/2026)
+Slump (in)
+4.75
+Air Content (%)
+5.9
+Ambient Temp (°F)
+68
+Concrete Temp (°F)
+72
+
+===== PAGE 2 =====
+Vantree Materials Testing, LLC   |   Report No. VMT-BV-26-102   |   Cylinder Compressive Strength Test   |   Page 2
+Unit Weight (pcf)
+146.4
+PROJECT SPECIFICATIONS (Mix 03-CD-A)
+Specified f'c at 28 days
+5,000 psi
+Water-Cementitious Ratio (max)
+0.40
+Cement
+Type I/II with 20% slag replacement
+Coarse Aggregate
+0.75 in nominal
+Target Slump
+5 ± 1 in
+Air Content
+6 ± 1.5 %
+CYLINDER TEST RESULTS
+Cylinders molded per ASTM C31; compressive strength determined per ASTM C39. Cylinder diameter 6.00 in nominal;
+cross-sectional area 28.27 sq. in.
+Cylinder ID
+Date
+Received
+Type of Cure
+(Lab/Field)
+Dia. (in)
+Ht. (in)
+Area (sq.
+in.)
+Test Age
+(Days)
+Date Tested
+Load (lb)
+Strength
+(psi)
+Fracture
+Type
+L2-02A-1 05/23/2026
+Lab
+6.00
+12.00
+28.27
+28
+06/19/2026
+144,742
+5,120
+2
+L2-02A-2 05/23/2026
+Lab
+6.00
+12.00
+28.27
+28
+06/19/2026
+148,135
+5,240
+3
+TEST
+AVERAGE
+(28-day)
+28
+06/19/2026
+146,438
+5,180
+Fracture types per ASTM C39 Figure 2: (1) Cone, (2) Cone and Split, (3) Cone and Shear, (4) Shear, (5) Columnar, (6)
+Pointed.
+CURING AND HANDLING
+Initial Curing (Field, 0–48 hr)
+Insulated curing box, temperature-controlled per ASTM C31 §10.1.2
+Field Min / Max Temp During Initial Cure
+(°F)
+61.8 / 76.9
+Transport to Laboratory
+05/23/2026
+Final Curing (Laboratory)
+Temperature-controlled water bath, 73 ± 3 °F, per ASTM C31 §10.2
+Cylinder Mold Type
+Single-use plastic
+REMARKS / COMMENTS
+The two cylinders comprising this strength test were cast from a single sample taken from the truck delivering concrete to
+the Level-2 podium slab placement on 05/22/2026, cross-referenced to ticket log CPR-L2-2026. Cylinders were molded,
+cured, and transported in accordance with ASTM C31. Compressive strength was determined in accordance with ASTM
+C39. In accordance with ACI 318-19 §26.12.3.1 and Specification 03 30 00 Article 3.7, a strength test is defined as the
+average of at least two cylinders of the same sample tested at 28 days; the TEST AVERAGE of 5,180 psi reported above is
+that strength test result.
+Laboratory is contracted to the Owner. Reporting is issued directly and simultaneously to Owner, Owner's Representative,
+Structural Engineer of Record, and Contractor. This report relates only to the cylinders identified above and does not
+constitute an endorsement of the placement as a whole.
+DISTRIBUTION
+• Rachel Marlbeck — Thornbury State University (Owner)
+• Adrian Vance — Thelbridge Project Management Services (Owner's Rep)
+• Karen Tarbray — Thelbridge Project Management Services (Materials/QA)
+No 7-day cylinder was cast for this set.
+
+===== PAGE 3 =====
+Vantree Materials Testing, LLC   |   Report No. VMT-BV-26-102   |   Cylinder Compressive Strength Test   |   Page 3
+• Gregory Nash, PE — Calloway Braddock Structural Engineers, LLC (EOR)
+• Steven Kendrow — Rowan Bay Constructors, Inc. (Contractor)
+• Project file — VMT-BV-26-102
+Reviewed and signed:
+Talia Brennard, PE
+Testing-Lab Engineer
+Vantree Materials Testing, LLC
+tbrennard@vantreetesting.com   |   (614) 555-0217 x306
+Report Date: 07/06/2026

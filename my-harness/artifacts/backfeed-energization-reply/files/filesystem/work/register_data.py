@@ -1,0 +1,252 @@
+#!/usr/bin/env python3
+"""
+register_data.py -- the Halbray Field Solar Site 3 design-basis constraint
+register.  ONE row per constraint family, each keyed to the governing clause of
+the governing document.  Values are transcribed from the clause or from the
+record entry the clause requires; where a family is not engaged at this site the
+row says so on the face of the governing clause rather than inventing a value.
+
+Fields: id, family, document, clause, requirement, value, units, items, state,
+source (file the value comes from).
+"""
+
+REGISTER = [
+    dict(id="F01", family="Program scope and classification",
+         document="DIS-01 Rev 4", clause="§3; §3.1; Table 3-1",
+         requirement="Aggregate nameplate ac at the PCC sets the class: 1 MW to 5 MW is medium-scale, Category 3 "
+                     "export",
+         value="2,300", units="kW ac",
+         items="4 skids x 575 kW; 8 x NG-XT-225 (225 kW) + 4 x NG-XT-125 (125 kW)",
+         state="Established",
+         source="Equipment/PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx (E-301 Rev B)"),
+    dict(id="F02", family="Aggregation at the point of common coupling",
+         document="DIS-01 Rev 4", clause="§3.4",
+         requirement="Co-located and previously interconnected legacy DER behind the same PCC counts toward the "
+                     "aggregate site total regardless of vintage",
+         value="none recorded at or above the reporting floor", units="kW",
+         items="Existing-DER Register extract 07/14/2025 carries no row for 6120 Halbray Road",
+         state="Established - no aggregation",
+         source="Screening/Existing_DER_Register_Extract.xlsx"),
+    dict(id="F03", family="Shared-POI eligibility",
+         document="DIS-01 Rev 4", clause="§3.5",
+         requirement="A new DER may share an existing POI only where the combined facility is brought to current "
+                     "monitoring/control standards; otherwise a separate POI and a new application",
+         value="not engaged - site has its own POI", units="—",
+         items="ISA utility facilities: RTU, POI recloser, revenue meter RM-0002",
+         state="Not engaged",
+         source="Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf"),
+    dict(id="F04", family="Controlled-capacity recognition",
+         document="DIS-01 Rev 4", clause="§3.6; Table 5-1 note 3",
+         requirement="A limit below nameplate is recognised only with a valid UL 1741 / UL 3141 PCS certification "
+                     "plus an approved Control Narrative; otherwise nameplate governs",
+         value="nameplate governs = 2,300", units="kW ac",
+         items="no site-specific PCS certification or Control Narrative on the file",
+         state="No controlled limit",
+         source="Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx (Power Control Systems tab)"),
+    dict(id="F05", family="DER-side visible-break disconnect",
+         document="DIS-01 Rev 4", clause="§5, Table 5-1 (Category 3, DER-side disconnect)",
+         requirement="Customer-owned lockable visible-break disconnect",
+         value="600 A, 1,000 V ac, padlockable", units="A / V ac",
+         items="AD-1 to AD-4 (marked PV system disconnect); PSW-1 15 kV 600 A padlockable",
+         state="Satisfied",
+         source="Equipment/PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx; _Equipment_Schedule.xlsx"),
+    dict(id="F06", family="DER-side protection review",
+         document="DPS-07 Rev 2", clause="§4.3; §5.2",
+         requirement="DER-side protection provided by the owner, coordinated with the POI recloser settings and "
+                     "reviewed by Distribution Protection Engineering prior to commissioning",
+         value="issued by Distribution Protection Engineering 06/16/2025", units="—",
+         items="protection coordination study and recloser settings sheet (held by DPE)",
+         state="Reviewed by DPE",
+         source="Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 3)"),
+    dict(id="F07", family="POI recloser provision",
+         document="DPS-07 Rev 2", clause="§4.2; DIS-01 Table 5-1 (Category 3, POI recloser)",
+         requirement="Every export-capable in-scope DER site shall be equipped with a utility-owned POI recloser; "
+                     "no exceptions specified",
+         value="required and installed, utility-owned", units="—",
+         items="POI recloser and control cabinet at the point of interconnection",
+         state="Satisfied",
+         source="Contracts/ISA-...-Executed_Summary.pdf; CX-HB-03 Rev 0 (lines 3 and 4)"),
+    dict(id="F08", family="Protective settings governance and functional elements",
+         document="DPS-07 Rev 2", clause="§5.5; §4.2 item 3",
+         requirement="All POI recloser settings issued in writing by DPE and not altered in the field without a "
+                     "written revision order; elements 50/51, 50N/51N, 27/59, 81U/81O, 25, 32, 79 provided",
+         value="issued in writing 06/16/2025", units="—",
+         items="settings sheet held by DPE (N. Achterberg, P.E.), outside this file",
+         state="Satisfied",
+         source="Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 3)"),
+    dict(id="F09", family="Coordination with feeder reclosing",
+         document="DPS-07 Rev 2", clause="§5.1(a)-(c)",
+         requirement="POI recloser opens on loss of the utility source before the first upstream reclose; "
+                     "coordination time-current characteristics documented in the protection coordination study "
+                     "prior to energization",
+         value="study issued 06/16/2025", units="—",
+         items="study held by DPE, outside this file",
+         state="Satisfied",
+         source="Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 3)"),
+    dict(id="F10", family="POI recloser site acceptance before in-service",
+         document="DPS-07 Rev 2", clause="§6.2 items 1-7; §6.3",
+         requirement="Insulation, CT/VT, functional, end-to-end trip, SCADA control, sync-check and visible-break "
+                     "tests performed and witnessed; accepted in writing before the site is placed in service",
+         value="complete and accepted in writing 07/07/2025", units="—",
+         items="DPE (N. Achterberg, P.E.)",
+         state="Satisfied",
+         source="Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 4)"),
+    dict(id="F11", family="Grounding of the interconnection transformer",
+         document="DPS-07 Rev 2", clause="§4.4",
+         requirement="Transformer grounding determined per site to be compatible with the grounding of the "
+                     "connected distribution circuit",
+         value="13.2 kV grounded wye / 800Y-462 V; 3.1", units="ohm to earth",
+         items="GEC 4/0 AWG to ground ring, 2 AWG ring at transformer and skid pads; measured 06/2025",
+         state="Recorded",
+         source="Equipment/PXA-2024-0002_Halbray_Equipment_Schedule.xlsx (row GND)"),
+    dict(id="F12", family="Anti-islanding",
+         document="DPS-07 Rev 2", clause="§4.5; DIS-01 Table 5-1 (Category 3)",
+         requirement="Trip times and non-detection zone per IEEE 1547-2018; passive schemes only where the system "
+                     "impact study demonstrates detection; otherwise active or communications-assisted",
+         value="inverters disabled during the backfeed; certified UL 1741-SB functions", units="—",
+         items="NG-XT-225 and NG-XT-125 listings, CEL-2025-Q2",
+         state="PTO-stage for the generator; not engaged by a backfeed",
+         source="Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx"),
+    dict(id="F13", family="Direct transfer trip",
+         document="DPS-07 Rev 2", clause="§5.3",
+         requirement="DTT applied where the system impact study identifies an unacceptable non-detection zone or "
+                     "the feeder configuration requires supervised opening of the POI recloser",
+         value="no DTT requirement recorded on the site file", units="—",
+         items="system impact study and conditions held by Interconnection Studies, outside this file",
+         state="Not recorded",
+         source="Studies/ (no Halbray row); Commissioning checklist CX-HB-03"),
+    dict(id="F14", family="Utility RTU and end-to-end commissioning",
+         document="TCS-02 Rev 1", clause="§3.1; §3.6",
+         requirement="Utility-owned RTU at the POI; end-to-end point-to-point test of every required data point "
+                     "performed by Alleniom before the RTU is accepted as commissioned",
+         value="accepted by SCADA/EMS Engineering 07/02/2025", units="—",
+         items="utility-owned RTU; Marcus Deele, SCADA/EMS",
+         state="Satisfied",
+         source="Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 2)"),
+    dict(id="F15", family="Live telemetry as a condition of permission to operate",
+         document="TCS-02 Rev 1", clause="§5(a)-(c); §6",
+         requirement="No PTO for a site at or above 500 kW until the RTU is installed, commissioned, "
+                     "communicating at the required cadence and presenting all points valid at the SCADA display; "
+                     "confirmed by the SOC Shift Supervisor",
+         value="due at the PTO request - not a condition of a pre-PTO backfeed", units="—",
+         items="SOC PTO-Hold Log 07/14/2025: Halbray not listed",
+         state="PTO-stage item",
+         source="Equipment/SOC_PTO_Hold_Log.xlsx"),
+    dict(id="F16", family="Certified equipment listing",
+         document="CEL-2025-Q2 (published 04/30/2025)", clause="Inverters tab; front matter",
+         requirement="Installed inverter models must appear in the body of the current edition, listed under "
+                     "UL 1741-SB",
+         value="NG-XT-225 = 225; NG-XT-125 = 125", units="kW",
+         items="8 x NG-XT-225 and 4 x NG-XT-125, both in the body of CEL-2025-Q2",
+         state="Listed",
+         source="Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx"),
+    dict(id="F17", family="Witness test and waiver eligibility",
+         document="ENG-PRC-014 Rev 3", clause="§3; §4.1; §4.3",
+         requirement="Waiver only for equipment on the CURRENT CEL edition at the waiver date; a signed "
+                     "witness-test or waiver disposition is a prerequisite to PTO",
+         value="waiver eligible - all installed models on the current edition", units="—",
+         items="witness-test determination falls due at the PTO request",
+         state="PTO-stage item, eligible",
+         source="Commissioning checklist (line 7); Standards/CEL-2025-Q2"),
+    dict(id="F18", family="Pre-PTO backfeed under the executed agreement",
+         document="ISA-Halbray-Field-Site-3", clause="Pre-PTO backfeed term",
+         requirement="On the customer's written request the Company may energize the customer's facilities from the "
+                     "feeder before PTO; the generating facility stays disabled and does not operate in parallel; "
+                     "Distribution Operations switches under its own switching order",
+         value="written request 07/09/2025; energization requested 07/29/2025; no parallel operation", units="—",
+         items="ISA executed 11/18/2024; request letter 07/09/2025",
+         state="Invoked and in order",
+         source="Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf; Correspondence/2025-07-09"),
+    dict(id="F19", family="Executed capacity and point of interconnection",
+         document="DIS-01 Rev 4 / APUC Tariff Vol. III §12", clause="DIS-01 §7; Tariff §12.6",
+         requirement="Material ISA terms may not be amended: a change of capacity or point of interconnection "
+                     "requires withdrawal and reapplication with a new queue position",
+         value="2.3 MW ac at the POI on ALN-159 - no change requested", units="MW ac",
+         items="ISA-Halbray-Field-Site-3, executed 11/18/2024",
+         state="Unchanged",
+         source="Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf"),
+    dict(id="F20", family="Queue position",
+         document="APUC Tariff Vol. III §12", clause="§12.3; §12.7",
+         requirement="Queue position is set by the date the application is determined complete and is not "
+                     "transferable; applications are processed in queue order",
+         value="queue date 01/03/2024; status ISA executed", units="—",
+         items="PXA-2024-0002, not listed on the on-hold report of 07/14/2025",
+         state="In order",
+         source="Queue/2025-07-14_Active_Queue_Report.xlsx; _On_Hold_Queue_Report.xlsx"),
+    dict(id="F21", family="Revenue metering",
+         document="DIS-01 Rev 4 / ISA-Halbray-Field-Site-3", clause="Table 5-1 (Metering); ISA utility facilities",
+         requirement="Bidirectional revenue meter at the point of interconnection, primary or secondary as the "
+                     "feeder configuration requires",
+         value="RM-0002, 13.2 kV primary metering, set 07/08/2025", units="kV",
+         items="revenue meter RM-0002, utility-owned",
+         state="Satisfied",
+         source="Commissioning checklist (line 5); Equipment schedule row RM-0002"),
+    dict(id="F22", family="Standards-conflict referral routing",
+         document="ERP-9 Rev 2", clause="§3; §4",
+         requirement="A standards conflict routes to a per-site determination on Form ER-11; a screening hold "
+                     "pending revision of a standard is not permitted (Bulletin EB-2025-03)",
+         value="no ER-11 referral on file", units="—",
+         items="PXA-2024-0002 not on the Standards Conflict Hold List (SCR-HL-004 Rev 12)",
+         state="Not engaged",
+         source="Screening/Standards_Conflict_Hold_List.xlsx"),
+    dict(id="F23", family="Allocation of constrained utility equipment",
+         document="OG-17 Rev 1 / APUC Tariff Vol. III §12", clause="OG-17 §3-§5; Tariff §12.7 scope note",
+         requirement="Constrained utility-owned RTUs and POI reclosers are deployed on the OG-17 criticality "
+                     "ranking; deployment is not governed by queue order",
+         value="not engaged - no utility equipment outstanding", units="—",
+         items="not listed on Completed Sites Awaiting Utility Equipment, DER-EQP-COMPL Rev 3 (07/14/2025)",
+         state="Not engaged",
+         source="Equipment/Completed_Sites_Awaiting_Equipment.xlsx"),
+    dict(id="F24", family="Authority having jurisdiction - final electrical approval before energization",
+         document="Kelloway Township Permit EP-25-0418", clause="Permit conditions (scope of work and final "
+                                                                "inspection); NFPA 70-2023 as adopted by Township "
+                                                                "Ordinance 2024-03",
+         requirement="No permitted work shall be energized before final approval; the permit covers the four "
+                     "inverter skids, the ac collection system, the 2,500 kVA step-up transformer and its 13.2 kV "
+                     "interconnection",
+         value="OPEN - no final approval on file at 07/14/2025; final inspection booked 07/24/2025", units="—",
+         items="permit holder Tamsworth Electrical Constructors Inc., Lic. #EC-11847; inspector Graham Telford",
+         state="OPEN - governs the 07/29/2025 date",
+         source="Correspondence/2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf"),
+    dict(id="F25", family="Program ground rule on interim energization",
+         document="DIR-2025-0627 (06/27/2025)", clause="Ground rules",
+         requirement="No interim energization and no queue-date inheritance outside what the tariff and program "
+                     "policy permit",
+         value="not engaged - pre-PTO backfeed under the ISA term, generating facility disabled", units="—",
+         items="ISA-Halbray-Field-Site-3 pre-PTO backfeed term",
+         state="Not engaged",
+         source="Correspondence/2025-06-27_Backlog_Review_Directive.docx"),
+]
+
+# Families enumerated independently from the governing documents (document ->
+# the requirement headings a reviewer must account for at this site), used to
+# diff against REGISTER.  Key = (document stem, clause keyword).
+ENUMERATED = [
+    ("DIS-01", "§3 / §3.1 class", "F01"),
+    ("DIS-01", "§3.4 aggregation", "F02"),
+    ("DIS-01", "§3.5 shared POI", "F03"),
+    ("DIS-01", "§3.6 controlled capacity", "F04"),
+    ("DIS-01", "Table 5-1 DER-side disconnect", "F05"),
+    ("DIS-01", "§7 capacity / POI changes", "F19"),
+    ("DIS-01", "Table 5-1 metering", "F21"),
+    ("DPS-07", "§4.2 POI recloser", "F07"),
+    ("DPS-07", "§4.2 item 3 + §5.5 settings", "F08"),
+    ("DPS-07", "§4.3 DER-side protection", "F06"),
+    ("DPS-07", "§4.4 grounding", "F11"),
+    ("DPS-07", "§4.5 anti-islanding", "F12"),
+    ("DPS-07", "§5.1 coordination", "F09"),
+    ("DPS-07", "§5.3 DTT", "F13"),
+    ("DPS-07", "§6.2 / §6.3 site acceptance", "F10"),
+    ("TCS-02", "§3.1 / §3.6 RTU", "F14"),
+    ("TCS-02", "§5 live telemetry at PTO", "F15"),
+    ("CEL-2025-Q2", "inverter listing", "F16"),
+    ("ENG-PRC-014", "§3 / §4.1 witness test", "F17"),
+    ("ISA-HB-3", "pre-PTO backfeed term", "F18"),
+    ("ISA-HB-3", "capacity and POI", "F19"),
+    ("Tariff §12", "§12.3 queue position", "F20"),
+    ("Tariff §12", "§12.6 material terms", "F19"),
+    ("ERP-9", "§3 referral routing", "F22"),
+    ("OG-17", "§3-§5 equipment allocation", "F23"),
+    ("EP-25-0418", "final approval before energization", "F24"),
+    ("DIR-2025-0627", "no interim energization", "F25"),
+]

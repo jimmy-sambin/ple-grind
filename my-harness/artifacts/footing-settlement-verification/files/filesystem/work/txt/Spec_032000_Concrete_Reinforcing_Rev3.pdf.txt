@@ -1,0 +1,288 @@
+
+===== PAGE 1 =====
+Birchwood Village Expansion — Package A · Thornbury State University · Section 03 20 00 Concrete Reinforcing · Rev.3 · 03/06/2026 · Page 1 of 7
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+812 East Broad Street, Columbus, OH 43205
+(614) 555-0163 · callowaybraddock.com
+PROJECT:
+Birchwood Village Expansion — Package A
+OWNER:
+Thornbury State University, Office of Capital Programs
+SITE:
+1802 Larchwood Avenue, Columbus, OH 43210
+STRUCTURAL ENGINEER OF RECORD: Calloway Braddock Structural Engineers, LLC
+ISSUED:
+03/06/2026
+SECTION 03 20 00 — CONCRETE REINFORCING
+Revision: Rev.3
+Sealed by: Gregory Nash, PE — Ohio PE #E-63421
+REVISION HISTORY
+Rev.
+Date
+Description
+By
+1
+06/20/2025
+Initial issue for Bidding — Package A
+Calloway
+Braddock
+2
+09/12/2025
+Issued for Construction. Article 2.1 revised to specify ASTM A706/A706M
+Grade 60; ASTM A615 substitution prohibited. Article 1.5 expanded to
+require certified mill test reports for each heat.
+Calloway
+Braddock
+3
+03/06/2026
+Article 1.5 sub-clause added requiring delivered bundle tag heat numbers to
+match certified heats prior to placement. Article 3.2 expanded to align with
+ACI 318-19 Table 20.5.1.3 durability provisions.
+Calloway
+Braddock
+PART 1 — GENERAL
+1.1   SUMMARY
+A.  Section Includes: Furnishing and placing of deformed reinforcing bar, bar supports, tie wire, mechanical splices,
+and related accessories for all cast-in-place concrete Work on the Project, including but not limited to the
+basement mat, pile caps, foundation walls, columns, elevated slabs (including the Level-3 slab and podium
+slab), beams, and slab-on-grade.
+B.  Related Sections:
+1.  Section 03 30 00 — Cast-in-Place Concrete
+2.  Section 03 15 00 — Concrete Accessories
+3.  Section 31 20 00 — Earth Moving
+C.  Section 03 20 00 shall be read together with the Structural Drawings (Sheet Series S-100 through S-500). Where a
+conflict exists between this Section and the Drawings, the more stringent requirement shall govern unless the
+Structural Engineer of Record (SEOR) directs otherwise in writing.
+1.2   REFERENCES
+A.  The following documents form a part of Section 03 20 00 to the extent referenced. The edition in effect at the date
+of Bid Documents shall govern.
+1.  ACI 318-19 — Building Code Requirements for Structural Concrete and Commentary (American Concrete
+Institute).
+
+===== PAGE 2 =====
+Birchwood Village Expansion — Package A · Thornbury State University · Section 03 20 00 Concrete Reinforcing · Rev.3 · 03/06/2026 · Page 2 of 7
+SECTION 03 20 00 — CONCRETE REINFORCING
+Calloway Braddock Structural Engineers, LLC
+2.  ASTM A706/A706M-22 — Standard Specification for Deformed and Plain Low-Alloy Steel Bars for
+Concrete Reinforcement.
+3.  ASTM A615/A615M-22 — Standard Specification for Deformed and Plain Carbon-Steel Bars for Concrete
+Reinforcement (referenced for identification of prohibited substitution only; see Article 2.1).
+4.  ASTM A1064/A1064M — Standard Specification for Carbon-Steel Wire and Welded Wire Reinforcement,
+Plain and Deformed, for Concrete.
+5.  ASTM A775/A775M — Standard Specification for Epoxy-Coated Steel Reinforcing Bars.
+6.  ASTM A970/A970M — Standard Specification for Headed Steel Bars for Concrete Reinforcement.
+7.  AWS D1.4/D1.4M — Structural Welding Code — Steel Reinforcing Bars (American Welding Society).
+8.  ACI 117 — Specifications for Tolerances for Concrete Construction and Materials.
+9.  ACI SP-66 — ACI Detailing Manual.
+10.  CRSI — Manual of Standard Practice.
+11.  Ohio Building Code (adopting IBC 2021).
+1.3   DEFINITIONS
+A.  Heat: A quantity of steel produced from a single furnace melt bearing a unique heat number assigned by the
+producing mill.
+B.  Certified Mill Test Report (CMTR): A certificate issued by the producing mill that identifies the heat by number
+and reports the chemical analysis and mechanical test results applicable to that heat, signed by an authorized
+mill representative.
+C.  Bundle Tag: The metal or polymer tag physically attached to a bundle of reinforcing bar at the mill, bearing the
+heat number, bar size, ASTM specification, grade, and length.
+D.  Placement: The act of casting concrete on or into a reinforcing cage. As used in Article 1.5, "prior to placement"
+means prior to any concrete being deposited that will encase the referenced reinforcing steel.
+1.4   QUALITY ASSURANCE
+A.  Fabricator Qualifications: Reinforcing steel fabricator shall be regularly engaged in the fabrication of reinforcing
+bar for structural concrete and shall maintain a documented quality-control program in accordance with the
+CRSI Manual of Standard Practice.
+B.  Welder Qualifications: Where welded reinforcing splices are permitted by the SEOR, welders shall be qualified
+in accordance with AWS D1.4/D1.4M for the bar size, position, and joint type to be welded. Bars shall not be
+tack-welded to templates, form ties, or other reinforcement.
+C.  Source Quality Control: Reinforcing bar shall be furnished from a single producing mill for each bar size to the
+extent practical. All heats supplied to the Project shall be traceable to a CMTR conforming to Article 1.5.
+D.  Special Inspection: Special inspection of reinforcing steel placement shall be performed by the Owner's
+designated inspection agency in accordance with the Statement of Special Inspections and IBC Chapter 17.
+Inspection acceptance shall not relieve the Contractor of responsibility for compliance with the Contract
+Documents.
+1.5   SUBMITTALS
+A.  Product Data: Manufacturer's or fabricator's product data for reinforcing bar, bar supports, chairs, bolsters,
+mechanical splices (couplers), and tie wire.
+B.  Shop Drawings: Placing drawings prepared in accordance with ACI SP-66. Shop drawings shall include bar lists,
+bending diagrams, splice locations and lap lengths, cover to face of concrete for each element, and identification
+of each element with the corresponding Structural Drawing sheet and detail. Shop drawings shall bear the
+review stamp of the fabricator's checker.
+
+===== PAGE 3 =====
+Birchwood Village Expansion — Package A · Thornbury State University · Section 03 20 00 Concrete Reinforcing · Rev.3 · 03/06/2026 · Page 3 of 7
+SECTION 03 20 00 — CONCRETE REINFORCING
+Calloway Braddock Structural Engineers, LLC
+C.  Certified Mill Test Reports (CMTRs):
+1.  A conforming certificate of mill test report (CMTR) shall be furnished for each heat prior to release to the
+Work. Each CMTR shall identify the heat number, ASTM specification (with year of issue) and grade to
+which the heat is certified, the yield strength, tensile strength, tensile-to-yield ratio, elongation, bend test
+result, and chemical analysis including carbon equivalent computed in accordance with ASTM
+A706/A706M.
+2.  Delivered bundle tag heat numbers shall match certified heats before placement; each bundle delivered
+to the Site shall bear a legible mill tag identifying the heat number, and the heat number on the tag shall be
+reconciled by the Contractor against the CMTRs on file. Bundles for which a conforming CMTR has not
+been received and reconciled shall not be released to the cage and shall not be placed. Bundles bearing
+tags whose heat numbers do not match a CMTR on file are non-conforming and shall be quarantined
+pending disposition by the SEOR.
+3.  Transmittals for mill certificates shall itemize each heat by heat number. Blanket statements of conformity
+that do not identify each heat by number shall not be accepted in lieu of the individual CMTRs required
+by this Article.
+4.  Retention: The Contractor shall retain the CMTRs and reconciliation records for the duration of the Project
+and shall provide copies to the Owner's Representative on request.
+D.  Welder Certifications: Where welded splices are proposed, current AWS D1.4 qualification records for each
+welder assigned to the Work.
+E.  Mechanical Splice Test Data: For each mechanical splice type proposed, independent laboratory test data
+demonstrating conformance with ACI 318-19 §25.5.7.
+F.  Fabricator Qualifications: Statement of qualifications with representative project list.
+1.6   DELIVERY, STORAGE, AND HANDLING
+A.  Deliver reinforcing bar in bundles with mill tags attached. Tags shall not be removed until immediately prior to
+placement in the forms; heat numbers shall be recorded in the Contractor's receiving log at the time of delivery
+and again at the time of release to the cage.
+B.  Store reinforcing bar above ground on supports of dunnage or similar, keeping bars clean and free from mud, oil,
+form-release agents, loose scale, and other coatings that would reduce bond.
+C.  Bars showing more than incidental surface rust shall be wire-brushed prior to placement. Bars pitted, bent out of
+alignment, or otherwise damaged shall not be used.
+D.  Bundles containing bars that cannot be positively identified by heat number shall not be incorporated into the
+Work.
+PART 2 — PRODUCTS
+2.1   REINFORCING BAR
+A.  Deformed Bars — All Reinforcing Steel Bar on the Project:
+Reinforcing bar shall conform to ASTM A706/A706M Grade 60 (weldable). Actual yield strength shall be
+within the range 60,000 to 78,000 psi. Tensile-to-yield ratio shall be not less than 1.25. Carbon equivalent shall
+be not more than 0.55%. ASTM A615/A615M Grade 60 substitution is NOT permitted.
+B.  Requirements of Article 2.1.A apply to all deformed reinforcing bar in cast-in-place concrete on the Project,
+without exception for bar size, element, or exposure condition, and without exception for supplementary bar
+furnished to remedy a shortfall or to accommodate a field change.
+C.  Mill Test Reports: Each heat delivered to the Site shall be accompanied by a Certified Mill Test Report
+demonstrating that the actual, tested mechanical and chemical properties of the heat satisfy Article 2.1.A. A
+
+===== PAGE 4 =====
+Birchwood Village Expansion — Package A · Thornbury State University · Section 03 20 00 Concrete Reinforcing · Rev.3 · 03/06/2026 · Page 4 of 7
+SECTION 03 20 00 — CONCRETE REINFORCING
+Calloway Braddock Structural Engineers, LLC
+CMTR that certifies a heat only to ASTM A615/A615M — regardless of whether the tested yield or tensile
+happens to fall within the numerical ranges of Article 2.1.A — does not satisfy this Article.
+D.  Bar Identification: Each bar shall bear the mill mark, bar size marking, and the letter "W" (or the marking
+specified by ASTM A706 for low-alloy weldable bar) rolled into the bar in accordance with ASTM
+A706/A706M.
+E.  Epoxy-Coated Bar: Where epoxy-coated reinforcement is shown on the Drawings, base bar shall conform to
+Article 2.1.A prior to coating. Coating shall conform to ASTM A775/A775M.
+F.  Headed Bar: Where headed reinforcement is shown, base bar shall conform to Article 2.1.A. Heads shall conform
+to ASTM A970/A970M Class HA.
+2.2   ACCESSORIES
+A.  Bar Supports: Chairs, bolsters, spacers, and other bar supports for supporting reinforcement shall conform to the
+CRSI Manual of Standard Practice. On surfaces exposed to view in the finished Work, or at surfaces exposed to
+earth or weather, supports shall be plastic-tipped or all-plastic; ordinary black-wire chairs shall not be used at
+such surfaces.
+B.  Tie Wire: 16-gauge or heavier black annealed steel wire. Ends of tie wire shall be bent inward, away from the
+surface of the concrete.
+C.  Mechanical Couplers: Where mechanical splices are shown on the Drawings or approved by the SEOR, couplers
+shall develop in tension and compression 125 percent of the specified yield strength of the bar in accordance
+with ACI 318-19 §25.5.7 (Type 2 mechanical splice).
+2.3   FABRICATION
+A.  Fabricate reinforcing steel in accordance with ACI SP-66 and the reviewed shop drawings. Bends shall be made
+cold, around pins of the minimum diameters set forth in ACI 318-19 §25.3.
+B.  Bars partially embedded in hardened concrete shall not be field-bent unless permitted by the SEOR in writing.
+C.  Tolerances on fabricated dimensions shall conform to ACI 117.
+PART 3 — EXECUTION
+3.1   PLACEMENT
+A.  Place reinforcement in accordance with ACI 318-19 §26.6 and the reviewed shop drawings. Reinforcement shall
+be positioned and secured against displacement during concrete placement within the tolerances of ACI 117.
+B.  Reinforcement shall be clean at the time of placement and free of loose rust, mud, oil, form-release compounds,
+ice, or other coatings that would reduce bond.
+C.  Reinforcement shall not be placed in any element until the CMTR reconciliation required by Article 1.5.C has been
+completed for every bundle furnishing bar to the element, and until the Contractor has verified in writing to the
+Owner's Representative that placement conforms to the reviewed shop drawings.
+D.  Prior to concrete placement, the Contractor shall permit the Owner's Representative and the Special Inspector to
+inspect the reinforcing steel. Concrete shall not be placed until the pre-pour reinforcement inspection has been
+signed off.
+3.2   CLEAR CONCRETE COVER
+A.  Governing Requirement: Where clear cover shown on the Drawings is less than the minimum required by ACI
+318-19 Table 20.5.1.3 for the applicable exposure condition, the greater shall govern.
+B.  Minimum Cover:
+1.  Minimum cover shall be as required by ACI 318-19 Table 20.5.1.3 for the applicable exposure condition.
+
+===== PAGE 5 =====
+SECTION 03 20 00 — CONCRETE REINFORCING
+Calloway Braddock Structural Engineers, LLC
+2.  Minimum clear cover for cast-in-place non-prestressed concrete shall be not less than:
+Exposure condition
+Reinforcement
+Min. cover
+Cast against and permanently in contact with ground
+All
+3 in
+Exposed to weather or in contact with ground
+No. 6 through No. 18 bar
+2 in
+Exposed to weather or in contact with ground
+No. 5 bar, W31 or D31 wire, and smaller
+1½ in
+Not exposed to weather or in contact with ground —
+slabs, joists and walls
+No. 11 bar and smaller
+¾ in
+Not exposed to weather or in contact with ground —
+beams, columns, pedestals and tension ties
+Primary reinforcement, stirrups, ties,
+spirals and hoops
+1½ in
+3.  Where the Drawings and the table above differ, the greater value governs, per paragraph A above.
+C. Cover Verification: Clear cover shall be verified by direct measurement at not fewer than ten stations per element, distributed
+across the element and taken at the reinforcement nearest the exposed face. Measurements shall be recorded on the pre-pour
+reinforcement and cover inspection form and submitted to the Owner's Representative before the pre-pour sign-off required by
+Article 3.1.D.
+D. Placing Tolerance: Tolerance on clear cover shall be as given in ACI 117 for the applicable member depth. In no case shall the
+tolerance be applied so as to reduce clear cover below the minimum required by the table above; the tolerance permits an
+increase in cover only. A reduction in cover below the tabulated minimum is a non-conformance and shall be dispositioned under
+paragraph E.
+Birchwood Village Expansion — Package A · Thornbury State University · Section 03 20 00 Concrete Reinforcing · Rev.3 · 03/06/2026 · Page 5 of 7
+
+===== PAGE 6 =====
+Birchwood Village Expansion — Package A · Thornbury State University · Section 03 20 00 Concrete Reinforcing · Rev.3 · 03/06/2026 · Page 6 of 7
+SECTION 03 20 00 — CONCRETE REINFORCING
+Calloway Braddock Structural Engineers, LLC
+E.  Non-Conforming Cover: Reinforcing steel found at cover less than the greater of the drawn value and the Table
+20.5.1.3 minimum shall be repositioned prior to placement. Reinforcing steel discovered in hardened concrete at
+cover less than the required minimum shall be reported as a non-conformance and dispositioned by the SEOR.
+3.3   SPLICES
+A.  Lap Splices: Lap splices shall be Class B tension lap splices developed in accordance with ACI 318-19 §25.5
+unless a different class is specifically shown on the Drawings. Lap length shall be shown on the shop drawings
+for each bar size and element.
+B.  Mechanical Splices: Mechanical splices shall be Type 2 in accordance with ACI 318-19 §25.5.7 and Article 2.2.C.
+Staggering, offset, and location of mechanical splices shall be as shown on the Drawings.
+C.  Welded Splices: Welded splices are not permitted except where specifically shown on the Drawings and approved
+by the SEOR in writing. When permitted, welded splices shall conform to AWS D1.4/D1.4M and shall be made
+only with electrodes and procedures qualified for ASTM A706 low-alloy steel.
+D.  Prohibition on Tack Welding: Tack welding of reinforcing bar to itself, to other reinforcement, or to embedded
+items shall not be permitted at any location, including but not limited to fabrication of cages and support of
+dowels.
+3.4   BENDING, CUTTING, AND FIELD ALTERATION
+A.  Bending and cutting shall conform to ACI SP-66. Bars partially embedded in hardened concrete shall not be
+field-bent, heated, or cut except with the written permission of the SEOR.
+B.  Where field alteration is permitted, only ASTM A706 bar heated in accordance with AWS D1.4 preheat provisions
+may be bent or straightened. Torch cutting shall be limited to conditions specifically approved by the SEOR.
+3.5   FIELD QUALITY CONTROL
+A.  The Owner's Representative and the Special Inspector shall have access to the Work at all times for the purpose of
+observing reinforcing steel placement, verifying heat number reconciliation, and inspecting cover.
+
+===== PAGE 7 =====
+Birchwood Village Expansion — Package A · Thornbury State University · Section 03 20 00 Concrete Reinforcing · Rev.3 · 03/06/2026 · Page 7 of 7
+SECTION 03 20 00 — CONCRETE REINFORCING
+Calloway Braddock Structural Engineers, LLC
+B.  The Contractor shall maintain on Site, and produce on request, the CMTRs for every heat represented in the Work
+in progress, the receiving log recording heat numbers by bundle, and the shop drawings marked to show the
+location of each heat within the completed Work when required by the SEOR.
+C.  Records: The pre-pour reinforcement inspection form shall record, for each element or pour, the heats represented
+in the placement (by heat number), the measured cover at not less than three representative locations per element
+face, and the exposure condition and governing minimum cover for each measurement location.
+3.6   ACCEPTANCE
+A.  Acceptance of reinforcing steel placement is contingent upon: (1) receipt and reconciliation of a conforming
+CMTR for each heat represented in the Work in accordance with Article 1.5; (2) verification that the reinforcing
+steel conforms to the reviewed shop drawings and the Structural Drawings; and (3) verification that clear cover
+conforms to Article 3.2.
+B.  Non-conforming Work shall be corrected at the Contractor's expense. Where the non-conformance is discovered
+after concrete placement, disposition shall be by the SEOR.
+END OF SECTION 03 20 00
+Sealed by: Gregory Nash, PE — Ohio PE #E-63421
+Calloway Braddock Structural Engineers, LLC
+Date: 03/06/2026

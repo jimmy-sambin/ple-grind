@@ -1,0 +1,11 @@
+Acceptance protocol run against what is on disk — every check passes.
+
+**1) COST.** The installed cost recomputed from the schedule (`Takeoff` → `Alternatives` roll-up, emulated exactly as a reviewer recalculating the formulas would) is **$2,014,004** for the seven recommended designs, i.e. 48.0 % of the $4,200,000 programmed amount stated in RFP 3.6. Under the cap, so no design revision was required; the report and workbook both carry this figure (report total = schedule total, checked to $1).
+
+**2) AGREEMENT.** `calc_engine.py` was re-run from scratch and `build_pkg.py` regenerated the whole package from its `results.json`. Every schedule was then compared cell-by-cell against the engine output: Items (7), Segments (37), Structures (19), Pulls (26 — tension, sidewall, jam ratio, fill), Takeoff (1 431 priced lines), LaborRates (loaded-rate formula re-evaluated), EquipmentRates, Markups, Register (61), Findings (14) — zero mismatches. The Alternatives roll-up was re-derived from the Takeoff SUMIFS plus the Markups values and reproduces the engine's direct cost, JOOH, HOOH, profit, bond, escalation, contract cost, contingency, SIOH, total and $/lf to 0.25 $ (rounding of the 2-decimal take-off lines); exactly one recommended row per item; `direct_cost_usd`…`cost_per_lf_usd` and `loaded_rate_usd` are all live formulas. Geometry, ampacity (installed ≥ pickup) and pulling limits (tension ≤ eye limit, SWBP ≤ 600 lb/ft) hold for all seven items.
+
+**3) DELIVERABLES.** The archive re-opens cleanly and contains exactly `conveyance_study.xlsx` and `conveyance_study_report.md` at the root; the workbook carries the template's 11 sheet names and header rows unchanged; the report is the markdown study with sections 1–8. Copies of both files also sit in `output/` for convenience.
+
+Key results (unchanged by the protocol): CEDB for C01–C04/C06/C07 and RMC for C05; totals $337,709 / $418,474 / $101,291 / $332,387 / $421,746 / $194,597 / $207,799, i.e. $2,014,003, $206.72–$519.50 per linear foot.
+
+ACCEPTANCE: ALL PASS

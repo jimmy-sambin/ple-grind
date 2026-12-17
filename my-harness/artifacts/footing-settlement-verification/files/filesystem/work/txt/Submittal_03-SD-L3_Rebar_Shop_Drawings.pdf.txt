@@ -1,0 +1,818 @@
+
+===== PAGE 1 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 1 - 03-SD-L3 Rev.1 - 06/12/2026
+SUBMITTAL 03-SD-L3
+REINFORCING STEEL SHOP DRAWINGS — LEVEL-3 SLAB CAGE
+Project:
+Birchwood Village Expansion — Package A
+Owner:
+Thornbury State University
+Site:
+1802 Larchwood Avenue, Columbus, OH 43210
+Submittal No.:
+03-SD-L3
+Revision:
+Rev.1
+Package Section:
+03 20 00 Concrete Reinforcing
+Applicable Sheets:
+S-201 Rev.4; S-310 (typical reinforcement schedules)
+Prepared for the Contractor:
+Rowan Bay Constructors, Inc.
+Detailer:
+Fabricator:
+Wexbridge Steel Mill, Inc. — 6800 Industrial Parkway, Lorain, OH 44053
+Date prepared:
+06/05/2026 (Rev.0); resubmitted 06/12/2026 (Rev.1)
+Total sheets in this
+package:
+11 (1 transmittal, 3 bar list / bending schedule, 1 support schedule, 6 placing plans)
+SHEET 1 OF 11 — COVER / TRANSMITTAL
+TRANSMITTAL
+To:
+Calloway Braddock Structural Engineers, LLC — Structural Engineer of Record, 812 East Broad Street,
+Columbus, OH 43205
+Attn:
+Gregory Nash, PE
+From:
+cc:
+Steven Kendrow (Rowan Bay — Project Executive); Marcus Whitfield (Rowan Bay — Superintendent);
+ Project Management Services — Owner's Representative)
+Date transmitted:
+06/05/2026 (Rev.0); 06/12/2026 (Rev.1)
+Submittal No.:
+03-SD-L3
+Rev.:
+1
+Description:
+Placing drawings, bar list, bending schedule and support schedule for the Level-3 elevated slab cage,
+Package A. Prepared in accordance with ACI SP-66 and Specification Section 03 20 00 Rev.3, Article 1.5.B.
+Bars sized and detailed to the reinforcement callouts of Sheet S-201 Rev.4 and the typical schedules of
+Sheet S-310 Rev.4.
+For:
+[X] Review and comment [ ] Information only
+DETAILER'S STAMP
+Submittal 03-SD-L3 — Level-3 Slab Cage
+Rev.1 | 06/12/2026
+Fabricator:    Wexbridge Steel Mill, Inc.
+Adrian Vance (Thelbridge
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+Rowan Bay Constructors, Inc. — in-house detailing
+Devon Ashcraft, Project Engineer — Rowan Bay Constructors, Inc.
+ROWAN BAY CONSTRUCTORS, INC.
+4400 Alum Creek Drive
+Columbus, OH 43207 | (614) 555-0192
+Prepared by:   D. Ashcraft
+Checked by:   T. Sarnowski
+
+===== PAGE 2 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 2 - 03-SD-L3 Rev.1 - 06/12/2026
+REVISION HISTORY
+Rev.
+Date
+Description
+Prep.
+Chk.
+0
+06/05/2026
+Initial submission — bar list, bending schedule, support schedule and six placing sheets.
+WH
+TS
+1
+06/12/2026
+Bar mark BM-08 length corrected from 42'-6" to 41'-9" per S-101 column-line dimension;
+splice locations shifted 6 in off column centerlines per S-310 note 7; support schedule
+reissued unchanged.
+WH
+TS
+CONTENTS OF THIS PACKAGE
+Sheet
+Title
+1/11
+Cover / Transmittal — this sheet
+2/11
+Bar List — top mat (Marks BM-01 through BM-14)
+3/11
+Bar List — bottom mat (Marks BM-15 through BM-28); accessory bars (Marks AC-01 through AC-06)
+4/11
+Bending Schedule — shape codes and bend geometry
+5/11
+Support Schedule — chairs, bolsters and clear cover by element
+6/11
+Placing Plan — Level-3 slab, bottom mat, Zone 1 (Grids B–G)
+7/11
+Placing Plan — Level-3 slab, bottom mat, Zone 2 (Grids H–L)
+8/11
+Placing Plan — Level-3 slab, top mat, Zone 1 (Grids B–G)
+9/11
+Placing Plan — Level-3 slab, top mat, Zone 2 (Grids H–L)
+10/11
+Placing Plan — Additional bars at column drops and openings
+11/11
+Sections and details — chair placement, splice locations, edge conditions
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+
+===== PAGE 3 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 3 - 03-SD-L3 Rev.1 - 06/12/2026
+EOR REVIEW STAMP
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+812 East Broad Street, Columbus, OH 43205
+Submittal:      03-SD-L3, Rev.1
+Project:         Birchwood Village Expansion — Package A
+Received:      06/12/2026
+Reviewed:      06/18/2026
+REVIEWED — Note Markings
+Review of this submittal is for general conformance with the design concept of the Project and general compliance with the
+information given in the Contract Documents. Corrections or comments made on the shop drawings during this review do not
+relieve the Contractor from compliance with the requirements of the Drawings and Specifications. The Contractor is responsible
+for confirming and correlating all quantities and dimensions, selecting fabrication processes and techniques of construction,
+coordinating the Work with that of all other trades, and performing the Work in a safe and satisfactory manner.
+Reviewer:      Gregory Nash, PE — OH #E-63421
+Signature:     _______________________________
+Date:           06/18/2026
+[ P.E. SEAL — GN, OH E-63421 ]
+REVIEW MARKINGS RECORDED ON THIS SUBMITTAL
+1. Sheet 4/11, bending shape T2: revise pin diameter callout to 6db for #8 (was blank). [GN 06/18/2026]
+2. Sheet 6/11: dimension from Grid C to first bottom bar reads 3½ in; confirm against S-101 column-line coordinate before
+fabrication. [GN 06/18/2026]
+3. Sheet 8/11: additional #8 top bar at Grid E-4 column drop shown 3'-6" past drop edge; extend to 4'-0" to match S-310 typical
+detail 3/S-310. [GN 06/18/2026]
+4. Sheet 11/11, Section A-A: chair spacing at slab edge revise from 4'-0" o.c. to 3'-6" o.c. [GN 06/18/2026]
+Fabrication may proceed with the notations above incorporated. Resubmission not required.
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+
+===== PAGE 4 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 4 - 03-SD-L3 Rev.1 - 06/12/2026
+SHEETS 2 AND 3 OF 11 — BAR LIST AND ACCESSORY BAR LIST
+GENERAL
+• All deformed reinforcing bar: ASTM A706/A706M Grade 60 (weldable low-alloy), Article 2.1 of Section 03 20 00 Rev.3.
+Substitution of ASTM A615 Grade 60 bar is not permitted.
+• All bar marks referenced on placing sheets 6/11 through 11/11. Bar lengths tabulated to out-to-out dimension of the bent bar.
+• All laps developed as Class B tension lap splices per ACI 318-19 §25.5; lap lengths tabulated on Sheet 4/11.
+• Bars marked with the letter W rolled into the bar face confirm A706 low-alloy stock.
+BAR LIST — TOP MAT (Sheet 2/11)
+Layout: #8 bars @ 8 in on center, each way, Grids B through L, extending continuously between column lines with splices as
+shown on Sheet 8/11 (Zone 1) and Sheet 9/11 (Zone 2).
+Mark
+Size
+Gr.
+Length (ft-in)
+Shape
+Qty
+Location
+BM-01
+#8
+60
+41'-9"
+Straight
+62
+Top mat, N–S, Grids B–G, Zone 1
+BM-02
+#8
+60
+41'-9"
+Straight
+62
+Top mat, E–W, Grids 1–8, Zone 1
+BM-03
+#8
+60
+38'-3"
+Straight
+48
+Top mat, N–S, Grids H–L, Zone 2
+BM-04
+#8
+60
+38'-3"
+Straight
+48
+Top mat, E–W, Grids 1–8, Zone 2
+BM-05
+#8
+60
+22'-6"
+Straight
+24
+Top mat, secondary splice piece, Zone 1
+BM-06
+#8
+60
+22'-6"
+Straight
+24
+Top mat, secondary splice piece, Zone 2
+BM-07
+#8
+60
+12'-0"
+Straight
+36
+Additional top bars at column drops, all grids
+BM-08
+#8
+60
+41'-9"
+Straight
+20
+Top mat, boundary N side, Grids B–L
+BM-09
+#8
+60
+8'-6"
+Type L (90° hook, 12 db ext.)
+96
+Top mat edge bars, perimeter, hook down at slab edge
+BM-10
+#8
+60
+6'-4"
+Type L (90° hook)
+44
+Additional top bars around slab openings
+BM-11
+#8
+60
+5'-0"
+Straight
+32
+Column-strip additional top bars
+BM-12
+#8
+60
+4'-6"
+Type U
+24
+Top mat trimmer bars at re-entrant corners
+BM-13
+#8
+60
+12'-6"
+Straight
+18
+Level-3 diaphragm collector, chord line E
+BM-14
+#8
+60
+12'-6"
+Straight
+18
+Level-3 diaphragm collector, chord line 4
+BAR LIST — BOTTOM MAT (Sheet 3/11)
+Layout: #8 bars @ 8 in on center, each way, matching the top mat grid. Splices staggered per Sheet 6/11 (Zone 1) and Sheet
+7/11 (Zone 2).
+Mark
+Size
+Gr.
+Length (ft-in)
+Shape
+Qty
+Location
+BM-15
+#8
+60
+41'-9"
+Straight
+62
+Bottom mat, N–S, Grids B–G, Zone 1
+BM-16
+#8
+60
+41'-9"
+Straight
+62
+Bottom mat, E–W, Grids 1–8, Zone 1
+BM-17
+#8
+60
+38'-3"
+Straight
+48
+Bottom mat, N–S, Grids H–L, Zone 2
+BM-18
+#8
+60
+38'-3"
+Straight
+48
+Bottom mat, E–W, Grids 1–8, Zone 2
+BM-19
+#8
+60
+22'-6"
+Straight
+24
+Bottom mat, secondary splice piece, Zone 1
+BM-20
+#8
+60
+22'-6"
+Straight
+24
+Bottom mat, secondary splice piece, Zone 2
+BM-21
+#8
+60
+10'-0"
+Straight
+36
+Additional bottom bars at column strips
+BM-22
+#8
+60
+8'-6"
+Type L
+96
+Bottom mat edge bars, perimeter, hook up at slab edge
+BM-23
+#8
+60
+6'-4"
+Type L
+44
+Additional bottom bars around slab openings
+BM-24
+#8
+60
+5'-0"
+Straight
+32
+Column-strip additional bottom bars
+BM-25
+#8
+60
+4'-6"
+Type U
+24
+Bottom mat trimmer bars at re-entrant corners
+BM-26
+#8
+60
+12'-6"
+Straight
+18
+Diaphragm chord, mirror BM-13
+BM-27
+#8
+60
+12'-6"
+Straight
+18
+Diaphragm chord, mirror BM-14
+BM-28
+#8
+60
+41'-9"
+Straight
+20
+Bottom mat, boundary S side, Grids B–L
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+
+===== PAGE 5 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 5 - 03-SD-L3 Rev.1 - 06/12/2026
+ACCESSORY / MISCELLANEOUS BARS (Sheet 3/11)
+Mark
+Size
+Gr.
+Length (ft-in)
+Shape
+Qty
+Location
+AC-01
+#4
+60
+3'-4"
+Standee (Type S)
+210
+Slab chair standees between mats
+AC-02
+#4
+60
+4'-0"
+Standee (Type S)
+60
+Column-strip standees
+AC-03
+#5
+60
+3'-6"
+Hairpin
+36
+Slab-edge continuity hairpins
+AC-04
+#4
+60
+6'-0"
+Straight
+28
+Bar-support runners
+AC-05
+#5
+60
+8'-6"
+Type L
+24
+Trim at MEP block-outs
+AC-06
+#4
+60
+4'-6"
+Type U
+48
+Openings ≤ 12 in trim
+QUANTITY SUMMARY
+Bar size
+Grade
+Material
+Total pieces
+Total weight (lb, approx.)
+#8
+60
+ASTM A706 low-alloy weldable
+947
+47,300
+#5
+60
+ASTM A706 low-alloy weldable
+60
+1,100
+#4
+60
+ASTM A706 low-alloy weldable
+346
+3,900
+Total
+1,353
+52,300
+Bundle tags at delivery will identify heat number, bar size, ASTM specification, grade and length in accordance with Section 03 20
+00 Article 1.5.C.2. CMTRs to be transmitted separately under 03-MTR-L3.
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+
+===== PAGE 6 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 6 - 03-SD-L3 Rev.1 - 06/12/2026
+SHEET 4 OF 11 — BENDING SCHEDULE
+All bends made cold on the bar shop's rotary bender, around pins meeting the minimum finishing-diameter requirements of ACI
+318-19 §25.3. Tolerances on fabricated dimensions conform to ACI 117.
+Code
+Description
+A (in)
+B (in)
+C (in)
+Bend angle
+Pin dia.
+Applies to marks
+T1
+Straight — no bend
+—
+—
+—
+—
+—
+BM-01, BM-02, BM-03, BM-04, BM-05,
+BM-06, BM-07, BM-08, BM-11, BM-13,
+BM-14, BM-15, BM-16, BM-17, BM-18,
+BM-19, BM-20, BM-21, BM-24, BM-26,
+BM-27, BM-28
+T2
+Type L — 90° hook, 12 db
+extension
+(bar
+length)
+12
+—
+90°
+6 db (#8) [Rev.
+per EOR mark
+1]
+BM-09, BM-10, BM-22, BM-23, AC-05
+T3
+Type U — 180° return
+(leg 1)
+4
+(leg 2)
+180°
+6 db
+BM-12, BM-25, AC-06
+T4
+Standee (Type S) — chair
+fabricated from bar stock
+8
+(hei
+ght)
+8
+90° × 2
+4 db (#4)
+AC-01, AC-02
+T5
+Hairpin
+(leg)
+6
+(leg)
+180°
+4 db (#5)
+AC-03
+LAP LENGTHS — CLASS B TENSION LAP (ACI 318-19 §25.5.2)
+Assumes f'c = 5,000 psi at 28 days (Section 03 30 00, Mix Design 03-CD-A), fy = 60,000 psi, uncoated bar, normal-weight
+concrete, and clear spacing / cover satisfying ACI 318-19 Table 25.4.2.3 Case A.
+Bar size
+Class B tension lap (top bar)
+Class B tension lap (other than top bar)
+#4
+1'-11"
+1'-6"
+#5
+2'-4"
+1'-10"
+#8
+4'-2"
+3'-3"
+Splices staggered a minimum of 4'-0" along the bar direction; not more than half the bars spliced at any cross-section.
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+
+===== PAGE 7 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 7 - 03-SD-L3 Rev.1 - 06/12/2026
+SHEET 5 OF 11 — SUPPORT SCHEDULE
+Bar supports selected in accordance with the CRSI Manual of Standard Practice and Article 2.2 of Section 03 20 00 Rev.3. All
+chairs at surfaces exposed to view in the finished Work are plastic-tipped or all-plastic.
+CHAIR / BOLSTER SELECTION
+Location
+Support type
+Height / dim.
+Spacing
+Product
+Level-3 slab, bottom mat
+Slab bolster (SB-plastic
+tipped)
+1½ in leg height
+4'-0" o.c. each way
+CRSI SB-1½-P
+Level-3 slab, top mat (over
+bottom mat)
+Individual high chair
+(HC-plastic tipped)
+Adjustable to 6¼ in
+from formwork
+3'-6" o.c. each way (revised
+per EOR mark 4 at edges)
+CRSI HC-6-P
+Level-3 slab standees
+between mats
+Fabricated bar standees
+(AC-01, AC-02)
+4½ in and 5½ in
+Coordinated with HC layout
+Bar standee — this
+package
+Slab edge, perimeter
+Continuous slab bolster
+(SB-plastic tipped)
+1½ in leg
+4'-0" o.c.
+CRSI SB-1½-P
+Column drops, additional
+bars
+Individual chair (IC-plastic
+tipped)
+Adjustable to 5¼ in
+2'-6" o.c.
+CRSI IC-5-P
+Note 4)
+Element
+Bar size
+Clear Cover
+Level-3 elevated slab — bottom mat (formwork side)
+#8
+1½ in
+Level-3 elevated slab — top mat (finish side)
+#8
+1½ in
+Level-3 slab edge / perimeter bars
+#8
+1½ in
+Level-3 slab openings and trim bars
+#8
+1½ in
+Level-3 slab standees / accessory bars
+#4, #5
+1½ in
+Level-3 diaphragm chord bars (BM-13, BM-14, BM-26, BM-27)
+#8
+1½ in
+Column drops in Level-3 slab
+#8
+1½ in
+Basement mat — top and bottom mats (Detail 1/S-201)
+#8
+1½ in
+Basement mat — edge thickening at column (Detail 5/S-201)
+#8
+1½ in
+Basement mat dowels into wall (Detail 1/S-201)
+#8
+1½ in
+Exterior basement wall — vertical bars (Detail 1/S-201)
+#8
+1½ in
+Exterior basement wall — horizontal bars (Detail 1/S-201)
+#6
+1½ in
+Exterior basement wall — corner L-bars
+#8
+1½ in
+Pile cap — bottom mat (Detail 2/S-201)
+#8
+1½ in
+Pile cap — top mat
+#6
+1½ in
+Pile cap — side ties
+#4
+1½ in
+Spread footing, Block C — bottom mat (Detail 3/S-201)
+#8
+1½ in
+Column dowels from footings, mats and caps
+#8
+1½ in
+CLEAR COVER ? LEVEL-3 SLAB CAGE AND RELATED ELEMENTS (per S-201 Rev.4 General
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+
+===== PAGE 8 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 8 - 03-SD-L3 Rev.1 - 06/12/2026
+SHEETS 6 AND 7 OF 11 — PLACING PLAN — LEVEL-3 SLAB, BOTTOM MAT
+SHEET 6/11 — ZONE 1 (Grids B–G)
+        1        2        3        4        5        6        7        8
+   +----+--------+--------+--------+--------+--------+--------+--------+
+ B |    |        |        |        |        |        |        |        |
+   +--- BM-15 (N-S) @ 8" o.c. ----------------------------------- -----+
+ C |    |        |        |        |        |        |        |        |
+   +--- BM-16 (E-W) @ 8" o.c. -----------------------------------------+
+ D |    |        |        |        |        |        |        |        |
+   |         BM-19 splice line ---- 22'-6" pieces at Grid D/4         |
+ E |    |     [ BM-26 diaphragm chord, chord line E ]                 |
+   |                                                                   |
+ F |    |        |        |    * Column drop @ E-4: AC-01 standees    |
+   |             ----- BM-21 column-strip additional bottom -----      |
+ G |    |        |        |        |        |        |        |        |
+   +----+--------+--------+--------+--------+--------+--------+--------+
+  Bottom mat: #8 @ 8 in o.c. E.W. -- marks BM-15 (N-S), BM-16 (E-W),
+              BM-17 / BM-18 to Zone 2, secondary splice pieces BM-19 / BM-20.
+  Perimeter edge bars: BM-22 hook up at slab edge, 3 ft return leg.
+  Openings >= 12 in trimmed with BM-23; openings < 12 in trimmed with AC-06.
+  Clear cover to bottom mat: 1-1/2 in from top of formwork (per Sheet 5/11).
+Notes on Sheet 6/11:
+1. Bottom mat splices offset per Sheet 4/11 lap schedule; stagger 4'-0" minimum.
+2. Chair selection per Sheet 5/11. Bolsters oriented perpendicular to primary bar direction.
+penetrations larger than 12 in.
+4. Boundary N-side additional bar BM-08 not shown on bottom mat; ref. Sheet 8/11 top-mat plan.
+5. Verify clear dimension Grid C to first bottom bar (3½ in) against S-101 column-line coordinate before fabrication [ref. EOR mark
+2].
+SHEET 7/11 — ZONE 2 (Grids H–L)
+        1        2        3        4        5        6        7        8
+   +----+--------+--------+--------+--------+--------+--------+--------+
+ H |    |        |        |        |        |        |        |        |
+   +--- BM-17 (N-S) @ 8" o.c. ---------------------------------- -----+
+ J |    |        |        |        |        |        |        |        |
+   +--- BM-18 (E-W) @ 8" o.c. ----------------------------------------+
+ K |    |     [ BM-27 diaphragm chord, chord line 4 ]                 |
+ L |    |        |        |        |        |        |        |        |
+   +----+--------+--------+--------+--------+--------+--------+--------+
+  Bottom mat: #8 @ 8 in o.c. E.W. -- marks BM-17, BM-18, splice pieces BM-20.
+  Perimeter edge bars: BM-22.
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+3. Coordinate bottom-mat openings with MEP for Level-3 penetrations. Additional trim BM-23 provided at four
+
+===== PAGE 9 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 9 - 03-SD-L3 Rev.1 - 06/12/2026
+SHEETS 8 AND 9 OF 11 — PLACING PLAN — LEVEL-3 SLAB, TOP MAT
+SHEET 8/11 — ZONE 1 (Grids B–G)
+        1        2        3        4        5        6        7        8
+   +----+--------+--------+--------+--------+--------+--------+--------+
+ B |    |        |        |        |        |        |        |        |
+   +--- BM-01 (N-S) @ 8" o.c. --- top mat ---------------------- -----+
+ C |    |        |        |        |        |        |        |        |
+   +--- BM-02 (E-W) @ 8" o.c. --- top mat -----------------------------+
+ D |    |                     BM-05 splice at Grid D/4                 |
+ E |    |     [ BM-13 diaphragm chord, chord line E ]                 |
+ F |    |        |    * Additional top bars BM-07 at column drop E-4   |
+   |                  4'-0" past drop edge (revised per EOR mark 3)    |
+ G |    |        |        |        |        |        |        |        |
+   +----+--------+--------+--------+--------+--------+--------+--------+
+  Top mat: #8 @ 8 in o.c. E.W. -- marks BM-01 (N-S), BM-02 (E-W),
+           secondary splice pieces BM-05.
+  Perimeter edge bars: BM-09 hook down at slab edge, 12 db extension.
+  Boundary N-side additional bar BM-08 provided at 41'-9" length.
+  Clear cover to top mat: 1-1/2 in from top of concrete surface (per Sheet 5/11).
+SHEET 9/11 — ZONE 2 (Grids H–L)
+        1        2        3        4        5        6        7        8
+   +----+--------+--------+--------+--------+--------+--------+--------+
+ H |    |        |        |        |        |        |        |        |
+   +--- BM-03 (N-S) @ 8" o.c. --- top mat --- 38'-3" pieces ---------+
+ J |    |                                                             |
+   +--- BM-04 (E-W) @ 8" o.c. --- top mat ---------------------------+
+ K |    |     [ BM-14 diaphragm chord, chord line 4 ]                |
+ L |    |        |        |        |        |        |        |     |
+   +----+--------+--------+--------+--------+--------+--------+--------+
+  Top mat: #8 @ 8 in o.c. E.W. -- marks BM-03, BM-04, splice pieces BM-06.
+  Perimeter edge bars: BM-09.
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+
+===== PAGE 10 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 10 - 03-SD-L3 Rev.1 - 06/12/2026
+SHEET 10 OF 11 — PLACING PLAN — ADDITIONAL BARS AT COLUMN DROPS AND OPENINGS
+• Column drops (E-4, C-2, C-6, F-2, F-6, J-4): additional top and bottom #8 bars, mark BM-07 (top) and BM-21 (bottom),
+extended 4'-0" past drop edge (revised for BM-07 per EOR mark 3). Chairs IC-5-P at 2'-6" o.c. per Sheet 5/11.
+• Openings > 12 in (MEP shafts at D-3, F-6, K-2, K-7): trim with BM-10 (top) and BM-23 (bottom), each 6'-4" total length with 90°
+hook. Additional AC-05 hairpins at slab corners of openings.
+• Openings ≤ 12 in (typical floor drains and small penetrations): trim with AC-06 (#4 Type U), 4'-6" per side.
+• Re-entrant corners at slab boundary (four locations): trimmer bars BM-12 (top) and BM-25 (bottom), 4'-6" length, Type U.
+SHEET 11 OF 11 — SECTIONS AND DETAILS
+SECTION A-A — TYPICAL SLAB CAGE THROUGH CLEAR SPAN
+• Slab total depth per S-101 / S-310. Top mat #8 @ 8 in o.c. E.W.; bottom mat #8 @ 8 in o.c. E.W.
+• Chairs: bottom-mat slab bolsters (SB-1½-P) @ 4'-0" o.c.; top-mat high chairs (HC-6-P) @ 3'-6" o.c. (revised per EOR mark 4).
+• Bar standees AC-01 fabricated from #4 bar between mats to positively locate top mat elevation.
+• Clear cover to top and bottom mat: 1½ in per Sheet 5/11.
+• Splices: Class B lap 4'-2" (top bar #8) and 3'-3" (other than top bar #8) per Sheet 4/11.
+SECTION B-B — TYPICAL SLAB EDGE
+• Perimeter edge bars BM-09 (top, hook down) and BM-22 (bottom, hook up), 12 db extension.
+• Continuous slab bolster (SB-1½-P) along edge @ 4'-0" o.c.
+• Clear cover to top / bottom / edge face: 1½ in.
+SECTION C-C — SLAB AT COLUMN DROP
+• Standard slab depth transitions to drop depth per S-310 detail 3/S-310.
+• Additional bars BM-07 (top) and BM-21 (bottom) extend 4'-0" past drop edge each way.
+• Chairs IC-5-P at 2'-6" o.c. within drop zone.
+SECTION D-D — SLAB AT OPENING > 12 IN
+• Trim bars BM-10 (top) and BM-23 (bottom) frame each opening on four sides.
+• AC-05 hairpins at each of the four corners of the opening, extending 3'-0" into slab beyond opening edge.
+DETAIL E — SPLICE STAGGER
+• Splices staggered a minimum of 4'-0" along the bar direction.
+• Not more than half the bars spliced at any cross-section per ACI 318-19 §25.5.
+• Splice mark shown as red hash across bar centerline on placing plans.
+DETAIL F — CHAIR PLACEMENT AT MEP BLOCK-OUTS
+• Individual chairs IC-5-P placed a minimum of 3 in clear of block-out edge.
+• No chair may bear on the block-out formwork or on cast-in items.
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+
+===== PAGE 11 =====
+Submittal 03-SD-L3  |  Rev.1
+Birchwood Village Expansion - Package A
+Sheet 11 - 03-SD-L3 Rev.1 - 06/12/2026
+REFERENCED DOCUMENTS
+• Specification Section 03 20 00 — Concrete Reinforcing, Rev.3 dated 03/06/2026 (Calloway Braddock Structural Engineers,
+LLC). Article 2.1 (ASTM A706/A706M Grade 60), Article 1.5 (submittals and CMTR reconciliation), Article 3.2 (clear concrete
+cover), Article 3.3 (splices).
+• Specification Section 03 30 00 — Cast-in-Place Concrete, Rev.3 dated 03/06/2026 (f'c = 5,000 psi, Mix Design 03-CD-A).
+• Sheet S-201 — Foundation Sections and Details, Rev.4 dated 05/29/2026 (Calloway Braddock Structural Engineers, LLC),
+Details 1 through 5 and General Notes 1 through 10.
+• Sheet S-310 — Typical Reinforcement Schedules, Rev.4 dated 05/29/2026.
+• Sheet S-101 — Level-3 Framing Plan (referenced for column-line dimensions and slab boundaries).
+• ACI 318-19 — Building Code Requirements for Structural Concrete.
+• ACI SP-66 — ACI Detailing Manual.
+• ACI 117 — Specifications for Tolerances for Concrete Construction and Materials.
+• CRSI Manual of Standard Practice.
+END OF SUBMITTAL 03-SD-L3, REV.1
+Reviewed by Calloway Braddock Structural Engineers, LLC — Gregory Nash, PE (OH #E-63421), 06/18/2026.
+ROWAN BAY CONSTRUCTORS, INC.
+Reinforcing Steel Detailing  |  4400 Alum Creek Drive, Columbus, OH 43207  |  (614) 555-0192
+Rowan Bay Constructors, Inc. - Reinforcing Steel Detailing
+Prepared by Rowan Bay Constructors, Inc.

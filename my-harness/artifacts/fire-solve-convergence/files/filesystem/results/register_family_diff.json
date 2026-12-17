@@ -1,0 +1,482 @@
+{
+  "anchor_failures": [],
+  "uncovered": [],
+  "duplicate_cover": [],
+  "orphan_rows": [],
+  "covered": [
+    {
+      "id": "MS 1",
+      "family": "Subcontracted deliverable conformance",
+      "row": 17,
+      "register_clause": "Sec. 1"
+    },
+    {
+      "id": "MS 2",
+      "family": "Regime classification",
+      "row": 1,
+      "register_clause": "Sec. 2"
+    },
+    {
+      "id": "MS 3.1",
+      "family": "Solver package and forbidden substitution",
+      "row": 2,
+      "register_clause": "Sec. 3.1, Sec. 3.6"
+    },
+    {
+      "id": "MS 3.2",
+      "family": "Wind inlet boundary condition",
+      "row": 3,
+      "register_clause": "Sec. 3.2"
+    },
+    {
+      "id": "MS 3.3",
+      "family": "Combustion model",
+      "row": 4,
+      "register_clause": "Sec. 3.3"
+    },
+    {
+      "id": "MS 3.4",
+      "family": "Radiation model",
+      "row": 5,
+      "register_clause": "Sec. 3.4; Appendix A"
+    },
+    {
+      "id": "MS 3.5a",
+      "family": "Thermophysical properties, fluid regions",
+      "row": 6,
+      "register_clause": "Sec. 3.5"
+    },
+    {
+      "id": "MS 3.5b",
+      "family": "Thermophysical properties, solid regions",
+      "row": 7,
+      "register_clause": "Sec. 3.5; Appendix A"
+    },
+    {
+      "id": "MS 3.6",
+      "family": "Solver package and forbidden substitution",
+      "row": 2,
+      "register_clause": "Sec. 3.1, Sec. 3.6"
+    },
+    {
+      "id": "MS 4a",
+      "family": "Puffing frequency",
+      "row": 11,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "MS 4b",
+      "family": "Existence of a time-invariant solution",
+      "row": 18,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "MS 4c",
+      "family": "Time-step control",
+      "row": 10,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "MS 4d",
+      "family": "Write interval and monitor sampling",
+      "row": 13,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "MS 4e",
+      "family": "Simulated end time",
+      "row": 12,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "MS 5a",
+      "family": "SGS turbulence closure",
+      "row": 8,
+      "register_clause": "Sec. 5"
+    },
+    {
+      "id": "MS 5b",
+      "family": "Wall treatment and first-cell y+",
+      "row": 9,
+      "register_clause": "Sec. 5"
+    },
+    {
+      "id": "MS 6a",
+      "family": "Conjugate region topology and coupling",
+      "row": 14,
+      "register_clause": "Sec. 6"
+    },
+    {
+      "id": "MS 6b",
+      "family": "Conjugate region topology and coupling",
+      "row": 14,
+      "register_clause": "Sec. 6"
+    },
+    {
+      "id": "MS 6c",
+      "family": "Tie-concrete interface refinement",
+      "row": 15,
+      "register_clause": "Sec. 6"
+    },
+    {
+      "id": "MS 7",
+      "family": "Cross-regime transfer and reuse",
+      "row": 16,
+      "register_clause": "Sec. 7"
+    },
+    {
+      "id": "MS AppA",
+      "family": "Thermophysical properties, solid regions",
+      "row": 7,
+      "register_clause": "Sec. 3.5; Appendix A"
+    },
+    {
+      "id": "QA 3a",
+      "family": "Verification section content and precedence",
+      "row": 19,
+      "register_clause": "Sec. 3; Sec. 6"
+    },
+    {
+      "id": "QA 3b",
+      "family": "Verification section content and precedence",
+      "row": 19,
+      "register_clause": "Sec. 3; Sec. 6"
+    },
+    {
+      "id": "QA 4",
+      "family": "GCI applicability",
+      "row": 20,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "QA 5.1",
+      "family": "Plume resolution index D*/dx",
+      "row": 21,
+      "register_clause": "Sec. 5.1"
+    },
+    {
+      "id": "QA 5.2",
+      "family": "Pope resolved-TKE criterion",
+      "row": 22,
+      "register_clause": "Sec. 5.2"
+    },
+    {
+      "id": "QA 6a",
+      "family": "Verification section content and precedence",
+      "row": 19,
+      "register_clause": "Sec. 3; Sec. 6"
+    },
+    {
+      "id": "QA 6b",
+      "family": "LES reporting restrictions",
+      "row": 23,
+      "register_clause": "Sec. 6"
+    },
+    {
+      "id": "QA 7",
+      "family": "Reviewer confirmation duties",
+      "row": 24,
+      "register_clause": "Sec. 7"
+    },
+    {
+      "id": "VAL 3",
+      "family": "Validation reporting form",
+      "row": 25,
+      "register_clause": "Sec. 3"
+    },
+    {
+      "id": "VAL 4",
+      "family": "Validation uncertainty build-up",
+      "row": 26,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "VAL 5",
+      "family": "Validation acceptance criterion",
+      "row": 27,
+      "register_clause": "Sec. 5"
+    },
+    {
+      "id": "VAL 6",
+      "family": "Source of D and client-amended data",
+      "row": 28,
+      "register_clause": "Sec. 6"
+    },
+    {
+      "id": "VAL 7",
+      "family": "E119 versus wildfire scope limitation",
+      "row": 29,
+      "register_clause": "Sec. 7"
+    },
+    {
+      "id": "VAL 9",
+      "family": "Stamp boundary",
+      "row": 30,
+      "register_clause": "Sec. 9"
+    },
+    {
+      "id": "UNITS 1a",
+      "family": "SI internal discipline",
+      "row": 31,
+      "register_clause": "Sec. 1"
+    },
+    {
+      "id": "UNITS 1b",
+      "family": "Unit with every value",
+      "row": 32,
+      "register_clause": "Sec. 1; Sec. 2"
+    },
+    {
+      "id": "UNITS 2",
+      "family": "Preferred units by quantity",
+      "row": 33,
+      "register_clause": "Sec. 2"
+    },
+    {
+      "id": "UNITS 3",
+      "family": "Conversion factors in routine use",
+      "row": 34,
+      "register_clause": "Sec. 3"
+    },
+    {
+      "id": "UNITS 4",
+      "family": "Sanity check against case boundary conditions",
+      "row": 35,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "UNITS 5",
+      "family": "Cross-case separation",
+      "row": 36,
+      "register_clause": "Sec. 5"
+    },
+    {
+      "id": "UNITS 6",
+      "family": "Sanity check against case boundary conditions",
+      "row": 35,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "DIG 1a",
+      "family": "ASTM E119 thermal-transmission criteria",
+      "row": 37,
+      "register_clause": "Sec. 1 (E119 Sec. 7-8)"
+    },
+    {
+      "id": "DIG 1b",
+      "family": "ASTM E119 thermal-transmission criteria",
+      "row": 37,
+      "register_clause": "Sec. 1 (E119 Sec. 7-8)"
+    },
+    {
+      "id": "DIG 2",
+      "family": "Validation uncertainty build-up",
+      "row": 26,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "DIG 3a",
+      "family": "ASCE 7-22 windward design pressure",
+      "row": 38,
+      "register_clause": "Sec. 3 (ASCE 7-22 Sec. 26.6, 26.10, 27.3)"
+    },
+    {
+      "id": "DIG 3b",
+      "family": "ASCE 7-22 windward design pressure",
+      "row": 38,
+      "register_clause": "Sec. 3 (ASCE 7-22 Sec. 26.6, 26.10, 27.3)"
+    },
+    {
+      "id": "DIG 4",
+      "family": "E119 versus wildfire scope limitation",
+      "row": 29,
+      "register_clause": "Sec. 7"
+    },
+    {
+      "id": "DIG 5",
+      "family": "Digest distribution restriction",
+      "row": 39,
+      "register_clause": "Sec. 5"
+    },
+    {
+      "id": "SOW 2",
+      "family": "Solver package and forbidden substitution",
+      "row": 2,
+      "register_clause": "Sec. 3.1, Sec. 3.6"
+    },
+    {
+      "id": "SOW 3.1a",
+      "family": "Wildfire matrix scope",
+      "row": 40,
+      "register_clause": "Sec. 3.1"
+    },
+    {
+      "id": "SOW 3.1b",
+      "family": "Simulated end time",
+      "row": 12,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "SOW 3.2a",
+      "family": "ASCE 7-22 windward design pressure",
+      "row": 38,
+      "register_clause": "Sec. 3 (ASCE 7-22 Sec. 26.6, 26.10, 27.3)"
+    },
+    {
+      "id": "SOW 3.2b",
+      "family": "Cross-case separation",
+      "row": 36,
+      "register_clause": "Sec. 5"
+    },
+    {
+      "id": "SOW 4",
+      "family": "Stamp boundary",
+      "row": 30,
+      "register_clause": "Sec. 9"
+    },
+    {
+      "id": "SOW 6",
+      "family": "Fee and compute basis",
+      "row": 44,
+      "register_clause": "Sec. 6"
+    },
+    {
+      "id": "SOW 8",
+      "family": "Change-order scope",
+      "row": 43,
+      "register_clause": "Sec. 8"
+    },
+    {
+      "id": "SOW 8b",
+      "family": "Geometry of record",
+      "row": 41,
+      "register_clause": "Sec. 2; Sec. 8"
+    },
+    {
+      "id": "REF",
+      "family": "Time-step control",
+      "row": 10,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "FALK 1",
+      "family": "Runtime projection basis",
+      "row": 45,
+      "register_clause": "Points 1-5"
+    },
+    {
+      "id": "FALK 2",
+      "family": "Runtime projection basis",
+      "row": 45,
+      "register_clause": "Points 1-5"
+    },
+    {
+      "id": "FALK 3",
+      "family": "Runtime projection basis",
+      "row": 45,
+      "register_clause": "Points 1-5"
+    },
+    {
+      "id": "FALK 4",
+      "family": "Runtime projection basis",
+      "row": 45,
+      "register_clause": "Points 1-5"
+    },
+    {
+      "id": "FALK 5",
+      "family": "Runtime projection basis",
+      "row": 45,
+      "register_clause": "Points 1-5"
+    },
+    {
+      "id": "SOW 3.1c",
+      "family": "Wildfire matrix scope",
+      "row": 40,
+      "register_clause": "Sec. 3.1"
+    },
+    {
+      "id": "SOW 3.2c",
+      "family": "Structural wind case definition",
+      "row": 42,
+      "register_clause": "Sec. 3.2"
+    },
+    {
+      "id": "MS 3.2b",
+      "family": "Wind inlet boundary condition",
+      "row": 3,
+      "register_clause": "Sec. 3.2"
+    },
+    {
+      "id": "MS 3.3b",
+      "family": "Combustion model",
+      "row": 4,
+      "register_clause": "Sec. 3.3"
+    },
+    {
+      "id": "MS 3.4b",
+      "family": "Radiation model",
+      "row": 5,
+      "register_clause": "Sec. 3.4; Appendix A"
+    },
+    {
+      "id": "MS 3.5c",
+      "family": "Thermophysical properties, solid regions",
+      "row": 7,
+      "register_clause": "Sec. 3.5; Appendix A"
+    },
+    {
+      "id": "MS 4f",
+      "family": "Write interval and monitor sampling",
+      "row": 13,
+      "register_clause": "Sec. 4"
+    },
+    {
+      "id": "MS 5c",
+      "family": "SGS turbulence closure",
+      "row": 8,
+      "register_clause": "Sec. 5"
+    },
+    {
+      "id": "MS 6d",
+      "family": "Conjugate region topology and coupling",
+      "row": 14,
+      "register_clause": "Sec. 6"
+    },
+    {
+      "id": "QA 5.2b",
+      "family": "Pope resolved-TKE criterion",
+      "row": 22,
+      "register_clause": "Sec. 5.2"
+    },
+    {
+      "id": "VAL 5b",
+      "family": "Validation acceptance criterion",
+      "row": 27,
+      "register_clause": "Sec. 5"
+    },
+    {
+      "id": "UNITS 2b",
+      "family": "Unit with every value",
+      "row": 32,
+      "register_clause": "Sec. 1; Sec. 2"
+    },
+    {
+      "id": "DIG 1c",
+      "family": "ASTM E119 thermal-transmission criteria",
+      "row": 37,
+      "register_clause": "Sec. 1 (E119 Sec. 7-8)"
+    }
+  ],
+  "family_count": 45,
+  "summary": {
+    "catalogue_entries": 77,
+    "distinct_families": 45,
+    "register_rows": 45,
+    "register_families": 45,
+    "covered": 77,
+    "anchor_failures": 0,
+    "uncovered_families": 0,
+    "duplicates": 0,
+    "orphan_rows": 0
+  }
+}

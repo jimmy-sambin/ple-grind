@@ -1,0 +1,30 @@
+{
+ "case_wp_id": 44,
+ "followups": {
+  "F1": {
+   "id": 47,
+   "subject": "Request priority refresh and republication of the Feeder ALN-108 capacity position",
+   "created": false
+  },
+  "F2": {
+   "id": 48,
+   "subject": "Republish Feeder ALN-108 available capacity on the Hosting Capacity Map",
+   "created": false
+  },
+  "F3": {
+   "id": 49,
+   "subject": "Carry the Feeder ALN-108 position into the League response and the APUC information response",
+   "created": false
+  },
+  "F4": {
+   "id": 50,
+   "subject": "Convene the Feeder ALN-108 pre-application dialogue with Northline Renewables",
+   "created": false
+  }
+ },
+ "case": {
+  "id": 44,
+  "status": "Closed",
+  "done_ratio": 100
+ }
+}

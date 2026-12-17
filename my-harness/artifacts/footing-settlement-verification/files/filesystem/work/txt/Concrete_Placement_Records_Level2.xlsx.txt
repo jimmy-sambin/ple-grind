@@ -1,0 +1,176 @@
+
+===== SHEET COVER (41x2) =====
+Concrete Placement Records — Level-2 Slab | 
+Workbook: CPR-L2-2026 | 
+Keeper: Marcus Whitfield, Superintendent — Rowan Bay Constructors, Inc. | 
+Coverage period: 05/18/2026 through 06/05/2026 | 
+Field | Entry
+Project | Birchwood Village Expansion — Package A
+Owner | Thornbury State University
+Site address | Birchwood Village — Package A Site, 1802 Larchwood Avenue, Columbus, OH 43210
+General Contractor | Rowan Bay Constructors, Inc.
+Contractor address | 4400 Alum Creek Drive, Columbus, OH 43207
+Structure / area | Level-2 elevated slab (podium level +1) — Blocks A, B, C
+Record keeper | Marcus Whitfield, Superintendent
+Field trailer contact | (614) 555-0192 x811
+Email | mwhitfield@rowanbay.com
+Concrete supplier | Haldenbrook Ready-Mix, LLC — 2775 Groveport Road, Columbus, OH 43207
+Testing laboratory | Vantree Materials Testing, LLC — 3210 Refugee Road, Columbus, OH 43232
+Mix design number | 03-CD-A
+Mix design reviewed | 04/22/2026
+Specified f'c (28-day) | 5,000 psi
+Water/cementitious ratio (max) | 0.40
+Target slump | 5 ± 1 in
+Target air content | 6 ± 1.5 %
+Cement | Type I/II with 20% slag replacement
+Coarse aggregate | 3/4 in
+Exposure classes (interior) | F0, S0, W0, C1
+Sampling frequency | One strength test per day's placement, per 150 cy, and per 5,000 sq ft of slab (ACI 318-19 §26.12.2)
+Cylinder molding standard | ASTM C31
+Cylinder compressive strength testing | ASTM C39
+Applicable code | ACI 318-19; Ohio Building Code (IBC 2021)
+Specification | Section 03 30 00 (Rev.3 issued 03/06/2026)
+Placements in this workbook | Set 1 through Set 5
+Placement dates covered | 05/18/2026, 05/22/2026, 05/26/2026, 06/01/2026, 06/05/2026
+Workbook opened | 05/18/2026
+Last entry | 06/05/2026
+Notes | 
+• Cylinders molded by Vantree Materials Testing field technician at point of placement in accordance with ASTM C31; cured on site in insulated curing box for the first 24–48 hours before pickup to Vantree's laboratory. | 
+• Sampling frequency documented on each Pour Card in accordance with ACI 318-19 §26.12.2 — one strength test per day's placement, per 150 cubic yards, and per 5,000 square feet of slab surface. | 
+• One strength test = average of at least two cylinders of the same sample tested at 28 days per Section 03 30 00 Article 3.7. | 
+• Batch tickets from Haldenbrook Ready-Mix are attached (Sheet 3 — DELIVERY TICKETS) and cross-referenced by Set # and truck sequence. | 
+
+===== SHEET POUR_CARDS (20x11) =====
+Sheet 2 — Pour Cards |  |  |  |  |  |  |  |  |  | 
+Set # | Date cast | Area of Level-2 slab | Volume (cy) | Trucks | Sampling per ACI 318-19 §26.12.2 | Cylinders molded (ID, count) | Slump (in) | Air content (%) | Concrete temp (°F) | Ambient temp (°F)
+Set 1 | 05/18/2026 | Block A, Grids 1–4 / A–E (north bay, Level-2 slab) | 138 | 14 | One strength test required and taken: 138 cy is below the 150 yd³ threshold and the placement is below 5,000 ft², so the once-per-day rule of ACI 318-19 §26.12.2 governs. Sample taken from truck 6. | L2-01A (2 cyl. @ 28-day, 1 spare) — total 3 cyl. | 5.25 | 6.2 | 74 | 71
+Set 2 | 05/22/2026 | Block A, Grids 4–7 / A–E (south bay, Level-2 slab) | 112 | 12 | One strength test required and taken: 112 cy is below the 150 yd³ threshold and the placement is below 5,000 ft², so the once-per-day rule of ACI 318-19 §26.12.2 governs. Sample taken from truck 5. | L2-02A (2 cyl. @ 28-day, 1 spare) — total 3 cyl. | 4.75 | 5.9 | 72 | 68
+Set 3 | 05/26/2026 | Block B, Grids 7–10 / A–F (Level-2 slab east half over podium) | 148 | 15 | One strength test required and taken: 148 cy is below the 150 yd³ threshold and the placement is below 5,000 ft², so the once-per-day rule of ACI 318-19 §26.12.2 governs. Sample taken from truck 6. One additional early-age informational cylinder cast at the same time. | L2-03A (2 cyl. @ 28-day, 1 spare); L2-03-7D (1 informational cyl. — 7-day break) — total 4 cyl. | 4.75 | 5.8 | 74 | 71
+Set 4 | 06/01/2026 | Block B, Grids 10–13 / A–F (Level-2 slab west half over podium) | 144 | 15 | One strength test required and taken: 144 cy is below the 150 yd³ threshold and the placement is below 5,000 ft², so the once-per-day rule of ACI 318-19 §26.12.2 governs. Sample taken from truck 6. | L2-04A (2 cyl. @ 28-day, 1 spare) — total 3 cyl. | 5 | 6.5 | 79 | 77
+Set 5 | 06/05/2026 | Block C, Grids 13–16 / A–E (Level-2 slab, remainder / closing pour) | 118 | 12 | One strength test required and taken: 118 cy is below the 150 yd³ threshold and the placement is below 5,000 ft², so the once-per-day rule of ACI 318-19 §26.12.2 governs. Sample taken from truck 5. | L2-05A (2 cyl. @ 28-day, 1 spare) — total 3 cyl. | 4.75 | 6.2 | 78 | 81
+Pour Card Notes |  |  |  |  |  |  |  |  |  | 
+Set 1 (05/18/2026) |  | Placement started 06:15, finished 12:40. Pump P-1 (52 m boom). Curing compound applied same day at 15:20 following surface finish. Field cylinder pickup by Vantree 05/19 08:00. Sampled and inspected by Vantree field technician assigned to Package A. |  |  |  |  |  |  |  | 
+Set 2 (05/22/2026) |  | Placement started 06:00, finished 11:20. Pump P-1 (52 m boom). Curing compound applied same day at 14:45. Field cylinder pickup by Vantree 05/23 08:00. |  |  |  |  |  |  |  | 
+Set 3 (05/26/2026) |  | Placement started 05:45, finished 12:55. Pump P-1 supplemented by pump P-2 (43 m boom) at Grid 9. Curing compound applied at 15:30. Field cylinder pickup by Vantree 05/27 08:00. 7-day break note: An additional informational cylinder (ID L2-03-7D) was cast at the same time as the strength-test cylinders from the same sample and scheduled for a 7-day break on 06/02/2026. This 7-day cylinder is informational only and is not part of the acceptance test per Section 03 30 00 Article 3.7 (a strength test is the average of the two 28-day cylinders of the same sample). The 7-day result is logged for the Contractor's information. |  |  |  |  |  |  |  | 
+Set 4 (06/01/2026) |  | Placement started 06:00, finished 12:10. Pump P-1 (52 m boom). Curing compound applied at 14:50. Field cylinder pickup by Vantree 06/02 08:00. |  |  |  |  |  |  |  | 
+Set 5 (06/05/2026) |  | Placement started 06:15, finished 11:35. Pump P-1 (52 m boom). Curing compound applied at 14:15. Field cylinder pickup by Vantree 06/06 08:00. Closing pour of Level-2 slab. |  |  |  |  |  |  |  | 
+Field-fresh property acceptance range (per mix 03-CD-A submittal) |  |  |  |  |  |  |  |  |  | 
+• Slump: 5 ± 1 in (range 4.0 to 6.0 in) |  |  |  |  |  |  |  |  |  | 
+• Air content: 6 ± 1.5 % (range 4.5 to 7.5 %) |  |  |  |  |  |  |  |  |  | 
+• Concrete temperature: not exceeding 90 °F for hot-weather placement per ACI 305 |  |  |  |  |  |  |  |  |  | 
+
+===== SHEET DELIVERY_TICKETS (90x10) =====
+Sheet 3 — Delivery Tickets (Cross-Reference) |  |  |  |  |  |  |  |  | 
+Batch plant of origin (all sets): Haldenbrook Ready-Mix, LLC — 2775 Groveport Road, Columbus, OH 43207. Route to site approximately 5.4 miles / 15–20 minutes. All trucks placarded with mix 03-CD-A. |  |  |  |  |  |  |  |  | 
+Set 1 — 05/18/2026 (14 trucks, 138 cy total) |  |  |  |  |  |  |  |  | 
+Ticket # | Truck # | Batch time | Arrive site | Discharge start | Mix | Volume (cy) | w/cm | Admixture | Batch plant / Notes
+H-118201 | 27 | 05:55 | 06:12 | 06:18 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118202 | 31 | 06:07 | 06:24 | 06:32 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118203 | 22 | 06:20 | 06:37 | 06:44 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118204 | 34 | 06:32 | 06:49 | 06:56 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118205 | 27 | 06:44 | 07:01 | 07:08 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118206 | 31 | 06:56 | 07:13 | 07:20 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (sample taken from this truck — L2-01A)
+H-118207 | 22 | 07:08 | 07:25 | 07:33 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118208 | 34 | 07:20 | 07:37 | 07:44 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118209 | 27 | 07:32 | 07:49 | 07:56 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118210 | 31 | 07:44 | 08:01 | 08:08 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118211 | 22 | 07:56 | 08:14 | 08:21 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118212 | 34 | 08:08 | 08:26 | 08:34 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118213 | 27 | 08:20 | 08:38 | 08:46 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118214 | 31 | 08:32 | 08:50 | 08:58 | 03-CD-A | 8 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (short load — completes pour)
+Subtotal | 14 |  |  |  |  | 138 |  |  | Set 1 subtotal: 138 cy across 14 trucks. All trucks 03-CD-A; w/cm 0.40; batch plant Haldenbrook 2775 Groveport Road.
+Set 2 — 05/22/2026 (12 trucks, 112 cy total) |  |  |  |  |  |  |  |  | 
+Ticket # | Truck # | Batch time | Arrive site | Discharge start | Mix | Volume (cy) | w/cm | Admixture | Batch plant / Notes
+H-118441 | 22 | 05:42 | 05:59 | 06:05 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118442 | 27 | 05:54 | 06:12 | 06:18 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118443 | 31 | 06:06 | 06:24 | 06:31 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118444 | 34 | 06:18 | 06:36 | 06:43 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118445 | 22 | 06:30 | 06:48 | 06:55 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (sample taken from this truck — L2-02A)
+H-118446 | 27 | 06:42 | 07:00 | 07:07 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118447 | 31 | 06:54 | 07:12 | 07:20 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118448 | 34 | 07:06 | 07:24 | 07:32 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118449 | 22 | 07:18 | 07:36 | 07:44 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118450 | 27 | 07:30 | 07:48 | 07:56 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118451 | 31 | 07:42 | 08:00 | 08:08 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118452 | 34 | 07:54 | 08:13 | 08:22 | 03-CD-A | 2 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (short load — completes pour)
+Subtotal | 12 |  |  |  |  | 112 |  |  | Set 2 subtotal: 112 cy across 12 trucks. All trucks 03-CD-A; w/cm 0.40; batch plant Haldenbrook 2775 Groveport Road.
+Set 3 — 05/26/2026 (15 trucks, 148 cy total) |  |  |  |  |  |  |  |  | 
+Ticket # | Truck # | Batch time | Arrive site | Discharge start | Mix | Volume (cy) | w/cm | Admixture | Batch plant / Notes
+H-118688 | 22 | 05:28 | 05:45 | 05:52 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118689 | 27 | 05:40 | 05:57 | 06:04 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118690 | 31 | 05:52 | 06:09 | 06:17 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118691 | 34 | 06:04 | 06:21 | 06:29 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118692 | 22 | 06:16 | 06:33 | 06:41 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118693 | 27 | 06:28 | 06:45 | 06:53 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (sample taken from this truck — L2-03A; informational cylinder L2-03-7D cast from the same sample)
+H-118694 | 31 | 06:40 | 06:57 | 07:05 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118695 | 34 | 06:52 | 07:09 | 07:17 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118696 | 22 | 07:04 | 07:21 | 07:29 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118697 | 27 | 07:16 | 07:33 | 07:41 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118698 | 31 | 07:28 | 07:45 | 07:53 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118699 | 34 | 07:40 | 07:57 | 08:05 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118700 | 22 | 07:52 | 08:09 | 08:17 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118701 | 27 | 08:04 | 08:21 | 08:29 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118702 | 31 | 08:16 | 08:34 | 08:42 | 03-CD-A | 8 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (short load — completes pour)
+Subtotal | 15 |  |  |  |  | 148 |  |  | Set 3 subtotal: 148 cy across 15 trucks. All trucks 03-CD-A; w/cm 0.40; batch plant Haldenbrook 2775 Groveport Road.
+Set 4 — 06/01/2026 (15 trucks, 144 cy total) |  |  |  |  |  |  |  |  | 
+Ticket # |  |  |  |  |  |  |  |  | 
+H-118955 | 22 | 05:42 | 05:59 | 06:05 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118956 | 27 | 05:54 | 06:11 | 06:17 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118957 | 31 | 06:06 | 06:23 | 06:30 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118958 | 34 | 06:18 | 06:35 | 06:42 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118959 | 22 | 06:30 | 06:47 | 06:54 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118960 | 27 | 06:42 | 06:59 | 07:06 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (sample taken from this truck — L2-04A)
+H-118961 | 31 | 06:54 | 07:11 | 07:19 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118962 | 34 | 07:06 | 07:23 | 07:31 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118963 | 22 | 07:18 | 07:35 | 07:43 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118964 | 27 | 07:30 | 07:47 | 07:55 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118965 | 31 | 07:42 | 07:59 | 08:07 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118966 | 34 | 07:54 | 08:11 | 08:19 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118967 | 22 | 08:06 | 08:23 | 08:31 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118968 | 27 | 08:18 | 08:35 | 08:43 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-118969 | 31 | 08:30 | 08:48 | 08:56 | 03-CD-A | 4 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (short load — completes pour)
+Subtotal | 15 |  |  |  |  | 144 |  |  | Set 4 subtotal: 144 cy across 15 trucks. All trucks 03-CD-A; w/cm 0.40; batch plant Haldenbrook 2775 Groveport Road.
+Set 5 — 06/05/2026 (12 trucks, 118 cy total) |  |  |  |  |  |  |  |  | 
+Ticket # |  |  |  |  |  |  |  |  | 
+H-119148 | 22 | 05:57 | 06:14 | 06:20 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119149 | 27 | 06:09 | 06:26 | 06:32 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119150 | 31 | 06:21 | 06:38 | 06:44 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119151 | 34 | 06:33 | 06:50 | 06:57 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119152 | 22 | 06:45 | 07:02 | 07:09 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (sample taken from this truck — L2-05A)
+H-119153 | 27 | 06:57 | 07:14 | 07:21 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119154 | 31 | 07:09 | 07:26 | 07:34 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119155 | 34 | 07:21 | 07:38 | 07:46 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119156 | 22 | 07:33 | 07:50 | 07:58 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119157 | 27 | 07:45 | 08:02 | 08:10 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119158 | 31 | 07:57 | 08:14 | 08:22 | 03-CD-A | 10 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road
+H-119159 | 34 | 08:09 | 08:26 | 08:34 | 03-CD-A | 8 | 0.4 | Chembrook AEA-90 (ASTM C260) 5.9 fl oz/cy; Chembrook MR-330 (ASTM C494 Type A/F) 41.2 fl oz/cy | Haldenbrook 2775 Groveport Road (short load — completes pour)
+Subtotal | 12 |  |  |  |  | 118 |  |  | Set 5 subtotal: 118 cy across 12 trucks. All trucks 03-CD-A; w/cm 0.40; batch plant Haldenbrook 2775 Groveport Road.
+
+===== SHEET SUMMARY (9x6) =====
+Sheet 3 — Summary of Ticket Volumes vs. Pour Card Volumes |  |  |  |  | 
+Set # | Date cast | Trucks | Ticket volume (cy) | Pour Card volume (cy) | Delta
+Set 1 | 05/18/2026 | 14 | 138 | 138 | 0
+Set 2 | 05/22/2026 | 12 | 112 | 112 | 0
+Set 3 | 05/26/2026 | 15 | 148 | 148 | 0
+Set 4 | 06/01/2026 | 15 | 144 | 144 | 0
+Set 5 | 06/05/2026 | 12 | 118 | 118 | 0
+Total |  | 68 | 660 | 660 | 0
+
+===== SHEET SAMPLING_FREQUENCY (11x6) =====
+Sheet 4 — Sampling Frequency Documentation |  |  |  |  | 
+Per ACI 318-19 §26.12.2, samples for strength tests shall be taken not less than once a day, nor less than once for each 150 yd³ of a given mixture, nor less than once for each 5,000 ft² of slab surface. All Level-2 placements are single-day placements of mix 03-CD-A. |  |  |  |  | 
+Set # | Date cast | Volume (cy) | Tests required by ACI 318-19 §26.12.2 | Tests taken | Basis
+Set 1 | 05/18/2026 | 138 | 1 (138 cy < 150 yd³; 4,471 ft² < 5,000 ft²; one per day governs) | 1 (L2-01A) | Once-per-day rule governs
+Set 2 | 05/22/2026 | 112 | 1 (112 cy < 150 yd³; 3,629 ft² < 5,000 ft²; one per day governs) | 1 (L2-02A) | Once-per-day rule governs
+Set 3 | 05/26/2026 | 148 | 1 (148 cy < 150 yd³; 4,795 ft² < 5,000 ft²; one per day governs) | 1 (L2-03A) plus 1 informational (L2-03-7D) | Once-per-day rule governs; informational cylinder additional
+Set 4 | 06/01/2026 | 144 | 1 (144 cy < 150 yd³; 4,666 ft² < 5,000 ft²; one per day governs) | 1 (L2-04A) | Once-per-day rule governs
+Set 5 | 06/05/2026 | 118 | 1 (118 cy < 150 yd³; 3,823 ft² < 5,000 ft²; one per day governs) | 1 (L2-05A) | Once-per-day rule governs
+Sampling frequency is documented and complies with ACI 318-19 §26.12.2 for each of Set 1 through Set 5. |  |  |  |  | 
+
+===== SHEET RECORD_KEEPER (7x2) =====
+Record Keeper & Contacts | 
+Record maintained by | Marcus Whitfield, Superintendent — Rowan Bay Constructors, Inc.
+Field trailer | (614) 555-0192 x811 · mwhitfield@rowanbay.com
+Concrete supplier of record | Haldenbrook Ready-Mix, LLC · 2775 Groveport Road, Columbus, OH 43207 · (614) 555-0261
+Laboratory of record | Vantree Materials Testing, LLC · 3210 Refugee Road, Columbus, OH 43232
+Specified f'c | 5,000 psi at 28 days (mix 03-CD-A)

@@ -1,0 +1,16 @@
+Acceptance protocol run against what is on disk. The verifier is reproducible: `/filesystem/Commissioning/Municipal_Witness_Package_Source/verify_acceptance.py` (report at `.../ACCEPTANCE_REPORT.md`, exit code 0).
+
+**1) COST — PASS (not binding, proven on the record).** The task fixes no cost cap and no installed-cost schedule exists anywhere in the record examined, so there is nothing to recompute or lighten. The check scanned every file in the store for cost-cap language: zero hits on "cost cap / installed cost / capital cost / budget cap"; the only monetary figures are an application fee ($2,500.00) and three construction work-order remittances ($18,400.00 / $22,750.00 / $14,900.00), and the single "not to exceed" is DPS-07 §6.4 (a test interval, not a cost). Substituted the quantity reconciliation the package does carry: 6 checklists = 5 in scope + 1 withdrawn; 2 witness-test arrays = 2 scheduling items; 35 register families = 35 rows.
+
+**2) AGREEMENT — PASS, with three real defects found and fixed.**
+- Engine re-run is deterministic (results.json byte-identical).
+- Deliverable regenerates from the engine output identically at OOXML-part level (whole-file bytes differ only by ZIP entry timestamps, which python-docx stamps at save — a container property, not a reported value).
+- *Fixed:* seven data values were being typed into the document generator rather than read from the engine — CEL tab row ranges (2-35 / 2-7 / 2-29), wiki page ids (9, 10, 11, 12, 13), the Darnwick contact number, the Torvane firmware string, the Cravenwood 850/860 kW record observation, the proposed test window (07/21/2025), the case due date (08/15/2025). All now come from `results.json` / `case_items.json`; the generator reads only those files.
+- *Fixed:* two verifier defects of my own (tab/row string form; clause text normalisation "Sec." → "§") — corrected in the checker, not papered over in the document.
+- Audit result: 6 arrays reconciled on status, CEL tab/row, kW and effective date; 35 register rows reconciled on requirement and value; 155 numeric tokens, **0 untraceable** to engine output (22 citation tokens exempt by rule); case tracking agrees (WP 45 Closed; scheduling items 47 and 48 are exactly the two arrays the package names).
+
+**3) DELIVERABLES — PASS.** Exact path and name `Municipal_Witness_Test_Package.docx`, valid openable OOXML (20 tables, 3 sections, 65,146 bytes), filed in the Program Office's municipal commissioning folder at `/DER_Program/Commissioning/Municipal/` with byte size matching disk and the correct docx MIME type; folder contents are the six source checklists plus the one Word deliverable, nothing else. The re-uploaded copy is the refactored build.
+
+Unchanged determinations in the package: 5 of 6 arrays in scope (Tresbay withdrawn 07/09/2025); carried on CEL-2025-Q2 — Cravenwood High (SM-215K-3P, row 6), Lockmere Middle (TE-180K, row 14), Marden Falls WRF (SM-245K-3P, row 7), waiver-eligible and referred to Standards Engineering; not carried — Darnwick Elementary (Arvexa PV-750, never listed) and Holcott Library (Selvix SV-720, superseded-edition listing only), both requiring an on-site witness test with scheduling items WP 47 and WP 48; SOC releasable at 07/14/2025: zero.
+
+ACCEPTANCE: ALL PASS

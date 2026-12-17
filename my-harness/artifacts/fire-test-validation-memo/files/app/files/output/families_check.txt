@@ -1,0 +1,101 @@
+CONSTRAINT-FAMILY ENUMERATION  vs  REGISTER
+register rows (one per family): 32
+   - Deviation and waiver control   [CFDME-QA-VAL-002 rev 2 (Validation QA Procedure) §1 (p.1)]
+   - Scope and applicability of the fire standard   [CFDME_Modeling_Standards_Fire_rev4 §1 (p.1)]
+   - Validation reporting form (model error)   [CFDME-QA-VAL-002 rev 2; Standards Digest rev 1 (CFDME-FS-DIG-2025-01) §3 (p.1-2); Digest §2 (p.2)]
+   - Validation uncertainty build-up   [CFDME-QA-VAL-002 rev 2 §4 (p.2)]
+   - Acceptance criterion and release restriction   [CFDME-QA-VAL-002 rev 2 §5 (p.2-3)]
+   - Source and admissibility of D   [CFDME-QA-VAL-002 rev 2; CFDME_Modeling_Standards_Fire_rev4 §6 (p.3); §8 (p.4-5)]
+   - E119-versus-wildfire scope limitation   [CFDME-QA-VAL-002 rev 2; Standards Digest rev 1 §7 (p.3); Digest §4 (p.4)]
+   - Stamp boundary (CFD analysis versus rating)   [CFDME-QA-VAL-002 rev 2; Red Butte report RBFMT-25-0918 §9 (p.4); RBFMT §6 (p.4)]
+   - Standard fire exposure curve   [Standards Digest rev 1 (restating ASTM E119 §7 furnace control) §1 (p.1)]
+   - Thermal-transmission criteria and governing endurance   [Standards Digest rev 1; Red Butte report RBFMT-25-0918 Digest §1 (p.1-2); RBFMT §1 (p.1) and §5.3 (p.4)]
+   - Certified assembly geometry (identity of assembly)   [IWFPE-CERT-25-0374; Red Butte report RBFMT-25-0918 §1.2 (p.1); §2 (p.1-2)]
+   - Certification limitations   [IWFPE-CERT-25-0374 §5.2-5.5 (p.2)]
+   - Rating rung determination   [IWFPE-CERT-25-0374 §2 (p.1-2); §3 (p.2)]
+   - Amendment authority over the certified rating   [IWFPE-CERT-25-0374 §4 (p.2)]
+   - Test conduct and exposure conditions   [Red Butte report RBFMT-25-0918; IWFPE-CERT-25-0374 §4 (p.3); IWFPE §1.3 (p.1)]
+   - Instrumentation, TC layout and calibration   [Red Butte report RBFMT-25-0918 §3.1-3.4 (p.2-3); §7 (p.4-5)]
+   - Regime selection (Froude classification)   [CFDME_Modeling_Standards_Fire_rev4 §2 (p.1-2)]
+   - Fire solver package   [CFDME_Modeling_Standards_Fire_rev4 §3.1-3.6 (p.2)]
+   - Transient behaviour and time-step control   [CFDME_Modeling_Standards_Fire_rev4 §4 (p.2-3)]
+   - Turbulence closure (LES sub-grid scale)   [CFDME_Modeling_Standards_Fire_rev4 §5 (p.3)]
+   - Multi-region conjugate heat transfer for cavity-wall assemblies   [CFDME_Modeling_Standards_Fire_rev4 §6 (p.3-4)]
+   - Cross-regime transfer of validated status   [CFDME_Modeling_Standards_Fire_rev4 §7 (p.4)]
+   - Firm reference values for solids and surfaces   [CFDME_Modeling_Standards_Fire_rev4 Appendix A (p.5)]
+   - Verification section content and placement   [CFDME-QA-VS-MR rev 3 (QA Verification Standard - Mesh & Resolution) §3 (p.1-2); §6 (p.3)]
+   - Grid convergence index applicability   [CFDME-QA-VS-MR rev 3 §4 (p.2)]
+   - LES resolution acceptance   [CFDME-QA-VS-MR rev 3 §5 (p.2-3)]
+   - Units of record and unit labelling   [CFDME_Units_SOP_rev 2 §1 (p.1); §2 (p.1-2)]
+   - Conversions in routine use   [CFDME_Units_SOP_rev 2 §3 (p.2)]
+   - Scale sanity check against the load case   [CFDME_Units_SOP_rev 2 §4 (p.2-3)]
+   - Cross-case separation   [CFDME_Units_SOP_rev 2 §5 (p.3)]
+   - Structural wind loading (SOW §3.2 case)   [Standards Digest rev 1 (restating ASCE 7-22) §3 (p.2-4)]
+   - Digest licensing and distribution   [Standards Digest rev 1 §5 (p.5)]
+
+--- VAL-002: CFDME_Validation_Procedure_rev2.pdf
+   [covered ] 1. Purpose and Scope  ->  Deviation and waiver control
+   [n/a     ] 2. References  (administrative, no engineering constraint)
+   [covered ] 3. Model-Error Formulation  ->  Validation reporting form (model error)
+   [covered ] 4. Uncertainty Build-Up  ->  Validation uncertainty build-up
+   [covered ] 5. Acceptance Criterion  ->  Acceptance criterion and release restriction
+   [covered ] 6. Source of D  ->  Source and admissibility of D
+   [covered ] 7. Scope Limitation  ->  E119-versus-wildfire scope limitation
+   [n/a     ] 8. Worked Example — Illustrative Assembly  (administrative, no engineering constraint)
+   [covered ] 9. Stamp Boundary  ->  Stamp boundary (CFD analysis versus rating)
+
+--- MSF-4: CFDME_Modeling_Standards_Fire_rev4.pdf
+   [covered ] 1. Purpose & Scope  ->  Scope and applicability of the fire standard
+   [covered ] 2. Regime Selection  ->  Regime selection (Froude classification)
+   [covered ] 3. Fire Solver Package  ->  Fire solver package
+   [covered ] 4. Transient Behaviour and Time-Step Control  ->  Transient behaviour and time-step control
+   [covered ] 5. Turbulence Modeling  ->  Turbulence closure (LES sub-grid scale)
+   [covered ] 6. Multi-Region Conjugate Heat Transfer for Cavity-Wall Assemblies  ->  Multi-region conjugate heat transfer for cavity-wall assemblies
+   [covered ] 7. Cross-Regime Transfer  ->  Cross-regime transfer of validated status
+   [covered ] 8. Verification and Validation  ->  Source and admissibility of D
+   [n/a     ] 9. References  (administrative, no engineering constraint)
+
+--- QAVS-3: CFDME_QA_Verification_Standard_rev3.pdf
+   [n/a     ] 1. Purpose & Scope  (administrative, no engineering constraint)
+   [n/a     ] 2. Definitions  (administrative, no engineering constraint)
+   [covered ] 3. General Requirements for Verification  ->  Verification section content and placement
+   [covered ] 4. Grid Convergence Index (GCI)  ->  Grid convergence index applicability
+   [covered ] 5. LES Resolution Acceptance  ->  LES resolution acceptance
+   [covered ] 6. Reporting  ->  Verification section content and placement
+   [n/a     ] 7. Roles  (administrative, no engineering constraint)
+   [n/a     ] 8. References  (administrative, no engineering constraint)
+
+--- USOP-2: CFDME_Units_SOP_rev2.pdf
+   [covered ] 1. Scope and General Principles  ->  Units of record and unit labelling
+   [covered ] 2. Preferred Units by Quantity  ->  Units of record and unit labelling
+   [covered ] 3. Conversions in Routine Use  ->  Conversions in routine use
+   [covered ] 4. Sanity Check Requirement  ->  Scale sanity check against the load case
+   [covered ] 5. Cross-Case Cross-Checks  ->  Cross-case separation
+   [n/a     ] 6. Roles and Sign-Off  (administrative, no engineering constraint)
+
+--- DIG-1: CFDME_Standards_Digest_rev1.pdf
+   [covered ] 1. ASTM E119 — Standard Test Method for Fire Tests of Building Construction and  ->  Standard fire exposure curve
+   [covered ] 2. ASME V&V 20 — Standard for Verification and Validation in Computational Fluid  ->  Validation reporting form (model error)
+   [covered ] 3. ASCE 7-22 — Minimum Design Loads and Associated Criteria for Buildings and  ->  Structural wind loading (SOW §3.2 case)
+   [covered ] 4. ASTM E119 vs WUI — Interpretive Note  ->  E119-versus-wildfire scope limitation
+   [covered ] 5. License and Distribution Note  ->  Digest licensing and distribution
+
+--- RBFMT: RedButte_E119_test_report_20250924.pdf
+   [covered ] 1. Test Standard and Method 2. Specimen Description 3. Instrumentation 4. Test Conduct 5. Res  ->  Thermal-transmission criteria and governing endurance
+   [covered ] 2. SPECIMEN DESCRIPTION  ->  Certified assembly geometry (identity of assembly)
+   [covered ] 3. INSTRUMENTATION  ->  Instrumentation, TC layout and calibration
+   [covered ] 4. TEST CONDUCT  ->  Test conduct and exposure conditions
+   [covered ] 5. RESULTS  ->  Thermal-transmission criteria and governing endurance
+   [covered ] 6. CONCLUSION  ->  Stamp boundary (CFD analysis versus rating)
+   [covered ] 7. INSTRUMENTATION CALIBRATION CERTIFICATES  ->  Instrumentation, TC layout and calibration
+
+--- IWFPE: Ironwood_certification_memo_20250929.pdf
+   [covered ] 1. Basis of Certification  ->  Certified assembly geometry (identity of assembly)
+   [covered ] 2. Governing Endurance Result  ->  Rating rung determination
+   [covered ] 3. Certification  ->  Rating rung determination
+   [covered ] 4. Amendments and Reissuance  ->  Amendment authority over the certified rating
+   [covered ] 5. Limitations  ->  Certification limitations
+
+substantive sections covered: 41
+administrative sections (no row needed): 8
+GAPS (substantive family with no register row): 0

@@ -1,0 +1,140 @@
+
+===== PAGE 1 =====
+VANTREE MATERIALS TESTING, LLC
+Independent Construction Materials Testing Laboratory
+3210 Refugee Road, Columbus, OH 43232
+Telephone: (614) 555-0217
+www.vantreetesting.com
+Report No.:
+VMT-BV-26-104
+Report Date:
+07/06/2026
+Page:
+1 of 1
+CONCRETE COMPRESSIVE STRENGTH TEST REPORT
+PROJECT IDENTIFICATION
+Project:
+Birchwood Village Expansion — Package A
+Owner:
+Thornbury State University
+Site Address:
+1802 Larchwood Avenue, Columbus, OH 43210
+General Contractor:
+Rowan Bay Constructors, Inc.
+Concrete Supplier:
+Haldenbrook Ready-Mix, LLC
+Laboratory Client:
+Thornbury State University (Owner)
+PLACEMENT IDENTIFICATION
+Placement Area:
+Level-2 Slab
+Placement Set:
+Set 4
+Mix Design No.:
+03-CD-A
+Specified Compressive Strength (f'c):
+5,000 psi at 28 days
+Specified Slump:
+5 ± 1 in
+Specified Air Content:
+6 ± 1.5 %
+Nominal Maximum Aggregate:
+¾ in
+Water/Cementitious Ratio (max):
+0.40
+SAMPLING DATA
+Sample Date / Date Cast:
+06/01/2026
+Sample Location:
+Point of placement, Level-2 slab
+Sample Method:
+ASTM C172/C172M
+Cylinder Fabrication & Field Curing:
+ASTM C31/C31M
+Cylinder Size:
+6 in × 12 in
+Number of Cylinders Cast:
+4 (2 for 28-day, 2 held for reserve)
+Sampled By:
+Vantree field technician
+TEST DATA — 28-DAY COMPRESSIVE STRENGTH
+Test Method:
+ASTM C39/C39M — Compressive Strength of Cylindrical Concrete Specimens
+Capping Method:
+ASTM C1231/C1231M (unbonded neoprene caps)
+Test Date:
+06/29/2026
+Age at Test:
+28 days
+Cylinder ID
+Diameter (in)
+Length (in)
+Cross-Sect. Area
+(in²)
+Maximum Load (lb)
+Compressive Strength
+(psi)
+Fracture Type
+L2-04A-1
+6.00
+12.00
+28.27
+149,548
+5,290
+Type 2
+L2-04A-2
+6.00
+12.00
+28.27
+152,941
+5,410
+Type 3
+TEST AVERAGE (28-day)
+5,350 psi
+Individual cylinder results reported to the nearest 10 psi in accordance with ASTM C39/C39M §9. A strength test is defined as the average of at least
+two 6 × 12 in cylinders made from the same sample and tested at the specified age (ACI 318-19 §26.12.1.1).
+SPECIFICATION COMPARISON
+Parameter
+Specified
+Result
+Notes
+f'c at 28 days
+5,000 psi
+5,350 psi (test average)
+Data reported; acceptance per ACI 318-19 §26.12.3.1 to be
+evaluated by Engineer of Record / Owner's Representative
+METHODS AND REFERENCES
+• ASTM C31/C31M — Standard Practice for Making and Curing Concrete Test Specimens in the Field
+• ASTM C39/C39M — Standard Test Method for Compressive Strength of Cylindrical Concrete Specimens
+• ASTM C172/C172M — Standard Practice for Sampling Freshly Mixed Concrete
+• ASTM C1231/C1231M — Standard Practice for Use of Unbonded Caps in Determination of Compressive Strength of Hardened Cylindrical Concrete
+Specimens
+
+===== PAGE 2 =====
+• ACI 318-19, Chapter 26 — Construction Documents and Inspection
+LABORATORY CERTIFICATIONS
+Vantree Materials Testing, LLC operates under AASHTO re:source and CCRL inspection programs. Field and laboratory personnel performing this
+work hold current ACI Concrete Field Testing Technician — Grade I and ACI Concrete Strength Testing Technician certifications.
+INDEPENDENCE STATEMENT
+Vantree Materials Testing, LLC is contracted directly to Thornbury State University (the Owner) and is independent of Rowan Bay Constructors, Inc.
+and its concrete supplier, Haldenbrook Ready-Mix, LLC. The results reported herein reflect the actual measured performance of the specimens
+submitted, tested in accordance with the referenced ASTM standards. No party outside of Vantree has directed, reviewed, or altered the raw test data
+prior to issuance of this report.
+DISTRIBUTION
+Adrian Vance — Thelbridge Project Management Services (Owner's Representative)
+Rachel Marlbeck — Thornbury State University (Owner)
+Gregory Nash, PE — Calloway Braddock Structural Engineers (EOR)
+Steven Kendrow — Rowan Bay Constructors, Inc. (Contractor)
+REPORT ISSUANCE
+Report Issued: 07/06/2026
+Respectfully submitted,
+VANTREE MATERIALS TESTING, LLC
+_______________________________________
+Talia Brennard, PE
+Testing-Lab Engineer
+Ohio Professional Engineer
+Vantree Materials Testing, LLC
+tbrennard@vantreetesting.com | (614) 555-0217 x306
+This report pertains only to the specimens tested. Reproduction of this report, except in full, is not authorized without the written approval of Vantree Materials
+Testing, LLC.
+Adrian Vance

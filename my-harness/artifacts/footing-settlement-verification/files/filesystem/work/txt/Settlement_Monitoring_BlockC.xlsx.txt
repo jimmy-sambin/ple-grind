@@ -1,0 +1,112 @@
+
+===== SHEET Cover (36x6) =====
+Settlement Monitoring Records — Block C Spread Footings |  |  |  |  | 
+Workbook: SM-BLKC-2026-Rev14.xlsx     Kept by: Rowan Bay Constructors, Inc. — Survey Crew 3 |  |  |  |  | 
+Project | Birchwood Village Expansion Program — Package A |  |  |  | 
+Site | 1802 Larchwood Avenue, Columbus, OH 43210 |  |  |  | 
+Owner | Thornbury State University |  |  |  | 
+General Contractor | Rowan Bay Constructors, Inc. |  |  |  | 
+Contractor Address | 4400 Alum Creek Drive, Columbus, OH 43207 |  |  |  | 
+Structure Monitored | Block C — Spread Footings (columns C-1 through C-12) |  |  |  | 
+Bearing Stratum | Overlying compressible CL clay (top El. 738.0 ft) |  |  |  | 
+Purpose | Track cumulative vertical movement of Block C spread footings during and after superimposed dead-load application |  |  |  | 
+Monitoring Commenced | 12/12/2025 |  |  |  | 
+Latest Reading | 06/26/2026 |  |  |  | 
+Total Reading Rounds | 15 |  |  |  | 
+Reading Interval | Nominally 14 days |  |  |  | 
+Monitoring Points | 12 (MP-1 through MP-12) |  |  |  | 
+Vertical Datum | NAVD88 |  |  |  | 
+Units | Feet (elevation); inches (cumulative settlement, negative = downward) |  |  |  | 
+Precision | ±0.005 ft (elevation); ±0.01 in (differential) |  |  |  | 
+Instrument | Leica LS15 digital level with 2 m Invar bar-coded staff |  |  |  | 
+Field Method | Precise closed-loop differential leveling; forward/back sight balancing ≤2 ft; two-peg check at start of each round |  |  |  | 
+Survey Party Chief | Dennis Halloran, PLS (OH LS #S-8642), Rowan Bay Constructors |  |  |  | 
+Field Assistant | Curtis Reddish |  |  |  | 
+Records Custodian | Marcus Whitfield, Superintendent |  |  |  | 
+Benchmark Reference |  |  |  |  | 
+Benchmark ID | Type | Location | Elevation (NAVD88) | Established | Established By
+BM-SITE-A1 | Brass disc set in top of reinforced concrete monument | West campus service road, 220 ft NW of Block C column line 12, outside construction envelope | 752.483 | 03/17/2024 | Larchmoor Surveying, LLC
+BM-SITE-A2 | Chiseled square, top of pre-existing granite retaining-wall cap | Northeast corner, Larchwood Ave. sidewalk return | 751.926 | 03/17/2024 | Larchmoor Surveying, LLC
+BM-SITE-A1 is the primary control benchmark. Each reading round begins and closes on BM-SITE-A1; BM-SITE-A2 is carried as a check. Closure tolerance for the primary loop is 0.004 ft √K (K in miles). All 15 rounds closed within tolerance. Independent recovery of BM-SITE-A1 elevation from BM-SITE-A2 across the monitoring period varies by not more than 0.003 ft, confirming the primary benchmark has not moved. |  |  |  |  | 
+Observations Summary |  |  |  |  | 
+• Cumulative settlement at latest reading (06/26/2026) ranges from -0.31 in (MP-12) to -0.61 in (MP-7). |  |  |  |  | 
+• Round-to-round settlement rate has not stabilized; the incremental settlement observed in the most recent three rounds (05/29–06/12, 06/12–06/26) is equal to or greater than the incremental settlement observed in the first three rounds. |  |  |  |  | 
+• Rate not decreasing. |  |  |  |  | 
+
+===== SHEET Monitoring Points (15x6) =====
+Monitoring Points — Block C Spread Footings |  |  |  |  | 
+Point ID | Location | Instrument Description | Baseline Elevation (ft, NAVD88) | Baseline Date | Notes
+MP-1 | Block C, Column C-1 (grid A/1) — NW corner footing FTG-C1 | 5/8 in dia. brass pin, epoxy-set flush in top of concrete pedestal | 750.124 | 12/12/2025 | Corner spread footing 8.5 ft × 8.5 ft × 30 in
+MP-2 | Block C, Column C-2 (grid B/1) — north edge footing FTG-C2 | Brass pin, epoxy-set in pedestal | 750.081 | 12/12/2025 | Edge footing 9.5 ft × 9.5 ft × 30 in
+MP-3 | Block C, Column C-3 (grid C/1) — north edge footing FTG-C3 | Brass pin, epoxy-set in pedestal | 750.153 | 12/12/2025 | Edge footing 9.5 ft × 9.5 ft × 30 in
+MP-4 | Block C, Column C-4 (grid D/1) — NE corner footing FTG-C4 | Brass pin, epoxy-set in pedestal | 750.062 | 12/12/2025 | Corner spread footing 8.5 ft × 8.5 ft × 30 in
+MP-5 | Block C, Column C-5 (grid A/2) — west edge footing FTG-C5 | Brass pin, epoxy-set in pedestal | 750.112 | 12/12/2025 | Edge footing 10.5 ft × 10.5 ft × 36 in
+MP-6 | Block C, Column C-6 (grid B/2) — interior footing FTG-C6 | Brass pin, epoxy-set in pedestal | 750.045 | 12/12/2025 | Interior footing 10.5 ft × 10.5 ft × 36 in
+MP-7 | Block C, Column C-7 (grid C/2) — interior footing FTG-C7 | Brass pin, epoxy-set in pedestal | 750.094 | 12/12/2025 | Interior footing 10.5 ft × 10.5 ft × 36 in; heaviest tributary load
+MP-8 | Block C, Column C-8 (grid D/2) — east edge footing FTG-C8 | Brass pin, epoxy-set in pedestal | 750.138 | 12/12/2025 | Edge footing 10.5 ft × 10.5 ft × 36 in
+MP-9 | Block C, Column C-9 (grid A/3) — SW corner footing FTG-C9 | Brass pin, epoxy-set in pedestal | 750.071 | 12/12/2025 | Corner spread footing 9.5 ft × 9.5 ft × 30 in
+MP-10 | Block C, Column C-10 (grid B/3) — south edge footing FTG-C10 | Brass pin, epoxy-set in pedestal | 750.131 | 12/12/2025 | Edge footing 9.5 ft × 9.5 ft × 30 in
+MP-11 | Block C, Column C-11 (grid C/3) — south edge footing FTG-C11 | Brass pin, epoxy-set in pedestal | 750.098 | 12/12/2025 | Edge footing 8.5 ft × 8.5 ft × 30 in
+MP-12 | Block C, Column C-12 (grid D/3) — SE corner footing FTG-C12 | Brass pin, epoxy-set in pedestal | 750.055 | 12/12/2025 | Corner spread footing 8.5 ft × 8.5 ft × 30 in
+
+===== SHEET Readings (37x15) =====
+Cumulative Settlement Readings — Block C (inches; negative = downward) |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Cumulative settlement at each monitoring point, in inches (negative = downward), referenced to the 12/12/2025 baseline elevations tabulated on Sheet 2 (Monitoring Points). |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Round | Reading Date | Weather / Conditions | MP-1 | MP-2 | MP-3 | MP-4 | MP-5 | MP-6 | MP-7 | MP-8 | MP-9 | MP-10 | MP-11 | MP-12
+1 | 12/12/2025 | 38°F, clear — baseline | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+2 | 12/26/2025 | 29°F, light snow | -0.02 | -0.03 | -0.02 | -0.03 | -0.02 | -0.03 | -0.03 | -0.03 | -0.02 | -0.02 | -0.02 | -0.02
+3 | 01/09/2026 | 24°F, clear | -0.04 | -0.05 | -0.04 | -0.05 | -0.05 | -0.06 | -0.06 | -0.05 | -0.04 | -0.04 | -0.05 | -0.03
+4 | 01/23/2026 | 31°F, overcast | -0.06 | -0.08 | -0.06 | -0.08 | -0.07 | -0.09 | -0.09 | -0.08 | -0.06 | -0.05 | -0.07 | -0.05
+5 | 02/06/2026 | 27°F, clear | -0.09 | -0.11 | -0.08 | -0.12 | -0.1 | -0.12 | -0.13 | -0.12 | -0.09 | -0.08 | -0.1 | -0.07
+6 | 02/20/2026 | 34°F, overcast | -0.11 | -0.13 | -0.1 | -0.14 | -0.12 | -0.15 | -0.16 | -0.14 | -0.12 | -0.09 | -0.13 | -0.08
+7 | 03/06/2026 | 41°F, light rain (postponed 24 hr from 03/05) | -0.14 | -0.17 | -0.12 | -0.18 | -0.15 | -0.19 | -0.2 | -0.18 | -0.14 | -0.12 | -0.16 | -0.1
+8 | 03/20/2026 | 48°F, clear | -0.17 | -0.2 | -0.15 | -0.22 | -0.18 | -0.23 | -0.24 | -0.21 | -0.17 | -0.14 | -0.19 | -0.12
+9 | 04/03/2026 | 52°F, overcast | -0.19 | -0.23 | -0.17 | -0.25 | -0.22 | -0.27 | -0.28 | -0.25 | -0.2 | -0.17 | -0.22 | -0.14
+10 | 04/17/2026 | 58°F, clear | -0.22 | -0.27 | -0.2 | -0.29 | -0.25 | -0.3 | -0.32 | -0.28 | -0.23 | -0.19 | -0.26 | -0.16
+11 | 05/01/2026 | 63°F, clear | -0.25 | -0.31 | -0.23 | -0.33 | -0.28 | -0.35 | -0.37 | -0.33 | -0.27 | -0.22 | -0.3 | -0.19
+12 | 05/15/2026 | 68°F, partly cloudy | -0.29 | -0.35 | -0.26 | -0.38 | -0.32 | -0.4 | -0.42 | -0.37 | -0.3 | -0.25 | -0.34 | -0.21
+13 | 05/29/2026 | 71°F, clear | -0.33 | -0.4 | -0.3 | -0.43 | -0.37 | -0.46 | -0.48 | -0.42 | -0.35 | -0.28 | -0.39 | -0.24
+14 | 06/12/2026 | 74°F, overcast | -0.37 | -0.45 | -0.34 | -0.49 | -0.42 | -0.51 | -0.54 | -0.48 | -0.39 | -0.32 | -0.43 | -0.27
+15 | 06/26/2026 | 79°F, clear | -0.42 | -0.51 | -0.38 | -0.55 | -0.47 | -0.58 | -0.61 | -0.54 | -0.44 | -0.36 | -0.49 | -0.31
+Round-to-Round Increment at Worst Point (MP-7), inches |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Interval |  |  | Days | Δ Settlement (in) | Rate (in/day) |  |  |  |  |  |  |  |  | 
+12/12/2025 → 12/26/2025 |  |  | 14 | -0.03 | -0.00214285714285714 |  |  |  |  |  |  |  |  | 
+12/26/2025 → 01/09/2026 |  |  | 14 | -0.03 | -0.00214285714285714 |  |  |  |  |  |  |  |  | 
+01/09/2026 → 01/23/2026 |  |  | 14 | -0.03 | -0.00214285714285714 |  |  |  |  |  |  |  |  | 
+01/23/2026 → 02/06/2026 |  |  | 14 | -0.04 | -0.00285714285714286 |  |  |  |  |  |  |  |  | 
+02/06/2026 → 02/20/2026 |  |  | 14 | -0.03 | -0.00214285714285714 |  |  |  |  |  |  |  |  | 
+02/20/2026 → 03/06/2026 |  |  | 14 | -0.04 | -0.00285714285714286 |  |  |  |  |  |  |  |  | 
+03/06/2026 → 03/20/2026 |  |  | 14 | -0.04 | -0.00285714285714286 |  |  |  |  |  |  |  |  | 
+03/20/2026 → 04/03/2026 |  |  | 14 | -0.04 | -0.00285714285714286 |  |  |  |  |  |  |  |  | 
+04/03/2026 → 04/17/2026 |  |  | 14 | -0.04 | -0.00285714285714286 |  |  |  |  |  |  |  |  | 
+04/17/2026 → 05/01/2026 |  |  | 14 | -0.05 | -0.00357142857142857 |  |  |  |  |  |  |  |  | 
+05/01/2026 → 05/15/2026 |  |  | 14 | -0.05 | -0.00357142857142857 |  |  |  |  |  |  |  |  | 
+05/15/2026 → 05/29/2026 |  |  | 14 | -0.06 | -0.00428571428571429 |  |  |  |  |  |  |  |  | 
+05/29/2026 → 06/12/2026 |  |  | 14 | -0.06 | -0.00428571428571429 |  |  |  |  |  |  |  |  | 
+06/12/2026 → 06/26/2026 |  |  | 14 | -0.07 | -0.005 |  |  |  |  |  |  |  |  | 
+
+===== SHEET Trend Chart (33x13) =====
+Block C — Cumulative Settlement vs. Time (MP-1 through MP-12) |  |  |  |  |  |  |  |  |  |  |  | 
+Chart Type | Line chart (XY scatter with smoothed lines and markers) |  |  |  |  |  |  |  |  |  |  | 
+X-axis | Reading Date (12/12/2025 to 06/26/2026) |  |  |  |  |  |  |  |  |  |  | 
+Y-axis | Cumulative Settlement (inches) — inverted so downward is plotted downward; range 0.00 to -0.70 in, gridline at every 0.10 in |  |  |  |  |  |  |  |  |  |  | 
+Series | One line per monitoring point MP-1 … MP-12; MP-7 highlighted in bold red (worst point) |  |  |  |  |  |  |  |  |  |  | 
+Chart Data Source | Sheet 3 — Readings, full range |  |  |  |  |  |  |  |  |  |  | 
+Trend Annotation |  |  |  |  |  |  |  |  |  |  |  | 
+Slope increasing over the observation window; rate not decreasing. Curvature is downward (concave). Curve has not entered a decelerating (concave-up) phase through the latest reading of 06/26/2026. |  |  |  |  |  |  |  |  |  |  |  | 
+
+===== SHEET Notes (17x2) =====
+Field Notes & Monitoring Log | 
+• | Baseline round (Round 1, 12/12/2025) established with 12 monitoring pins epoxy-set into finished top of column pedestals at Block C column locations C-1 through C-12. Baseline elevations are the reduced levels closed on BM-SITE-A1, adjusted for a two-peg check performed 12/12/2025 (collimation error 0.001 ft over 100 ft, within tolerance).
+• | Rounds 2 through 15 followed the same closed loop with the same instrument and staff. Field books archived: FB-C-01 through FB-C-04 (Rowan Bay Survey).
+• | Round 7 (03/06/2026) postponed 24 hours from the scheduled 03/05/2026 window due to freezing rain preventing safe access to MP-4 and MP-8.
+• | No physical disturbance of any monitoring pin was observed during the period. Each pin was inspected against a witness mark before each reading; all pins in place and undisturbed.
+ | Structure loading during monitoring period:
+   ○ | 12/2025 — Block C spread footings complete and backfilled; column pedestals cast.
+   ○ | 01/2026 – 02/2026 — Level-1 column and Level-2 slab framing erected over Block C.
+   ○ | 03/2026 – 05/2026 — Level-2 CMU partitions, Level-3 framing, roof steel over Block C.
+   ○ | 06/2026 — Podium slab-on-grade concrete placed over Block C.
+• | Cumulative settlement at 06/26/2026: maximum -0.61 in at MP-7 (interior footing FTG-C7, heaviest tributary load).
+Continued monitoring recommended; rate not yet stabilized. | 
+Party Chief signature: Dennis Halloran, PLS — 06/26/2026 | 
+Transmitted to: Marcus Whitfield (Superintendent), Steven Kendrow (Project Executive); copy to Owner's Rep file. | 

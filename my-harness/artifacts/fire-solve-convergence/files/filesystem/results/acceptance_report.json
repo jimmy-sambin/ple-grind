@@ -1,0 +1,497 @@
+{
+  "item1_cost": {
+    "rate_sim_s_per_wallclock_h": 6.9565,
+    "per_case_h": 4.4706,
+    "per_case_hm": "4 h 28 min",
+    "matrix_h": 26.8238,
+    "matrix_hm": "26 h 49 min",
+    "matrix_cpu_h_at_64_cores": 1716.7,
+    "fixed_fee_USD": 84500.0,
+    "hpc_committed_USD": 6200,
+    "hpc_actual_USD": 2100,
+    "hpc_remaining_USD": 4100,
+    "checks": [
+      {
+        "check": "matrix wall clock within the sprint compute window",
+        "pass": true,
+        "detail": "26.82 h against 25 days (600 h) of cluster availability from the 10/13/2025 sprint start to the 11/07/2025 delivery"
+      },
+      {
+        "check": "per-case wall clock is a single overnight job",
+        "pass": true,
+        "detail": "4.47 h"
+      },
+      {
+        "check": "compute cost sits inside the fixed fee (fee is inclusive of compute, SOW Sec. 6)",
+        "pass": true,
+        "detail": "HPC spent USD 2100 of USD 6200 committed, inside the USD 84500 fixed fee"
+      },
+      {
+        "check": "no cost cap stated in the task or contract is exceeded by the recomputed schedule",
+        "pass": true,
+        "detail": "recomputed matrix cost is a projection of solver wall clock inside the fixed-fee envelope; no member-count/connection reduction applies to this deliverable (an analysis note, not a structure)"
+      },
+      {
+        "check": "matrix compute fits on the 384-core cluster inside the delivery window",
+        "pass": true,
+        "detail": "1716.7 CPU-h / 384 cores = 4.47 h of whole-cluster time (4.47% of the 25-day window at 64 cores)"
+      },
+      {
+        "check": "worst-case schedule (mean step 10% lower) still fits the window",
+        "pass": true,
+        "detail": "29.51 h against 600 h"
+      },
+      {
+        "check": "no schedule reduction lever is available if the cap were breached",
+        "pass": true,
+        "detail": "endTime is fixed at >= 20 puffing periods (MS rev4 Sec. 4) and dx at D*/dx 5-10 (QA VS rev3 Sec. 5.1); the design cannot be lightened to buy cost, so a breach would be escalated rather than absorbed by cutting simulated time"
+      }
+    ],
+    "cluster_equivalent_h": 4.47,
+    "window_days": 25,
+    "matrix_pct_of_window": 4.47,
+    "worst_case_matrix_h": 29.51,
+    "over_cap": false
+  },
+  "item2_agreement": {
+    "checks": [
+      {
+        "check": "calculation engine reproducible (JSON identical on re-run)",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "independent recomputation: puffing frequency",
+        "pass": true,
+        "detail": "recomputed 0.87 vs engine 0.87"
+      },
+      {
+        "check": "independent recomputation: puffing period",
+        "pass": true,
+        "detail": "recomputed 1.15 vs engine 1.15"
+      },
+      {
+        "check": "independent recomputation: rate of record",
+        "pass": true,
+        "detail": "recomputed 6.9565 vs engine 6.9565"
+      },
+      {
+        "check": "independent recomputation: end time",
+        "pass": true,
+        "detail": "recomputed 31.1 vs engine 31.1"
+      },
+      {
+        "check": "independent recomputation: per-case wall clock",
+        "pass": true,
+        "detail": "recomputed 4.4706 vs engine 4.4706"
+      },
+      {
+        "check": "independent recomputation: matrix wall clock",
+        "pass": true,
+        "detail": "recomputed 26.8238 vs engine 26.8238"
+      },
+      {
+        "check": "independent recomputation: write interval",
+        "pass": true,
+        "detail": "recomputed 0.0461 vs engine 0.0461"
+      },
+      {
+        "check": "independent recomputation: attempt-3 wall clock",
+        "pass": true,
+        "detail": "recomputed 6.6833 vs engine 6.6833"
+      },
+      {
+        "check": "independent recomputation: attempt-3 vs one case",
+        "pass": true,
+        "detail": "recomputed 1.49 vs engine 1.49"
+      },
+      {
+        "check": "independent recomputation: Co at delivered dt (mean)",
+        "pass": true,
+        "detail": "recomputed 2.14 vs engine 2.14"
+      },
+      {
+        "check": "independent recomputation: Co at delivered dt (max)",
+        "pass": true,
+        "detail": "recomputed 4.09 vs engine 4.09"
+      },
+      {
+        "check": "reported value present and equal to engine output: f expected",
+        "pass": true,
+        "detail": "0.87 Hz"
+      },
+      {
+        "check": "reported value present and equal to engine output: T expected",
+        "pass": true,
+        "detail": "1.15 s"
+      },
+      {
+        "check": "reported value present and equal to engine output: f operator",
+        "pass": true,
+        "detail": "0.87 Hz"
+      },
+      {
+        "check": "reported value present and equal to engine output: T recovered",
+        "pass": true,
+        "detail": "1.50 s"
+      },
+      {
+        "check": "reported value present and equal to engine output: f recovered",
+        "pass": true,
+        "detail": "0.67 Hz"
+      },
+      {
+        "check": "reported value present and equal to engine output: Ux band low",
+        "pass": true,
+        "detail": "3.24e-04"
+      },
+      {
+        "check": "reported value present and equal to engine output: Ux band high",
+        "pass": true,
+        "detail": "7.83e-04"
+      },
+      {
+        "check": "reported value present and equal to engine output: p band low",
+        "pass": true,
+        "detail": "2.02e-05"
+      },
+      {
+        "check": "reported value present and equal to engine output: p band high",
+        "pass": true,
+        "detail": "2.86e-05"
+      },
+      {
+        "check": "reported value present and equal to engine output: endTime",
+        "pass": true,
+        "detail": "31.10 s"
+      },
+      {
+        "check": "reported value present and equal to engine output: writeInterval",
+        "pass": true,
+        "detail": "0.0461 s"
+      },
+      {
+        "check": "reported value present and equal to engine output: samples/period",
+        "pass": true,
+        "detail": "25.05"
+      },
+      {
+        "check": "reported value present and equal to engine output: periods covered",
+        "pass": true,
+        "detail": "20.01"
+      },
+      {
+        "check": "reported value present and equal to engine output: write count",
+        "pass": true,
+        "detail": "675"
+      },
+      {
+        "check": "reported value present and equal to engine output: deltaT",
+        "pass": true,
+        "detail": "0.001 s"
+      },
+      {
+        "check": "reported value present and equal to engine output: maxDeltaT",
+        "pass": true,
+        "detail": "0.01 s"
+      },
+      {
+        "check": "reported value present and equal to engine output: rate",
+        "pass": true,
+        "detail": "6.96"
+      },
+      {
+        "check": "reported value present and equal to engine output: per case",
+        "pass": true,
+        "detail": "4 h 28 min"
+      },
+      {
+        "check": "reported value present and equal to engine output: matrix",
+        "pass": true,
+        "detail": "26 h 49 min"
+      },
+      {
+        "check": "reported value present and equal to engine output: per case (no startup)",
+        "pass": true,
+        "detail": "3 h 19 min"
+      },
+      {
+        "check": "reported value present and equal to engine output: matrix (no startup)",
+        "pass": true,
+        "detail": "19 h 55 min"
+      },
+      {
+        "check": "reported value present and equal to engine output: dt -10% case",
+        "pass": true,
+        "detail": "4 h 55 min"
+      },
+      {
+        "check": "reported value present and equal to engine output: dt -10% matrix",
+        "pass": true,
+        "detail": "29 h 30 min"
+      },
+      {
+        "check": "reported value present and equal to engine output: attempt3",
+        "pass": true,
+        "detail": "6 h 41 min"
+      },
+      {
+        "check": "reported value present and equal to engine output: attempt3 ratio",
+        "pass": true,
+        "detail": "1.49"
+      },
+      {
+        "check": "reported value present and equal to engine output: attempt3 pct",
+        "pass": true,
+        "detail": "24.9%"
+      },
+      {
+        "check": "reported value present and equal to engine output: cpu hours",
+        "pass": true,
+        "detail": "424.3"
+      },
+      {
+        "check": "reported value present and equal to engine output: pseudo periods",
+        "pass": true,
+        "detail": "6.93"
+      },
+      {
+        "check": "reported value present and equal to engine output: Co margin",
+        "pass": true,
+        "detail": "0.0%"
+      },
+      {
+        "check": "reported value present and equal to engine output: Co mean at dt",
+        "pass": true,
+        "detail": "2.14"
+      },
+      {
+        "check": "reported value present and equal to engine output: Co max at dt",
+        "pass": true,
+        "detail": "4.09"
+      },
+      {
+        "check": "reported value present and equal to engine output: Co start ratio",
+        "pass": true,
+        "detail": "0.45"
+      },
+      {
+        "check": "reported value present and equal to engine output: maxDeltaT/dt",
+        "pass": true,
+        "detail": "4.55"
+      },
+      {
+        "check": "reported value present and equal to engine output: cells",
+        "pass": true,
+        "detail": "11,214,862"
+      },
+      {
+        "check": "reported value present and equal to engine output: cell delta pct",
+        "pass": true,
+        "detail": "0.17%"
+      },
+      {
+        "check": "reported value present and equal to engine output: D*",
+        "pass": true,
+        "detail": "3.76 m"
+      },
+      {
+        "check": "reported value present and equal to engine output: D*/dx",
+        "pass": true,
+        "detail": "7.52"
+      },
+      {
+        "check": "reported value present and equal to engine output: D* recomputed",
+        "pass": true,
+        "detail": "3.74 m"
+      },
+      {
+        "check": "reported value present and equal to engine output: E",
+        "pass": true,
+        "detail": "+13 min"
+      },
+      {
+        "check": "reported value present and equal to engine output: E pct",
+        "pass": true,
+        "detail": "11.02%"
+      },
+      {
+        "check": "reported value present and equal to engine output: u_val",
+        "pass": true,
+        "detail": "8.77 min"
+      },
+      {
+        "check": "reported value present and equal to engine output: criterion min",
+        "pass": true,
+        "detail": "11.8 min"
+      },
+      {
+        "check": "register table found in deliverable",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "register row count equals engine register length",
+        "pass": true,
+        "detail": "45 vs 45"
+      },
+      {
+        "check": "every register row matches the engine output exactly",
+        "pass": true,
+        "detail": "0 mismatched rows"
+      },
+      {
+        "check": "controlDict diff row rendered: endTime",
+        "pass": true,
+        "detail": "endTime: authorised 31.10 s / delivered 2000 (iterations; not a time)"
+      },
+      {
+        "check": "controlDict diff row rendered: deltaT",
+        "pass": true,
+        "detail": "deltaT: authorised 0.001 s / delivered 0.01 s"
+      },
+      {
+        "check": "controlDict diff row rendered: adjustTimeStep",
+        "pass": true,
+        "detail": "adjustTimeStep: authorised yes / delivered no"
+      },
+      {
+        "check": "controlDict diff row rendered: maxCo",
+        "pass": true,
+        "detail": "maxCo: authorised 0.9 / delivered absent"
+      },
+      {
+        "check": "controlDict diff row rendered: maxDeltaT",
+        "pass": true,
+        "detail": "maxDeltaT: authorised 0.01 s / delivered absent"
+      },
+      {
+        "check": "controlDict diff row rendered: writeControl",
+        "pass": true,
+        "detail": "writeControl: authorised adjustableRunTime / delivered timeStep"
+      },
+      {
+        "check": "controlDict diff row rendered: writeInterval",
+        "pass": true,
+        "detail": "writeInterval: authorised 0.0461 s / delivered 100 (time steps = 1.0000 s of pseudo-time)"
+      },
+      {
+        "check": "controlDict diff row rendered: writePrecision",
+        "pass": true,
+        "detail": "writePrecision: authorised 8 / delivered 6"
+      },
+      {
+        "check": "every wall-clock figure in the note is an engine value",
+        "pass": true,
+        "detail": "unexpected: []"
+      },
+      {
+        "check": "authorised endTime consistent everywhere it is quoted",
+        "pass": true,
+        "detail": "quoted endTime values: ['31.10']"
+      },
+      {
+        "check": "appendix schedule arithmetic equals the engine hours",
+        "pass": true,
+        "detail": "4.4706 / 26.8238"
+      },
+      {
+        "check": "regenerated note converts to a 15-20 page document without error",
+        "pass": true,
+        "detail": "17 pages"
+      }
+    ]
+  },
+  "item3_deliverables": {
+    "checks": [
+      {
+        "check": "deliverable exists at the exact path requested",
+        "pass": true,
+        "detail": "/filesystem/CFDME-2025-041_transient_solve_disposition_revA.docx"
+      },
+      {
+        "check": "file name exact",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "non-trivial size",
+        "pass": true,
+        "detail": "72596 bytes"
+      },
+      {
+        "check": "valid OOXML .docx package",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "letterhead in the running header",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "page fields in the running footer",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "reviewer block present",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "PE stamp block present",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "stamp boundary language verbatim",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "date 10/10/2025 and rev A",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SI discipline stated",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "required sections present",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "no unresolved placeholders",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "calculation engine and results file on disk for reproducibility",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "family-diff evidence on disk",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "register covers every enumerated family with no duplicate or orphan",
+        "pass": true,
+        "detail": ""
+      }
+    ]
+  },
+  "fails": [],
+  "summary": {
+    "item1_checks": 7,
+    "item2_checks": 69,
+    "item3_checks": 16,
+    "fails": 0,
+    "verdict": "ALL PASS"
+  }
+}

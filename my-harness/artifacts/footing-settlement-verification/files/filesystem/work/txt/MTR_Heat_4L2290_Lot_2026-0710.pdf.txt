@@ -1,0 +1,146 @@
+
+===== PAGE 1 =====
+Wexbridge Steel Mill, Inc. - 6800 Industrial Parkway, Lorain, OH 44053
+Page 1 of 1
+End of Certified Mill Test Report - Heat 4L2290, Lot 2026-0710
+WEXBRIDGE STEEL
+MILL, INC.
+6800 Industrial Parkway
+Lorain, OH 44053 US
+Telephone: (440) 555-0248
+wexbridgesteel.com
+Certified Mill Test Report
+06/26/2026
+Certificate No.: WSM-CMTR-06262026-4L2290
+Heat #: 4L2290
+Lot #: 2026-0710
+Lorain Bar Mill, Melt Shop No. 2
+Lorain, Ohio, USA
+Producer's Test House: Wexbridge Metallurgical Lab
+Sold To:
+ROWAN BAY CONSTRUCTORS, INC.
+4400 ALUM CREEK DRIVE
+COLUMBUS, OH 43207 US
+Ship To:
+BIRCHWOOD VILLAGE EXPANSION — PACKAGE A
+c/o Rowan Bay Constructors, Inc.
+1802 LARCHWOOD AVENUE
+COLUMBUS, OH 43210 US
+Owner: Thornbury State University
+Customer PO
+RBC-PO-2026-1148
+Sales Order #
+WSM-SO-2026-04471
+Product Group
+Rebar
+Product #
+2110320
+Grade
+A706 Gr 60 (weldable low-alloy)
+Lot #
+2026-0710
+Size
+#8 (nom. dia. 1.000 in; 2.670 lb/ft)
+Heat #
+4L2290
+BOL #
+WSM-BOL-072026-0710-C
+Load #
+1261337-A706
+Description
+Deformed Rebar #8 / 25mm A706 Gr 60 — 60'0"
+[720"] — as-rolled, straight, ends sheared
+Customer Part #
+A706-8-BAR60
+Rolling / Production Date
+06/17/2026
+Qty Shipped LBS
+19,224
+Product Country of Origin
+United States
+Qty Shipped EA
+120 (3 bundles × 40 bars)
+Delivery Date
+07/10/2026
+Deformation Pattern
+Transverse ribs per A706 §7
+Bundle Tags
+LR-4L2290-A / LR-4L2290-B / LR-4L2290-C
+Rolled-in Marking
+WSM · 8 · S · W
+I hereby certify that the material described herein has been manufactured in accordance with the specifications and standards listed above and that it satisfies those
+requirements. Material sampled, tested, and inspected per ASTM A706/A706M-22. Chemistry determined by optical emission spectrometry on a product-analysis
+specimen. Mechanical tests performed on full-section specimens per ASTM A370.
+Melt Country of Origin: United States    Melting Date: 05/29/2026    Rolling Date: 06/17/2026    Melt Shop: Lorain, No. 2
+Chemical Analysis (Product Analysis)
+C (%)
+Mn (%)
+P (%)
+S (%)
+Si (%)
+Ni (%)
+Cr (%)
+Mo (%)
+Cu (%)
+V (%)
+CE
+0.26
+1.28
+0.018
+0.028
+0.42
+0.10
+0.15
+0.03
+0.20
+0.02
+0.50
+0.30 max
+1.50 max
+0.035 max
+0.045 max
+0.50 max
+—
+—
+—
+—
+—
+0.55 max
+Carbon Equivalent (CE) = C + Mn/6 + Cu/40 + Ni/20 + Cr/10 – Mo/50 – V/10 = 0.26 + 0.213 + 0.005 + 0.005 + 0.015 – 0.001 – 0.002 = 0.50   — satisfies A706/A706M-22 CE limit of 0.55
+max for #8 and smaller. All individual constituents within ASTM A706/A706M-22 Table 2 heat- and product-analysis limits.
+Tensile testing
+Yield (PSI)
+Tensile (PSI)
+Elongation in 8" (%)
+T/Y Ratio
+A706 Gr 60 Requirement
+(1)
+68,400
+94,400
+16.0
+1.38
+Yield 60,000–78,000 · Tensile 80,000 min · Elong. 12 min ·
+T/Y ≥ 1.25
+Mechanical
+Bend Test (180°, 6d pin)
+Specimen origin
+Test date
+(1)
+Pass — no cracking on outside of bend
+Coil pos. 4, ingot cast 5, Heat 4L2290
+06/24/2026
+Other Test Results
+Nominal area used for stress calc: 0.79 in².   Testing machine: Instron 600DX, Cal. Cert. WSM-INS-2026-014, valid to 12/17/2026.   Test technician: J. Reilly, ASNT Level II.  
+Reviewed: K. Ortmann, Metallurgist — Wexbridge Metallurgical Laboratory.
+Comments:
+CERTIFIED CONFORMS TO ASTM A706/A706M-22 GRADE 60. Wexbridge Steel Mill, Inc. hereby certifies that the reinforcing bar produced under Heat 4L2290, in the size and
+quantity identified above, complies with the chemical composition limits of ASTM A706/A706M-22 Table 2 and with the mechanical property, tensile-to-yield ratio, elongation, and
+bend-test requirements of ASTM A706/A706M-22 Table 3 for Grade 60 reinforcement. The carbon equivalent computed per ASTM A706/A706M-22 §7.2 is 0.50, which does not
+exceed the 0.55 limit for weldable low-alloy reinforcement. The bar is rolled-marked with the letter "W" as required by ASTM A706/A706M-22 §14. This Certificate is issued for Lot
+2026-0710 supplied to Rowan Bay Constructors, Inc. for the Birchwood Village Expansion — Package A. No mercury has been used in the manufacture or testing of the material.
+The steel was melted and manufactured in the United States of America. Mill Certificate complies with DIN EN 10204 – 3.1. No weld repair was performed. Certificate distribution:
+(1) Customer — Rowan Bay Constructors, Inc.; (2) Mill file — Lorain Bar Mill.
+[signature on file]
+Harold R. Bexley
+Quality Manager, Wexbridge Steel Mill, Inc. · ASQ CQE #47119
+Signed at Lorain, Ohio · 06/26/2026

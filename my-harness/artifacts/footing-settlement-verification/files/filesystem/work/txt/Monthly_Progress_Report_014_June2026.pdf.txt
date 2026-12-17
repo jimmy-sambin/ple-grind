@@ -1,0 +1,411 @@
+
+===== PAGE 1 =====
+Thelbridge Project Management Services · 500 South High Street, Suite 720, Columbus, OH 43215
+Monthly Progress Report to the Owner
+Report No. 14
+Reporting Period: June 2026
+Project
+Birchwood Village Expansion Program — Package A
+Site
+1802 Larchwood Avenue, Columbus, OH 43210
+Prepared By
+Thelbridge Project Management Services — Owner's Representative
+Distributed To
+Rachel Marlbeck, University Program Director
+Thornbury State University — Office of Capital Programs
+Author
+Adrian Vance, Project Engineer (Structural/Geotechnical)
+Issue Date
+07/06/2026
+Report Number
+14
+Reporting Period
+01 June 2026 – 30 June 2026
+Document Reference
+Thelbridge-BVEP-A-MPR-014
+
+===== PAGE 2 =====
+Thelbridge Project Management Services
+Monthly Progress Report No. 14 — June 2026
+Birchwood Village Expansion Program — Package A
+Page 2
+Prepared by Thelbridge PM Services · Owner's Representative
+1. Distribution
+To
+Organization
+Copies
+Rachel Marlbeck
+Thornbury State University — Office of Capital Programs
+Original
+Steven Kendrow
+Rowan Bay Constructors, Inc. (General Contractor)
+Copy
+Gregory Nash, PE
+Calloway Braddock Structural Engineers, LLC (EOR)
+Copy
+Keil & Draycott Architects,
+LLC (AOR)
+Copy
+Thelbridge Project
+Management Services —
+File
+Copy
+2. Executive Summary
+Construction on Package A during June 2026 continued to track the current baseline schedule to within a
+nominal variance. The Contractor completed the Level-2 suspended slab placements (Sets 1 through 5, dated
+05/18/2026 through 06/05/2026) and rolled cage prefabrication for the Level-3 slab into the site's rebar yard.
+Level-2 concrete cylinders cast during the reporting period were on the 28-day break curve at the Vantree
+laboratory; the last of the June 28-day breaks (Set 4) was tested 06/29/2026, and Set 5 remains to be broken
+07/03/2026 with the report packet consolidated shortly thereafter.
+The next contractual hold-point is the Level-3 concrete placement on 07/22/2026 at 0530. All open Package A
+verifications on the Thelbridge Review Comment and Verification Register are required-by 07/20/2026 so that
+the pour is not released without written verification. The pre-pour reinforcement and cover inspection is
+scheduled for 07/13/2026; the Level-3 rebar lot is expected to arrive on 07/10/2026 for tagging and traceability
+review.
+Beyond the July 22 pour, the next material milestone is the start of the Block B plant-room excavation on
+08/10/2026. The delegated shoring design (Rev.1 resubmittal 06/11/2026) is under review, together with the
+associated dewatering and groundwater control documentation.
+No lost-time incidents were reported in June. Weather losses were within the schedule contingency. The
+Owner's contingency has not been drawn against during the period.
+3. Schedule Status
+3.1 Current Schedule versus Baseline
+Milestone
+Baseline
+Current Forecast
+Variance
+Level-2 placements complete
+06/05/2026
+06/05/2026 (actual)
+0
+Level-2 28-day cylinder reports issued
+07/06/2026
+07/06/2026
+0
+Pre-pour inspection (Level-3 cage)
+07/13/2026
+07/13/2026
+0
+Package A verifications required-by
+07/20/2026
+07/20/2026
+0
+Level-3 pour (contractual hold-point)
+07/22/2026
+07/22/2026
+0
+Block B plant-room excavation start
+08/10/2026
+08/10/2026
+0
+
+===== PAGE 3 =====
+Thelbridge Project Management Services
+Monthly Progress Report No. 14 — June 2026
+Birchwood Village Expansion Program — Package A
+Page 3
+Prepared by Thelbridge PM Services · Owner's Representative
+Milestone
+Baseline
+Current Forecast
+Variance
+Podium topping-out
+11/06/2026
+11/06/2026
+0
+Critical path runs through the Level-3 pour and continues through Block B plant-room excavation and mat
+construction. No float has been consumed against the 07/22/2026 hold-point during June.
+3.2 Four-Week Look-Ahead (07/01/2026 – 07/28/2026)
+Week of 06/29: Level-2 28-day breaks conclude; Vantree consolidates 28-day report packet.
+Week of 07/06: Level-2 28-day cylinder reports issued (07/06/2026); slab-on-grade fill compaction testing
+performed by Vantree on 07/08/2026; field density report expected 07/09/2026. Level-3 rebar lot delivery
+scheduled 07/10/2026.
+Week of 07/13: 07/13/2026 — pre-pour reinforcement and cover inspection of the Level-3 cage by
+Thelbridge (K. Tarbray). Contractor to provide bar-tag and heat-number reconciliation against delivery
+documents prior to walk.
+Week of 07/20: 07/20/2026 — required-by date for all open Package A verifications. Contractor
+pour-readiness notification anticipated 07/14/2026. 07/22/2026 at 0530 — Level-3 concrete placement
+(contractual hold-point). Placement may not proceed without written verification from Thelbridge on the open
+items in Section 6.
+Beyond the four-week window: 08/10/2026 — Block B plant-room excavation scheduled to commence,
+subject to verification of the delegated shoring design and dewatering approach.
+4. Submittal and RFI Statistics (Cumulative through 06/30/2026)
+4.1 Submittal Register
+Metric
+Count
+Submittals on register (cumulative)
+214
+Reviewed and returned during June
+17
+Open at month-end
+12
+Overdue against Contract 21-day review turnaround
+0
+4.2 Request-for-Information Log
+Metric
+Count
+RFIs on log (cumulative)
+126
+RFIs raised in June
+6
+RFIs answered in June
+9
+Open at month-end
+8
+Open longer than 14 days
+2 (RFI 118, RFI 122)
+Both open RFIs beyond the 14-day threshold relate to Level-3 above-slab embed coordination and are being
+closed by the AOR/EOR ahead of the 07/13/2026 pre-pour inspection.
+
+===== PAGE 4 =====
+Thelbridge Project Management Services
+Monthly Progress Report No. 14 — June 2026
+Birchwood Village Expansion Program — Package A
+Page 4
+Prepared by Thelbridge PM Services · Owner's Representative
+5. Materials Testing Status
+5.1 Concrete
+Mix Design 03-CD-A — 5,000 psi structural mix, w/cm ≤ 0.40, Type I/II cement with 20% slag replacement,
+¾-in coarse aggregate, air 6 ± 1.5%, slump 5 ± 1 in. Mix design reviewed by the EOR on 04/22/2026 and
+remains the current mix for Package A structural placements.
+Level-2 28-Day Cylinders (Sets 1–5). Cast dates 05/18, 05/22, 05/26, 06/01, and 06/05/2026. Breaks
+progressed through the reporting period on the standard 28-day schedule at Vantree Materials Testing:
+Set
+Cast
+28-Day Test
+Status at Month-End
+1
+05/18/2026
+06/15/2026
+Reported
+2
+05/22/2026
+06/19/2026
+Reported
+3
+05/26/2026
+06/23/2026
+Reported
+4
+06/01/2026
+06/29/2026
+Reported
+5
+06/05/2026
+07/03/2026
+Scheduled
+Consolidated Level-2 report packet is anticipated 07/06/2026 for Thelbridge acceptance review under the
+concrete materials verification, Item 053. Cylinder handling and transport by Vantree consistent with ASTM
+C31/C39; no chain-of-custody deficiencies were reported.
+5.2 Reinforcing Steel
+Level-3 rebar shop drawings reviewed 06/18/2026. Level-3 rebar delivery scheduled for 07/10/2026 from
+Wexbridge Steel Mill; mill test reports dated 06/26/2026 anticipated in the transmittal. Traceability review
+(bundle tag heat numbers versus certified heats) will be performed on arrival and again as part of the
+07/13/2026 pre-pour cage inspection.
+5.3 Earthwork
+Slab-on-grade fill placement over the Block A footprint was substantially complete late in the reporting period.
+Field density testing (ASTM D6938 nuclear gauge) is scheduled by Vantree for early July 2026 (07/08/2026),
+5.4 Groundwater Monitoring
+Kelbrook Geotechnical continued the Package A piezometer monitoring program. The 06/28/2026 reading was
+the 19th in the series that began 11/22/2024. Shallow standpipes read El. 741.6 to El. 742.4 ft; deep piezometers
+read El. 737.7 to El. 738.3 ft, consistent with the design water table (El. 742.0 ft) and confined piezometric head
+(El. 738.0 ft) carried in the Design Basis Memorandum.
+5.5 Settlement Monitoring
+Block C settlement monitoring continued through June. The 06/26/2026 reading recorded a cumulative
+maximum of 0.61 in at the most-loaded monitored footing. The rate is being tracked against the 1.0 in total / 0.5
+in differential tolerance in Specification 31 20 00 Article 3.6. Data are compiled in the Foundation Settlement
+Monitoring log for Block C and are carried in the geotechnical serviceability verification, Item 051.
+6. Open Verification Items — Thelbridge Register
+with the field density report expected 07/09/2026 (SF-26-0708). Acceptance criteria per Spec 31 20 00 and
+the applicable laboratory Proctor test on file.
+
+===== PAGE 5 =====
+Thelbridge Project Management Services
+Monthly Progress Report No. 14 — June 2026
+Birchwood Village Expansion Program — Package A
+Page 5
+Prepared by Thelbridge PM Services · Owner's Representative
+The Thelbridge Review Comment and Verification Register (opened 05/12/2025) carried 10 open items at the
+close of June 2026. All 10 are required-by 07/20/2026 to protect the 07/22/2026 hold-point. Register status is
+summarized below.
+ID
+Item
+Reviewer
+Category
+Status at 06/30/2026
+048
+Block B shoring design
+(delegated) versus logged
+groundwater
+R. Nimkar
+Geotechnical design
+verification
+Open — under review of Rev.1
+resubmittal dated 06/11/2026
+049
+Block B pile capacity where fill
+overlies compressible clay
+R. Nimkar
+Foundation capacity
+verification
+Open — review in progress against
+VMT-2025-0109-CON, Fill Records, Pile Records
+050
+Basement mat uplift against
+buoyancy
+E. Prokopiou
+Structural design
+verification
+Open — load-combination review in
+progress
+051
+Block C spread footings —
+long-term settlement
+R. Nimkar
+Geotechnical
+serviceability
+Open — monitoring at 0.61 in
+cumulative on 06/26/2026
+052
+Level-3 rebar lot acceptance
+(Lot 2026-0710)
+K. Tarbray
+Materials acceptance
+— reinforcing steel
+Open — awaits 07/10/2026 delivery,
+transmittal, and MTRs
+053
+Level-2 concrete strength
+results
+K. Tarbray
+Materials acceptance
+— concrete
+Open — awaits consolidated
+07/06/2026 report packet
+054
+Slab-on-grade fill compaction
+results
+K. Tarbray
+Materials acceptance
+— earthwork
+Open — awaits 07/09/2026
+SF-26-0708 field density report
+055
+Podium slab deflection versus
+applicable limit
+E. Prokopiou
+Structural
+serviceability
+Open — deflection calculation CB-STR-018
+under review with Spec 09 21 16
+056
+Below-grade envelope —
+waterproofing details and any
+observed seepage
+D. Moore
+Envelope investigation
+Open — Sheet A-501 details under review;
+site walk of drainage zones scheduled
+07/01/2026
+057
+Reinforcement cover on
+foundation and exterior work
+K. Tarbray
+Construction
+verification (pre-pour
+inspection review)
+Open — feeds the 07/13/2026
+pre-pour inspection
+Reviewer assignments track the Thelbridge practice groups: geotechnical (R. Nimkar), structural (E.
+Prokopiou), materials/QA (K. Tarbray), and building envelope (D. Moore). The primary agent for the register is
+A. Vance.
+No register item closed during June; three items – 052, 053 and 054 – will resolve on receipt of the July
+laboratory and delivery packets. The balance require design-review determinations to be issued as Thelbridge
+memoranda ahead of 07/20/2026.
+7. Budget and Cost
+Line
+This Month
+Cumulative to 06/30/2026
+Package A construction contract — earned value
+$3.42M
+$47.86M
+Change-order log (net, executed)
++$0
++$412,000
+Owner-controlled contingency drawn
+$0
+$118,500
+
+===== PAGE 6 =====
+Thelbridge Project Management Services
+Monthly Progress Report No. 14 — June 2026
+Birchwood Village Expansion Program — Package A
+Page 6
+Prepared by Thelbridge PM Services · Owner's Representative
+Line
+This Month
+Cumulative to 06/30/2026
+Independent testing and inspection (Vantree)
+$28,400
+$261,900
+Thelbridge owner's-representative services
+$46,200
+$612,700
+No new change orders were executed in June. Two pending change-order proposals related to Block B
+dewatering (CO-19) and podium slab post-tensioning coordination (CO-20) remain in negotiation and are not
+included in the executed cumulative above. Owner-controlled contingency was not drawn during the period and
+remains at $118,500 cumulative against the original $2,100,000 allowance.
+An unpriced field leak repair quotation was received from the Contractor on 07/02/2026 (outside this reporting
+period) related to a basement seepage observation at column line C-4 on 07/01/2026. That item is not carried in
+the June cost table and will be reported under Report No. 15 following the envelope investigation, Item 056.
+8. Health, Safety and Environmental
+•  Zero lost-time incidents during June.
+•  Two first-aid entries logged by the Contractor; no OSHA-recordable events.
+•  Storm-water pollution prevention inspections up to date.
+•  Weekly all-hands safety stand-down held each Monday morning at the Contractor's field trailer.
+9. Photographs
+Site photographs taken during the reporting period are catalogued below by figure number. Captions and dates
+are as follows.
+Fig.
+Caption
+Date
+9-1
+Level-2 south bay — placement in progress
+05/22/2026
+9-2
+Level-2 north bay — screeding and finishing
+06/01/2026
+9-3
+Level-3 rebar yard — cages prefabricated at grade
+06/24/2026
+9-4
+Block B piezometer PZ-6 (deep) reading
+06/28/2026
+9-5
+Block C settlement monitoring station SM-3
+06/26/2026
+9-6
+Basement Zone 1 dry-condition walk-through
+06/29/2026
+10. Supporting Records — Held in the Package A Project File
+Photographs corresponding to the figures above are the report’s photographic record.
+•  Record A — Submittal Register summary tab (as of 06/30/2026)
+•  Record B — RFI Log summary tab (as of 06/30/2026)
+•  Record C — Thelbridge Review Comment and Verification Register — open items
+     only (048 through 057)
+•  Record D — Groundwater monitoring log summary (11/22/2024 through 06/28/2026)
+
+===== PAGE 7 =====
+Thelbridge Project Management Services
+Monthly Progress Report No. 14 — June 2026
+Birchwood Village Expansion Program — Package A
+Page 7
+Prepared by Thelbridge PM Services · Owner's Representative
+11. Signature
+Respectfully submitted,
+Adrian Vance
+Adrian Vance
+Project Engineer (Structural/Geotechnical)
+Thelbridge Project Management Services — Owner's Representative
+500 South High Street, Suite 720, Columbus, OH 43215
+avance@thelbridgepm.com  ·  (614) 555-0125 x201
+Date: 07/06/2026

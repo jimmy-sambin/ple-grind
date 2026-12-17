@@ -1,0 +1,1027 @@
+{
+  "meta": {
+    "project": "Desert Sage Ranch Phase 3",
+    "job_no": "2201-03",
+    "memo_date": "2026-10-31",
+    "basis_schedule": "Clark County Public Works Uniform Unit Cost Schedule for Bonding of Subdivision Improvements, effective 01/01/2026, incl. Addendum No. 1 (eff. 03/01/2026)",
+    "plans": "Phase 3 Improvement Plans C-1 through C-9, issued for first submittal 08/21/2026",
+    "sources": [
+      "[SCHED] Cost Estimates/CC_Unit_Cost_Schedule.pdf (Sec. 2 pp.2-3; Sec. 11 p.9; Sec. 12 p.10; Addendum No. 1 p.11)",
+      "[EST] Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx (Estimate tab rows 19-33; Summary tab)",
+      "[PLANS] Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf (C-6 p.11-12; C-8 p.13-15; C-9 p.16-18)",
+      "[HGL] Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx (Pipe Schedule tab, reach cross-check)"
+    ]
+  },
+  "units_table": {
+    "LF": "linear foot",
+    "SY": "square yard (9 SF)",
+    "CY": "cubic yard (27 CF)",
+    "ac-ft": "43,560 CF = 1,613.333 CY",
+    "rounding": "pipe and other lengths rounded up to the next whole foot; extensions to the cent; bonded amount rounded up to the next $1,000 (Sched. Sec. 12.02)"
+  },
+  "schedule_section2_prices": {
+    "2.01": {
+      "desc": "18-inch RCP",
+      "unit": "LF",
+      "price": 88.0,
+      "price_text": "$88.00"
+    },
+    "2.02": {
+      "desc": "24-inch RCP",
+      "unit": "LF",
+      "price": 112.0,
+      "price_text": "$112.00"
+    },
+    "2.03": {
+      "desc": "30-inch RCP",
+      "unit": "LF",
+      "price": 138.0,
+      "price_text": "$138.00"
+    },
+    "2.04": {
+      "desc": "36-inch RCP",
+      "unit": "LF",
+      "price": 172.0,
+      "price_text": "$172.00"
+    },
+    "2.05": {
+      "desc": "42-inch RCP",
+      "unit": "LF",
+      "price": 214.0,
+      "price_text": "$214.00"
+    },
+    "2.06": {
+      "desc": "48-inch RCP",
+      "unit": "LF",
+      "price": 258.0,
+      "price_text": "$258.00"
+    },
+    "2.07": {
+      "desc": "54-inch RCP",
+      "unit": "LF",
+      "price": 312.0,
+      "price_text": "$312.00"
+    },
+    "2.08": {
+      "desc": "60-inch RCP",
+      "unit": "LF",
+      "price": 372.0,
+      "price_text": "$372.00"
+    },
+    "2.09": {
+      "desc": "66-inch RCP",
+      "unit": "LF",
+      "price": 438.0,
+      "price_text": "$438.00"
+    },
+    "2.10": {
+      "desc": "72-inch RCP",
+      "unit": "LF",
+      "price": 510.0,
+      "price_text": "$510.00"
+    },
+    "2.11": {
+      "desc": "84-inch RCP",
+      "unit": "LF",
+      "price": 665.0,
+      "price_text": "$665.00"
+    },
+    "2.20": {
+      "desc": "4' x 4' single-cell RCB",
+      "unit": "LF",
+      "price": 585.0,
+      "price_text": "$585.00"
+    },
+    "2.21": {
+      "desc": "6' x 4' single-cell RCB",
+      "unit": "LF",
+      "price": 720.0,
+      "price_text": "$720.00"
+    },
+    "2.22": {
+      "desc": "8' x 6' single-cell RCB",
+      "unit": "LF",
+      "price": 945.0,
+      "price_text": "$945.00"
+    },
+    "2.23": {
+      "desc": "10' x 8' single-cell RCB",
+      "unit": "LF",
+      "price": 1210.0,
+      "price_text": "$1,210.00"
+    },
+    "2.30": {
+      "desc": "Catch basin, Type A, standard curb inlet, depth \u2264 6 ft",
+      "unit": "EA",
+      "price": 4850.0,
+      "price_text": "$4,850.00"
+    },
+    "2.31": {
+      "desc": "Catch basin, Type A, depth > 6 ft, per additional ft",
+      "unit": "VF",
+      "price": 475.0,
+      "price_text": "$475.00"
+    },
+    "2.32": {
+      "desc": "Catch basin, Type B (grated), depth \u2264 6 ft",
+      "unit": "EA",
+      "price": 5600.0,
+      "price_text": "$5,600.00"
+    },
+    "2.33": {
+      "desc": "Combination inlet, curb and grate",
+      "unit": "EA",
+      "price": 7250.0,
+      "price_text": "$7,250.00"
+    },
+    "2.34": {
+      "desc": "Drop inlet, area drain",
+      "unit": "EA",
+      "price": 3900.0,
+      "price_text": "$3,900.00"
+    },
+    "2.35": {
+      "desc": "Storm drain manhole, 48-inch dia., depth \u2264 8 ft",
+      "unit": "EA",
+      "price": 6400.0,
+      "price_text": "$6,400.00"
+    },
+    "2.36": {
+      "desc": "Storm drain manhole, 60-inch dia., depth \u2264 10 ft",
+      "unit": "EA",
+      "price": 8750.0,
+      "price_text": "$8,750.00"
+    },
+    "2.37": {
+      "desc": "Storm drain manhole, 72-inch dia., depth \u2264 12 ft",
+      "unit": "EA",
+      "price": 12200.0,
+      "price_text": "$12,200.00"
+    },
+    "2.38": {
+      "desc": "Storm drain manhole additional depth beyond schedule, per foot",
+      "unit": "VF",
+      "price": 685.0,
+      "price_text": "$685.00"
+    },
+    "2.39": {
+      "desc": "Junction structure, cast-in-place, sized per plan",
+      "unit": "CY",
+      "price": 1150.0,
+      "price_text": "$1,150.00"
+    },
+    "2.40": {
+      "desc": "Headwall, cast-in-place, up to 48-inch pipe",
+      "unit": "EA",
+      "price": 5400.0,
+      "price_text": "$5,400.00"
+    },
+    "2.41": {
+      "desc": "Headwall, cast-in-place, 54-inch through 72-inch pipe",
+      "unit": "EA",
+      "price": 8200.0,
+      "price_text": "$8,200.00"
+    },
+    "2.42": {
+      "desc": "Riprap, D50 = 12 inches, on filter fabric",
+      "unit": "SY",
+      "price": 86.0,
+      "price_text": "$86.00"
+    },
+    "2.43": {
+      "desc": "Grouted riprap, D50 = 18 inches",
+      "unit": "SY",
+      "price": 128.0,
+      "price_text": "$128.00"
+    },
+    "2.44": {
+      "desc": "Detention basin excavation, in unclassified material",
+      "unit": "CY",
+      "price": 9.75,
+      "price_text": "$9.75"
+    },
+    "2.45": {
+      "desc": "Detention basin outlet structure, per plan",
+      "unit": "LS",
+      "price": null,
+      "price_text": "Actual, >= $18,000"
+    },
+    "2.46": {
+      "desc": "Detention basin fencing, 6-ft chain link with 3-strand barbed",
+      "unit": "LF",
+      "price": 34.0,
+      "price_text": "$34.00"
+    },
+    "2.47": {
+      "desc": "Access ramp, 4-inch AC over 6-inch aggregate base",
+      "unit": "SY",
+      "price": 32.0,
+      "price_text": "$32.00"
+    }
+  },
+  "structures_c8": [
+    {
+      "id": "S-1",
+      "type": "5' dia. manhole (headwall / cleanout)",
+      "station": "0+00.00",
+      "sta_ft": 0.0,
+      "rim": 2879.1,
+      "invert_in": null,
+      "invert_out": 2872.1,
+      "pipe_out_in": 36,
+      "direction": "E",
+      "depth_ft": 7.0
+    },
+    {
+      "id": "S-2",
+      "type": "Curb inlet + junction manhole",
+      "station": "2+13.58",
+      "sta_ft": 213.58,
+      "rim": 2878.6,
+      "invert_in": 2871.05,
+      "invert_out": 2870.83,
+      "pipe_out_in": 36,
+      "direction": "E",
+      "depth_ft": 7.77
+    },
+    {
+      "id": "S-3",
+      "type": "Curb inlet",
+      "station": "3+96.65",
+      "sta_ft": 396.65,
+      "rim": 2878.05,
+      "invert_in": 2869.94,
+      "invert_out": 2869.74,
+      "pipe_out_in": 36,
+      "direction": "E"
+    },
+    {
+      "id": "S-4",
+      "type": "Curb inlet + junction manhole",
+      "station": "6+10.23",
+      "sta_ft": 610.23,
+      "rim": 2877.42,
+      "invert_in": 2868.69,
+      "invert_out": 2868.47,
+      "pipe_out_in": 36,
+      "direction": "E",
+      "depth_ft": 8.95
+    },
+    {
+      "id": "S-5",
+      "type": "Curb inlet",
+      "station": "8+69.58",
+      "sta_ft": 869.58,
+      "rim": 2876.78,
+      "invert_in": 2867.13,
+      "invert_out": 2866.93,
+      "pipe_out_in": 48,
+      "direction": "E"
+    },
+    {
+      "id": "S-6",
+      "type": "Curb inlet + junction manhole",
+      "station": "11+28.93",
+      "sta_ft": 1128.93,
+      "rim": 2876.1,
+      "invert_in": 2865.61,
+      "invert_out": 2865.39,
+      "pipe_out_in": 48,
+      "direction": "E",
+      "depth_ft": 10.71
+    },
+    {
+      "id": "S-7",
+      "type": "Junction manhole",
+      "station": "13+12.00",
+      "sta_ft": 1312.0,
+      "rim": 2875.6,
+      "invert_in": 2864.53,
+      "invert_out": 2864.31,
+      "pipe_out_in": 48,
+      "direction": "E",
+      "depth_ft": 11.29
+    },
+    {
+      "id": "S-8",
+      "type": "Curb inlet + junction manhole",
+      "station": "15+56.09",
+      "sta_ft": 1556.09,
+      "rim": 2874.94,
+      "invert_in": 2863.12,
+      "invert_out": 2862.86,
+      "pipe_out_in": 60,
+      "direction": "E",
+      "depth_ft": 12.08
+    },
+    {
+      "id": "S-9",
+      "type": "Curb inlet",
+      "station": "17+62.04",
+      "sta_ft": 1762.04,
+      "rim": 2874.4,
+      "invert_in": 2861.83,
+      "invert_out": 2861.63,
+      "pipe_out_in": 60,
+      "direction": "E"
+    },
+    {
+      "id": "S-10",
+      "type": "Junction manhole (PC curve area)",
+      "station": "19+75.62",
+      "sta_ft": 1975.62,
+      "rim": 2873.85,
+      "invert_in": 2860.58,
+      "invert_out": 2860.36,
+      "pipe_out_in": 60,
+      "direction": "E",
+      "depth_ft": 13.49
+    },
+    {
+      "id": "S-11",
+      "type": "Junction manhole (PT curve area)",
+      "station": "21+09.11",
+      "sta_ft": 2109.11,
+      "rim": 2873.6,
+      "invert_in": 2859.79,
+      "invert_out": 2859.57,
+      "pipe_out_in": 60,
+      "direction": "E",
+      "depth_ft": 14.03
+    },
+    {
+      "id": "S-12",
+      "type": "Curb inlet + junction manhole",
+      "station": "23+03.62",
+      "sta_ft": 2303.62,
+      "rim": 2873.1,
+      "invert_in": 2858.64,
+      "invert_out": 2858.42,
+      "pipe_out_in": 60,
+      "direction": "E",
+      "depth_ft": 14.68
+    },
+    {
+      "id": "S-13",
+      "type": "Curb inlet",
+      "station": "25+01.95",
+      "sta_ft": 2501.95,
+      "rim": 2872.55,
+      "invert_in": 2857.46,
+      "invert_out": 2857.24,
+      "pipe_out_in": 60,
+      "direction": "E"
+    },
+    {
+      "id": "S-14",
+      "type": "Junction manhole (tie to Line B)",
+      "station": "26+49.65",
+      "sta_ft": 2649.65,
+      "rim": 2872.1,
+      "invert_in": 2856.58,
+      "invert_out": 2856.36,
+      "pipe_out_in": 60,
+      "direction": "S",
+      "depth_ft": 15.74
+    }
+  ],
+  "structure_tally": {
+    "total_structures": 14,
+    "curb_inlet_only": 4,
+    "curb_inlet_with_junction_manhole": 5,
+    "junction_manhole_only": 4,
+    "five_foot_manhole_headwall": 1,
+    "manhole_structures": 10,
+    "manholes_deeper_than_10ft": 7,
+    "max_manhole_depth_ft": 15.74,
+    "curb_inlet_structures": 9
+  },
+  "inlet_callouts_c4_c7": {
+    "stations": [
+      "4+40",
+      "5+20",
+      "6+40",
+      "8+10",
+      "10+70",
+      "11+28.93",
+      "12+20",
+      "14+90",
+      "18+40",
+      "22+10"
+    ],
+    "names": [
+      "SD-INL-13",
+      "SD-INL-4",
+      "SD-INL-6"
+    ],
+    "not_on_c8_schedule": [
+      "4+40",
+      "5+20",
+      "6+40",
+      "8+10",
+      "10+70",
+      "12+20",
+      "14+90",
+      "18+40",
+      "22+10"
+    ]
+  },
+  "reaches_c8": [
+    {
+      "from": "S-1",
+      "to": "S-2",
+      "dia_in": 36,
+      "length_lf": 213.58
+    },
+    {
+      "from": "S-2",
+      "to": "S-3",
+      "dia_in": 36,
+      "length_lf": 183.07
+    },
+    {
+      "from": "S-3",
+      "to": "S-4",
+      "dia_in": 36,
+      "length_lf": 213.58
+    },
+    {
+      "from": "S-4",
+      "to": "S-5",
+      "dia_in": 36,
+      "length_lf": 259.35
+    },
+    {
+      "from": "S-5",
+      "to": "S-6",
+      "dia_in": 48,
+      "length_lf": 259.35
+    },
+    {
+      "from": "S-6",
+      "to": "S-7",
+      "dia_in": 48,
+      "length_lf": 183.07
+    },
+    {
+      "from": "S-7",
+      "to": "S-8",
+      "dia_in": 48,
+      "length_lf": 244.09
+    },
+    {
+      "from": "S-8",
+      "to": "S-9",
+      "dia_in": 60,
+      "length_lf": 205.95
+    },
+    {
+      "from": "S-9",
+      "to": "S-10",
+      "dia_in": 60,
+      "length_lf": 213.58
+    },
+    {
+      "from": "S-10",
+      "to": "S-11",
+      "dia_in": 60,
+      "length_lf": 133.49
+    },
+    {
+      "from": "S-11",
+      "to": "S-12",
+      "dia_in": 60,
+      "length_lf": 194.51
+    },
+    {
+      "from": "S-12",
+      "to": "S-13",
+      "dia_in": 60,
+      "length_lf": 198.33
+    },
+    {
+      "from": "S-13",
+      "to": "S-14",
+      "dia_in": 60,
+      "length_lf": 147.7
+    }
+  ],
+  "line_b_lf": 240.0,
+  "pipe_totals_line_a": {
+    "36": 869.58,
+    "48": 686.51,
+    "60": 1093.56
+  },
+  "pipe_totals_incl_line_b": {
+    "36": 869.58,
+    "48": 686.51,
+    "60": 1333.56
+  },
+  "basin": {
+    "basin_bottom_ft": 2851.0,
+    "top_of_berm_ft": 2859.2,
+    "wse_100yr_ft": 2857.91,
+    "storage_to_top_of_berm_acft": 8.02,
+    "storage_to_top_of_berm_cy": 12938.9,
+    "footprint_ft": [
+      293.0,
+      195.0
+    ],
+    "outfall_drop_ft": 0.25,
+    "outfall_grade": 0.0025,
+    "outfall_len_raw_ft": 100.0,
+    "outfall_len_lf": 100.0,
+    "ramp_grade": 0.06,
+    "ramp_width_ft": 15.0,
+    "ramp_drop_ft": 8.199999999999818,
+    "ramp_len_raw_ft": 136.66666666666364,
+    "ramp_area_sf": 2049.9999999999545,
+    "ramp_area_sy": 227.7777777777727
+  },
+  "section2_rows": [
+    {
+      "item": "2.03",
+      "desc": "30-inch RCP, Class III, in trench, complete in place \u2014 detention basin outlet, RC headwall to existing shared outfall stub",
+      "qty": 100.0,
+      "unit": "LF",
+      "price": 138.0,
+      "amount": 0.0,
+      "status": "added",
+      "sheet": "C-9 (with C-6)",
+      "basis": "Sheet C-9: invert at headwall face 2,851.00, invert at existing stub 2,850.75 (C-6, per Phase 2 as-builts), pipe sloped at 0.25%: drop 0.25 ft / 0.0025 = 100.00 LF, rounded up to 100 LF. Not carried anywhere in the estimate. Sched. item 2.03 $138.00/LF.",
+      "qty_new": 100.0,
+      "price_new": 138.0,
+      "amount_new": 13800.0,
+      "delta": 13800.0
+    },
+    {
+      "item": "2.04",
+      "desc": "36-inch RCP, Class III, in trench, complete in place (S-1 to S-5, STA 0+00.00 to 8+69.58)",
+      "qty": 870.0,
+      "unit": "LF",
+      "price": 172.0,
+      "amount": 149640.0,
+      "status": "verified",
+      "sheet": "C-8",
+      "basis": "Line A S-1 to S-5: 213.58+183.07+213.58+259.35 = 869.58 LF, rounded up to 870 LF; Sched. item 2.04 $172.00/LF confirmed.",
+      "qty_new": 870.0,
+      "price_new": 172.0,
+      "amount_new": 149640.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.06",
+      "desc": "48-inch RCP, Class III, in trench, complete in place (S-5 to S-8, STA 8+69.58 to 15+56.09)",
+      "qty": 687.0,
+      "unit": "LF",
+      "price": 258.0,
+      "amount": 177246.0,
+      "status": "verified",
+      "sheet": "C-8",
+      "basis": "Line A S-5 to S-8: 259.35+183.07+244.09 = 686.51 LF, rounded up to 687 LF; Sched. item 2.06 $258.00/LF confirmed.",
+      "qty_new": 687.0,
+      "price_new": 258.0,
+      "amount_new": 177246.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.08",
+      "desc": "60-inch RCP, Class III, in trench, complete in place (S-8 to S-14 and Line B, STA 15+56.09 to 26+49.65)",
+      "qty": 1334.0,
+      "unit": "LF",
+      "price": 372.0,
+      "amount": 496248.0,
+      "status": "verified",
+      "sheet": "C-8",
+      "basis": "Line A S-8 to S-14: 1,093.56 LF + Line B reach 240 LF (no plan dimension; HGL R14) = 1,333.56 LF, rounded up to 1,334 LF; Sched. item 2.08 $372.00/LF confirmed.",
+      "qty_new": 1334.0,
+      "price_new": 372.0,
+      "amount_new": 496248.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.30",
+      "desc": "Catch basin, Type A, standard curb inlet, depth \u2264 6 ft",
+      "qty": 12.0,
+      "unit": "EA",
+      "price": 4850.0,
+      "amount": 58200.0,
+      "status": "flagged",
+      "sheet": "C-8",
+      "basis": "C-8 notes call Type G curb inlets, 8-ft opening, SD-305; schedule carries Type A (2.30), Type B (2.32) and combination (2.33) only - no Type G item. 9 structures on the C-8 schedule carry a curb inlet (4 curb inlet only + 5 curb inlet with junction manhole), and the 9 interior-street inlet callouts on C-4 through C-7 (STA 4+40, 5+20, 6+40, 8+10, 10+70, 12+20, 14+90, 18+40, 22+10) are not itemised at all. The sheets therefore locate 18 inlet positions against the 14 carried (12 catch basins + 2 drop inlets); the count cannot be closed and nothing in the schedule prices a Type G inlet, so the carried amount is left in place and the item is flagged rather than changed.",
+      "qty_new": 12.0,
+      "price_new": 4850.0,
+      "amount_new": 58200.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.34",
+      "desc": "Drop inlet, area drain",
+      "qty": 2.0,
+      "unit": "EA",
+      "price": 3900.0,
+      "amount": 7800.0,
+      "status": "retained",
+      "sheet": "C-6/C-8",
+      "basis": "No area-drain drop inlet is scheduled on the sheets and none is dimensioned; carried quantity stands (no plan dimension).",
+      "qty_new": 2.0,
+      "price_new": 3900.0,
+      "amount_new": 7800.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.35",
+      "desc": "Storm drain manhole, 48-inch dia., depth \u2264 8 ft",
+      "qty": 14.0,
+      "unit": "EA",
+      "price": 6400.0,
+      "amount": 89600.0,
+      "status": "flagged",
+      "sheet": "C-8",
+      "basis": "C-8 design notes and HGL junction tab give 5-ft (60-in) inside diameter manholes; schedule item 2.35 is 48-in dia. The matching 60-in item (2.36, $8,750) is depth-limited to 10 ft and 7 of the 10 manhole-type structures run deeper (to 15.74 ft rim-to-invert-out), requiring a depth build-up under 2.38 that the plans do not schedule as a quantity. The C-8 schedule shows 10 manhole-type structures against 14 carried; no credit is taken (the bond is kept on the conservative side) and the carried amount is left in place.",
+      "qty_new": 14.0,
+      "price_new": 6400.0,
+      "amount_new": 89600.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.39",
+      "desc": "Junction structure, cast-in-place, sized per plan",
+      "qty": 60.0,
+      "unit": "CY",
+      "price": 1150.0,
+      "amount": 69000.0,
+      "status": "retained",
+      "sheet": "C-8",
+      "basis": "Junction structures are 'sized per plan'; no dimension or volume appears on C-6/C-8/C-9. Carried 60 CY stands.",
+      "qty_new": 60.0,
+      "price_new": 1150.0,
+      "amount_new": 69000.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.40",
+      "desc": "Headwall, cast-in-place, up to 48-inch pipe",
+      "qty": 2.0,
+      "unit": "EA",
+      "price": 5400.0,
+      "amount": 10800.0,
+      "status": "verified",
+      "sheet": "C-8/C-9",
+      "basis": "Two headwalls: S-1 headwall/cleanout on the 36-in outlet (C-8) and the 4 ft x 4 ft RC basin outlet headwall on the 30-in outlet (C-9); both within 2.40's up-to-48-in range. $5,400.00/EA confirmed.",
+      "qty_new": 2.0,
+      "price_new": 5400.0,
+      "amount_new": 10800.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.42",
+      "desc": "Riprap, D50 = 12 inches, on filter fabric",
+      "qty": 500.0,
+      "unit": "SY",
+      "price": 86.0,
+      "amount": 43000.0,
+      "status": "retained",
+      "sheet": "C-6/C-9",
+      "basis": "C-6 requires riprap at the outfall invert and spillway discharge per SD-402 but gives no area; carried 500 SY stands.",
+      "qty_new": 500.0,
+      "price_new": 86.0,
+      "amount_new": 43000.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.44",
+      "desc": "Detention basin excavation, unclassified material (6.4 ac-ft allocation)",
+      "qty": 10000.0,
+      "unit": "CY",
+      "price": 9.75,
+      "amount": 97500.0,
+      "status": "retained",
+      "sheet": "C-6/C-9",
+      "basis": "Sheets show storage volumes (6.4 ac-ft to WSE 2,857.91; 8.02 ac-ft to top of berm) and basin geometry, not an excavation dimension; carried 10,000 CY stands.",
+      "qty_new": 10000.0,
+      "price_new": 9.75,
+      "amount_new": 97500.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.45",
+      "desc": "Detention basin outlet structure, per plan",
+      "qty": 1.0,
+      "unit": "LS",
+      "price": 28000.0,
+      "amount": 28000.0,
+      "status": "retained",
+      "sheet": "C-9",
+      "basis": "Sched. item 2.45 is 'Actual, >= $18,000'; carried $28,000 (above the schedule floor) stands.",
+      "qty_new": 1.0,
+      "price_new": 28000.0,
+      "amount_new": 28000.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.46",
+      "desc": "Detention basin fencing, 6-ft chain link with 3-strand barbed",
+      "qty": 1400.0,
+      "unit": "LF",
+      "price": 34.0,
+      "amount": 47600.0,
+      "status": "retained",
+      "sheet": "C-6",
+      "basis": "Basin footprint is given only as 'approximately 293 ft x 195 ft at top-of-berm'; no fence line or fence length is dimensioned. Carried 1,400 LF stands.",
+      "qty_new": 1400.0,
+      "price_new": 34.0,
+      "amount_new": 47600.0,
+      "delta": 0.0
+    },
+    {
+      "item": "2.47",
+      "desc": "Access ramp, 4-inch AC over 6-inch aggregate base (basin maintenance ramp, 15 ft wide)",
+      "qty": 227.78,
+      "unit": "SY",
+      "price": 32.0,
+      "amount": 0.0,
+      "status": "added",
+      "sheet": "C-6, C-9",
+      "basis": "Sheets C-6/C-9: ramp 15 ft wide descending from top of berm 2,859.20 to basin bottom 2,851.00 at 6% = 136.67 LF; 2,050 SF = 227.78 SY. Missing from the estimate. Priced at Sched. item 2.47 $32.00/SY (the schedule ramp item; the sheet calls for 6-in aggregate base without the 4-in AC layer, and no credit is taken for the omitted layer).",
+      "qty_new": 227.78,
+      "price_new": 32.0,
+      "amount_new": 7288.96,
+      "delta": 7288.96
+    },
+    {
+      "item": "2.99",
+      "desc": "Field connections to Phase 2 storm outfall structure and adjustments, allowance",
+      "qty": 1.0,
+      "unit": "LS",
+      "price": 2300.0,
+      "amount": 2300.0,
+      "status": "flagged",
+      "sheet": "C-8 (note), C-1 note",
+      "basis": "Field tie-in to the existing Phase 2 stub is shown (C-8 note to expose the stub at Sta. 3+60 Chuckwalla Way); the schedule has no field-connection/allowance item and no alternate unit price is documented under Sec. 12.04. Carried $2,300 left in place.",
+      "qty_new": 1.0,
+      "price_new": 2300.0,
+      "amount_new": 2300.0,
+      "delta": 0.0
+    }
+  ],
+  "totals": {
+    "section2_carried": 1276934.0,
+    "section2_delta": 21088.96,
+    "section2_revised": 1298022.96,
+    "construction_carried": 4856565.75,
+    "construction_revised": 4877654.71,
+    "mobilization_bonds_insurance": 350000.0,
+    "contingency": 150000.0,
+    "allowances_total": 500000.0,
+    "total_carried_unrounded": 5356565.75,
+    "total_revised_unrounded": 5377654.71,
+    "bond_carried": 5357000.0,
+    "bond_revised": 5378000,
+    "bond_delta": 21000.0
+  },
+  "register": [
+    {
+      "family": "Pricing basis / authority of the published schedule",
+      "document": "CC Uniform Unit Cost Schedule, eff. 01/01/2026",
+      "clause": "Preface; Sec. 12.01",
+      "requirement": "Engineer's estimates for bonding shall use the published unit prices; no project-specific pricing has been documented or approved, so the published prices govern.",
+      "value": "01/01/2026 schedule",
+      "units": "schedule edition",
+      "items": "all Section 2 lines (15)"
+    },
+    {
+      "family": "Section 2 unit prices (RCP by diameter)",
+      "document": "CC Uniform Unit Cost Schedule, eff. 01/01/2026",
+      "clause": "Sec. 2A, items 2.03 / 2.04 / 2.06 / 2.08",
+      "requirement": "RCP in trench, Class III, complete in place, priced per LF at the published rate.",
+      "value": "$138.00 / $172.00 / $258.00 / $372.00",
+      "units": "USD per LF",
+      "items": "4 pipe items"
+    },
+    {
+      "family": "Section 2 unit prices (structures, basin, ramp)",
+      "document": "CC Uniform Unit Cost Schedule, eff. 01/01/2026",
+      "clause": "Sec. 2C, items 2.30 / 2.34 / 2.35 / 2.39 / 2.40 / 2.42 / 2.44 / 2.46 / 2.47",
+      "requirement": "Structure, inlet, manhole, basin and ramp items at the published rate per EA / CY / SY / LF.",
+      "value": "as published; all carried prices agree to the cent",
+      "units": "USD per unit",
+      "items": "9 schedule items"
+    },
+    {
+      "family": "'Actual' schedule items (engineer-set amount)",
+      "document": "CC Uniform Unit Cost Schedule, eff. 01/01/2026",
+      "clause": "Sec. 2C, item 2.45",
+      "requirement": "Detention basin outlet structure is priced 'Actual, >= $18,000'; the carried amount, being above the floor, stands.",
+      "value": "$28,000.00",
+      "units": "USD, lump sum",
+      "items": "1 item"
+    },
+    {
+      "family": "Items with no schedule match (alternate unit price)",
+      "document": "CC Uniform Unit Cost Schedule, eff. 01/01/2026",
+      "clause": "Sec. 12.04",
+      "requirement": "Materials or methods not appearing in the schedule require a documented alternate unit price with an 'A' suffix; none is documented, so such items are flagged and any carried amount is left in place.",
+      "value": "0 alternate prices documented",
+      "units": "count",
+      "items": "7 flagged items"
+    },
+    {
+      "family": "Rounding of quantities and of the bonded amount",
+      "document": "CC Uniform Unit Cost Schedule, eff. 01/01/2026",
+      "clause": "Sec. 12.02",
+      "requirement": "Prices to the cent, totals to the dollar, final bonded amount rounded up to the next $1,000; pipe lengths rounded up to the next whole foot.",
+      "value": "$5,378,000",
+      "units": "USD, rounded",
+      "items": "whole estimate"
+    },
+    {
+      "family": "Mobilization, bonds, insurance and contingency",
+      "document": "Addendum No. 1 to the CC Uniform Unit Cost Schedule, eff. 03/01/2026",
+      "clause": "Item 11.05 (with Sec. 11 items 11.01 / 11.03)",
+      "requirement": "Agreed lump-sum allowances govern in place of the default percentages.",
+      "value": "$350,000 + $150,000",
+      "units": "USD, lump sum",
+      "items": "2 Section 9 lines"
+    },
+    {
+      "family": "Owner-carried design and inspection",
+      "document": "Addendum No. 1 to the CC Uniform Unit Cost Schedule, eff. 03/01/2026",
+      "clause": "Items 11.06 / 11.07",
+      "requirement": "Item 11.02 (design, survey, construction inspection) is not applied to the construction subtotal and is stated as owner-carried on the estimate.",
+      "value": "$0 applied",
+      "units": "USD",
+      "items": "Section 9"
+    },
+    {
+      "family": "Escalation reserve",
+      "document": "CC Uniform Unit Cost Schedule, eff. 01/01/2026",
+      "clause": "Sec. 11, item 11.04",
+      "requirement": "3% per year beyond a 24-month bond term; not applicable where the term does not exceed 24 months.",
+      "value": "not applied (0%)",
+      "units": "percent",
+      "items": "whole estimate"
+    },
+    {
+      "family": "Pipe measurement basis (stationing, rounded up)",
+      "document": "Phase 3 Improvement Plans, Sheet C-8 (and C-9 for the 30-in outfall)",
+      "clause": "Structure Schedule S-1 through S-14; storm drain design notes",
+      "requirement": "Reach lengths from structure stationing; pipe class and material Class III RCP; lengths rounded up to the next whole foot.",
+      "value": "870 / 687 / 1,334 / 100",
+      "units": "LF, rounded up",
+      "items": "4 pipe items"
+    },
+    {
+      "family": "Structure standards shown on the plans",
+      "document": "Phase 3 Improvement Plans, Sheet C-8 (design notes) and Sheet C-9 (details)",
+      "clause": "Curb inlets Type G per SD-305; manholes 5-ft dia. per SD-301; outlet structure and orifice per Detail 3/C-9",
+      "requirement": "Type G inlets and 5-ft-diameter manholes are the standards shown; the schedule has no Type G item and its 60-in manhole item is depth-limited.",
+      "value": "no matching schedule item",
+      "units": "n/a",
+      "items": "2 structure items (flagged)"
+    },
+    {
+      "family": "Detention basin allocation and geometry",
+      "document": "Phase 3 Improvement Plans, Sheets C-6 / C-9; accepted Master Drainage Study (Rev. 1, 02/2022)",
+      "clause": "C-1 general note 3; C-9 Storage Summary Table; C-6 basin callouts",
+      "requirement": "Phase 3 allocation 6.4 ac-ft between basin bottom 2,851.00 and 100-yr WSE 2,857.91; 8.02 ac-ft to top of berm 2,859.20; excavations not dimensioned.",
+      "value": "6.4 / 8.02",
+      "units": "acre-feet",
+      "items": "items 2.44, 2.45, 2.46 (retained)"
+    },
+    {
+      "family": "Quantities with no plan dimension",
+      "document": "Section 2 reconciliation instruction dated 10/31/2026 (Callaway Land Partners)",
+      "clause": "Instruction (this memo)",
+      "requirement": "Where the plans give no dimension or stationing for a line item already in the estimate, the carried quantity stands.",
+      "value": "carried quantities retained",
+      "units": "n/a",
+      "items": "5 retained items"
+    }
+  ],
+  "flags": [
+    {
+      "item": "2.30",
+      "nearest": "2.30 / 2.32 / 2.33",
+      "amount_left_in": 58200.0,
+      "where": "C-8",
+      "why": "C-8 notes call Type G curb inlets, 8-ft opening, SD-305; schedule carries Type A (2.30), Type B (2.32) and combination (2.33) only - no Type G item. 9 structures on the C-8 schedule carry a curb inlet (4 curb inlet only + 5 curb inlet with junction manhole), and the 9 interior-street inlet callouts on C-4 through C-7 (STA 4+40, 5+20, 6+40, 8+10, 10+70, 12+20, 14+90, 18+40, 22+10) are not itemised at all. The sheets therefore locate 18 inlet positions against the 14 carried (12 catch basins + 2 drop inlets); the count cannot be closed and nothing in the schedule prices a Type G inlet, so the carried amount is left in place and the item is flagged rather than changed."
+    },
+    {
+      "item": "2.35",
+      "nearest": "2.35 vs 2.36 / 2.38",
+      "amount_left_in": 89600.0,
+      "where": "C-8",
+      "why": "C-8 design notes and HGL junction tab give 5-ft (60-in) inside diameter manholes; schedule item 2.35 is 48-in dia. The matching 60-in item (2.36, $8,750) is depth-limited to 10 ft and 7 of the 10 manhole-type structures run deeper (to 15.74 ft rim-to-invert-out), requiring a depth build-up under 2.38 that the plans do not schedule as a quantity. The C-8 schedule shows 10 manhole-type structures against 14 carried; no credit is taken (the bond is kept on the conservative side) and the carried amount is left in place."
+    },
+    {
+      "item": "2.99",
+      "nearest": "no item (2.99 is an allowance)",
+      "amount_left_in": 2300.0,
+      "where": "C-8 (note), C-1 note",
+      "why": "Field tie-in to the existing Phase 2 stub is shown (C-8 note to expose the stub at Sta. 3+60 Chuckwalla Way); the schedule has no field-connection/allowance item and no alternate unit price is documented under Sec. 12.04. Carried $2,300 left in place."
+    },
+    {
+      "item": "Emergency spillway \u2014 weir surface 12\" x 18\" articulated concrete block over geotextile; downstream apron 15 ft x 20 ft grouted riprap, D50 = 12 in. (Sheet C-9)",
+      "nearest": "2.42 / 2.43",
+      "amount_left_in": 0.0,
+      "where": "C-9",
+      "why": "Schedule 2.42 is ungrouted riprap D50 = 12 in.; 2.43 is grouted riprap D50 = 18 in.; there is no articulated-block item. Nothing in the schedule matches the weir surface or the grouted D50 = 12 in. apron, so neither is added; the carried 500 SY of riprap (item 2.42) is left in place."
+    },
+    {
+      "item": "Basin maintenance path, 12 ft wide, 6-in aggregate base, top of north berm (Sheet C-9)",
+      "nearest": "3.05 (material only)",
+      "amount_left_in": 0.0,
+      "where": "C-9",
+      "why": "Material match only (aggregate base, 6 in.); the path has no length on C-6 or C-9, so it cannot be quantified. Flagged, not added."
+    },
+    {
+      "item": "Vehicle gate, 12-ft wide swing, chain-link with privacy slats, at top of access ramp (Sheet C-9)",
+      "nearest": "10.06 (partial)",
+      "amount_left_in": 0.0,
+      "where": "C-9",
+      "why": "Schedule 10.06 is a tubular-steel vehicular gate; the plan gate is chain-link with privacy slats. Partial match only - flagged, not added."
+    },
+    {
+      "item": "Basin side slopes 12-in topsoil / hydroseed and 6-in compacted native bottom (Sheet C-9)",
+      "nearest": "none",
+      "amount_left_in": 0.0,
+      "where": "C-9",
+      "why": "No hydroseed or topsoil item exists in the schedule, and the sheets give no areas. Flagged, not added."
+    }
+  ],
+  "checks": [
+    {
+      "name": "Section 2 carried subtotal foots to its line items",
+      "ok": true
+    },
+    {
+      "name": "Reach lengths from C-8 stationing match the HGL Pipe Schedule within 0.01 ft",
+      "ok": true
+    },
+    {
+      "name": "Pipe diameters on C-8 match the HGL Pipe Schedule reach by reach",
+      "ok": true
+    },
+    {
+      "name": "36-in RCP quantity = roundup(869.58) = 870 LF",
+      "ok": true
+    },
+    {
+      "name": "48-in RCP quantity = roundup(686.51) = 687 LF",
+      "ok": true
+    },
+    {
+      "name": "60-in RCP quantity = roundup(1093.56 + 240) = 1334 LF",
+      "ok": true
+    },
+    {
+      "name": "30-in outfall length 100 LF = 0.25 ft drop at 0.25%",
+      "ok": true
+    },
+    {
+      "name": "Access ramp area in SY = SF/9 (2,050 SF -> 227.78 SY)",
+      "ok": true
+    },
+    {
+      "name": "Basin storage 8.02 ac-ft to top of berm = 12,938.9 CY (cross-check only; not priced)",
+      "ok": true
+    },
+    {
+      "name": "C-8 structure tally partitions the 14 scheduled structures",
+      "ok": true
+    },
+    {
+      "name": "Manhole-type structures exclude the curb-inlet-only structures",
+      "ok": true
+    },
+    {
+      "name": "Interior-street inlet callouts on C-4 to C-7 are absent from the C-8 station list",
+      "ok": true
+    },
+    {
+      "name": "Every carried Section 2 unit price equals the published schedule price (11 of 13 lines; 2.45 is 'Actual', 2.99 has no schedule item)",
+      "ok": true
+    },
+    {
+      "name": "Every carried Section 2 extension equals quantity x unit price",
+      "ok": true
+    },
+    {
+      "name": "2.99 is not a published schedule item (allowance, flagged)",
+      "ok": true
+    },
+    {
+      "name": "Revised Section 2 subtotal = carried + additions",
+      "ok": true
+    },
+    {
+      "name": "Revised bonded amount is a whole multiple of $1,000 and >= unrounded total",
+      "ok": true
+    },
+    {
+      "name": "Carried bonded amount reproduces from the carried estimate",
+      "ok": true
+    }
+  ]
+}

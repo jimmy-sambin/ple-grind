@@ -1,0 +1,152 @@
+
+===== SHEET Cover (46x2) =====
+Pile Installation Records — Block B | 
+Rowan Bay Constructors, Inc. — Piling Operations | 
+4400 Alum Creek Drive, Columbus, OH 43207 · (614) 555-0192 | 
+Record No.: | RBC-BB-PIR-2025
+Record Period: | 11/06/2025 – 11/21/2025
+Record Details | 
+Field | Entry
+Project | Birchwood Village Expansion Program — Package A
+Site | 1802 Larchwood Avenue, Columbus, OH 43210
+Owner | Thornbury State University
+General Contractor | Rowan Bay Constructors, Inc.
+Piling Crew | Rowan Bay Constructors, Inc.
+Area of work | Block B — pile-supported foundation, entire Block B footprint
+Superintendent (GC, countersigning) | Marcus Whitfield, Rowan Bay Constructors, Inc.
+Foreman (piling crew) | R. Delacroix, Rowan Bay Constructors, Inc.
+Record type | Daily pile driving log — Block B production piles
+Pile type | Driven closed-end steel pipe piles
+Pile diameter (nominal OD) | 16-in
+Wall thickness | 0.500 in
+Steel specification | ASTM A252 Grade 3
+End condition | Flat closed-end plate, 5/8 in, welded per manufacturer standard
+Pile length (nominal, per delivery) | 62 ft
+Splice provision | Where refusal not reached within nominal length, one 5 ft splice section added by full-penetration groove weld per approved splice detail. Cutoff performed at pile cap subgrade after driving.
+Total pile count | 48
+Working grade at start of driving | El. 750.0 ft
+Driving reference | Piles driven from working grade El. 750.0 ft (top of engineered fill pad) — driving followed fill placement completed 11/02/2025
+Tip stratum (design) | Dense sand and gravel (SW-GW) below El. 720.0 ft
+Tip elevation range achieved | El. 686 to El. 690
+Penetration depth range | 60 – 64 ft below working grade
+Design service load (per pile, per EOR) | 180 kips
+Driving criterion | Driven to combined penetration and blow-count criteria per Calculation CB-GEO-004 pile driving specification: minimum tip embedment into dense sand and gravel stratum plus achievement of ≥ 60 blows per foot for the last 3 ft, with final set observed under full rated hammer energy
+Hammer make and model | Delmag D25-32 hydraulic impact hammer (Rowan Bay Constructors unit RBC-H-04)
+Hammer type | Hydraulic impact, single-acting
+Ram weight | 5,510 lb
+Rated maximum energy | 61,000 ft-lb per blow
+Typical delivered energy (as recorded during driving) | 54,000 – 57,000 ft-lb per blow (approximately 88 – 93% of rated)
+Cushion — hammer | Standard steel-and-micarta hammer cushion, replaced at midpoint of program (11/13/2025)
+Cushion — pile | 4-in laminated plywood pile cushion, replaced approximately every 6 – 8 piles
+Driving system approval | Wave equation analysis (GRLWEAP) submitted and reviewed prior to production driving; indicator pile P-1 driven with full PDA monitoring on 11/06/2025
+PDA testing (dynamic testing) | Performed on P-1 (indicator), P-12, P-24, P-36, and P-48 by an independent PDA operator retained by the Owner
+Field density / grade conditions at time of driving | Working grade El. 750.0 ft ± 0.1 ft; fill pad accepted for pile-driving rig support per RB-FPR-BB-2025
+Cross-reference — fill placement | RB-FPR-BB-2025 (Fill Placement and Grading Records — Block B, 10/06/2025 – 11/02/2025)
+Cross-reference — pile design | Calculation CB-GEO-004 — Block B pile design calculations, sealed 08/22/2025
+Distribution | Original filed with Rowan Bay Constructors project file; copies to Thelbridge Project Management Services (Owner's Representative) and Calloway Braddock Structural Engineers (EOR)
+
+===== SHEET Pile Log (54x8) =====
+PILE LOG — Block B Production Piles |  |  |  |  |  |  | 
+Record No. RBC-BB-PIR-2025  ·  Period 11/06/2025 – 11/21/2025 |  |  |  |  |  |  | 
+Pile No. | Date driven | Tip elevation (ft) | Penetration below working grade El. 750.0 (ft) | Final blow count — last 3 ft (blows / ft) | Delivered hammer energy at final set (ft-lb / blow) | PDA / dynamic test result | Comments
+P-1 | 11/06/2025 | El. 688 | 62 | 72 / 78 / 84 | 55,000 – 57,000 | Indicator pile — full-length PDA monitoring. End-of-drive CAPWAP: Ru = 425 kips (skin 165 / toe 260). | Initial indicator pile; driving criteria confirmed. Program authorized to proceed to production.
+P-2 | 11/06/2025 | El. 689 | 61 | 68 / 74 / 79 | 55,000 | — | Routine.
+P-3 | 11/06/2025 | El. 687 | 63 | 74 / 80 / 86 | 56,000 | — | Routine. Slightly deeper penetration to satisfy blow-count criterion.
+P-4 | 11/07/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | — | Routine.
+P-5 | 11/07/2025 | El. 690 | 60 | 66 / 72 / 78 | 54,000 | — | Refusal reached at 60 ft; blow-count criterion satisfied. Butt cutoff 2 ft below head of nominal 62 ft section.
+P-6 | 11/07/2025 | El. 688 | 62 | 71 / 77 / 83 | 55,000 | — | Routine.
+P-7 | 11/07/2025 | El. 686 | 64 | 76 / 82 / 88 | 57,000 | — | 5 ft splice section added and welded per approved detail after nominal 62 ft driven and criterion not yet met; driven to final set at 64 ft.
+P-8 | 11/10/2025 | El. 688 | 62 | 70 / 75 / 81 | 55,000 | — | Routine.
+P-9 | 11/10/2025 | El. 689 | 61 | 68 / 74 / 80 | 55,000 | — | Routine.
+P-10 | 11/10/2025 | El. 687 | 63 | 73 / 79 / 85 | 56,000 | — | Routine.
+P-11 | 11/10/2025 | El. 688 | 62 | 71 / 77 / 82 | 55,000 | — | Routine.
+P-12 | 11/10/2025 | El. 686 | 64 | 75 / 81 / 87 | 57,000 | Production PDA #1. End-of-drive CAPWAP: Ru = 418 kips (skin 160 / toe 258). | Splice added; driven to final set at 64 ft.
+P-13 | 11/11/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | — | Routine.
+P-14 | 11/11/2025 | El. 690 | 60 | 67 / 73 / 79 | 54,000 | — | Refusal at 60 ft; 2 ft butt cutoff.
+P-15 | 11/11/2025 | El. 687 | 63 | 73 / 79 / 84 | 56,000 | — | Routine.
+P-16 | 11/11/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | — | Routine.
+P-17 | 11/12/2025 | El. 689 | 61 | 69 / 75 / 80 | 55,000 | — | Routine.
+P-18 | 11/12/2025 | El. 688 | 62 | 71 / 77 / 83 | 55,000 | — | Routine.
+P-19 | 11/12/2025 | El. 686 | 64 | 76 / 82 / 89 | 57,000 | — | Splice added; driven to final set at 64 ft.
+P-20 | 11/12/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | — | Routine.
+P-21 | 11/13/2025 | El. 687 | 63 | 74 / 80 / 85 | 56,000 | — | Routine. Hammer cushion replaced end of shift.
+P-22 | 11/13/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | — | Routine.
+P-23 | 11/13/2025 | El. 689 | 61 | 68 / 74 / 80 | 55,000 | — | Routine.
+P-24 | 11/13/2025 | El. 686 | 64 | 76 / 82 / 88 | 57,000 | Production PDA #2. End-of-drive CAPWAP: Ru = 432 kips (skin 170 / toe 262). | Splice added; driven to final set at 64 ft.
+P-25 | 11/13/2025 | El. 688 | 62 | 71 / 77 / 83 | 55,000 | — | Routine.
+P-26 | 11/14/2025 | El. 690 | 60 | 66 / 72 / 78 | 54,000 | — | Refusal at 60 ft; 2 ft butt cutoff.
+P-27 | 11/14/2025 | El. 687 | 63 | 73 / 79 / 85 | 56,000 | — | Routine.
+P-28 | 11/14/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | — | Routine.
+P-29 | 11/14/2025 | El. 688 | 62 | 71 / 77 / 83 | 55,000 | — | Routine.
+P-30 | 11/17/2025 | El. 689 | 61 | 68 / 74 / 80 | 55,000 | — | Routine. No work 11/15–11/16 (weekend).
+P-31 | 11/17/2025 | El. 687 | 63 | 73 / 79 / 84 | 56,000 | — | Routine.
+P-32 | 11/17/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | — | Routine.
+P-33 | 11/17/2025 | El. 686 | 64 | 75 / 81 / 87 | 57,000 | — | Splice added; driven to final set at 64 ft.
+P-34 | 11/18/2025 | El. 688 | 62 | 71 / 77 / 83 | 55,000 | — | Routine.
+P-35 | 11/18/2025 | El. 690 | 60 | 67 / 73 / 79 | 54,000 | — | Refusal at 60 ft; 2 ft butt cutoff.
+P-36 | 11/18/2025 | El. 686 | 64 | 76 / 82 / 88 | 57,000 | Production PDA #3. End-of-drive CAPWAP: Ru = 420 kips (skin 162 / toe 258). | Splice added; driven to final set at 64 ft.
+P-37 | 11/18/2025 | El. 687 | 63 | 73 / 79 / 85 | 56,000 | — | Routine.
+P-38 | 11/19/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | — | Routine.
+P-39 | 11/19/2025 | El. 689 | 61 | 68 / 74 / 80 | 55,000 | — | Routine.
+P-40 | 11/19/2025 | El. 688 | 62 | 71 / 77 / 83 | 55,000 | — | Routine.
+P-41 | 11/19/2025 | El. 687 | 63 | 74 / 80 / 85 | 56,000 | — | Routine.
+P-42 | 11/20/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | — | Routine.
+P-43 | 11/20/2025 | El. 686 | 64 | 76 / 82 / 89 | 57,000 | — | Splice added; driven to final set at 64 ft.
+P-44 | 11/20/2025 | El. 689 | 61 | 69 / 75 / 80 | 55,000 | — | Routine.
+P-45 | 11/20/2025 | El. 688 | 62 | 71 / 77 / 83 | 55,000 | — | Routine.
+P-46 | 11/21/2025 | El. 687 | 63 | 73 / 79 / 84 | 56,000 | — | Routine.
+P-47 | 11/21/2025 | El. 690 | 60 | 66 / 72 / 78 | 54,000 | — | Refusal at 60 ft; 2 ft butt cutoff.
+P-48 | 11/21/2025 | El. 688 | 62 | 70 / 76 / 82 | 55,000 | Final production PDA. End-of-drive CAPWAP: Ru = 428 kips (skin 168 / toe 260). | Final production pile of the Block B campaign. Program complete.
+Totals | Pile count: | 48 | 62.125 | Avg. penetration (ft) → |  |  | 
+
+===== SHEET Summary (17x2) =====
+Summary — Block B Pile Installation | 
+Record No. RBC-BB-PIR-2025 | 
+Item | Value
+Total piles driven | 48 (P-1 through P-48)
+Pile type | 16-in diameter closed-end steel pipe pile, ASTM A252 Gr. 3, 0.500 in wall
+Nominal delivered pile length | 62 ft
+Piles requiring splice (penetration 64 ft) | 7 (P-7, P-12, P-19, P-24, P-33, P-36, P-43)
+Piles reaching refusal at 60 ft (2 ft butt cutoff) | 5 (P-5, P-14, P-26, P-35, P-47)
+Piles driven full 62 ft nominal (no splice, no cutoff) | 20 (driven to the nominal 62 ft without splice or cutoff)
+Tip elevation range achieved | El. 686 to El. 690
+Penetration depth range | 60 – 64 ft below working grade El. 750.0
+Working grade at start and end of driving | El. 750.0 ft
+Program duration | 11/06/2025 through 11/21/2025 (12 working days over 3 calendar weeks)
+Final blow counts (last 3 ft) | All piles ≥ 60 blows per foot for last 3 ft, minimum blow-count criterion satisfied on every pile
+PDA dynamic tests performed | 5 piles (P-1, P-12, P-24, P-36, P-48)
+End-of-drive CAPWAP ultimate resistance range | 418 – 432 kips (dynamic test piles only)
+
+===== SHEET Notes (14x2) =====
+Notes — Block B Pile Installation Records | 
+Record No. RBC-BB-PIR-2025 | 
+No. | Note
+1 | Fill placement completed 11/02/2025. Piles driven 11/06 through 11/21/2025.
+2 | All 48 Block B production piles were driven from working grade El. 750.0 ft, being the top of the engineered structural fill pad placed 10/06/2025 – 11/02/2025 per RB-FPR-BB-2025. Piles were not pre-augered; driving was continuous from working grade through the fill and underlying soils to final set in the dense sand and gravel below El. 720.0 ft.
+3 | Pile type: 16-in nominal OD, 0.500-in wall, closed-end steel pipe piles, ASTM A252 Grade 3, with 5/8-in flat closed-end plate welded per manufacturer standard. Nominal delivered length 62 ft. Where required to reach the driving criterion, a 5 ft splice section was added to the pile head by full-penetration groove weld per approved splice detail; excess length above cutoff was field-cut at pile cap subgrade. Where refusal was reached ahead of the nominal length (i.e., at 60 ft penetration), the butt was cut off at cap subgrade with the pile remaining fully embedded.
+4 | Driving equipment: Delmag D25-32 hydraulic impact hammer, ram weight 5,510 lb, rated maximum energy 61,000 ft-lb per blow. Delivered energies at final set were monitored by PDA on the five test piles (P-1, P-12, P-24, P-36, P-48) and recorded from hammer stroke and hammer manufacturer's energy curve for all other piles. Delivered energy at final set was typically in the range 54,000 – 57,000 ft-lb per blow, approximately 88 – 93% of the hammer's rated maximum.
+5 | Driving criterion (per specification, cross-referenced to pile design Calculation CB-GEO-004 dated 08/22/2025): each production pile driven to combined penetration and blow-count criteria — minimum tip embedment into the dense sand and gravel stratum (top at El. 720.0 ft) plus achievement of not less than 60 blows per foot for the last 3 ft of driving, with final set observed at or above rated hammer energy. All 48 piles met both criteria.
+6 | Dynamic testing: full-length PDA monitoring was performed by an independent PDA operator retained by the Owner on the initial indicator pile P-1 (11/06/2025) and on production piles P-12, P-24, P-36, and P-48. End-of-drive CAPWAP-derived ultimate resistance was reported in the range 418 – 432 kips for the five test piles. PDA results reported here are end-of-drive values; separate restrike and dynamic test reports are issued by the PDA operator under cover of report PDA-BB-2025.
+7 | Weather: driving proceeded on all scheduled shifts. No shifts were lost to weather. No work performed on weekends 11/08–11/09 or 11/15–11/16.
+8 | Hammer cushion (steel-and-micarta) was replaced at the midpoint of the program on 11/13/2025 after P-21. Pile cushion (4-in laminated plywood) was replaced approximately every 6 to 8 piles or when observed to be crushed to less than nominal thickness.
+9 | Grade elevations reported in this log are referenced to the site datum established for the Package A project. Tip elevations reported are the head-of-pile plumb-line elevation at end of drive less penetration depth measured by hammer stroke count and rig marker rod; head elevations at end of drive were within +/− 0.1 ft of working grade El. 750.0 ft for all piles prior to butt cutoff or splice, consistent with fill acceptance at working grade.
+10 | Distribution: original filed with Rowan Bay Constructors, Inc. project file (Job No. RBC-2025-047); copies transmitted to Thelbridge Project Management Services (Owner's Representative), attention Adrian Vance; and to Calloway Braddock Structural Engineers, LLC (EOR), attention Gregory Nash, PE. PDA operator reports transmitted separately.
+
+===== SHEET Signatures (19x2) =====
+Signatures & Certification | 
+Record No. RBC-BB-PIR-2025 | 
+Records prepared and certified true and complete by (Piling Crew) | 
+Signature: | /s/ R. Delacroix, Piling Foreman
+Name | R. Delacroix
+Title | Piling Foreman
+Company | Rowan Bay Constructors, Inc.
+Field phone | (614) 555-0192 x822
+Date of signature | 11/21/2025
+Countersigned by (General Contractor Superintendent) | 
+Signature: | /s/ Marcus Whitfield, Superintendent
+Name | Marcus Whitfield
+Title | Superintendent
+Company | Rowan Bay Constructors, Inc.
+Field trailer | (614) 555-0192 x811
+Email | mwhitfield@rowanbay.com
+Date of signature | 11/21/2025

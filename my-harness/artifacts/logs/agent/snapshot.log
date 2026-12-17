@@ -1,0 +1,71 @@
+Running populate hook for: calendar_v2...
+Running populate hook for: excel_v2...
+Running populate hook for: freecad_mcp...
+Running populate hook for: mysql...
+Running populate hook for: nextcloud_browser...
+Running populate hook for: nextcloud_mcp...
+Running populate hook for: openproject...
+Running populate hook for: openproject_mcp...
+Running populate hook for: powerpoint_v2...
+Running populate hook for: wiki_js...
+Running populate hook for: word_v2...
+Projects path: /.apps_data/freecad_mcp/projects
+No snapshot needed - projects are stored directly in STATE_LOCATION
+Project files:
+No snapshot export required: .xlsx/.csv state lives in /filesystem, captured by the platform filesystem subsystem
+No snapshot export required: .pptx state lives in /filesystem, captured by the platform filesystem subsystem
+No snapshot step required for MCP server
+Populate hook completed: calendar_v2 (exit=0)
+No snapshot needed
+Populate hook completed: excel_v2 (exit=0)
+Populate hook completed: nextcloud_mcp (exit=0)
+No snapshot export required: .docx state lives in /filesystem, captured by the platform filesystem subsystem
+Populate hook completed: powerpoint_v2 (exit=0)
+=== Snapshotting Nextcloud data ===
+Populate hook completed: openproject_mcp (exit=0)
+Populate hook completed: freecad_mcp (exit=0)
+Populate hook completed: word_v2 (exit=0)
+=== Snapshotting OpenProject ===
+  Target: /.apps_data/openproject
+=== Snapshotting Wiki.js ===
+  Target: /.apps_data/wiki_js
+Running as user: root
+Export location: /.apps_data/nextcloud_browser
+Exporting PostgreSQL database...
+Exporting PostgreSQL database...
+Exporting database...
+Database exported (1004K)
+Exporting Wiki.js data...
+Data exported (16K)
+Config exported
+
+=== Snapshot Complete ===
+Contents of /.apps_data/wiki_js:
+total 1012K
+-rw-r--r-- 1 root root           298 Dec 16 23:01 config.yml
+drwxrwxrwx 5 1001 model_denied  4.0K Dec 16 22:46 data
+-rw-r--r-- 1 root root         1003K Dec 16 23:01 wiki_dump.sql
+Populate hook completed: wiki_js (exit=0)
+  saved: /.apps_data/nextcloud_browser/database_dump.sql (2.2M)
+Exporting SQLite database...
+Populate hook completed: mysql (exit=0)
+Database exported (1.2M)
+No uploaded files to export
+
+=== Snapshot Complete ===
+Contents of /.apps_data/openproject:
+total 1.2M
+-rw-r--r-- 1 root root 1.2M Dec 16 23:01 openproject_dump.sql
+Populate hook completed: openproject (exit=0)
+SQLite database exported to /.apps_data/nextcloud_browser/nextcloud.db
+SQLite database exported to /.apps_data/nextcloud_browser/nextcloud.db
+Exporting admin files...
+  saved: /.apps_data/nextcloud_browser/files/ (38M)
+Exporting owner files...
+=== Snapshot complete ===
+total 3.9M
+-rw-r--r--  1 root     root     2.2M Dec 16 23:01 database_dump.sql
+drwxrwx---  6 www-data www-data 4.0K Dec 16 22:48 files
+-rw-r--r--  1 root     root     1.8M Dec 16 23:01 nextcloud.db
+drwxr-xr-x 36 root     root     4.0K Dec 16 23:01 user_files
+Populate hook completed: nextcloud_browser (exit=0)

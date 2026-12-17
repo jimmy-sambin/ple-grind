@@ -1,0 +1,128 @@
+
+===== PAGE 1 =====
+WEXBRIDGE STEEL MILL,
+INC.
+6800 Industrial Parkway
+Lorain, OH 44053
+Phone: (440) 555-0248
+wexbridgesteel.com
+Mill Certification
+06/26/2026
+MTR#: WSM-2026-06-4L2288
+Lot #: 2026-0710
+Heat #: 4L2288
+BOL #: BOL-WSM-206841
+Sold To:
+Rowan Bay Constructors, Inc.
+4400 Alum Creek Drive
+Columbus, OH 43207 US
+Ship To:
+Birchwood Village — Package A Site
+1802 Larchwood Avenue
+Columbus, OH 43210 US
+C/O Rowan Bay Constructors — Receiving
+Customer PO#
+RBC-PO-2026-1148
+Sales Order #
+WSM-SO-2026-04471
+Product Group
+Reinforcing Bar
+Product #
+4062088
+Grade
+A706 Gr 60 (weldable)
+Lot #
+2026-0710
+Size
+#8
+Heat #
+4L2288
+BOL #
+BOL-WSM-206841
+Load #
+4L2288-A
+Bundle Count
+4
+Length
+60' 0"  [720"]
+Description: Rebar #8 / 25 mm ASTM A706/A706M-22 Grade 60, deformed, low-alloy, weldable — 60' 0"
+Production Date
+06/22/2026
+Qty Shipped LBS
+32,040
+Product Country of Origin
+United States
+Qty Shipped EA
+200
+I hereby certify that the material described herein has been manufactured, sampled, tested, and inspected in accordance with the specification and standard listed
+below and that it satisfies those requirements.
+Melt Country of Origin: United States    Melting Date: 06/18/2026
+Chemical Analysis (Ladle) — Percent by Mass
+C (%)
+Mn (%)
+P (%)
+S (%)
+Si (%)
+Cu (%)
+Ni (%)
+Cr (%)
+Mo (%)
+V (%)
+0.28
+1.30
+0.020
+0.030
+0.45
+0.20
+0.10
+0.15
+0.03
+0.02
+Carbon Equivalent (per ASTM A706/A706M: CE = %C + %Mn/6 + %Cu/40 + %Ni/20 + %Cr/10 – %Mo/50 – %V/10): CE = 0.52 %
+Tensile Testing
+Yield (PSI)
+Tensile (PSI)
+Elongation in 8" (%)
+(1)
+71,200
+96,100
+15
+Mechanical
+Average Deformation Height (IN)
+Bend Test
+(1)
+0.062
+Pass
+Other Test Results
+Weight Percent Variance (%):  −1.85
+Tensile / Yield Ratio:  1.35
+Certified Conformance
+CERTIFIED CONFORMS TO ASTM A706/A706M-22 GRADE 60
+The heat identified above satisfies the requirements of ASTM A706/A706M-22 for Grade 60 low-alloy deformed reinforcing bar, including specifically the following:
+•
+Actual yield strength within the 60,000 – 78,000 psi range: 71,200 psi — WITHIN RANGE
+•
+Tensile-to-yield ratio not less than 1.25: T/Y = 1.35 — ≥ 1.25
+•
+Carbon equivalent not more than 0.55 %: CE = 0.52 % — ≤ 0.55 %
+•
+Elongation in 8 in. not less than the applicable minimum for #8 bar: 15 % — meets minimum
+•
+180° bend test on full section around specified pin: Satisfactory — no cracks or fractures observed
+Bars bear the mill mark "WSM", the size marking "8", the grade marking "60", and the letter "W" identifying low-alloy weldable bar in accordance with ASTM
+A706/A706M.
+Comments
+ASTM A706/A706M-22 Grade 60 (Weldable, low-alloy). Heat #4L2288, Lot #2026-0710, bar size #8, 4 bundles supplied under this certificate.
+Wexbridge Steel Mill, Inc. is in compliance with and certified to: ISO 9001:2015 and ISO 14001:2015. All manufacturing processes of the steel materials in this
+product, including melting, casting, and hot rolling, have occurred within the United States. Mercury not intentionally added at any point during manufacture or
+testing of this product. No weld repair was performed.
+Material meets the requirements of the purchase order and has been produced under the Wexbridge Steel Mill Quality Manual. Mill Certificate complies with EN
+10204 – 3.1.
+Material and Mill Certification are in full compliance with the American Iron and Steel requirement as mandated in EPA's State Revolving Fund Programs and
+complies with the Buy America Act and FTA Buy America Requirements (49 C.F.R. Part 661 & 23 CFR Part 635.410).
+Certified by:
+Nolan H. Verbruck
+Quality Assurance Manager — Metallurgy
+Wexbridge Steel Mill, Inc.
+Signature on file · Date: 06/26/2026
+Page 1 of 1 — Heat 4L2288

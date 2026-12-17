@@ -1,0 +1,1304 @@
+{
+  "job": "2201-03",
+  "memo_date": "2026-10-31",
+  "inputs": {
+    "el_basin_bottom": {
+      "value": 2851.0,
+      "units": "ft",
+      "source": "Sheet C-9 Storage Summary Table; Sheet C-6 basin plan callouts"
+    },
+    "el_wsel_100": {
+      "value": 2857.91,
+      "units": "ft",
+      "source": "Sheet C-9 Storage Summary Table (100-yr WSEL); MDS Rev.1 App. D-1/D-2"
+    },
+    "el_spillway_crest": {
+      "value": 2858.5,
+      "units": "ft",
+      "source": "Sheet C-9 Detail - Emergency Spillway (Weir); Sheet C-6 plan callout"
+    },
+    "el_top_of_berm": {
+      "value": 2859.2,
+      "units": "ft",
+      "source": "Sheet C-9 Storage Summary Table / Basin Note 4; Sheet C-6 plan callout"
+    },
+    "el_apron_outfall": {
+      "value": 2853.0,
+      "units": "ft",
+      "source": "Sheet C-9 Detail - Emergency Spillway, downstream apron callout"
+    },
+    "weir_length": {
+      "value": 20.0,
+      "units": "ft",
+      "source": "Sheet C-9 Detail - Emergency Spillway, 'Weir length: 20 ft (along berm)'"
+    },
+    "weir_width_flow": {
+      "value": 6.0,
+      "units": "ft",
+      "source": "Sheet C-9 Detail - Emergency Spillway, 'Weir width: 6 ft (in direction of flow)'"
+    },
+    "apron_length_flow": {
+      "value": 15.0,
+      "units": "ft",
+      "source": "Sheet C-9 Detail - Emergency Spillway, '15 ft x 20 ft grouted rip-rap'"
+    },
+    "apron_width": {
+      "value": 20.0,
+      "units": "ft",
+      "source": "Sheet C-9 Detail - Emergency Spillway, '15 ft x 20 ft grouted rip-rap'"
+    },
+    "apron_d50": {
+      "value": 12.0,
+      "units": "in",
+      "source": "Sheet C-9 Detail - Emergency Spillway, 'D50 = 12 in'"
+    },
+    "basin_top_width_ns": {
+      "value": 195.0,
+      "units": "ft",
+      "source": "Sheet C-9 Section B-B', basin width at top of berm"
+    },
+    "basin_bottom_width_ns": {
+      "value": 129.0,
+      "units": "ft",
+      "source": "Sheet C-9 Section B-B', basin width at basin bottom"
+    },
+    "basin_top_length_ew": {
+      "value": 293.0,
+      "units": "ft",
+      "source": "Sheet C-6 basin plan callout, 'approximately 293 ft x 195 ft at top-of-berm'"
+    },
+    "side_slope_interior_hv": {
+      "value": 4.0,
+      "units": "H:1V",
+      "source": "Sheet C-6; Sheet C-9 Section B-B'"
+    },
+    "basin_top_area": {
+      "value": 57180.0,
+      "units": "sf",
+      "source": "Sheet C-9 Storage Summary Table, contour 2,859.20"
+    },
+    "q_phase3_peak_inflow": {
+      "value": 88.4,
+      "units": "cfs",
+      "source": "MDS Rev.1 (02/2022) Appendix C-2 'Routed peak to basin' Phase 3; Phase 3 Hydrology Worksheet, Peak Flows cell B13"
+    },
+    "q_phase3_peak_outflow": {
+      "value": 27.9,
+      "units": "cfs",
+      "source": "MDS Rev.1 Appendix D-1 'Peak outflow' Phase 3; Appendix D-2 at el. 2,857.91"
+    },
+    "q_outlet_at_crest": {
+      "value": 41.5,
+      "units": "cfs",
+      "source": "MDS Rev.1 Appendix D-2, el. 2,858.50 (Emergency spillway crest) row"
+    },
+    "q_outfall_cap": {
+      "value": 78.0,
+      "units": "cfs",
+      "source": "MDS Rev.1 Section 5.2; CCRFCD acceptance letter 02/28/2022 (Shared Outfall Allowance)"
+    },
+    "storage_allocated": {
+      "value": 6.4,
+      "units": "ac-ft",
+      "source": "MDS Rev.1 Table 4-1; CCRFCD acceptance letter 02/28/2022 (Detention Allocations)"
+    },
+    "impervious_phase3": {
+      "value": 42.0,
+      "units": "%",
+      "source": "MDS Rev.1 Table 3-1 / Table 4-1; Sheet C-1 note (42%)"
+    },
+    "phase3_area": {
+      "value": 40.0,
+      "units": "ac",
+      "source": "MDS Rev.1 Table 4-1 (40.0 ac); Sheet C-1 Phase 3 area note; Sheet C-4 note"
+    },
+    "depth_100_6": {
+      "value": 2.38,
+      "units": "in",
+      "source": "MDS Rev.1 Section 3.1 and Appendix A; Sheet C-1 General Note 3"
+    },
+    "depth_100_24": {
+      "value": 3.18,
+      "units": "in",
+      "source": "MDS Rev.1 Section 3.1 and Appendix A; Sheet C-1 General Note 3"
+    },
+    "windmill_half_street": {
+      "value": 20.0,
+      "units": "ft",
+      "source": "Sheet C-2 boundary callout, Windmill Ln. 'existing 40-foot half right-of-way' (20 ft of pavement per half-street)"
+    }
+  },
+  "criteria": {
+    "freeboard_min": {
+      "value": 1.0,
+      "units": "ft",
+      "source": "Sheet C-9 Basin Note 4 (CCRFCD minimum freeboard requirement of 1.0 ft); CC-PW Phase 2 first-round comment G-3 dated 09/28/2022 ('Freeboard shall be a minimum of 1.0 ft above the design HGL and shall be dimensioned')"
+    },
+    "weir_C": {
+      "value": 3.0,
+      "units": "dimensionless",
+      "source": "Broad-crested weir, Q = C L H^1.5 in U.S. customary units; C = 3.0 adopted (lower end of the conventional 3.0-3.3 range). CCRFCD manual edition itself is not in the project file - to be cited at resubmittal."
+    },
+    "weir_C_hi": {
+      "value": 3.3,
+      "units": "dimensionless",
+      "source": "upper-end sensitivity for the same relation"
+    },
+    "sg_stone": {
+      "value": 2.65,
+      "units": "dimensionless",
+      "source": "specific gravity of rip-rap stone, engineering practice value (not stated in the record set)"
+    },
+    "isbash_C": {
+      "value": 0.86,
+      "units": "dimensionless",
+      "source": "Isbash stone-stability coefficient for rock on a slope (engineering practice)"
+    },
+    "gutter_n": {
+      "value": 0.016,
+      "units": "dimensionless",
+      "source": "gutter roughness, concrete curb and gutter (engineering practice)"
+    },
+    "gutter_Sx": {
+      "value": 0.02,
+      "units": "ft/ft",
+      "source": "Sheet C-4 grading callout, 'Cross-slope of streets set at 2% from crown to gutter'"
+    },
+    "gutter_K": {
+      "value": 0.56,
+      "units": "dimensionless",
+      "source": "triangular gutter spread equation Q = (K/n) Sx^(5/3) S^(1/2) T^(8/3), K = 0.56 (U.S. customary)"
+    }
+  },
+  "results": {
+    "freeboard_wsel_to_tob": {
+      "value": 1.2899999999999636,
+      "units": "ft",
+      "note": "top of berm 2,859.20 - 100-yr WSEL 2,857.91"
+    },
+    "freeboard_wsel_to_crest": {
+      "value": 0.5900000000001455,
+      "units": "ft",
+      "note": "spillway crest 2,858.50 - 100-yr WSEL 2,857.91"
+    },
+    "head_available_above_crest": {
+      "value": 0.6999999999998181,
+      "units": "ft",
+      "note": "top of berm 2,859.20 - spillway crest 2,858.50"
+    },
+    "crest_above_basin_bottom": {
+      "value": 7.5,
+      "units": "ft",
+      "note": "spillway crest 2,858.50 - basin bottom 2,851.00"
+    },
+    "drop_crest_to_apron": {
+      "value": 5.5,
+      "units": "ft",
+      "note": "spillway crest 2,858.50 - apron 2,853.00"
+    },
+    "tob_above_basin_bottom": {
+      "value": 8.199999999999818,
+      "units": "ft",
+      "note": "2,859.20 - 2,851.00"
+    },
+    "freeboard_criterion": {
+      "value": 1.0,
+      "units": "ft",
+      "note": "Sheet C-9 Basin Note 4 (CCRFCD minimum freeboard requirement of 1.0 ft); CC-PW Phase 2 first-round comment G-3 dated 09/28/2022 ('Freeboard shall be a minimum of 1.0 ft above the design HGL and shall be dimensioned')"
+    },
+    "freeboard_margin": {
+      "value": 0.2899999999999636,
+      "units": "ft",
+      "note": "provided minus required"
+    },
+    "freeboard_compliant": {
+      "value": true,
+      "units": "-",
+      "note": "against 1.00 ft criterion"
+    },
+    "crest_offset_stated_max": {
+      "value": 0.71,
+      "units": "ft",
+      "note": "largest stated crest offset on C-9"
+    },
+    "crest_offset_error_max": {
+      "value": 0.11999999999985445,
+      "units": "ft",
+      "note": "largest departure of a stated crest offset from the elevation difference"
+    },
+    "berm_to_crest_stated": {
+      "value": 0.7,
+      "units": "ft",
+      "note": "Sheet C-9 Basin Note 5"
+    },
+    "berm_to_crest_stated_ok": {
+      "value": true,
+      "units": "-",
+      "note": "stated 0.70 ft vs computed 0.70 ft"
+    },
+    "weir_C": {
+      "value": 3.0,
+      "units": "-",
+      "note": "adopted broad-crested coefficient"
+    },
+    "weir_length_drawn": {
+      "value": 20.0,
+      "units": "ft",
+      "note": "Sheet C-9"
+    },
+    "weir_capacity_drawn": {
+      "value": 35.139721114417476,
+      "units": "cfs",
+      "note": "Q = C L H^1.5 with H = 0.70 ft (top of berm)"
+    },
+    "weir_capacity_drawn_C33": {
+      "value": 38.65369322585923,
+      "units": "cfs",
+      "note": "same with C = 3.3 sensitivity"
+    },
+    "weir_capacity_ratio_drawn": {
+      "value": 0.3975081574029126,
+      "units": "-",
+      "note": "drawn capacity / required capacity"
+    },
+    "weir_capacity_deficit": {
+      "value": 53.26027888558253,
+      "units": "cfs",
+      "note": "required minus drawn capacity"
+    },
+    "weir_capacity_deficit_ratio": {
+      "value": 0.6024918425970874,
+      "units": "-",
+      "note": "deficit as a fraction of the requirement"
+    },
+    "weir_capacity_ratio_drawn_C33": {
+      "value": 0.43725897314320394,
+      "units": "-",
+      "note": "sensitivity ratio with C = 3.3"
+    },
+    "required_capacity_sensitivity": [
+      {
+        "basis": "Spillway passes the full Phase 3 peak inflow, principal outlet inoperable (basis adopted)",
+        "q_required_cfs": 88.4,
+        "basis_value": "MDS App. C-2 'Routed peak to basin' 88.4 cfs",
+        "L_required_ft": 50.31343288819122,
+        "L_required_round2_ft": 52.0,
+        "drawn_capacity_cfs": 35.139721114417476,
+        "deficit_cfs": 53.26027888558253,
+        "drawing_adequate": false
+      },
+      {
+        "basis": "Spillway makes up the difference between the design inflow and the outlet works capacity at the 100-yr WSEL",
+        "q_required_cfs": 60.50000000000001,
+        "basis_value": "88.4 - 27.9 = 60.5 cfs (MDS App. C-2 / D-1)",
+        "L_required_ft": 34.43396707845667,
+        "L_required_round2_ft": 36.0,
+        "drawn_capacity_cfs": 35.139721114417476,
+        "deficit_cfs": 25.36027888558253,
+        "drawing_adequate": false
+      },
+      {
+        "basis": "Spillway makes up the difference at the crest elevation",
+        "q_required_cfs": 46.900000000000006,
+        "basis_value": "88.4 - 41.5 = 46.9 cfs (MDS App. C-2 / D-2)",
+        "L_required_ft": 26.693438941811863,
+        "L_required_round2_ft": 28.0,
+        "drawn_capacity_cfs": 35.139721114417476,
+        "deficit_cfs": 11.76027888558253,
+        "drawing_adequate": false
+      }
+    ],
+    "weir_length_required": {
+      "value": 50.31343288819122,
+      "units": "ft",
+      "note": "L = Q/(C H^1.5), Q = 88.4 cfs, H = 0.70 ft"
+    },
+    "weir_length_adopted": {
+      "value": 52.0,
+      "units": "ft",
+      "note": "rounded up to the next 2 ft above L_required"
+    },
+    "weir_capacity_adopted": {
+      "value": 91.36327489748544,
+      "units": "cfs",
+      "note": "C L H^1.5 at L = adopted length"
+    },
+    "weir_capacity_adopted_margin": {
+      "value": 2.9632748974854337,
+      "units": "cfs",
+      "note": "adopted capacity minus required"
+    },
+    "weir_capacity_adopted_ratio": {
+      "value": 1.0335212092475727,
+      "units": "-",
+      "note": "adopted capacity / required"
+    },
+    "weir_length_increase": {
+      "value": 32.0,
+      "units": "ft",
+      "note": "adopted minus drawn length"
+    },
+    "east_berm_top_length": {
+      "value": 195.0,
+      "units": "ft",
+      "note": "east berm length at top of berm (basin width N-S, Sheet C-9 Section B-B'); adopted weir fits within it"
+    },
+    "weir_fits_east_berm": {
+      "value": true,
+      "units": "-",
+      "note": "adopted length vs 195 ft berm"
+    },
+    "freeboard_reserve_volume": {
+      "value": 0.7199999999999998,
+      "units": "ac-ft",
+      "note": "Sheet C-9 storage table: 7.12 at crest less 6.40 at 100-yr WSEL"
+    },
+    "freeboard_reserve_volume_sfft": {
+      "value": 31363.19999999999,
+      "units": "sf-ft",
+      "note": "same volume converted"
+    },
+    "net_inflow_at_crest": {
+      "value": 46.900000000000006,
+      "units": "cfs",
+      "note": "88.4 cfs inflow less 41.5 cfs outlet works at crest (MDS App. D-2)"
+    },
+    "reserve_fill_time": {
+      "value": 668.7249466950957,
+      "units": "s",
+      "note": "instantaneous worst case at peak net inflow (not a routing result)"
+    },
+    "reserve_fill_time_min": {
+      "value": 11.145415778251595,
+      "units": "min",
+      "note": "same in minutes"
+    },
+    "q_combined_at_tob": {
+      "value": 76.63972111441748,
+      "units": "cfs",
+      "note": "outlet works at crest 41.5 cfs (MDS App. D-2; no value is rated above 2,858.50) + drawn spillway capacity"
+    },
+    "q_combined_at_tob_shortfall": {
+      "value": 11.760278885582522,
+      "units": "cfs",
+      "note": "88.4 cfs inflow less combined discharge"
+    },
+    "unit_discharge_adopted": {
+      "value": 1.7000000000000002,
+      "units": "cfs/ft",
+      "note": "88.4 cfs / 52 ft crest"
+    },
+    "crest_critical_depth": {
+      "value": 0.4477277270359092,
+      "units": "ft",
+      "note": "yc = (q^2/g)^(1/3)"
+    },
+    "crest_critical_velocity": {
+      "value": 3.7969504619571053,
+      "units": "fps",
+      "note": "q/yc"
+    },
+    "specific_energy_apron": {
+      "value": 6.171591590553864,
+      "units": "ft",
+      "note": "yc + vc^2/2g + (crest - apron elevation)"
+    },
+    "apron_entry_depth": {
+      "value": 0.08587168953840449,
+      "units": "ft",
+      "note": "energy-equation solution q = y sqrt(2g(E-y))"
+    },
+    "apron_entry_velocity": {
+      "value": 19.796978598397175,
+      "units": "fps",
+      "note": "q/y1"
+    },
+    "apron_entry_froude": {
+      "value": 11.905454342504623,
+      "units": "-",
+      "note": "v1/sqrt(g y1)"
+    },
+    "apron_conjugate_depth": {
+      "value": 1.4035107275578929,
+      "units": "ft",
+      "note": "y2 = y1/2 (sqrt(1+8F1^2)-1)"
+    },
+    "apron_required_tailwater": {
+      "value": 1.4035107275578929,
+      "units": "ft",
+      "note": "minimum tailwater for a stable jump = conjugate depth"
+    },
+    "jump_length": {
+      "value": 9.091709362334472,
+      "units": "ft",
+      "note": "6.9 (y2 - y1)"
+    },
+    "apron_length_required": {
+      "value": 10.495220089892364,
+      "units": "ft",
+      "note": "jump length + one conjugate depth"
+    },
+    "apron_length_drawn": {
+      "value": 15.0,
+      "units": "ft",
+      "note": "Sheet C-9, 15 ft in the direction of flow"
+    },
+    "apron_length_shortfall": {
+      "value": -4.5047799101076365,
+      "units": "ft",
+      "note": "required minus drawn"
+    },
+    "apron_length_adequate": {
+      "value": true,
+      "units": "-",
+      "note": "drawn vs required"
+    },
+    "apron_is_stilling_basin": {
+      "value": false,
+      "units": "-",
+      "note": "Sheet C-9 detail is a flat 15 ft x 20 ft grouted rip-rap apron: no depression, no end sill, no baffle, no defined tailwater"
+    },
+    "apron_basin_length_min": {
+      "value": 15.0,
+      "units": "ft",
+      "note": "required depressed-basin length = greater of the drawn 15 ft and the computed 10.50 ft"
+    },
+    "apron_basin_width_min": {
+      "value": 52.0,
+      "units": "ft",
+      "note": "basin/apron width to match the adopted 52 ft crest between training walls"
+    },
+    "apron_width_drawn": {
+      "value": 20.0,
+      "units": "ft",
+      "note": "Sheet C-9, 20 ft across"
+    },
+    "apron_width_shortfall": {
+      "value": 32.0,
+      "units": "ft",
+      "note": "adopted crest length less drawn apron width"
+    },
+    "d50_drawn": {
+      "value": 12.0,
+      "units": "in",
+      "note": "Sheet C-9"
+    },
+    "d50_allowable_velocity": {
+      "value": 8.865094246537934,
+      "units": "fps",
+      "note": "Isbash, C = 0.86, SG = 2.65, D50 = 1.0 ft"
+    },
+    "velocity_demand_ratio": {
+      "value": 2.2331379732514907,
+      "units": "-",
+      "note": "apron entry velocity / allowable for the drawn stone"
+    },
+    "d50_required_unbounded": {
+      "value": 4.986905207577776,
+      "units": "ft",
+      "note": "D50 to hold the computed velocity as loose rock"
+    },
+    "d50_required_unbounded_in": {
+      "value": 59.84286249093331,
+      "units": "in",
+      "note": "same in inches"
+    },
+    "stone_adequate": {
+      "value": false,
+      "units": "-",
+      "note": "drawn D50 vs computed velocity"
+    },
+    "basin_bottom_width_computed": {
+      "value": 129.40000000000146,
+      "units": "ft",
+      "note": "195 - 2 x 4 x 8.20 (4H:1V interior slopes)"
+    },
+    "basin_bottom_width_stated": {
+      "value": 129.0,
+      "units": "ft",
+      "note": "Sheet C-9 Section B-B'"
+    },
+    "basin_bottom_width_diff": {
+      "value": 0.4000000000014552,
+      "units": "ft",
+      "note": "computed minus stated"
+    },
+    "storage_geom_wsel": {
+      "value": 6.393834125374883,
+      "units": "ac-ft",
+      "note": "frustum integration 2,851.00 to 2,857.91 (4H:1V)"
+    },
+    "storage_geom_crest": {
+      "value": 7.11597107438027,
+      "units": "ac-ft",
+      "note": "frustum integration to 2,858.50"
+    },
+    "storage_geom_tob": {
+      "value": 8.012328680746739,
+      "units": "ac-ft",
+      "note": "frustum integration to 2,859.20"
+    },
+    "storage_table_wsel": {
+      "value": 6.4,
+      "units": "ac-ft",
+      "note": "Sheet C-9 storage table at 2,857.91"
+    },
+    "storage_geom_wsel_diff_pct": {
+      "value": -0.09634179101745965,
+      "units": "%",
+      "note": "geometry check vs table"
+    },
+    "storage_table_tob": {
+      "value": 8.02,
+      "units": "ac-ft",
+      "note": "Sheet C-9 storage table at 2,859.20"
+    },
+    "storage_geom_tob_diff_pct": {
+      "value": -0.09565235976634014,
+      "units": "%",
+      "note": "geometry check vs table"
+    },
+    "storage_allocated": {
+      "value": 6.4,
+      "units": "ac-ft",
+      "note": "MDS Table 4-1 / CCRFCD letter"
+    },
+    "storage_table_design_volume_ok": {
+      "value": true,
+      "units": "-",
+      "note": "table volume at the 100-yr WSEL equals the accepted Phase 3 allocation"
+    },
+    "gutter_spread": [
+      {
+        "grade": 0.005,
+        "spread_ft": 44.07511556013983,
+        "pavement_half_street_ft": 20.0,
+        "ratio_to_half_street": 2.2037557780069914,
+        "within_half_street": false
+      },
+      {
+        "grade": 0.01,
+        "spread_ft": 38.703508460599195,
+        "pavement_half_street_ft": 20.0,
+        "ratio_to_half_street": 1.9351754230299598,
+        "within_half_street": false
+      },
+      {
+        "grade": 0.02,
+        "spread_ft": 33.98656017397681,
+        "pavement_half_street_ft": 20.0,
+        "ratio_to_half_street": 1.6993280086988407,
+        "within_half_street": false
+      }
+    ],
+    "gutter_spread_1pct": {
+      "value": 38.703508460599195,
+      "units": "ft",
+      "note": "88.4 cfs, n=0.016, Sx=2%, S=1.0%"
+    },
+    "gutter_half_street": {
+      "value": 20.0,
+      "units": "ft",
+      "note": "Sheet C-2: Windmill Ln. existing 40-ft half right-of-way"
+    },
+    "gutter_spread_ratio_1pct": {
+      "value": 1.9351754230299598,
+      "units": "-",
+      "note": "required spread / available half-street pavement"
+    },
+    "q_outfall_cap": {
+      "value": 78.0,
+      "units": "cfs",
+      "note": "MDS Section 5.2 / CCRFCD letter 02/28/2022"
+    },
+    "q_spillway_vs_cap": {
+      "value": 1.1333333333333333,
+      "units": "-",
+      "note": "design spillway discharge / accepted shared-outfall allowance"
+    },
+    "q_inflow_vs_cap": {
+      "value": 1.1333333333333333,
+      "units": "-",
+      "note": "Phase 3 peak inflow / outfall allowance"
+    },
+    "prelim_departures": [
+      {
+        "item": "Impervious cover assumption",
+        "prelim": "65 %",
+        "prelim_source": "DSR_Ph3_Detention_Calc_prelim.xlsx, Inputs cell B30, 09/25/2026",
+        "accepted": "42 %",
+        "accepted_source": "MDS Table 4-1 / Table 3-1; C-1 note"
+      },
+      {
+        "item": "100-yr 6-hr rainfall depth",
+        "prelim": "2.42 in",
+        "prelim_source": "Detention_Calc_prelim Inputs cell C25",
+        "accepted": "2.38 in",
+        "accepted_source": "MDS Section 3.1 / Appendix A"
+      },
+      {
+        "item": "Composite tributary area",
+        "prelim": "66.5 ac",
+        "prelim_source": "Detention_Calc_prelim Detention Sizing cell B7",
+        "accepted": "40.0 ac",
+        "accepted_source": "MDS Table 4-1; C-1 note"
+      },
+      {
+        "item": "Design release rate",
+        "prelim": "6.0 cfs",
+        "prelim_source": "Detention_Calc_prelim Detention Sizing cell B15",
+        "accepted": "27.9 cfs routed / 78 cfs cap",
+        "accepted_source": "MDS Appendix D-1; Section 5.2"
+      },
+      {
+        "item": "Required detention volume",
+        "prelim": "8.1 ac-ft",
+        "prelim_source": "Detention_Calc_prelim Detention Sizing cell C41",
+        "accepted": "6.4 ac-ft",
+        "accepted_source": "MDS Table 4-1; CCRFCD letter"
+      }
+    ],
+    "prelim_volume_over_allocation": {
+      "value": 1.6999999999999993,
+      "units": "ac-ft",
+      "note": "preliminary worksheet requirement less the accepted Phase 3 allocation"
+    },
+    "prelim_volume_ratio": {
+      "value": 1.2656249999999998,
+      "units": "-",
+      "note": "preliminary requirement / accepted allocation"
+    },
+    "crest_offset_error_in": {
+      "value": 1.4399999999982533,
+      "units": "in",
+      "note": "largest stated-offset error converted to inches"
+    },
+    "weir_capacity_ratio_drawn_pct": {
+      "value": 39.75081574029126,
+      "units": "%",
+      "note": "drawn capacity as a percentage of requirement"
+    },
+    "weir_capacity_deficit_pct": {
+      "value": 60.24918425970874,
+      "units": "%",
+      "note": "deficit as a percentage of requirement"
+    },
+    "weir_capacity_adopted_pct": {
+      "value": 103.35212092475727,
+      "units": "%",
+      "note": "adopted capacity as a percentage of requirement"
+    },
+    "q_spillway_pct_of_cap": {
+      "value": 113.33333333333333,
+      "units": "%",
+      "note": "spillway discharge as a percentage of the accepted shared-outfall allowance"
+    },
+    "wsel_above_bottom": {
+      "value": 6.9099999999998545,
+      "units": "ft",
+      "note": "100-yr WSEL 2,857.91 less basin bottom 2,851.00"
+    },
+    "hgl_freeboard_criterion": {
+      "value": 0.5,
+      "units": "ft",
+      "note": "Phase 3 Storm Drain HGL worksheet, Inputs row 32 (CCRFCD minimum at junction structures)"
+    },
+    "hgl_velocity_limit": {
+      "value": 15.0,
+      "units": "fps",
+      "note": "Phase 3 Storm Drain HGL worksheet, HGL Summary row 31 (CCRFCD limit for RCP)"
+    },
+    "parcel_e_area": {
+      "value": 2.04,
+      "units": "ac",
+      "note": "FM-26-100290 Sheet 4, Common-Area Parcel 'E' detention facility"
+    },
+    "outfall_stub_invert": {
+      "value": 2850.75,
+      "units": "ft",
+      "note": "Sheet C-6 note (cited to the Phase 2 as-builts; not found in RD-1 through RD-5)"
+    },
+    "sd1_outfall_invert": {
+      "value": 2830.67,
+      "units": "ft",
+      "note": "Phase 2 Record Drawings RD-2 as-built invert table, structure SD-1"
+    },
+    "sb_area_sum": {
+      "value": 42.05,
+      "units": "ac",
+      "note": "Phase 3 Hydrology Worksheet, Tributary Area Breakdown note 5 (SB-1 to SB-12)"
+    },
+    "sb_row_excess": {
+      "value": 2.05,
+      "units": "ac",
+      "note": "same note: half-width right-of-way included in the SB drainage areas"
+    },
+    "orifice_height": {
+      "value": 12.0,
+      "units": "in",
+      "note": "Sheet C-9 outlet detail (12 in x 18 in orifice plate)"
+    },
+    "orifice_width": {
+      "value": 18.0,
+      "units": "in",
+      "note": "Sheet C-9 outlet detail"
+    },
+    "orifice_center": {
+      "value": 2851.5,
+      "units": "ft",
+      "note": "Sheet C-9 outlet detail (centre of opening)"
+    },
+    "trash_rack_spacing": {
+      "value": 6.0,
+      "units": "in",
+      "note": "Sheet C-9 outlet detail (5/8 in bars at 6 in o.c.)"
+    },
+    "fill_compaction": {
+      "value": 95.0,
+      "units": "%",
+      "note": "Geotechnical report Section 6.2 (95% of ASTM D1557)"
+    },
+    "fill_lift": {
+      "value": 8.0,
+      "units": "in",
+      "note": "Geotechnical report Section 6.2 (8 in loose lifts)"
+    },
+    "prelim_impervious": {
+      "value": 65.0,
+      "units": "%",
+      "note": "DSR_Ph3_Detention_Calc_prelim.xlsx, Inputs cell B30"
+    },
+    "prelim_depth_6hr": {
+      "value": 2.42,
+      "units": "in",
+      "note": "same workbook, Inputs cell C25"
+    },
+    "prelim_area": {
+      "value": 66.5,
+      "units": "ac",
+      "note": "same workbook, Detention Sizing cell B7"
+    },
+    "prelim_release": {
+      "value": 6.0,
+      "units": "cfs",
+      "note": "same workbook, Detention Sizing cell B15"
+    },
+    "prelim_volume": {
+      "value": 8.1,
+      "units": "ac-ft",
+      "note": "same workbook, Detention Sizing cell C41"
+    },
+    "cost_lines": [
+      {
+        "line": "Weir crest extension: articulated concrete block, 32 ft x 6 ft",
+        "unit": "SY",
+        "quantity": 21.333333333333332,
+        "item": "2.43",
+        "unit_price": 128.0,
+        "price_unit": "$/SY",
+        "extended": 2730.6666666666665,
+        "price_basis": "Grouted riprap, D50 = 18 inches - used as the priced proxy for the 12 in x 18 in articulated concrete block (no ACB item in the schedule)"
+      },
+      {
+        "line": "Stilling-basin apron protection increase (grouted riprap D50 = 18 in)",
+        "unit": "SY",
+        "quantity": 27.305716074933656,
+        "item": "2.43",
+        "unit_price": 128.0,
+        "price_unit": "$/SY",
+        "extended": 3495.131657591508,
+        "price_basis": "Grouted riprap, D50 = 18 inches - used as the priced proxy for the 12 in x 18 in articulated concrete block (no ACB item in the schedule)"
+      },
+      {
+        "line": "Stilling-basin excavation, depressed to the conjugate depth",
+        "unit": "CY",
+        "quantity": 30.40939909708768,
+        "item": "2.44",
+        "unit_price": 9.75,
+        "price_unit": "$/CY",
+        "extended": 296.49164119660486,
+        "price_basis": "Detention basin excavation, in unclassified material"
+      },
+      {
+        "line": "Stilling-basin end sill and two rows of baffle blocks, cast-in-place",
+        "unit": "CY",
+        "quantity": 2.4074074074074074,
+        "item": "2.39",
+        "unit_price": 1150.0,
+        "price_unit": "$/CY",
+        "extended": 2768.5185185185187,
+        "price_basis": "Junction structure, cast-in-place, sized per plan - used for the cast-in-place stilling-basin concrete"
+      },
+      {
+        "line": "Crest training walls / headwalls at each end of the 52 ft weir",
+        "unit": "EA",
+        "quantity": 2.0,
+        "item": "2.40",
+        "unit_price": 5400.0,
+        "price_unit": "$/EA",
+        "extended": 10800.0,
+        "price_basis": "Headwall, cast-in-place, up to 48-inch pipe - used for the two crest training walls"
+      }
+    ],
+    "apron_area_drawn": {
+      "value": 33.333333333333336,
+      "units": "SY",
+      "note": "15 ft x 20 ft detail"
+    },
+    "apron_area_adopted": {
+      "value": 60.63904940826699,
+      "units": "SY",
+      "note": "required length x adopted crest length"
+    },
+    "apron_area_increase": {
+      "value": 27.305716074933656,
+      "units": "SY",
+      "note": "increase in protected area"
+    },
+    "weir_crest_extension_area": {
+      "value": 21.333333333333332,
+      "units": "SY",
+      "note": "32 ft of added crest x 6 ft width"
+    },
+    "stilling_basin_mean_depth": {
+      "value": 1.0526330456684196,
+      "units": "ft",
+      "note": "0.75 x conjugate depth (tapers y2 at sill to 0.5 y2 at entry)"
+    },
+    "stilling_basin_excavation": {
+      "value": 30.40939909708768,
+      "units": "CY",
+      "note": "52 ft x 15 ft x mean depth"
+    },
+    "stilling_basin_concrete": {
+      "value": 2.4074074074074074,
+      "units": "CY",
+      "note": "end sill 52 ft x 0.75 ft2 + 2 rows x 13 blocks x 1.0 cf"
+    },
+    "unit_cost_riprap": {
+      "value": 86.0,
+      "units": "$/SY",
+      "note": "Clark County Uniform Unit Cost Schedule eff. 01/01/2026, item 2.42"
+    },
+    "unit_cost_grouted_riprap": {
+      "value": 128.0,
+      "units": "$/SY",
+      "note": "same schedule, item 2.43"
+    },
+    "unit_cost_cip_concrete": {
+      "value": 1150.0,
+      "units": "$/CY",
+      "note": "same schedule, item 2.39"
+    },
+    "unit_cost_headwall": {
+      "value": 5400.0,
+      "units": "$/EA",
+      "note": "same schedule, item 2.40"
+    },
+    "unit_cost_basin_excavation": {
+      "value": 9.75,
+      "units": "$/CY",
+      "note": "same schedule, item 2.44"
+    },
+    "cost_revision_total": {
+      "value": 20090.8084839733,
+      "units": "$",
+      "note": "sum of the five priced lines, before mobilization/bond/contingency markups"
+    },
+    "cost_estimate_total": {
+      "value": 5357000.0,
+      "units": "$",
+      "note": "DSR_Ph3_Engineers_Estimate.xlsx, Summary cell C18 (bond basis, 10/10/2026)"
+    },
+    "cost_estimate_section2": {
+      "value": 1276934.0,
+      "units": "$",
+      "note": "same estimate, Summary cell C8 / Estimate cell F33 (Storm Drain and Detention)"
+    },
+    "cost_estimate_contingency": {
+      "value": 150000.0,
+      "units": "$",
+      "note": "same estimate, Summary cell C17 (lump-sum contingency allowance)"
+    },
+    "cost_pct_of_contingency": {
+      "value": 13.393872322648864,
+      "units": "%",
+      "note": "revision cost as a percentage of the estimate contingency"
+    },
+    "cost_pct_of_section2": {
+      "value": 1.5733631091327587,
+      "units": "%",
+      "note": "revision cost as a percentage of Storm Drain and Detention"
+    },
+    "cost_pct_of_estimate": {
+      "value": 0.3750384260588631,
+      "units": "%",
+      "note": "revision cost as a percentage of the bond basis"
+    },
+    "cost_within_contingency": {
+      "value": true,
+      "units": "-",
+      "note": "revision cost against the estimate contingency allowance"
+    },
+    "cost_contingency_remaining": {
+      "value": 129909.19151602671,
+      "units": "$",
+      "note": "estimate contingency less the revision cost (headroom remaining)"
+    },
+    "cost_cap_stated_in_task": {
+      "value": 0.0,
+      "units": "$",
+      "note": "no cost cap is stated in the project record for this task; the controls used are the bond basis and its contingency"
+    },
+    "basin_cost_estimate_date": {
+      "value": "10/10/2026",
+      "units": "-",
+      "note": "DSR_Ph3_Engineers_Estimate.xlsx (bond basis $5,357,000); items 2.42 (500 SY) and 2.45 only, no dedicated spillway line item"
+    },
+    "checks": [
+      {
+        "check": "Storage table increments sum to the cumulative column at 2,857.91",
+        "pass": true,
+        "value": 6.4
+      },
+      {
+        "check": "Freeboard to top of berm equals 2,859.20 - 2,857.91",
+        "pass": true,
+        "value": 1.2899999999999636
+      },
+      {
+        "check": "Head above crest plus crest offset equals freeboard to top of berm",
+        "pass": true,
+        "value": 1.2899999999999636
+      },
+      {
+        "check": "Drawn weir capacity is a discharge in cfs at H = 0.70 ft",
+        "pass": true,
+        "value": 35.139721114417476
+      },
+      {
+        "check": "Adopted weir capacity exceeds the required 88.4 cfs",
+        "pass": true,
+        "value": 91.36327489748544
+      },
+      {
+        "check": "Adopted weir length fits within the 195 ft east berm",
+        "pass": true,
+        "value": 52.0
+      },
+      {
+        "check": "Froude number at the apron is supercritical (jump exists)",
+        "pass": true,
+        "value": 11.905454342504623
+      },
+      {
+        "check": "Conjugate depth exceeds the entry depth (a jump is required)",
+        "pass": true,
+        "value": 1.3176390380194885
+      },
+      {
+        "check": "Frustum storage at the 100-yr WSEL agrees with the C-9 table within 2%",
+        "pass": true,
+        "value": 6.393834125374883
+      },
+      {
+        "check": "Phase 3 peak inflow exceeds the accepted shared-outfall allowance",
+        "pass": true,
+        "value": 10.400000000000006
+      }
+    ],
+    "register": [
+      {
+        "family": "Design storms and rainfall depths",
+        "document": "MDS Rev.1 (02/2022), accepted 02/28/2022",
+        "clause": "Section 3.1 and Appendix A; restated Sheet C-1 General Note 3",
+        "requirement": "100-yr 6-hr depth governs storm drain sizing; 100-yr 24-hr depth governs detention volume",
+        "value": "2.38 / 3.18",
+        "units": "in",
+        "items": "2"
+      },
+      {
+        "family": "Phase 3 detention allocation",
+        "document": "MDS Rev.1 Table 4-1; CCRFCD acceptance letter 02/28/2022",
+        "clause": "Table 4-1; letter 'Detention Allocations by Phase'",
+        "requirement": "Phase 3 storage provided shall be at least the accepted allocation",
+        "value": "6.4",
+        "units": "ac-ft",
+        "items": "3"
+      },
+      {
+        "family": "Detention volume provided at the 100-yr water surface (storage table)",
+        "document": "Phase 3 Improvement Plans, Sheet C-9",
+        "clause": "Storage Summary Table; Basin Note 1",
+        "requirement": "Volume between basin bottom 2,851.00 and 100-yr WSEL 2,857.91 equals the allocation",
+        "value": "6.40",
+        "units": "ac-ft",
+        "items": "3"
+      },
+      {
+        "family": "Basin freeboard to top of berm",
+        "document": "Phase 3 Improvement Plans, Sheet C-9",
+        "clause": "Basin Note 4 (states CCRFCD minimum 1.0 ft)",
+        "requirement": "Freeboard 100-yr WSEL to top of berm not less than 1.0 ft",
+        "value": "1.29 vs 1.00",
+        "units": "ft",
+        "items": "2"
+      },
+      {
+        "family": "Emergency spillway crest elevation and freeboard reserve",
+        "document": "Phase 3 Improvement Plans, Sheet C-9",
+        "clause": "Detail - Emergency Spillway (Weir); Basin Note 5",
+        "requirement": "Crest set above the 100-yr WSEL with the reserve tabulated",
+        "value": "2858.50 / 0.59 / 0.70",
+        "units": "ft",
+        "items": "3"
+      },
+      {
+        "family": "Emergency spillway weir geometry",
+        "document": "Phase 3 Improvement Plans, Sheet C-9",
+        "clause": "Detail - Emergency Spillway (Weir)",
+        "requirement": "Broad-crested weir over compacted fill with articulated concrete block surface",
+        "value": "20 / 6 / 0.70",
+        "units": "ft",
+        "items": "3"
+      },
+      {
+        "family": "Emergency spillway discharge capacity",
+        "document": "MDS Rev.1 Appendix C-2 and D-1/D-2",
+        "clause": "Appendix C-2 (Phase 3 routed peak to basin); Appendix D-1/D-2",
+        "requirement": "Spillway passes the design peak inflow with the principal outlet inoperable",
+        "value": "88.4 / 41.5 / 35.14",
+        "units": "cfs",
+        "items": "3"
+      },
+      {
+        "family": "Emergency spillway apron and erosion protection",
+        "document": "Phase 3 Improvement Plans, Sheet C-9",
+        "clause": "Detail - Emergency Spillway (Weir), downstream apron callout",
+        "requirement": "Apron from the weir toe to natural grade, D50 = 12 in grouted rip-rap, per CC Standard Drawing SD-402",
+        "value": "15 / 20 / 12 / 2853.00",
+        "units": "ft / ft / in / ft",
+        "items": "4"
+      },
+      {
+        "family": "Basin outflow control (orifice plate and trash rack)",
+        "document": "Phase 3 Improvement Plans, Sheet C-9",
+        "clause": "Detail - Outlet Control Structure and Orifice Plate",
+        "requirement": "12 in x 18 in orifice, centre 2,851.50, trash rack 6 in o.c.; 30 in RCP to the shared outfall stub",
+        "value": "12 / 18 / 2851.50 / 30",
+        "units": "in / in / ft / in",
+        "items": "4"
+      },
+      {
+        "family": "Shared outfall allowance (Q100 cap)",
+        "document": "MDS Rev.1 Section 5.2; CCRFCD acceptance letter 02/28/2022",
+        "clause": "Section 5.2; letter 'Shared Outfall Allowance'",
+        "requirement": "100-yr peak discharge at the shared outfall shall not exceed the cap for the full 140 acres",
+        "value": "78",
+        "units": "cfs",
+        "items": "3"
+      },
+      {
+        "family": "Tributary area and impervious cover basis",
+        "document": "MDS Rev.1 Table 4-1 and Section 3.3; Phase 3 Hydrology Worksheet",
+        "clause": "Table 4-1; Hydrology Worksheet Tributary Area Breakdown note 5",
+        "requirement": "Phase 3 tributary 40.0 ac at 42% impervious; the 42.05 ac SB sum includes half-width right-of-way",
+        "value": "40.0 / 42 / 42.05 / 2.05",
+        "units": "ac / % / ac / ac",
+        "items": "4"
+      },
+      {
+        "family": "Amendment trigger for the accepted master drainage study",
+        "document": "MDS Rev.1 Section 7.3; CCRFCD acceptance letter 02/28/2022",
+        "clause": "Section 7.3; letter 'Amendments'",
+        "requirement": "Amendment required for changes to Table 4-1 allocations, the outfall allowance, tributary breakdown or phase boundaries",
+        "value": "\u2014",
+        "units": "\u2014",
+        "items": "3"
+      },
+      {
+        "family": "Detention basin side slopes",
+        "document": "Phase 3 Improvement Plans, Sheets C-6 and C-9",
+        "clause": "C-6 basin plan callouts; C-9 Sections A-A' and B-B'",
+        "requirement": "Interior side slopes 4H:1V; exterior berm slopes 3H:1V",
+        "value": "4 / 3",
+        "units": "H:1V",
+        "items": "2"
+      },
+      {
+        "family": "Basin bottom drainage and drawdown",
+        "document": "Phase 3 Improvement Plans, Sheet C-9",
+        "clause": "Basin Note 6 (minimum longitudinal slope); Basin Note 7 (no standing water within 72 hours)",
+        "requirement": "Basin bottom graded to the outlet at a minimum slope; no standing water 72 hours after a design event",
+        "value": "0.5 / 72",
+        "units": "% / hours",
+        "items": "2"
+      },
+      {
+        "family": "Basin maintenance access ramp",
+        "document": "Phase 3 Improvement Plans, Sheets C-6 and C-9",
+        "clause": "C-6 note 4 (H-20); C-9 Detail - Access Ramp",
+        "requirement": "Ramp to support an H-20 vehicle, 15 ft wide at 6% grade, 6 in aggregate base",
+        "value": "15 / 6 / 6",
+        "units": "ft / % / in",
+        "items": "3"
+      },
+      {
+        "family": "Embankment and engineered fill compaction",
+        "document": "Geotechnical report, Desert Sage Ranch",
+        "clause": "Section 6.2 Site Preparation and Earthwork",
+        "requirement": "Engineered fill in 8 in lifts, moisture-conditioned, compacted to 95% of ASTM D1557 maximum dry density",
+        "value": "95 / 8",
+        "units": "% / in",
+        "items": "2"
+      },
+      {
+        "family": "Detention facility ownership and maintenance",
+        "document": "Phase 3 Improvement Plans, Sheet C-9",
+        "clause": "Basin Note 3; Sheet C-6 note 3",
+        "requirement": "Basin, outlet control, emergency spillway, ramp and maintenance path owned and maintained by the HOA",
+        "value": "HOA",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "Storm drain hydraulic grade line freeboard and velocity",
+        "document": "Phase 3 Storm Drain HGL worksheet (07/2026), Line A",
+        "clause": "Inputs row 32 (freeboard criterion); HGL Summary rows 28-31",
+        "requirement": "HGL below rim with 0.5 ft minimum; velocity not more than 15 fps",
+        "value": "0.50 / 15",
+        "units": "ft / fps",
+        "items": "2"
+      }
+    ],
+    "register_families": [
+      "Design storms and rainfall depths",
+      "Phase 3 detention allocation",
+      "Detention volume provided at the 100-yr water surface (storage table)",
+      "Basin freeboard to top of berm",
+      "Emergency spillway crest elevation and freeboard reserve",
+      "Emergency spillway weir geometry",
+      "Emergency spillway discharge capacity",
+      "Emergency spillway apron and erosion protection",
+      "Basin outflow control (orifice plate and trash rack)",
+      "Shared outfall allowance (Q100 cap)",
+      "Tributary area and impervious cover basis",
+      "Amendment trigger for the accepted master drainage study",
+      "Detention basin side slopes",
+      "Basin bottom drainage and drawdown",
+      "Basin maintenance access ramp",
+      "Embankment and engineered fill compaction",
+      "Detention facility ownership and maintenance",
+      "Storm drain hydraulic grade line freeboard and velocity"
+    ],
+    "register_row_count": 18
+  },
+  "storage_table": [
+    {
+      "el_ft": 2851.0,
+      "area_sf": 29450.0,
+      "inc_acft": 0.0,
+      "cum_acft": 0.0
+    },
+    {
+      "el_ft": 2852.0,
+      "area_sf": 32380.0,
+      "inc_acft": 0.71,
+      "cum_acft": 0.71
+    },
+    {
+      "el_ft": 2853.0,
+      "area_sf": 35420.0,
+      "inc_acft": 0.78,
+      "cum_acft": 1.49
+    },
+    {
+      "el_ft": 2854.0,
+      "area_sf": 38600.0,
+      "inc_acft": 0.85,
+      "cum_acft": 2.34
+    },
+    {
+      "el_ft": 2855.0,
+      "area_sf": 41910.0,
+      "inc_acft": 0.92,
+      "cum_acft": 3.26
+    },
+    {
+      "el_ft": 2856.0,
+      "area_sf": 45340.0,
+      "inc_acft": 1.0,
+      "cum_acft": 4.26
+    },
+    {
+      "el_ft": 2857.0,
+      "area_sf": 48900.0,
+      "inc_acft": 1.08,
+      "cum_acft": 5.34
+    },
+    {
+      "el_ft": 2857.91,
+      "area_sf": 52250.0,
+      "inc_acft": 1.06,
+      "cum_acft": 6.4
+    },
+    {
+      "el_ft": 2858.5,
+      "area_sf": 54480.0,
+      "inc_acft": 0.72,
+      "cum_acft": 7.12
+    },
+    {
+      "el_ft": 2859.2,
+      "area_sf": 57180.0,
+      "inc_acft": 0.9,
+      "cum_acft": 8.02
+    }
+  ],
+  "stated_crest_offsets": [
+    {
+      "statement": "Sheet C-9 Basin Note 5 - 'crest set at 2,858.50, 0.60 ft above the 100-year water surface'",
+      "stated_ft": 0.6,
+      "error_ft": 0.009999999999854459,
+      "error_in": 0.1199999999982535
+    },
+    {
+      "statement": "Sheet C-9 Detail - Emergency Spillway - 'Weir crest elevation 2,858.50 (0.71 ft above 100-year water surface)'",
+      "stated_ft": 0.71,
+      "error_ft": 0.11999999999985445,
+      "error_in": 1.4399999999982533
+    }
+  ],
+  "sensitivity_required_capacity": [
+    {
+      "basis": "Spillway passes the full Phase 3 peak inflow, principal outlet inoperable (basis adopted)",
+      "q_required_cfs": 88.4,
+      "basis_value": "MDS App. C-2 'Routed peak to basin' 88.4 cfs",
+      "L_required_ft": 50.31343288819122,
+      "L_required_round2_ft": 52.0,
+      "drawn_capacity_cfs": 35.139721114417476,
+      "deficit_cfs": 53.26027888558253,
+      "drawing_adequate": false
+    },
+    {
+      "basis": "Spillway makes up the difference between the design inflow and the outlet works capacity at the 100-yr WSEL",
+      "q_required_cfs": 60.50000000000001,
+      "basis_value": "88.4 - 27.9 = 60.5 cfs (MDS App. C-2 / D-1)",
+      "L_required_ft": 34.43396707845667,
+      "L_required_round2_ft": 36.0,
+      "drawn_capacity_cfs": 35.139721114417476,
+      "deficit_cfs": 25.36027888558253,
+      "drawing_adequate": false
+    },
+    {
+      "basis": "Spillway makes up the difference at the crest elevation",
+      "q_required_cfs": 46.900000000000006,
+      "basis_value": "88.4 - 41.5 = 46.9 cfs (MDS App. C-2 / D-2)",
+      "L_required_ft": 26.693438941811863,
+      "L_required_round2_ft": 28.0,
+      "drawn_capacity_cfs": 35.139721114417476,
+      "deficit_cfs": 11.76027888558253,
+      "drawing_adequate": false
+    }
+  ]
+}

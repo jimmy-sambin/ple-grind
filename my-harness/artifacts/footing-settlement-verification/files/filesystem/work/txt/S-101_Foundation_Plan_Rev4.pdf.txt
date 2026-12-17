@@ -1,0 +1,189 @@
+
+===== PAGE 1 =====
+FOUNDATION PLAN — BLOCKS A / B / C
+Birchwood Village — Package A · Blocks A, B, C over Shared Podium
+Thornbury State University · 1802 Larchwood Avenue, Columbus, OH 43210
+Scale: 1" = 20'-0"   ·   Elevations: U.S. Survey Feet, NAVD 88
+1
+2
+3
+4
+5
+6
+7
+8
+B
+C
+D
+E
+F
+G
+H
+J
+K
+L
+PLANT ROOM EXCAVATION (FUTURE)
+SUBGRADE El. 726.0  ·  see S-201/4
+BLOCK A
+BASEMENT MAT
+(under Blocks A & B)
+UNDERSIDE  El. 731.5
+THICKNESS  3.0 ft
+TOP OF MAT  El. 734.5
+(see S-201/1 for typical mat section)
+BLOCK B
+MAT AREA
+UNDERSIDE  El. 731.5
+T = 3.0 ft
+TOP  El. 734.5
+BLOCK C
+SPREAD FOOTINGS
+(no basement)
+BLOCK A
+(basement + podium)
+BLOCK B
+(basement + podium, pile-supported)
+BLOCK C
+(spread footings, no basement)
+LEGEND
+Heavy dashed — perimeter of shared podium above (see S-310).
+Solid rectangle — Basement mat plan outline beneath Blocks A and B.
+Dashed rectangle within Block B — Plant-room excavation area (future).
+•  Block B pile location (48 total; locations as plotted on this sheet).
+I  Block C spread footing (see typical spread footing, S-201/3).
+N
+1
+FOUNDATION PLAN
+SCALE:  1" = 20'-0"
+GENERAL FOUNDATION NOTES
+1. This sheet shows foundation systems for Blocks A, B, and C beneath the shared podium slab. Refer to sheet S-201
+for typical foundation details, reinforcement schedules, and standard sections. Refer to architectural sheet A-501 for
+below-grade waterproofing details at foundation walls, wall-to-mat construction joints, and slab-on-grade terminations.
+2. All elevations shown are U.S. Survey Feet referenced to project datum NAVD 88. Design finished floor of the podium
+level (top of structure) at El. 750.0.
+3. Concrete: f'c = 5,000 psi at 28 days, Mix Design 03-CD-A. Reinforcing steel: ASTM A706/A706M Grade 60. Clear
+cover per ACI 318-19 Table 20.5.1.3 durability provisions — see Spec 03 20 00 Article 3.2.
+4. All dimensions to be verified in field by Contractor prior to placement. Do not scale drawings.
+5. Foundation subgrades to be inspected and accepted by the Geotechnical Consultant prior to placement of blinding
+concrete or reinforcement.
+BLOCKS A & B — BASEMENT MAT
+Extent: Continuous mat beneath Block A and Block B footprints, grids B–L / 1–5.
+Underside of mat: El. 731.5. Thickness: 3.0 ft. Top of mat: El. 734.5.
+Concrete: f'c = 5,000 psi, Mix 03-CD-A.
+Reinforcement: see S-201/1 and S-201/2, typical mat reinforcement.
+Blinding concrete: 3 in min. lean-mix, f'c = 2,000 psi, under mat.
+Construction joints: permitted at grid lines B-2, F-2, K-5 only (see A-501 for waterproofing).
+Mat pour dated 01/12/2026 (Block A / Block B basement extent). See progress record.
+BLOCK B — PLANT-ROOM EXCAVATION (FUTURE)
+Outlined on plan within Block B footprint between grids H–L / 3–5 for information. Excavation to be performed under a
+separate work package following completion of the mat above.
+Plan area outline: see dashed boundary on this sheet.
+Subgrade elevation: El. 726.0.
+Excavation depth below existing grade: 24 ft.
+Temporary support of excavation: delegated design by Kesterline Engineering, PC — see shoring drawings.
+Groundwater control: per Contractor's Dewatering and Groundwater Control Plan (Rev.1).
+Excavation scheduled start: 08/10/2026.
+Extent shown for coordination only. This sheet does not release excavation for construction. Refer to S-201/4 for typical
+plant-room boundary section and cutoff wall interface.
+BLOCK B — PILE GROUP
+Deep foundation supporting Block B basement mat and podium loads.
+Pile type: closed-end pipe piles, driven.
+Pile count: 48. Pile diameter: 16-in OD. Nominal length: 62 ft.
+Tip elevation range: El. 686 to El. 690 (bearing in dense sand and gravel stratum below El. 720.0).
+Design service load: 180 kips per pile.
+Working grade at installation: El. 750.0.
+Installation dates: 11/06/2025 – 11/21/2025.
+Pile layout: see dot pattern on Block B plan (grids B–L / 1–5). Spacing, caps, reinforcement — see S-201/3 (typical pile
+cap) and S-201/6 (pile cap group).
+Pile driving records: Rowan Bay Constructors submittal package. Capacity basis: SEOR calculations (Calloway
+Braddock).
+BLOCK C — SPREAD FOOTINGS
+Block C is founded on spread footings bearing above compressible clay. No basement is constructed beneath Block C.
+Foundation type: isolated and combined spread footings.
+Bearing stratum: upper sand / topsoil-stripped clay per Geotechnical Report.
+Design bearing pressure: see typical spread footing S-201/3.
+Bottom-of-footing elevation: varies — see typical spread footing S-201/3.
+Column grid: B–L / 6–8.
+Concrete: f'c = 5,000 psi, Mix 03-CD-A. Reinforcement: see S-201/5.
+Settlement monitoring per project settlement monitoring plan. Refer to Block C settlement calculations and monitoring
+log for status.
+COLUMN GRID
+Overall grid extent: transverse grid lines B, C, D, E, F, G, H, J, K, L and longitudinal grid lines 1, 2, 3, 4, 5, 6, 7, 8. Grid
+locations.
+REFERENCE NOTES
+• See S-201 for typical foundation details, including mat section (S-201/1), mat reinforcement (S-201/2), pile cap
+(S-201/3), construction joint and waterstop (S-201/4), and mat edge thickening (S-201/5). Cover requirements are
+given in Spec 03 20 00 Article 3.2.
+• See A-501 for below-grade waterproofing details at wall-to-mat construction joints (B-2, F-2, K-5), foundation drainage
+terminations, and perimeter drainage board specification.
+• See S-310 for podium framing plan above.
+• See project Geotechnical Investigation Report Rev.2 (dated 02/14/2025) for subsurface profile, water table, and
+bearing parameters.
+• See Dewatering and Groundwater Control Plan Rev.1 for permitted dewatering extent.
+PROJECT
+Birchwood Village — Package A
+Thornbury State University
+1802 Larchwood Avenue
+Columbus, OH 43210
+OWNER
+Thornbury State University
+Office of Capital Programs
+STRUCTURAL ENGINEER OF RECORD
+Calloway Braddock Structural Engineers, LLC
+812 East Broad Street, Columbus, OH 43205
+(614) 555-0163 · callowaybraddock.com
+Prepared by:  CB      Checked by:  GN
+Engineer of Record:  Gregory Nash, PE
+Ohio Professional Engineer License #E-63421
+STATE OF OHIO
+PROFESSIONAL ENGINEER
+GREGORY  NASH
+E-63421
+REGISTERED
+P. E.
+/s/ Gregory Nash
+Signature — 05/29/2026
+SHEET TITLE
+Foundation Plan
+SCALE
+1" = 20'-0"
+DATE
+05/29/2026
+PROJECT NO. CB-2024-0417
+SHEET NO.
+S-101
+REVISION
+Rev.4
+REVISION BLOCK
+Rev.
+Date
+Description
+By
+Chk
+0
+08/22/2025
+Issued for permit
+CB
+GN
+1
+10/03/2025
+Coordination with pile installation
+CB
+GN
+2
+12/12/2025
+Basement mat design sealed; joint locations added
+CB
+GN
+3
+03/06/2026
+Coordination with 03 20 00 / 03 30 00 Rev.3
+CB
+GN
+Rev.4
+05/29/2026
+Plant-room excavation outline added; pile locations and mat notes updated for issue
+CB
+GN
+Issued for construction — Rev.4 supersedes all prior issues of S-101. Contractor to verify latest issued revision prior to work.
+spacing per the architectural drawings. Column offsets from grid intersections to be verified against S-201 typical column

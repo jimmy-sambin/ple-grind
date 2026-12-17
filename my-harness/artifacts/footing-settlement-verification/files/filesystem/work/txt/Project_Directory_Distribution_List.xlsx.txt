@@ -1,0 +1,134 @@
+
+===== SHEET Cover (24x4) =====
+Project Directory and Distribution List |  |  | 
+Birchwood Village Expansion Program — Package A |  |  | 
+Field | Value |  | 
+Project | Birchwood Village Expansion Program — Package A |  | 
+Package Scope | Blocks A, B, C over shared podium; basement beneath Blocks A and B; separate deep plant-room excavation beneath Block B |  | 
+Owner | Thornbury State University |  | 
+Site | Birchwood Village — Package A Site, 1802 Larchwood Avenue, Columbus, OH 43210 |  | 
+Prepared By | Thelbridge Project Management Services (Owner's Representative) |  | 
+Document Purpose | Project directory of contracted organizations, key personnel contact information, and standing e-mail distribution lists for Package A correspondence |  | 
+First Issued | 05/16/2025 |  | 
+Current Revision | Rev.4 |  | 
+Revision Date | 06/30/2026 |  | 
+Prepared By (Rev.4) | Adrian Vance, Project Engineer, Thelbridge Project Management Services |  | 
+Distribution | All parties listed on ORGANIZATIONS tab |  | 
+Revision History |  |  | 
+Rev. | Date | Reason for Issue | Prepared By
+0 | 05/16/2025 | First issue at Notice to Proceed | Thelbridge PM
+1 | 09/12/2025 | Added Kesterline Engineering (delegated shoring designer) and Wexbridge Steel Mill (rebar producer) | Thelbridge PM
+2 | 12/19/2025 | Added Haldenbrook Ready-Mix (concrete supplier); superintendent contact updated | Thelbridge PM
+3 | 03/13/2026 | Added Ordvale Building Products (waterproofing manufacturer); refreshed distribution list membership | Thelbridge PM
+4 | 06/30/2026 | Refreshed all mobile numbers; distribution lists reconciled with hold-point log; added Thomas Kilbray to directory (non-decisional, geotech field technician) | Thelbridge PM
+
+===== SHEET ORGANIZATIONS (15x9) =====
+Organizations |  |  |  |  |  |  |  | 
+One row per organization. "Independent of Contractor" indicates whether the organization is contracted directly to the Owner (Y) or to the Contractor (N). |  |  |  |  |  |  |  | 
+# | Legal Name | Short Name | Role | Contracted To | Independent of Contractor (Y/N) | Address | Main Phone | Domain
+1 | Thornbury State University | Thornbury State University | Owner | — | Y | Office of Capital Programs, 1750 Larchwood Avenue, Columbus, OH 43210 | (614) 555-0140 | thornbury.edu
+2 | Thelbridge Project Management Services | Thelbridge | Owner's Representative Engineer — independent design review and construction verification | Thornbury State University | Y | 500 South High Street, Suite 720, Columbus, OH 43215 | (614) 555-0125 | thelbridgepm.com
+3 | Calloway Braddock Structural Engineers, LLC | Calloway Braddock / EOR | Structural Engineer of Record (EOR) | Thornbury State University | Y | 812 East Broad Street, Columbus, OH 43205 | (614) 555-0163 | callowaybraddock.com
+4 | Keil & Draycott Architects, LLC | Keil & Draycott / AOR | Architect of Record (AOR); author of architectural specifications and below-grade waterproofing details | Thornbury State University | Y | 225 North Fourth Street, Columbus, OH 43215 | (614) 555-0178 | keildraycott.com
+5 | Rowan Bay Constructors, Inc. | Rowan Bay / Contractor / GC | General Contractor | Thornbury State University | N | 4400 Alum Creek Drive, Columbus, OH 43207 | (614) 555-0192 | rowanbay.com
+6 | Kelbrook Geotechnical, Inc. | Kelbrook Geotechnical | Geotechnical consultant to the Owner | Thornbury State University | Y | 1120 Kinnear Road, Columbus, OH 43212 | (614) 555-0204 | kelbrookgeo.com
+7 | Vantree Materials Testing, LLC | Vantree / Laboratory | Independent construction materials testing laboratory (contracted to Owner, not Contractor) | Thornbury State University | Y | 3210 Refugee Road, Columbus, OH 43232 | (614) 555-0217 | vantreetesting.com
+8 | Kesterline Engineering, PC | Kesterline | Delegated design engineer for temporary shoring | Rowan Bay Constructors, Inc. | N | 215 South Third Street, Suite 402, Columbus, OH 43215 | (614) 555-0231 | kesterlineeng.com
+9 | Wexbridge Steel Mill, Inc. | Wexbridge Steel | Reinforcing bar producer supplying the Contractor | Rowan Bay Constructors, Inc. | N | 6800 Industrial Parkway, Lorain, OH 44053 | (440) 555-0248 | wexbridgesteel.com
+10 | Haldenbrook Ready-Mix, LLC | Haldenbrook Ready-Mix | Ready-mixed concrete producer supplying the Contractor | Rowan Bay Constructors, Inc. | N | 2775 Groveport Road, Columbus, OH 43207 | (614) 555-0261 | haldenbrookreadymix.com
+11 | Ordvale Building Products, Inc. | Ordvale | Waterproofing membrane and damp-proofing manufacturer supplying the Contractor's approved applicator | Rowan Bay Constructors, Inc. | N | 1500 Corporate Woods Parkway, Uniontown, OH 44685 | (330) 555-0274 | ordvale.com
+
+===== SHEET PEOPLE (15x8) =====
+People |  |  |  |  |  |  | 
+One row per person. Contact preference indicates the channel each recipient asks to be reached on for Package A correspondence. |  |  |  |  |  |  | 
+# | Name | Title | Organization | Email | Mobile | Office | Preferred contact
+1 | Adrian Vance | Project Engineer (Structural / Geotechnical), Owner's Representative | Thelbridge Project Management Services | avance@thelbridgepm.com | (614) 555-1101 | (614) 555-0125 x201 | E-mail
+2 | Rahul Nimkar | Geotechnical Reviewer | Thelbridge Project Management Services | rnimkar@thelbridgepm.com | (614) 555-1102 | (614) 555-0125 x214 | E-mail
+3 | Elena Prokopiou | Structural Reviewer | Thelbridge Project Management Services | eprokopiou@thelbridgepm.com | (614) 555-1103 | (614) 555-0125 x226 | E-mail
+4 | Karen Tarbray | Materials / QA Reviewer | Thelbridge Project Management Services | ktarbray@thelbridgepm.com | (614) 555-1104 | (614) 555-0125 x235 | E-mail
+5 | Daniel Moore | Waterproofing / Envelope Reviewer | Thelbridge Project Management Services | dmoore@thelbridgepm.com | (614) 555-1105 | (614) 555-0125 x244 | E-mail
+6 | Rachel Marlbeck | University Program Director (Owner) | Thornbury State University | rmarlbeck@thornbury.edu | (614) 555-2201 | (614) 555-0140 x108 | E-mail
+7 | Steven Kendrow | Project Executive (General Contractor) | Rowan Bay Constructors, Inc. | skendrow@rowanbay.com | (614) 555-3301 | (614) 555-0192 x120 | E-mail
+8 | Marcus Whitfield | Superintendent (General Contractor) | Rowan Bay Constructors, Inc. | mwhitfield@rowanbay.com | (614) 555-3302 | Field trailer (614) 555-0192 x811 | E-mail
+9 | Talia Brennard, PE | Testing-Lab Engineer | Vantree Materials Testing, LLC | tbrennard@vantreetesting.com | (614) 555-4401 | (614) 555-0217 x306 | E-mail
+10 | Gregory Nash, PE | Structural Engineer of Record (OH PE #E-63421) | Calloway Braddock Structural Engineers, LLC | gnash@callowaybraddock.com | (614) 555-5501 | (614) 555-0163 x150 | E-mail
+11 | Thomas Kilbray | Geotechnical Field Technician | Kelbrook Geotechnical, Inc. | tkilbray@kelbrookgeo.com | (614) 555-6601 | (614) 555-0204 x214 | E-mail
+
+===== SHEET EMAIL CONVENTION (24x2) =====
+Email Convention | 
+Pattern | First initial + surname @ organizational domain, all lower case, no punctuation.
+Example | Adrian Vance at Thelbridge Project Management Services → avance@thelbridgepm.com
+Organizational Domains | 
+Organization | Domain
+Thelbridge Project Management Services | thelbridgepm.com
+Thornbury State University | thornbury.edu
+Calloway Braddock Structural Engineers | callowaybraddock.com
+Keil & Draycott Architects | keildraycott.com
+Rowan Bay Constructors | rowanbay.com
+Kelbrook Geotechnical | kelbrookgeo.com
+Vantree Materials Testing | vantreetesting.com
+Kesterline Engineering | kesterlineeng.com
+Wexbridge Steel Mill | wexbridgesteel.com
+Haldenbrook Ready-Mix | haldenbrookreadymix.com
+Ordvale Building Products | ordvale.com
+Notes | 
+• Hyphenated surnames are compressed to the pre-hyphen segment for the address stem. | 
+• Titles, license letters (PE, RA, LEED AP) and professional post-nominals are not included in the address stem. | 
+• Where an organization has published a personal alias that departs from this convention, the alias is honored; there are none in the current directory. | 
+
+===== SHEET DISTRIBUTION LISTS (62x4) =====
+Distribution Lists |  |  | 
+Standing lists used for routine correspondence. Any list may be augmented on a per-item basis by the originator; removal from a list is by written request to Thelbridge only. |  |  | 
+5.1 Submittal Review |  |  | 
+Applies to: shop-drawing, mix-design, mill-certificate, product-data, and delegated-design submittals routed through the Owner's Representative. |  |  | 
+Role on List | Recipient | Organization | Email
+Chair / Reviewer | Adrian Vance | Thelbridge Project Management Services | avance@thelbridgepm.com
+Materials / QA Reviewer | Karen Tarbray | Thelbridge Project Management Services | ktarbray@thelbridgepm.com
+Structural Reviewer | Elena Prokopiou | Thelbridge Project Management Services | eprokopiou@thelbridgepm.com
+Envelope Reviewer | Daniel Moore | Thelbridge Project Management Services | dmoore@thelbridgepm.com
+EOR (record copy) | Gregory Nash, PE | Calloway Braddock Structural Engineers, LLC | gnash@callowaybraddock.com
+Contractor (submitter) | Steven Kendrow | Rowan Bay Constructors, Inc. | skendrow@rowanbay.com
+Contractor (field) | Marcus Whitfield | Rowan Bay Constructors, Inc. | mwhitfield@rowanbay.com
+Owner (info) | Rachel Marlbeck | Thornbury State University | rmarlbeck@thornbury.edu
+5.2 RFI |  |  | 
+Applies to: Request-for-Information originations, responses, and closeouts. RFIs are logged by Thelbridge and answered by the Design Team of Record; Thelbridge notes any independent review comment. |  |  | 
+Role on List | Recipient | Organization | Email
+RFI Coordinator | Adrian Vance | Thelbridge Project Management Services | avance@thelbridgepm.com
+EOR | Gregory Nash, PE | Calloway Braddock Structural Engineers, LLC | gnash@callowaybraddock.com
+Structural Reviewer | Elena Prokopiou | Thelbridge Project Management Services | eprokopiou@thelbridgepm.com
+Geotechnical Reviewer | Rahul Nimkar | Thelbridge Project Management Services | rnimkar@thelbridgepm.com
+Envelope Reviewer | Daniel Moore | Thelbridge Project Management Services | dmoore@thelbridgepm.com
+Contractor (originator) | Steven Kendrow | Rowan Bay Constructors, Inc. | skendrow@rowanbay.com
+Contractor (field) | Marcus Whitfield | Rowan Bay Constructors, Inc. | mwhitfield@rowanbay.com
+Owner (info) | Rachel Marlbeck | Thornbury State University | rmarlbeck@thornbury.edu
+5.3 Test Reports |  |  | 
+Applies to: material and field test reports issued by the Owner's independent laboratory and geotechnical consultant — concrete cylinders, rebar mill certificates, field density (nuclear gauge), and related. |  |  | 
+Role on List | Recipient | Organization | Email
+Laboratory (issuer) | Talia Brennard, PE | Vantree Materials Testing, LLC | tbrennard@vantreetesting.com
+Materials / QA Reviewer | Karen Tarbray | Thelbridge Project Management Services | ktarbray@thelbridgepm.com
+Owner's Rep (record) | Adrian Vance | Thelbridge Project Management Services | avance@thelbridgepm.com
+Geotechnical Reviewer | Rahul Nimkar | Thelbridge Project Management Services | rnimkar@thelbridgepm.com
+Owner's Geotech (field data) | Thomas Kilbray | Kelbrook Geotechnical, Inc. | tkilbray@kelbrookgeo.com
+EOR | Gregory Nash, PE | Calloway Braddock Structural Engineers, LLC | gnash@callowaybraddock.com
+Contractor (PX) | Steven Kendrow | Rowan Bay Constructors, Inc. | skendrow@rowanbay.com
+Contractor (field) | Marcus Whitfield | Rowan Bay Constructors, Inc. | mwhitfield@rowanbay.com
+Owner (info) | Rachel Marlbeck | Thornbury State University | rmarlbeck@thornbury.edu
+5.4 Hold-Point Release |  |  | 
+Applies to: written verifications and non-verifications issued by Thelbridge that release or withhold release of a contractual hold-point operation (e.g., Level-3 concrete placement 07/22/2026; Block B plant-room excavation start 08/10/2026). This is a short list by design. |  |  | 
+Role on List | Recipient | Organization | Email
+Issuer | Adrian Vance | Thelbridge Project Management Services | avance@thelbridgepm.com
+Owner (decision copy) | Rachel Marlbeck | Thornbury State University | rmarlbeck@thornbury.edu
+EOR | Gregory Nash, PE | Calloway Braddock Structural Engineers, LLC | gnash@callowaybraddock.com
+Contractor (PX) | Steven Kendrow | Rowan Bay Constructors, Inc. | skendrow@rowanbay.com
+Contractor (field) | Marcus Whitfield | Rowan Bay Constructors, Inc. | mwhitfield@rowanbay.com
+Laboratory (records) | Talia Brennard, PE | Vantree Materials Testing, LLC | tbrennard@vantreetesting.com
+5.5 Owner Reporting |  |  | 
+Applies to: monthly progress reports, program dashboards, cost and schedule status, and executive summaries directed to the Owner's Office of Capital Programs. |  |  | 
+Role on List | Recipient | Organization | Email
+Author | Adrian Vance | Thelbridge Project Management Services | avance@thelbridgepm.com
+Owner (primary) | Rachel Marlbeck | Thornbury State University | rmarlbeck@thornbury.edu
+Contractor (PX, info) | Steven Kendrow | Rowan Bay Constructors, Inc. | skendrow@rowanbay.com
+EOR (info) | Gregory Nash, PE | Calloway Braddock Structural Engineers, LLC | gnash@callowaybraddock.com
+Envelope Reviewer | Daniel Moore | Thelbridge Project Management Services | dmoore@thelbridgepm.com
+Structural Reviewer | Elena Prokopiou | Thelbridge Project Management Services | eprokopiou@thelbridgepm.com
+End of directory. Address corrections, personnel changes, and list-membership requests to Adrian Vance (avance@thelbridgepm.com). |  |  | 

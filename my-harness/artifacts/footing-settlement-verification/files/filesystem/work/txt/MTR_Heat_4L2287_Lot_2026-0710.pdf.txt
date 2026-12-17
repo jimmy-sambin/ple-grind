@@ -1,0 +1,176 @@
+
+===== PAGE 1 =====
+WEXBRIDGE STEEL MILL,
+INC.
+6800 Industrial Parkway
+Lorain, OH 44053 US
+Tel: (440) 555-0248    Fax: (440) 555-0249
+wexbridgesteel.com
+Mill Certification
+Certified Mill Test Report
+06/26/2026
+MTR #: WSM-2026-06-4L2287
+Lot #: 2026-0710
+Heat #: 4L2287
+BOL #: BOL-620119
+Sold To
+Rowan Bay Constructors, Inc.
+4400 Alum Creek Drive
+Columbus, OH 43207 US
+Ship To
+Birchwood Village Expansion — Package A Site
+c/o Rowan Bay Constructors, Inc.
+1802 Larchwood Avenue
+Columbus, OH 43210 US
+Customer PO
+RBC-PO-2026-1148
+Sales Order #
+WSM-SO-2026-04471
+Product Group
+Reinforcing Bar
+Product #
+2110320
+Grade
+ASTM A615/A615M-22 Grade 60
+Lot #
+2026-0710
+Size
+#8 / 25 mm
+Heat #
+4L2287
+BOL #
+BOL-620119
+Load #
+620119
+Customer Part #
+8BAR60-40
+Country of Origin
+United States
+Description: Rebar #8 / 25 mm ASTM A615/A615M-22 Grade 60, 40 ft 0 in [480 in], plain (uncoated), straight. Bundle Weight: ~6,000 lb nominal (5 bundles).
+Production (Rolling) Date
+06/18/2026
+Qty Shipped LBS
+29,904
+Melting (Pour) Date
+06/12/2026
+Qty Shipped EA
+280
+Melt Country of Origin
+United States
+Bundles
+5
+I hereby certify that the material described herein has been manufactured, sampled, tested, and inspected in accordance with the specifications and
+standards listed below, and that it satisfies those requirements.
+Chemical Analysis (Ladle) — Heat # 4L2287 — Weight percent
+C
+Mn
+P
+S
+Si
+Cu
+Ni
+Cr
+Mo
+V
+0.35
+1.19
+0.030
+0.045
+0.55
+0.30
+0.15
+0.20
+0.05
+0.02
+Carbon Equivalent (CE, per AWS D1.4 formula): 0.58     CE = C + Mn/6 + Cu/40 + Ni/20 + Cr/10 – Mo/50 – V/10
+Mechanical Test Results — Heat # 4L2287, Bar Size #8
+Tensile Testing
+Yield (PSI)
+Tensile (PSI)
+Elongation in 8 in (%)
+(1)
+84,500
+112,000
+12
+Bend Test
+Deformation
+Bend Test Result
+(1)
+Satisfactory
+Average Deformation Height (in)
+(1)
+0.061
+180° cold bend around pin diameter per ASTM A615/A615M-22 §7.2; no cracking or fracture observed on the outside of the bent portion of the specimen. Deformation
+spacing, height, and gap conform to ASTM A615/A615M-22 §8.
+Other Test Results
+Weight Percent Variance (%)
+Tensile / Yield Ratio
+−2.8
+1.33
+Bundle Identification — Lot 2026-0710 / Heat 4L2287
+Bundle Tag
+Heat #
+Bar Size
+Length
+Pieces
+Weight (lb)
+WSM-B-4471
+4L2287
+#8
+40'-0"
+56
+5,981
+WSM-B-4472
+4L2287
+#8
+40'-0"
+56
+5,981
+WSM-B-4473
+4L2287
+#8
+40'-0"
+56
+5,981
+WSM-B-4474
+4L2287
+#8
+40'-0"
+56
+5,981
+WSM-B-4475
+4L2287
+#8
+40'-0"
+56
+5,980
+Total
+280
+29,904
+Comments
+MTR WSM-2026-06-4L2287 — Wexbridge Steel Mill, Inc.
+Page 1 of 2
+
+===== PAGE 2 =====
+CERTIFIED CONFORMS TO ASTM A615/A615M-22 GRADE 60.
+Wexbridge Steel Mill, Inc. is registered and maintains a quality management system in compliance with ISO 9001:2015. Bars bear the mill mark
+"WSM," bar-size marking "8," and grade line indicating Grade 60 rolled into the bar in accordance with ASTM A615/A615M-22 §9.
+All manufacturing processes of the steel materials in this product, including melting, casting, and hot rolling, have occurred within the United States.
+This certification complies with the American Iron and Steel requirement as mandated in EPA's State Revolving Fund Programs and complies with the
+Buy America Act and (FTA) Buy America Requirements (49 C.F.R. part 661 & 23 CFR part 635.410).
+Mercury not intentionally added at any point during manufacture or testing of this product. This material is free of mercury contamination and is RoHS
+compliant. No weld repair was performed.
+Material meets the requirements of the purchase order and has been produced under the Wexbridge Steel Mill Quality Manual. Mill Certificate
+complies with DIN EN 10204 – 3.1.
+Authorized Signature
+/s/ R. Devlin Marchetter
+R. Devlin Marchetter
+Chief Metallurgist — Wexbridge Steel Mill, Inc.
+Date signed: 06/26/2026
+Certificate Reference
+MTR #: WSM-2026-06-4L2287
+Lot #: 2026-0710
+Heat #: 4L2287
+Certificate Date: 06/26/2026
+MTR WSM-2026-06-4L2287 — Wexbridge Steel Mill, Inc.
+Page 2 of 2

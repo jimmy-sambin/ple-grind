@@ -1,0 +1,162 @@
+
+===== SHEET Cover (17x2) =====
+Request for Information (RFI) Log | 
+Birchwood Village Expansion Program — Package A | 
+Document | Request for Information (RFI) Log
+Program | Birchwood Village Expansion Program
+Package | Package A — Blocks A, B, C over shared podium; basement beneath Blocks A and B
+Owner | Thornbury State University
+Site | Birchwood Village — Package A Site, 1802 Larchwood Avenue, Columbus, OH 43210
+Prepared and maintained by | Thelbridge Project Management Services (Owner's Representative)
+Register custodian | Adrian Vance, Project Engineer — avance@thelbridgepm.com
+Reporting period | 05/02/2025 (NTP) through 07/13/2026
+Last updated | 07/13/2026
+Total entries | 126 (118 Closed, 8 Open)
+Basis of numbering | Sequential by date received; discipline assigned at intake by Thelbridge
+Distribution | Owner, Contractor, EOR, AOR, Geotechnical Consultant, Testing Laboratory
+Notes on use | Notes on use. The response column carries a single-line summary indicating that a response was issued and the reference of the responding artifact. Engineering content of any answer is carried by the referenced RFI response letter, ASI, sketch (SK-*), or drawing revision. Any RFI producing a change to the Contract Documents is cross-referenced to the corresponding ASI or Change Order number in the response column. Discipline groupings below are administrative — assignment reflects the primary discipline of the responding party, not the party who raised the item.
+
+===== SHEET Log (130x9) =====
+RFI Log — Package A |  |  |  |  |  |  |  | 
+Reporting period 05/02/2025 (NTP) through 07/13/2026 · Last updated 07/13/2026 · 126 entries (118 Closed, 8 Open) |  |  |  |  |  |  |  | 
+RFI # | Date raised | Discipline | Raised by | Title | Response | Answered by | Answered date | Status
+RFI 003 | 05/12/2025 | Sitework/Civil | Rowan Bay Constructors | Confirm existing curb-cut geometry at Larchwood Avenue site entrance | Sketch SK-C-001 issued; revised radius per Sheet C-101 R1 | Keil & Draycott | 05/19/2025 | Closed
+RFI 007 | 05/28/2025 | Sitework/Civil | Rowan Bay Constructors | Storm inlet elevation conflict Sta. 4+82 vs. survey point 1128 | Reconciled to survey; revised invert 736.20 per ASI-002 | Keil & Draycott | 06/03/2025 | Closed
+RFI 011 | 06/06/2025 | Sitework/Civil | Rowan Bay Constructors | Erosion and sediment control silt fence limits at east tree line | Approved as marked on Sheet C-401 with note added at gridlines 12/L | Keil & Draycott | 06/12/2025 | Closed
+RFI 018 | 06/24/2025 | Sitework/Civil | Rowan Bay Constructors | Confirm construction entrance stone thickness | 8 in No. 2 washed stone confirmed per Spec 31 25 00 Article 2.2 | Keil & Draycott | 06/27/2025 | Closed
+RFI 026 | 07/10/2025 | Sitework/Civil | Rowan Bay Constructors | Sanitary lateral routing conflict with proposed light pole base LP-14 | Light pole relocated 4 ft west; see SK-C-004 | Keil & Draycott | 07/16/2025 | Closed
+RFI 034 | 07/24/2025 | Sitework/Civil | Rowan Bay Constructors | Water main tie-in valve arrangement at existing 12 in main | Coordinate with City; use double-valve arrangement per Detail 3/C-501 | Keil & Draycott | 07/31/2025 | Closed
+RFI 041 | 08/07/2025 | Sitework/Civil | Rowan Bay Constructors | Existing utility abandonment procedure for 6 in gas service | Cap at property line by utility owner; grout abandoned segment | Keil & Draycott | 08/14/2025 | Closed
+RFI 055 | 08/28/2025 | Sitework/Civil | Rowan Bay Constructors | Grade break at pedestrian plaza south of Block A | Revised grades per SK-C-007; ASI-011 issued | Keil & Draycott | 09/04/2025 | Closed
+RFI 073 | 09/29/2025 | Sitework/Civil | Rowan Bay Constructors | Retaining wall coping detail at east planter | Detail 4/C-505 governs; no revision needed | Keil & Draycott | 10/03/2025 | Closed
+RFI 087 | 10/16/2025 | Sitework/Civil | Rowan Bay Constructors | Storm structure STM-14 rim elevation reconciliation | Rim set to 749.85 per SK-C-011; ASI-014 | Keil & Draycott | 10/23/2025 | Closed
+RFI 111 | 11/25/2025 | Sitework/Civil | Rowan Bay Constructors | Site lighting circuit conduit routing crosses proposed footing F-3.2 | Reroute per SK-C-013; conduit lowered 12 in below footing | Keil & Draycott | 12/02/2025 | Closed
+RFI 121 | 04/15/2026 | Sitework/Civil | Rowan Bay Constructors | Sidewalk expansion joint spacing at Block C main entry | 20 ft on center per Detail 2/C-506 confirmed | Keil & Draycott | 04/22/2026 | Closed
+RFI 001 | 05/06/2025 | Geotechnical | Rowan Bay Constructors | Extent of topsoil strip at Block B footprint | Strip organic material only; do not overexcavate clay surface | Thelbridge (R. Nimkar) | 05/09/2025 | Closed
+RFI 014 | 06/16/2025 | Geotechnical | Rowan Bay Constructors | Acceptance criteria for engineered fill borrow source | Confirm D1557 Method C per Spec 31 20 00 Article 3.4.B; laboratory Proctor result on file. | Thelbridge (R. Nimkar) | 06/23/2025 | Closed
+RFI 023 | 07/03/2025 | Geotechnical | Rowan Bay Constructors | Piezometer protection during Block A shoring installation | Provide flush-mount vaults per Detail 1/G-002; maintain read access | Kelbrook Geotechnical | 07/10/2025 | Closed
+RFI 038 | 08/01/2025 | Geotechnical | Rowan Bay Constructors | Confirm groundwater elevation for dewatering design | El. 742.0 per Geotechnical Investigation Rev.2 (02/14/2025) | Kelbrook Geotechnical | 08/06/2025 | Closed
+RFI 052 | 08/22/2025 | Geotechnical | Rowan Bay Constructors | Lift thickness for engineered fill over Block B clay | 12 in loose lift maximum; 14 lifts to reach El. 750.0 | Thelbridge (R. Nimkar) | 08/28/2025 | Closed
+RFI 065 | 09/16/2025 | Geotechnical | Rowan Bay Constructors | Field density test frequency requirements | One test per 500 sf per lift, plus one at each transition — per Spec 31 20 00 | Thelbridge (K. Tarbray) | 09/22/2025 | Closed
+RFI 079 | 10/06/2025 | Geotechnical | Rowan Bay Constructors | Approval of borrow stockpile north of Block C for reuse | Approved subject to gradation retest; see letter TPM-25-079 | Thelbridge (R. Nimkar) | 10/10/2025 | Closed
+RFI 093 | 10/23/2025 | Geotechnical | Rowan Bay Constructors | Piezometer PZ-3 reading discrepancy 10/17 vs. 10/20 | Reading within instrument tolerance; no action | Kelbrook Geotechnical | 10/28/2025 | Closed
+RFI 118 | 03/03/2026 | Geotechnical | Rowan Bay Constructors | Slab-on-grade subgrade preparation requirements | Proofroll 20-ton loaded tandem; refer Spec 31 20 00 Article 3.5 | Thelbridge (R. Nimkar) | 03/09/2026 | Closed
+RFI 125 | 07/08/2026 | Geotechnical | Rowan Bay Constructors | Interpretation of moisture criteria on field density report SF-26-0708 | Response pending — issued to Thelbridge Materials/QA and Kelbrook | — | — | Open
+RFI 002 | 05/09/2025 | Structural | Rowan Bay Constructors | Rebar mill certificate submittal timing relative to fabrication | Submit certificates for each heat prior to fabrication release, per Spec 03 20 00 Article 1.5 | Calloway Braddock (G. Nash) | 05/15/2025 | Closed
+RFI 005 | 05/20/2025 | Structural | Rowan Bay Constructors | Anchor bolt template tolerance at Block A column line 3 | ±1/16 in on bolt spacing, ±1/8 in on group location per AISC Code of Standard Practice | Calloway Braddock (G. Nash) | 05/27/2025 | Closed
+RFI 009 | 06/02/2025 | Structural | Rowan Bay Constructors | Grade beam GB-14 elevation conflict with plumbing sleeve | Sleeve permitted with revised reinforcement per SK-S-003 | Calloway Braddock (G. Nash) | 06/09/2025 | Closed
+RFI 013 | 06/13/2025 | Structural | Rowan Bay Constructors | Column splice location at C-3 Level 1 | 4 ft above finished floor per Note 7, Sheet S-201; no revision | Calloway Braddock (G. Nash) | 06/18/2025 | Closed
+RFI 016 | 06/20/2025 | Structural | Rowan Bay Constructors | Confirm shear key dimensions at basement wall base | 6 in × 4 in continuous per Section 2/S-501 | Calloway Braddock (G. Nash) | 06/26/2025 | Closed
+RFI 020 | 06/30/2025 | Structural | Rowan Bay Constructors | Rebar bend diameter for #8 A706 at 90° hooks | 6db minimum per ACI 318-19 Table 25.3.1 | Calloway Braddock (G. Nash) | 07/07/2025 | Closed
+RFI 025 | 07/08/2025 | Structural | Rowan Bay Constructors | Coupler product substitution request — Dayton Superior D250 | Reviewed and rejected; no substitution accepted for mechanical splices at this stage | Calloway Braddock (G. Nash) | 07/15/2025 | Closed
+RFI 029 | 07/16/2025 | Structural | Rowan Bay Constructors | Pile driving criteria for Block B closed-end pipe piles | 5 blows per inch final set at design refusal; per EOR pile specification (Spec 31 62 16). | Calloway Braddock (G. Nash) | 07/23/2025 | Closed
+RFI 032 | 07/22/2025 | Structural | Rowan Bay Constructors | Basement wall reinforcement lap length verification | 60db Class B tension lap per Spec 03 20 00 Article 3.4 | Calloway Braddock (G. Nash) | 07/29/2025 | Closed
+RFI 037 | 07/30/2025 | Structural | Rowan Bay Constructors | Openings in mat foundation at Block A elevator pit | Provide additional trim bars 2 #8 each face; see SK-S-011 | Calloway Braddock (G. Nash) | 08/05/2025 | Closed
+RFI 042 | 08/08/2025 | Structural | Rowan Bay Constructors | Column base plate weld category for W14×90 at C-2 | CJP with UT per AWS D1.1 Section 6.13; visual by Rowan Bay, UT by Vantree | Calloway Braddock (G. Nash) | 08/15/2025 | Closed
+RFI 044 | 08/13/2025 | Structural | Rowan Bay Constructors | Confirm mat reinforcement mat orientation at gridline K | Bottom mat long bars E-W; top mat long bars N-S; see Section 3/S-301 | Calloway Braddock (G. Nash) | 08/20/2025 | Closed
+RFI 046 | 08/17/2025 | Structural | Rowan Bay Constructors | Pile cutoff elevation for Block B PC-14 | El. 733.5 per Sheet S-102 R2 | Calloway Braddock (G. Nash) | 08/22/2025 | Closed
+RFI 049 | 08/24/2025 | Structural | Rowan Bay Constructors | Pipe pile splice location clarification | No splices below El. 726.0; provide continuous section through clay | Calloway Braddock (G. Nash) | 08/31/2025 | Closed
+RFI 057 | 09/02/2025 | Structural | Rowan Bay Constructors | Confirm cover requirement for pile cap #8 stirrups cast against earth | Cover requirements are as specified in Section 03 20 00. Comply with the Contract Documents; no change issued. | Calloway Braddock (G. Nash) | 09/09/2025 | Closed
+RFI 061 | 09/10/2025 | Structural | Rowan Bay Constructors | Post-installed anchor product acceptance — Hilti HIT-HY 200 | Approved for interior use only; not permitted in exterior earth-contact conditions | Calloway Braddock (G. Nash) | 09/17/2025 | Closed
+RFI 067 | 09/19/2025 | Structural | Rowan Bay Constructors | Slab depression at Block A trash room | 4 in depression per Detail 5/A-501; verify reinforcement continuous | Calloway Braddock (G. Nash) | 09/25/2025 | Closed
+RFI 071 | 09/25/2025 | Structural | Rowan Bay Constructors | Beam-to-column connection at Grid line 6 Block C — bolt group | 8-¾ in dia. A325-N per SK-S-016 | Calloway Braddock (G. Nash) | 10/02/2025 | Closed
+RFI 075 | 10/01/2025 | Structural | Rowan Bay Constructors | Confirm dowel schedule at mat-to-wall interface at gridline B | 2 #8 @ 12 in o.c. each face, 60db embed per SK-S-018 | Calloway Braddock (G. Nash) | 10/08/2025 | Closed
+RFI 081 | 10/09/2025 | Structural | Rowan Bay Constructors | Reinforcement congestion at pile cap PC-6 corner | Bundle 2 #10 permitted per ACI 25.6; see SK-S-021 | Calloway Braddock (G. Nash) | 10/16/2025 | Closed
+RFI 083 | 10/13/2025 | Structural | Rowan Bay Constructors | Shrinkage strip location and closure timing at basement mat | Two strips at gridlines D and H; close at 30 days minimum per Note 4/S-301 | Calloway Braddock (G. Nash) | 10/20/2025 | Closed
+RFI 086 | 10/15/2025 | Structural | Rowan Bay Constructors | Column baseplate leveling nut vs. grout requirements | Non-shrink grout per Spec 03 62 00; leveling nuts removed prior to grouting | Calloway Braddock (G. Nash) | 10/22/2025 | Closed
+RFI 090 | 10/20/2025 | Structural | Rowan Bay Constructors | Confirm concrete cover at exterior formed basement wall #8 vertical | Cover requirements are as specified in Section 03 20 00. Comply with the Contract Documents; no change issued. | Calloway Braddock (G. Nash) | 10/27/2025 | Closed
+RFI 104 | 10/28/2025 | Structural | Rowan Bay Constructors | Basement Wall-to-Mat Construction Joint Locations | Three permitted joints B-2, F-2, K-5 as shown on Sheet S-102. | Calloway Braddock | 11/04/2025 | Closed
+RFI 106 | 10/30/2025 | Structural | Rowan Bay Constructors | Waterstop selection at wall-to-mat joints | See RFI 104 response; waterstop by AOR waterproofing detail (Sheet A-501 Rev.3) | Calloway Braddock (G. Nash) | 11/06/2025 | Closed
+RFI 109 | 11/19/2025 | Structural | Rowan Bay Constructors | Post-tensioning tendon layout at podium slab bay P-3 | Reissued as Sheet S-310 R3; use latest revision. | Calloway Braddock (G. Nash) | 11/26/2025 | Closed
+RFI 112 | 12/03/2025 | Structural | Rowan Bay Constructors | Confirm design load path at Block B transfer beam TB-2 | Load path verified; see Calculation CB-STR-011, Section 6 — Local Design at Column Line 4. | Calloway Braddock (G. Nash) | 12/10/2025 | Closed
+RFI 114 | 12/16/2025 | Structural | Rowan Bay Constructors | Basement mat pour sequence and cold joint treatment | Two-pour sequence approved per SK-S-025; sandblast and re-wet joint face | Calloway Braddock (G. Nash) | 12/22/2025 | Closed
+RFI 115 | 12/22/2025 | Structural | Rowan Bay Constructors | Curing method for basement mat during cold weather | 7-day wet cure with insulating blankets; maintain 50°F minimum surface temperature | Calloway Braddock (G. Nash) | 01/06/2026 | Closed
+RFI 117 | 02/09/2026 | Structural | Rowan Bay Constructors | Level-1 slab edge form details at Block B cantilever | Conform to Detail 6/S-401; edge form to remain 7 days | Calloway Braddock (G. Nash) | 02/16/2026 | Closed
+RFI 119 | 03/17/2026 | Structural | Rowan Bay Constructors | Podium slab drop panel geometry at Block A column C-A5 | Drop panel 8 in below slab soffit; extends 4'-0" each side | Calloway Braddock (G. Nash) | 03/24/2026 | Closed
+RFI 120 | 04/02/2026 | Structural | Rowan Bay Constructors | Reinforcement schedule interpretation at podium slab strip P-4 | Middle strip top bars #7 @ 10 in EW; refer S-310 R4 | Calloway Braddock (G. Nash) | 04/09/2026 | Closed
+RFI 122 | 05/08/2026 | Structural | Rowan Bay Constructors | Coordination of embed plates at podium slab curtain wall attachment | Embed plates EP-3 and EP-4 per SK-S-034; ASI-023 | Calloway Braddock (G. Nash) | 05/15/2026 | Closed
+RFI 123 | 06/04/2026 | Structural | Rowan Bay Constructors | Level-3 rebar shop drawing comment resolution | Comments 1–7 accepted; comment 8 requires resubmittal | Calloway Braddock (G. Nash) | 06/11/2026 | Closed
+RFI 124 | 06/29/2026 | Structural | Rowan Bay Constructors | Mechanical coupler certification for Level-3 splices | Certifications acceptable; couplers to be tested per Spec 03 20 00 Article 3.5.C | Calloway Braddock (G. Nash) | 07/06/2026 | Closed
+RFI 126 | 07/13/2026 | Structural | Rowan Bay Constructors | Clear cover verification for Level-3 slab reinforcement prior to pour | Response in progress — cover inspection Pre-Pour Cover Inspection 07/13/2026 dated 07/13/2026 under Thelbridge review | — | — | Open
+RFI 048 | 08/21/2025 | Structural | Kesterline Engineering | Coordination of shoring tiebacks with permanent basement wall reinforcement | Provide 6 in clear from tieback wale to wall reinforcement; see SK-S-013 | Calloway Braddock (G. Nash) | 08/28/2025 | Closed
+RFI 058 | 09/03/2025 | Structural | Kesterline Engineering | Confirm surcharge assumption at shoring wall H-line | 250 psf construction surcharge per Note 3, Sheet G-101; no revision | Calloway Braddock (G. Nash) | 09/10/2025 | Closed
+RFI 077 | 10/03/2025 | Structural | Rowan Bay Constructors | Punching shear reinforcement at podium slab column C-B4 | 8 studs per rail, 4 rails per column per SK-S-020; refer S-310 | Calloway Braddock (G. Nash) | 10/10/2025 | Closed
+RFI 004 | 05/16/2025 | Architectural | Rowan Bay Constructors | Confirm ADA parking stall dimensions at Block A entry | 8 ft × 18 ft with 5 ft access aisle per Sheet A-101; conforms to OBC 1106 | Keil & Draycott | 05/23/2025 | Closed
+RFI 008 | 05/30/2025 | Architectural | Rowan Bay Constructors | Elevator hoistway pit depth clarification | 5 ft-0 in pit from finished floor per Sheet A-501 | Keil & Draycott | 06/06/2025 | Closed
+RFI 012 | 06/10/2025 | Architectural | Rowan Bay Constructors | Interior partition rating at corridor 1C-101 | 1-hour rated per Sheet A-201; use UL U419 assembly | Keil & Draycott | 06/17/2025 | Closed
+RFI 015 | 06/17/2025 | Architectural | Rowan Bay Constructors | Ceiling height at Block A community lounge | 10'-6" AFF per Sheet A-301 R1 | Keil & Draycott | 06/24/2025 | Closed
+RFI 019 | 06/26/2025 | Architectural | Rowan Bay Constructors | Confirm door schedule hardware group HW-7 | HW-7 revised per ASI-004; refer to the Architect's door hardware schedule, Rev.2 | Keil & Draycott | 07/03/2025 | Closed
+RFI 022 | 07/02/2025 | Architectural | Rowan Bay Constructors | Wall base transition at Block B corridor to lounge | Rubber base RB-2 continuous through transition; see Detail 4/A-501 | Keil & Draycott | 07/09/2025 | Closed
+RFI 028 | 07/15/2025 | Architectural | Rowan Bay Constructors | Curtain wall mullion dimension at Block A south facade | 2½ in × 6 in per Sheet A-401 | Keil & Draycott | 07/22/2025 | Closed
+RFI 033 | 07/23/2025 | Architectural | Rowan Bay Constructors | Ceiling grid dimensions at Block B typical corridor | 2 ft × 4 ft ACT per Reflected Ceiling Plan A-A301 | Keil & Draycott | 07/30/2025 | Closed
+RFI 040 | 08/05/2025 | Architectural | Rowan Bay Constructors | Confirm floor finish at Block A first-floor lobby | Ceramic tile CT-2 per the Architect's finish schedule; no substitution | Keil & Draycott | 08/12/2025 | Closed
+RFI 047 | 08/19/2025 | Architectural | Rowan Bay Constructors | Overhead door opening size at Block C service area | 12 ft-0 in W × 10 ft-0 in H per Sheet A-101 | Keil & Draycott | 08/26/2025 | Closed
+RFI 054 | 08/27/2025 | Architectural | Rowan Bay Constructors | Interior signage location coordination with light switches | Refer coordination sketch SK-A-005; signage 60 in AFF centered | Keil & Draycott | 09/03/2025 | Closed
+RFI 060 | 09/08/2025 | Architectural | Rowan Bay Constructors | Roof access hatch location at Block A | Relocate 3 ft south to clear rooftop unit RTU-A2; see SK-A-007 | Keil & Draycott | 09/15/2025 | Closed
+RFI 069 | 09/22/2025 | Architectural | Rowan Bay Constructors | Vestibule sizing at Block C main entry | Retain existing dimensions; conforms to OBC 1010.1.9 | Keil & Draycott | 09/29/2025 | Closed
+RFI 076 | 10/02/2025 | Architectural | Rowan Bay Constructors | Millwork casework depth at Block A community kitchen | 24 in base cabinets; 12 in wall cabinets per Detail 3/A-601 | Keil & Draycott | 10/09/2025 | Closed
+RFI 084 | 10/13/2025 | Architectural | Rowan Bay Constructors | Confirm interior glazing spec at Block B lounge | Tempered ¼ in clear per Spec 08 80 00; no substitution | Keil & Draycott | 10/20/2025 | Closed
+RFI 088 | 10/17/2025 | Architectural | Rowan Bay Constructors | Millwork substrate at wet wall areas | ½ in cement board substrate per Spec 06 40 00 Article 2.3 | Keil & Draycott | 10/24/2025 | Closed
+RFI 097 | 10/27/2025 | Architectural | Rowan Bay Constructors | Ceiling access panel size and locations Block A | 24 in × 24 in access panels at fire dampers and VAV terminals; refer RCP A-A302 | Keil & Draycott | 11/03/2025 | Closed
+RFI 102 | 10/28/2025 | Architectural | Rowan Bay Constructors | Roof parapet cap detail continuation at Block C | Detail 2/A-505 continuous; provide expansion joints at 40 ft o.c. | Keil & Draycott | 11/04/2025 | Closed
+RFI 108 | 11/12/2025 | Architectural | Rowan Bay Constructors | Confirm exterior wall assembly R-value at Block A | R-24 continuous per the Architect's wall assembly schedule Rev.2; assembly conforms to OBC energy | Keil & Draycott | 11/19/2025 | Closed
+RFI 110 | 11/20/2025 | Architectural | Rowan Bay Constructors | Interior door frame anchor spacing to CMU | 3 anchors per jamb per Detail 5/A-701 | Keil & Draycott | 11/27/2025 | Closed
+RFI 116 | 01/14/2026 | Architectural | Rowan Bay Constructors | Corridor floor finish transition Block A to Block B | Use transition strip TS-3 per Detail 6/A-501 | Keil & Draycott | 01/21/2026 | Closed
+RFI 105 | 10/29/2025 | Architectural | Rowan Bay Constructors | Rated wall extension above ceiling at Corridor B-102 | Wall extends to underside of slab per Detail 3/A-702; refer UL W406 assembly | Keil & Draycott | 11/05/2025 | Closed
+RFI 006 | 05/22/2025 | Structural | Rowan Bay Constructors | Concrete strength verification protocol for early cylinder breaks | 7-day breaks informational only; 28-day ACI acceptance controls per Spec 03 30 00 Article 3.7 | Calloway Braddock (G. Nash) | 05/29/2025 | Closed
+RFI 010 | 06/03/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Below-grade wall waterproofing product data submittal timing | Submit Ordvale product data and applicator qualifications before mock-up per Spec 07 13 00 | Thelbridge (D. Moore) | 06/10/2025 | Closed
+RFI 017 | 06/22/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Confirm waterproofing extents at basement wall interior face | Interior face not required to receive waterproofing; damp-proofing only, per Detail 3/A-501 | Keil & Draycott | 06/29/2025 | Closed
+RFI 031 | 07/21/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Perimeter drainage board thickness | 1 in dimpled HDPE drainage board per Spec 07 13 26; membrane protection per Sheet A-501 General Notes | Keil & Draycott | 07/28/2025 | Closed
+RFI 043 | 08/11/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Waterstop product substitution — non-swelling PVC vs. hydrophilic | See Detail 1/A-501 Rev.3. Substitution not accepted; provide the waterstop specified for the detail shown. | Keil & Draycott | 08/18/2025 | Closed
+RFI 051 | 08/25/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Termination bar detail at top of below-grade waterproofing | Continuous stainless termination bar at membrane top edge per Spec 07 13 26; refer Sheet A-501 | Keil & Draycott | 09/01/2025 | Closed
+RFI 062 | 09/12/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Mock-up requirements for below-grade wall waterproofing | 8 ft × 8 ft mock-up required prior to production per Spec 07 13 00 Article 1.4 | Thelbridge (D. Moore) | 09/19/2025 | Closed
+RFI 070 | 09/24/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Sealant compatibility at joint B-2 waterstop tie-in | Ordvale technical letter confirms compatibility; see reply attachment | Thelbridge (D. Moore) | 10/01/2025 | Closed
+RFI 078 | 10/05/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Coordination of below-grade waterproofing with rebar dowels | Provide 3 in setback and bentonite tape at penetrations per Detail 6/A-501 | Keil & Draycott | 10/12/2025 | Closed
+RFI 085 | 10/14/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Vapor barrier lap requirements under basement mat | 6 in minimum laps with sealed tape per Spec 07 13 00 Article 3.3 | Keil & Draycott | 10/21/2025 | Closed
+RFI 103 | 10/28/2025 | Waterproofing/Envelope | Rowan Bay Constructors | Detail selection at wall-to-mat joints B-2, F-2, K-5 | Refer waterproofing details Rev.3; Detail 1 governs joints B-2 and K-5, Detail 3 shown at F-2 | Keil & Draycott | 11/04/2025 | Closed
+RFI 094 | 06/15/2026 | Waterproofing/Envelope | Rowan Bay Constructors | Roofing membrane termination at Block B mechanical curb RTU-B1 | Response pending — AOR reviewing detail with roofing manufacturer | — | — | Open
+RFI 098 | 07/09/2026 | Waterproofing/Envelope | Rowan Bay Constructors | Below-grade seepage at drain pocket C-4 — repair scope confirmation | Response pending — under review with Leak Report C-4 07/02/2026 leak report and repair quotation | — | — | Open
+RFI 021 | 07/01/2025 | Mechanical | Rowan Bay Constructors | Chilled water supply piping routing at Block A mechanical room | Routed per Sheet M-201; see coordination sketch SK-M-001 | Keil & Draycott | 07/08/2025 | Closed
+RFI 030 | 07/18/2025 | Mechanical | Rowan Bay Constructors | Confirm ductwork clearance to structure at Block B corridor | Maintain 6 in minimum to steel; see coordinated model file COORD-B-01 | Keil & Draycott | 07/25/2025 | Closed
+RFI 036 | 07/29/2025 | Mechanical | Rowan Bay Constructors | RTU curb dimensions at Block A roof RTU-A1 | 84 in × 60 in per Sheet M-501; verify with equipment submittal | Keil & Draycott | 08/05/2025 | Closed
+RFI 045 | 08/14/2025 | Mechanical | Rowan Bay Constructors | VAV terminal quantity at Block C south wing | 14 terminals per Sheet M-301 R1; confirmed | Keil & Draycott | 08/21/2025 | Closed
+RFI 053 | 08/26/2025 | Mechanical | Rowan Bay Constructors | Confirm hydronic pump base isolation requirements | 1 in deflection spring isolators per Spec 23 05 48 Article 2.4 | Keil & Draycott | 09/02/2025 | Closed
+RFI 063 | 09/15/2025 | Mechanical | Rowan Bay Constructors | Ductwork insulation thickness at exterior wall penetrations | 2 in fiberglass with vapor barrier per Spec 23 07 13 | Keil & Draycott | 09/22/2025 | Closed
+RFI 066 | 09/18/2025 | Mechanical | Rowan Bay Constructors | Exhaust fan roof discharge orientation | Discharge oriented per Sheet M-501 Detail 2; verify with prevailing winds | Keil & Draycott | 09/25/2025 | Closed
+RFI 074 | 09/30/2025 | Mechanical | Rowan Bay Constructors | Refrigerant piping run coordination at Block B chase C-2 | Refer coordination sketch SK-M-006; chase enlarged 4 in | Keil & Draycott | 10/07/2025 | Closed
+RFI 080 | 10/07/2025 | Mechanical | Rowan Bay Constructors | Return air plenum size at Block A corridor ceiling | 24 in × 48 in plenum with balanced grilles per Sheet M-A301 | Keil & Draycott | 10/14/2025 | Closed
+RFI 089 | 10/19/2025 | Mechanical | Rowan Bay Constructors | AHU-A1 unit floor pad thickness | 6 in reinforced housekeeping pad per Detail 1/M-501 | Keil & Draycott | 10/26/2025 | Closed
+RFI 095 | 06/22/2026 | Mechanical | Rowan Bay Constructors | Coordination of Level-3 slab embedments with mechanical hangers | Response pending — awaiting revised hanger layout from Contractor | — | — | Open
+RFI 100 | 07/10/2026 | Mechanical | Rowan Bay Constructors | Damper AMD-14 revised control sequence | Response pending — AOR mechanical designer reviewing | — | — | Open
+RFI 024 | 07/07/2025 | Electrical | Rowan Bay Constructors | Main service entrance conduit sizing | 4 in RGS per Sheet E-001; confirm ampacity with utility | Keil & Draycott | 07/14/2025 | Closed
+RFI 035 | 07/28/2025 | Electrical | Rowan Bay Constructors | Emergency generator location at Block C exterior pad | Location confirmed per Sheet E-101; see foundation detail 5/S-501 | Keil & Draycott | 08/04/2025 | Closed
+RFI 050 | 08/25/2025 | Electrical | Rowan Bay Constructors | Panelboard PN-A1 branch circuit schedule discrepancy | Revised schedule issued per ASI-009; see attachment | Keil & Draycott | 09/01/2025 | Closed
+RFI 056 | 09/01/2025 | Electrical | Rowan Bay Constructors | Grounding electrode conductor sizing to steel column | #4/0 Cu bonded to steel column base plate per NEC 250.52 | Keil & Draycott | 09/08/2025 | Closed
+RFI 064 | 09/16/2025 | Electrical | Rowan Bay Constructors | Lighting fixture LT-4 mounting height coordination with soffit | 8 ft-6 in AFF per Sheet A-401; confirmed | Keil & Draycott | 09/23/2025 | Closed
+RFI 072 | 09/26/2025 | Electrical | Rowan Bay Constructors | Fire alarm speaker/strobe placement at Block B corridors | Refer Sheet FA-201 R1; placement per NFPA 72 | Keil & Draycott | 10/03/2025 | Closed
+RFI 082 | 10/10/2025 | Electrical | Rowan Bay Constructors | Data/telecommunications conduit at rooms 1A-101 through 1A-118 | 1 in EMT per Sheet T-201; confirmed | Keil & Draycott | 10/17/2025 | Closed
+RFI 091 | 10/21/2025 | Electrical | Rowan Bay Constructors | Occupancy sensor coverage at Block C stairwell | Wall-mount ceiling sensor per Sheet E-A302 | Keil & Draycott | 10/28/2025 | Closed
+RFI 096 | 06/30/2026 | Electrical | Rowan Bay Constructors | Level-3 slab embedded conduit routing coordination | Response pending — AOR electrical reviewing revised layout | — | — | Open
+RFI 101 | 07/11/2026 | Electrical | Rowan Bay Constructors | Standby power circuit relocation at Block A basement pump P-A3 | Response pending — awaiting owner AHJ coordination | — | — | Open
+RFI 027 | 07/14/2025 | Plumbing/Fire Protection | Rowan Bay Constructors | Sanitary vent stack routing at Block A shaft | Route per Sheet P-201; extend through roof with 4 in vent | Keil & Draycott | 07/21/2025 | Closed
+RFI 039 | 08/04/2025 | Plumbing/Fire Protection | Rowan Bay Constructors | Domestic water riser sizing at Block B | 3 in Type L copper per Sheet P-301 R1 | Keil & Draycott | 08/11/2025 | Closed
+RFI 059 | 09/05/2025 | Plumbing/Fire Protection | Rowan Bay Constructors | Confirm floor drain locations at Block A community bathrooms | 8 floor drains per Sheet P-A101; verify slope to drain | Keil & Draycott | 09/12/2025 | Closed
+RFI 068 | 09/22/2025 | Plumbing/Fire Protection | Rowan Bay Constructors | Fire pump room ventilation requirements | 6 air changes per hour per NFPA 20; refer M-401 | Keil & Draycott | 09/29/2025 | Closed
+RFI 092 | 10/22/2025 | Plumbing/Fire Protection | Rowan Bay Constructors | Sprinkler head spacing at Block C garage | 130 sf per head per NFPA 13 Ordinary Hazard Group 2 | Keil & Draycott | 10/29/2025 | Closed
+RFI 099 | 10/28/2025 | Plumbing/Fire Protection | Rowan Bay Constructors | Fire department connection location at Block A east elevation | Location per Sheet FP-001; verify with local fire department | Keil & Draycott | 11/04/2025 | Closed
+RFI 107 | 11/07/2025 | Plumbing/Fire Protection | Rowan Bay Constructors | Roof drain sizing and overflow drain location | 6 in primary and 6 in overflow per Sheet P-501; confirmed | Keil & Draycott | 11/14/2025 | Closed
+RFI 113 | 12/09/2025 | Plumbing/Fire Protection | Rowan Bay Constructors | Backflow preventer location at domestic service entry | Located in main mechanical room per Sheet P-001 | Keil & Draycott | 12/16/2025 | Closed
+
+===== SHEET Summary (13x4) =====
+Discipline Summary |  |  | 
+Counts drawn from the Log sheet. |  |  | 
+Discipline | Count | Closed | Open
+Sitework/Civil | 12 | 12 | 0
+Geotechnical | 10 | 9 | 1
+Structural | 40 | 39 | 1
+Architectural | 22 | 22 | 0
+Waterproofing/Envelope | 12 | 10 | 2
+Mechanical | 12 | 10 | 2
+Electrical | 10 | 8 | 2
+Plumbing/Fire Protection | 8 | 8 | 0
+Total | 126 | 118 | 8

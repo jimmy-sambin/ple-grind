@@ -1,0 +1,18 @@
+Design storms and rainfall depths || MDS Rev.1 (02/2022), accepted 02/28/2022 || Section 3.1 and Appendix A; restated Sheet C-1 General Note 3
+Phase 3 detention allocation || MDS Rev.1 Table 4-1; CCRFCD acceptance letter 02/28/2022 || Table 4-1; letter 'Detention Allocations by Phase'
+Detention volume provided at the 100-yr water surface (storage table) || Phase 3 Improvement Plans, Sheet C-9 || Storage Summary Table; Basin Note 1
+Basin freeboard to top of berm || Phase 3 Improvement Plans, Sheet C-9 || Basin Note 4 (states CCRFCD minimum 1.0 ft)
+Emergency spillway crest elevation and freeboard reserve || Phase 3 Improvement Plans, Sheet C-9 || Detail - Emergency Spillway (Weir); Basin Note 5
+Emergency spillway weir geometry || Phase 3 Improvement Plans, Sheet C-9 || Detail - Emergency Spillway (Weir)
+Emergency spillway discharge capacity || MDS Rev.1 Appendix C-2 and D-1/D-2 || Appendix C-2 (Phase 3 routed peak to basin); Appendix D-1/D-2
+Emergency spillway apron and erosion protection || Phase 3 Improvement Plans, Sheet C-9 || Detail - Emergency Spillway (Weir), downstream apron callout
+Basin outflow control (orifice plate and trash rack) || Phase 3 Improvement Plans, Sheet C-9 || Detail - Outlet Control Structure and Orifice Plate
+Shared outfall allowance (Q100 cap) || MDS Rev.1 Section 5.2; CCRFCD acceptance letter 02/28/2022 || Section 5.2; letter 'Shared Outfall Allowance'
+Tributary area and impervious cover basis || MDS Rev.1 Table 4-1 and Section 3.3; Phase 3 Hydrology Worksheet || Table 4-1; Hydrology Worksheet Tributary Area Breakdown note 5
+Amendment trigger for the accepted master drainage study || MDS Rev.1 Section 7.3; CCRFCD acceptance letter 02/28/2022 || Section 7.3; letter 'Amendments'
+Detention basin side slopes || Phase 3 Improvement Plans, Sheets C-6 and C-9 || C-6 basin plan callouts; C-9 Sections A-A' and B-B'
+Basin bottom drainage and drawdown || Phase 3 Improvement Plans, Sheet C-9 || Basin Note 6 (minimum longitudinal slope); Basin Note 7 (no standing water within 72 hours)
+Basin maintenance access ramp || Phase 3 Improvement Plans, Sheets C-6 and C-9 || C-6 note 4 (H-20); C-9 Detail - Access Ramp
+Embankment and engineered fill compaction || Geotechnical report, Desert Sage Ranch || Section 6.2 Site Preparation and Earthwork
+Detention facility ownership and maintenance || Phase 3 Improvement Plans, Sheet C-9 || Basin Note 3; Sheet C-6 note 3
+Storm drain hydraulic grade line freeboard and velocity || Phase 3 Storm Drain HGL worksheet (07/2026), Line A || Inputs row 32 (freeboard criterion); HGL Summary rows 28-31

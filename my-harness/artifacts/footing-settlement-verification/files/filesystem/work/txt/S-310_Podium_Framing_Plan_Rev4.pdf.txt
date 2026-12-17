@@ -1,0 +1,251 @@
+
+===== PAGE 1 =====
+PODIUM LEVEL FRAMING PLAN
+SCALE: 1/8" = 1'-0"
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+S-A
+A
+B
+C
+D
+E
+F
+G
+H
+J
+K
+L
+1
+2
+3
+4
+5
+6
+7
+8
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+26'-0"
+PB-1 (24"W x 30"D)  TYP. PERIMETER
+PB-1 (24"W x 30"D)  TYP. PERIMETER
+PB-1 (24"W x 30"D)  TYP. PERIMETER
+PB-1 (24"W x 30"D)  TYP. PERIMETER
+PB-2 (30"W x 30"D) TYP. INTERIOR
+SLAB CALL-OUT   S-A
+12 in thick two-way slab, bottom mat only
+f'c = 5,000 psi; ASTM A706 Grade 60 reinforcement
+Single layer bottom flexural reinforcement, both orthogonal directions.
+No compression reinforcement; ρ' = 0.
+Bottom bar size / spacing / cut-offs per the podium slab reinforcement schedule, issued under the
+Level 3-8 framing package. Clear cover per Sheet S-201 general notes.
+PLAN LEGEND
+Concrete column below
+Beam on column centerline (typ.)
+S-A Slab designation (see Slab Call-out this sheet)
+PB-1  =  24" W x 30" D perimeter beam
+PB-2  =  30" W x 30" D interior beam
+All beams cast monolithic with podium slab; top of beam flush with top of slab.
+N
+SHEET NOTES
+1.
+Plan represents the Package A shared podium level over Blocks A, B, and C. Podium slab bears on concrete beams and columns as shown. Do not scale — use dimensioned
+values only.
+2.
+Clear span between supporting beam faces is 26 ft 0 in (312 in). Span is uniform in both directions and applies to every panel of the podium slab (designation S-A) on this plan.
+3.
+Slab S-A is a single-layer, bottom-reinforced two-way slab as described in the Slab Call-out on this sheet. The slab contains a single layer of flexural reinforcement placed at the
+bottom of the section only. NO COMPRESSION STEEL is provided (ρ' = 0) in the slab section for computation of deflection or nominal moment strength.
+4.
+Concrete strength for the podium slab and supporting beams: f'c = 5,000 psi at 28 days. Mix design and acceptance per Specification Section 03 30 00.
+5.
+Reinforcing steel throughout the podium slab and supporting framing: ASTM A706/A706M Grade 60. Substitution of ASTM A615 material is not permitted. See Specification Section
+03 20 00, Article 2.1.
+6.
+Deflection criteria for the podium slab shall be as required by Specification Section 09 21 16 (Non-Load-Bearing Partition Assemblies) for the finishes supported. The slab supports
+full-height CMU partitions and gypsum board partitions receiving ceramic tile finish; governing service-level deflection limit is the more restrictive of that spec section and ACI 318-19
+Table 24.2.2. See also Spec 09 21 16 Article 2.3 for allowable deflection of supporting structure under attached partition assemblies.
+7.
+8.
+Clear cover on slab reinforcement: refer to Sheet S-201 general notes and to Specification Section 03 20 00, Article 3.2, whichever governs.
+9.
+Beam and column framing information shown on this sheet is for coordination and location only. Beam schedules and column
+schedules are issued under the Level 3-8 framing package and are not part of Package A.
+10.
+This sheet supersedes S-310 Rev.3 (issued 03/06/2026). See Revision Block for description of Rev.4 changes.
+SLAB LEGEND
+Desig.
+Description
+Thickness
+Reinforcement
+f'c
+S-A
+Two-way podium slab, bottom mat only
+12 in
+Single layer bottom, ASTM A706 Gr.60; ρ' = 0
+5,000 psi
+REFERENCE DRAWINGS AND SPECIFICATIONS
+• S-101 — Foundation Plan
+• S-102 — Basement Mat Plan and Details
+• S-201 — Concrete General Notes (clear cover, splices, bar development)
+• Podium slab reinforcement schedule — Level 3-8 framing package (not in Package A)
+• Podium beam elevations and schedules — Level 3-8 framing package (not in Package A)
+• Specification Section 03 20 00 — Concrete Reinforcing (Rev.3, 03/06/2026)
+• Specification Section 03 30 00 — Cast-in-Place Concrete (Rev.3, 03/06/2026)
+• Specification Section 09 21 16 — Non-Load-Bearing Partition Assemblies (Rev.2, 02/20/2026) — deflection limits per finishes
+• ACI 318-19 — Building Code Requirements for Structural Concrete
+• ASCE 7-16 — Minimum Design Loads and Associated Criteria
+REVISION BLOCK
+Rev.
+Date
+Description
+By
+Chk.
+0
+07/12/2025
+Issued for Coordination
+CB
+GN
+1
+09/26/2025
+Issued for Permit
+CB
+GN
+2
+12/05/2025
+Issued for Construction
+CB
+GN
+3
+03/06/2026
+Slab designation reissued; beam schedules cross-referenced to the Level 3-8 framing package
+CB
+GN
+4
+05/29/2026
+Slab call-out re-lettered; reinforcement arrangement note clarified (single layer, bottom only, ρ' = 0); reference to Spec 09 21 16 added for
+deflection criteria per finishes
+CB
+GN
+CALLOWAY BRADDOCK
+STRUCTURAL ENGINEERS, LLC
+812 East Broad Street
+Columbus, OH  43205
+(614) 555-0163
+PROJECT:
+BIRCHWOOD VILLAGE EXPANSION
+PACKAGE A
+Thornbury State University
+1802 Larchwood Avenue, Columbus, OH  43210
+OWNER:
+THORNBURY STATE UNIVERSITY
+Office of Capital Programs
+1750 Larchwood Avenue, Columbus, OH  43210
+DRAWN BY:
+CHECKED BY:
+APPROVED BY:
+M. Yerrell
+Calloway Braddock
+Gregory Nash, PE
+DATE:  05/29/2026
+REV.:  Rev.4
+OH PE #E-63421
+ENGINEER'S SEAL:
+STATE OF OHIO
+PROFESSIONAL ENGINEER
+GREGORY NASH
+E-63421
+Signed:  Gregory Nash
+Signed 05/29/2026
+Gregory Nash, PE  —  OH #E-63421
+SHEET TITLE:
+PODIUM
+FRAMING PLAN
+ISSUED:
+Rev.4 — 05/29/2026
+by Calloway Braddock
+SCALE:  1/8" = 1'-0"
+SHEET NUMBER:S-310
+REV. 4
+Deflection shall be computed per ACI 318-19 §24.2. Refer to the applicable specification sections for serviceability limits.

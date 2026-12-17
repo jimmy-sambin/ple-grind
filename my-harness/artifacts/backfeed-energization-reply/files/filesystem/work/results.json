@@ -1,0 +1,803 @@
+{
+ "permit": {
+  "doc": "Kelloway Township Electrical Permit EP-25-0418",
+  "source": "Correspondence/2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf",
+  "number": "EP-25-0418",
+  "issued": "2025-05-12",
+  "holder": "Tamsworth Electrical Constructors Inc., Alleron Electrical Contractor Lic. #EC-11847",
+  "owner": "Halbray Community Solar LP",
+  "adopted_code": "NFPA 70, National Electrical Code, 2023 edition, as adopted by Township Ordinance 2024-03",
+  "final_inspection_status_on_permit": "Booked by the permit holder with the Building Department (no inspection date or result recorded on the permit)",
+  "energization_condition": "No permitted work shall be energized before final approval.",
+  "scope": "2.3 MW ac ground-mounted photovoltaic system: four inverter skids, the ac collection system, a 2,500 kVA pad-mounted step-up transformer and its 13.2 kV interconnection",
+  "fee_receipt": "KT-2025-01182, paid 05/12/2025",
+  "inspector": "Graham Telford, Electrical Inspector, Kelloway Township Building Department",
+  "final_approval_on_file_at_07_14_2025": "No",
+  "final_approval_record_held": "None - no Certificate of Final Approval for EP-25-0418 is on the file as at 07/14/2025"
+ },
+ "isa": {
+  "doc": "ISA-Halbray-Field-Site-3 (Executed Summary)",
+  "source": "Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf",
+  "doc_no": "ISA-Halbray-Field-Site-3",
+  "rev": "Final",
+  "date": "2024-11-18",
+  "capacity_kw": 2300,
+  "feeder": "ALN-159",
+  "utility_facilities": "Utility-owned RTU and POI recloser (TCS-02, DPS-07); revenue meter RM-0002 at the point of interconnection",
+  "customer_facilities": "Four inverter skids, the 800 V ac collection system, switchboard CSB-1 and the step-up transformer with its 13.2 kV primary switch",
+  "backfeed_term": "On the interconnection customer's written request, the Company may energize the customer's facilities from the feeder for construction and commissioning power before permission to operate. During a backfeed the generating facility stays disabled and does not operate in parallel; parallel operation begins only with the Company's written permission to operate. Distribution Operations performs the switching for a backfeed under its own switching order.",
+  "backfeed_is_discretionary": true
+ },
+ "request": {
+  "doc": "Halbray Community Solar LP letter, 07/09/2025",
+  "source": "Correspondence/2025-07-09_Halbray_Backfeed_Request.pdf",
+  "date": "2025-07-09",
+  "requested_energization": "2025-07-29",
+  "from": "Imogen Strathe, Project Manager, Halbray Community Solar LP",
+  "construction_complete": "2025-07-03",
+  "ahj_inspection_booked": "2025-07-24",
+  "inverters_disabled_statement": "The inverters stay disabled throughout the backfeed and will not operate in parallel before permission to operate."
+ },
+ "dates": {
+  "records_as_of": "2025-07-14",
+  "request": "2025-07-09",
+  "ahj_final_inspection_booked": "2025-07-24",
+  "requested_energization": "2025-07-29",
+  "weekday": {
+   "2025-07-14": "Monday",
+   "2025-07-24": "Thursday",
+   "2025-07-25": "Friday",
+   "2025-07-28": "Monday",
+   "2025-07-29": "Tuesday"
+  },
+  "calendar_days_records_to_requested": 15,
+  "business_days_records_to_ahj_inspection": 8,
+  "business_days_ahj_inspection_to_requested": 3,
+  "business_days_available_after_inspection_before_energization": 2
+ },
+ "commissioning_checklist": {
+  "doc": "DER Commissioning Checklist CX-HB-03 Rev 0, dated 07/14/2025",
+  "source": "Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf",
+  "coordinator": "S. Rennick, Commissioning, Alleniom Utilities, 07/14/2025",
+  "rows": [
+   {
+    "item": "Interconnection Service Agreement",
+    "raw": "Interconnection Service Agreement | ISA-Halbray-Field- | Site-3 | Executed 11/18/2024 | Utility RTU installed and end-to-end | point-to-point test | TCS-02 \u00a73.6 | Accepted by SCADA/EMS Engineering"
+   },
+   {
+    "item": "Utility RTU installed and end-to-end point-to-point test",
+    "raw": "Utility RTU installed and end-to-end | point-to-point test | TCS-02 \u00a73.6 | Accepted by SCADA/EMS Engineering | (Marcus Deele), 07/02/2025 | POI recloser settings and | protection coordination study | DPS-07 \u00a75.1"
+   },
+   {
+    "item": "POI recloser settings and protection coordination study",
+    "raw": "POI recloser settings and | protection coordination study | DPS-07 \u00a75.1 | Issued by Distribution Protection | Engineering (N. Achterberg, P.E.), | 06/16/2025 | POI recloser site acceptance, items | 1 to 7"
+   },
+   {
+    "item": "POI recloser site acceptance, items 1 to 7",
+    "raw": "POI recloser site acceptance, items | 1 to 7 | DPS-07 \u00a76.2 | Complete and accepted in writing by | Distribution Protection Engineering (N. | Achterberg, P.E.), 07/07/2025 | Revenue meter RM-0002 | ISA"
+   },
+   {
+    "item": "Revenue meter RM-0002",
+    "raw": "Revenue meter RM-0002 | ISA | Set by Alleniom Metering, 07/08/2025 | Inverter CEL check | ENG-PRC-014 | \u00a74.1 | NG-XT-225 (8) and NG-XT-125 (4) located | in the body of CEL-2025-Q2"
+   },
+   {
+    "item": "Inverter CEL check",
+    "raw": "Inverter CEL check | ENG-PRC-014 | \u00a74.1 | NG-XT-225 (8) and NG-XT-125 (4) located | in the body of CEL-2025-Q2 | Witness test determination | ENG-PRC-014 | \u00a74.1"
+   },
+   {
+    "item": "Witness test determination",
+    "raw": "Witness test determination | ENG-PRC-014 | \u00a74.1 | At the permission-to-operate request | Pre-PTO backfeed | ISA pre-PTO | backfeed term | Requested by Halbray Community Solar LP"
+   },
+   {
+    "item": "Pre-PTO backfeed",
+    "raw": "Pre-PTO backfeed | ISA pre-PTO | backfeed term | Requested by Halbray Community Solar LP | on 07/09/2025 for 07/29/2025; switching by | Distribution Operations | AHJ final inspection | Permit EP-25-0418"
+   },
+   {
+    "item": "AHJ final inspection",
+    "raw": "AHJ final inspection | Permit EP-25-0418 | Booked for 07/24/2025 | SOC confirmation of live telemetry | TCS-02 \u00a75 | At the permission-to-operate request | Coordinator: S. Rennick, Commissioning, Alleniom Utilities, 07/14/2025."
+   },
+   {
+    "item": "SOC confirmation of live telemetry",
+    "raw": "SOC confirmation of live telemetry | TCS-02 \u00a75 | At the permission-to-operate request | Coordinator: S. Rennick, Commissioning, Alleniom Utilities, 07/14/2025."
+   }
+  ],
+  "nameplate_kw": 2300,
+  "ahj_status": "Booked for 07/24/2025",
+  "witness_test_status": "At the permission-to-operate request",
+  "soc_telemetry_status": "At the permission-to-operate request"
+ },
+ "equipment": {
+  "skid_schedule": "Equipment/PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx, drawing E-301 Rev B, 06/20/2025",
+  "equipment_schedule": "Equipment/PXA-2024-0002_Halbray_Equipment_Schedule.xlsx, drawing E-201 Rev B, 06/20/2025",
+  "skids": [
+   {
+    "tag": "SK-1",
+    "inverters": "2 x NG-XT-225, 1 x NG-XT-125",
+    "kw": 575,
+    "skid_current_a": 415,
+    "feeder": "C-1 to CSB-1"
+   },
+   {
+    "tag": "SK-2",
+    "inverters": "2 x NG-XT-225, 1 x NG-XT-125",
+    "kw": 575,
+    "skid_current_a": 415,
+    "feeder": "C-2 to CSB-1"
+   },
+   {
+    "tag": "SK-3",
+    "inverters": "2 x NG-XT-225, 1 x NG-XT-125",
+    "kw": 575,
+    "skid_current_a": 415,
+    "feeder": "C-3 to CSB-1"
+   },
+   {
+    "tag": "SK-4",
+    "inverters": "2 x NG-XT-225, 1 x NG-XT-125",
+    "kw": 575,
+    "skid_current_a": 415,
+    "feeder": "C-4 to CSB-1"
+   }
+  ],
+  "nameplate_kw_computed": 2300,
+  "nameplate_kw_stated": 2300,
+  "nameplate_matches": true,
+  "inverter_counts": {
+   "NG-XT-225": 8,
+   "NG-XT-125": 4
+  },
+  "skid_current_calc_a": 415.0,
+  "skid_current_stated_a": 415,
+  "t1_kva": 2500,
+  "t1_pri_fla_calc_a": 109.3,
+  "t1_pri_fla_stated_a": 109,
+  "t1_sec_fla_calc_a": 1804.0,
+  "t1_sec_fla_stated_a": 1804,
+  "t1_impedance_pct": 5.75,
+  "t1_connection": "13.2 kV grounded wye to 800Y/462 V",
+  "csb1_bus_a": 2500,
+  "csb1_main_a": 2000,
+  "csb1_fault_ka": 31.4,
+  "csb1_rating_ka": 65,
+  "psw1": "15 kV, 600 A load-break, 150E current-limiting fuses, padlockable",
+  "ground_ohm": 3.1,
+  "der_side_disconnect": "AD-1 to AD-4: 600 A, 1000 V ac fused disconnect, NEMA 3R, padlockable handle, marked as the PV system disconnect (drawing E-301 Rev B)"
+ },
+ "cel": {
+  "edition": "CEL-2025-Q2, published 04/30/2025 (supersedes CEL-2024-Q4, 10/31/2024)",
+  "source": "Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx",
+  "checked_models": {
+   "NG-XT-225": {
+    "on_current_edition": true,
+    "row": {
+     "rated_kw": 225,
+     "basis": "UL 1741-SB",
+     "effective": "12/16/2024",
+     "notes": "New listing this edition."
+    },
+    "on_superseded_edition": false
+   },
+   "NG-XT-125": {
+    "on_current_edition": true,
+    "row": {
+     "rated_kw": 125,
+     "basis": "UL 1741-SB",
+     "effective": "08/26/2024",
+     "notes": "\u2014"
+    },
+    "on_superseded_edition": true
+   }
+  },
+  "procedure": "ENG-PRC-014 Rev 3 \u00a73 and \u00a74.1 - every installed inverter and protective device must appear in the body of the CURRENT CEL edition for waiver eligibility",
+  "published": "04/30/2025",
+  "edition_id": "CEL-2025-Q2",
+  "all_models_on_current_edition": true,
+  "waiver_eligible": true
+ },
+ "queue": {
+  "source": "Queue/2025-07-14_Active_Queue_Report.xlsx (as of 07/14/2025)",
+  "project_id": "PXA-2024-0002",
+  "customer": "Halbray Community Solar LP",
+  "site": "Halbray Field Solar Site 3",
+  "capacity": "2.3 MW",
+  "feeder": "ALN-159",
+  "queue_date": "2024-01-03",
+  "status": "ISA executed",
+  "on_hold_report": "not listed",
+  "screening_hold_lists": "not listed on the Abnormality Hold List or the Standards Conflict Hold List as of 07/14/2025",
+  "completed_sites_awaiting_equipment": "not listed on DER-EQP-COMPL Rev 3 (07/14/2025) - RTU and POI recloser installed",
+  "soc_pto_hold_log": "not listed on the SOC PTO-Hold Log (07/14/2025)"
+ },
+ "obstacles": [
+  {
+   "id": "OBS-1",
+   "what": "Kelloway Township final electrical approval under permit EP-25-0418 is not on the record.",
+   "rests_on": [
+    "Kelloway Township Electrical Permit EP-25-0418 (issued 05/12/2025), scope of work covering the four inverter skids, the ac collection system, the 2,500 kVA step-up transformer and its 13.2 kV interconnection: \"No permitted work shall be energized before final approval.\"",
+    "Adopted code: NFPA 70, National Electrical Code, 2023 edition, as adopted by Township Ordinance 2024-03 - energization of the permitted installation before the authority having jurisdiction's final approval is not available to the Company or to the customer.",
+    "Records at 07/14/2025: permit shows the final inspection \"booked by the permit holder\" with no inspection date or result and no Certificate of Final Approval on file; Halbray's 07/09/2025 letter places the final inspection on 07/24/2025; CX-HB-03 Rev 0 (07/14/2025) records the AHJ final inspection as \"Booked for 07/24/2025\".",
+    "The backfeed requested energizes exactly the permitted work (step-up transformer T-1, the 13.2 kV primary switch PSW-1, switchboard CSB-1 and the ac collection feeders C-1 to C-4 to the four skids), so the permit condition is engaged by the 07/29/2025 request."
+   ],
+   "fix": [
+    "Tamsworth Electrical Constructors Inc. (permit holder, Lic. #EC-11847) passes the booked final inspection on 07/24/2025 with no corrections outstanding.",
+    "Kelloway Township Building Department (Graham Telford, Electrical Inspector) issues the written Certificate of Final Approval for EP-25-0418 on or before 07/28/2025, the same instrument Wrenford issued under WEP-25-0317.",
+    "Halbray transmits the issued final approval to the DER Program Office (der.program@alleniom.com, attention S. Rennick, Commissioning) the same day it is issued, with the approved permit."
+   ],
+   "by_whom": "Halbray Community Solar LP / Tamsworth Electrical Constructors Inc. (inspection, and transmittal); Kelloway Township Building Department (approval).",
+   "by_when": "Final inspection 07/24/2025; written approval received by the Company no later than 07/28/2025 to hold the 07/29/2025 date.",
+   "consequence_if_unmet": "The Company cannot authorize energization on 07/29/2025 and the backfeed moves to the first business day after written final approval is received."
+  }
+ ],
+ "cleared": [
+  {
+   "family": "Contractual entitlement",
+   "document": "ISA-Halbray-Field-Site-3 (Executed Summary, Rev Final, 11/18/2024)",
+   "clause": "Pre-PTO backfeed term",
+   "requirement": "Written request; Company may energize the customer's facilities from the feeder before PTO; generating facility stays disabled and does not operate in parallel; Distribution Operations performs the switching under its own switching order",
+   "value": "request received 07/09/2025; requested date 07/29/2025; no parallel operation",
+   "units": "-",
+   "items": "ISA-HB-3; Halbray letter 07/09/2025",
+   "status": "Satisfied"
+  },
+  {
+   "family": "Protection - POI recloser settings and coordination",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a75.1(c); \u00a75.5",
+   "requirement": "Coordination time-current characteristics documented in the site protection coordination study prior to energization; settings issued in writing by Distribution Protection Engineering",
+   "value": "issued 06/16/2025",
+   "units": "-",
+   "items": "DPE (N. Achterberg, P.E.); CX-HB-03 Rev 0 line 3",
+   "status": "Satisfied"
+  },
+  {
+   "family": "Protection - POI recloser site acceptance",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a76.2 items 1 to 7; \u00a76.3",
+   "requirement": "Site acceptance activities 1 to 7 performed and witnessed, accepted in writing, before the site is placed in service",
+   "value": "complete and accepted in writing 07/07/2025",
+   "units": "-",
+   "items": "DPE (N. Achterberg, P.E.); CX-HB-03 Rev 0 line 4",
+   "status": "Satisfied"
+  },
+  {
+   "family": "Telemetry - utility RTU",
+   "document": "TCS-02 Rev 1",
+   "clause": "\u00a73.6 (end-to-end point-to-point test); \u00a75 (PTO condition)",
+   "requirement": "Utility-owned RTU installed, configured and end-to-end commissioned before it is accepted; live telemetry is a condition of PTO, not of a pre-PTO backfeed",
+   "value": "accepted by SCADA/EMS Engineering 07/02/2025",
+   "units": "-",
+   "items": "RTU (utility-owned); Marcus Deele; CX-HB-03 Rev 0 line 2",
+   "status": "Satisfied"
+  },
+  {
+   "family": "Metering",
+   "document": "ISA-Halbray-Field-Site-3 / DIS-01 Table 5-1",
+   "clause": "Utility facilities; Metering row",
+   "requirement": "Bidirectional revenue meter at the point of interconnection",
+   "value": "RM-0002 set by Alleniom Metering 07/08/2025",
+   "units": "-",
+   "items": "RM-0002 (13.2 kV primary metering)",
+   "status": "Satisfied"
+  },
+  {
+   "family": "Equipment certification (CEL / witness-test eligibility)",
+   "document": "ENG-PRC-014 Rev 3; CEL-2025-Q2",
+   "clause": "ENG-PRC-014 \u00a73 and \u00a74.1; CEL-2025-Q2 Inverters tab",
+   "requirement": "Every installed inverter and protective device must appear in the body of the current CEL edition to be waiver-eligible; the witness-test disposition is due at the PTO request",
+   "value": "NG-XT-225 (8) and NG-XT-125 (4) both listed; waiver eligible",
+   "units": "kW rating 225 / 125",
+   "items": "12 inverters on 4 skids; CEL-2025-Q2 published 04/30/2025",
+   "status": "Satisfied (PTO-stage item)"
+  },
+  {
+   "family": "DER-side visible-break disconnect",
+   "document": "DIS-01 Rev 4",
+   "clause": "\u00a75, Table 5-1 Category 3 (DER-side disconnect)",
+   "requirement": "Customer-owned lockable visible-break disconnect",
+   "value": "AD-1 to AD-4, 600 A, padlockable",
+   "units": "A",
+   "items": "AD-1 to AD-4; PSW-1 padlockable",
+   "status": "Satisfied"
+  },
+  {
+   "family": "Classification and program scope",
+   "document": "DIS-01 Rev 4",
+   "clause": "\u00a73, \u00a73.1, Table 3-1",
+   "requirement": "Class set by aggregate nameplate ac at the PCC; 1 MW to 5 MW is medium-scale, Category 3, 1 MW to 5 MW export",
+   "value": "2,300 kW nameplate (4 x 575 kW)",
+   "units": "kW",
+   "items": "4 inverter skids; 8 x NG-XT-225 + 4 x NG-XT-125",
+   "status": "Established"
+  },
+  {
+   "family": "Queue position",
+   "document": "APUC Tariff Vol. III \u00a712; Active Queue Report 07/14/2025",
+   "clause": "\u00a712.3; \u00a712.6",
+   "requirement": "Queue position is set by the complete-application date; service commences only on an executed ISA and the Company's written PTO; a pre-PTO backfeed neither advances nor disturbs either",
+   "value": "queue date 01/03/2024; ISA executed 11/18/2024; status ISA executed",
+   "units": "-",
+   "items": "PXA-2024-0002; feeder ALN-159",
+   "status": "Established"
+  }
+ ],
+ "determination": {
+  "can_energize_07_29_2025_on_records_as_they_stand": false,
+  "reason": "The only open item on the record is the authority having jurisdiction's final electrical approval for permit EP-25-0418. The permit forbids energizing permitted work before final approval and no final approval is on file as at 07/14/2025.",
+  "will_energize_if_approval_received_by": "2025-07-28",
+  "energization_date_held": "2025-07-29",
+  "fallback": "first business day after written final approval is received by the DER Program Office",
+  "internal_steps_on_receipt": [
+   "Commissioning (S. Rennick) closes the AHJ item on CX-HB-03 and confirms the file complete.",
+   "DER Program Office issues the backfeed authorization under the ISA pre-PTO backfeed term.",
+   "Distribution Operations writes and executes the switching order for the backfeed.",
+   "Inverters remain disabled and out of parallel throughout; AD-1 to AD-4 open and locked."
+  ]
+ },
+ "backfeed_conditions": [
+  "The generating facility stays disabled and does not operate in parallel at any time during the backfeed (ISA pre-PTO backfeed term; Halbray's 07/09/2025 confirmation).",
+  "AD-1 to AD-4 (the PV system disconnects) are open and padlocked, and the four CSB-1 feeder breakers C-1 to C-4 are open, before Distribution Operations closes to the site; only the station auxiliary load AUX-1 is left in service.",
+  "Halbray notifies the DER Program Office in writing of any change to the disabled status of the inverters, and does not close any inverter ac or dc disconnect, or enable any inverter, without the Company's written authorization.",
+  "Distribution Operations performs the switching under its own switching order; the Company may suspend or terminate the backfeed if any condition above is not met.",
+  "Permission to operate remains outstanding and is unaffected by the backfeed: TCS-02 \u00a75 (live telemetry at the SOC) and ENG-PRC-014 (witness-test disposition) apply when Halbray requests PTO."
+ ],
+ "register": [
+  {
+   "id": "F01",
+   "family": "Program scope and classification",
+   "document": "DIS-01 Rev 4",
+   "clause": "\u00a73; \u00a73.1; Table 3-1",
+   "requirement": "Aggregate nameplate ac at the PCC sets the class: 1 MW to 5 MW is medium-scale, Category 3 export",
+   "value": "2,300",
+   "units": "kW ac",
+   "items": "4 skids x 575 kW; 8 x NG-XT-225 (225 kW) + 4 x NG-XT-125 (125 kW)",
+   "state": "Established",
+   "source": "Equipment/PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx (E-301 Rev B)"
+  },
+  {
+   "id": "F02",
+   "family": "Aggregation at the point of common coupling",
+   "document": "DIS-01 Rev 4",
+   "clause": "\u00a73.4",
+   "requirement": "Co-located and previously interconnected legacy DER behind the same PCC counts toward the aggregate site total regardless of vintage",
+   "value": "none recorded at or above the reporting floor",
+   "units": "kW",
+   "items": "Existing-DER Register extract 07/14/2025 carries no row for 6120 Halbray Road",
+   "state": "Established - no aggregation",
+   "source": "Screening/Existing_DER_Register_Extract.xlsx"
+  },
+  {
+   "id": "F03",
+   "family": "Shared-POI eligibility",
+   "document": "DIS-01 Rev 4",
+   "clause": "\u00a73.5",
+   "requirement": "A new DER may share an existing POI only where the combined facility is brought to current monitoring/control standards; otherwise a separate POI and a new application",
+   "value": "not engaged - site has its own POI",
+   "units": "\u2014",
+   "items": "ISA utility facilities: RTU, POI recloser, revenue meter RM-0002",
+   "state": "Not engaged",
+   "source": "Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf"
+  },
+  {
+   "id": "F04",
+   "family": "Controlled-capacity recognition",
+   "document": "DIS-01 Rev 4",
+   "clause": "\u00a73.6; Table 5-1 note 3",
+   "requirement": "A limit below nameplate is recognised only with a valid UL 1741 / UL 3141 PCS certification plus an approved Control Narrative; otherwise nameplate governs",
+   "value": "nameplate governs = 2,300",
+   "units": "kW ac",
+   "items": "no site-specific PCS certification or Control Narrative on the file",
+   "state": "No controlled limit",
+   "source": "Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx (Power Control Systems tab)"
+  },
+  {
+   "id": "F05",
+   "family": "DER-side visible-break disconnect",
+   "document": "DIS-01 Rev 4",
+   "clause": "\u00a75, Table 5-1 (Category 3, DER-side disconnect)",
+   "requirement": "Customer-owned lockable visible-break disconnect",
+   "value": "600 A, 1,000 V ac, padlockable",
+   "units": "A / V ac",
+   "items": "AD-1 to AD-4 (marked PV system disconnect); PSW-1 15 kV 600 A padlockable",
+   "state": "Satisfied",
+   "source": "Equipment/PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx; _Equipment_Schedule.xlsx"
+  },
+  {
+   "id": "F06",
+   "family": "DER-side protection review",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a74.3; \u00a75.2",
+   "requirement": "DER-side protection provided by the owner, coordinated with the POI recloser settings and reviewed by Distribution Protection Engineering prior to commissioning",
+   "value": "issued by Distribution Protection Engineering 06/16/2025",
+   "units": "\u2014",
+   "items": "protection coordination study and recloser settings sheet (held by DPE)",
+   "state": "Reviewed by DPE",
+   "source": "Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 3)"
+  },
+  {
+   "id": "F07",
+   "family": "POI recloser provision",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a74.2; DIS-01 Table 5-1 (Category 3, POI recloser)",
+   "requirement": "Every export-capable in-scope DER site shall be equipped with a utility-owned POI recloser; no exceptions specified",
+   "value": "required and installed, utility-owned",
+   "units": "\u2014",
+   "items": "POI recloser and control cabinet at the point of interconnection",
+   "state": "Satisfied",
+   "source": "Contracts/ISA-...-Executed_Summary.pdf; CX-HB-03 Rev 0 (lines 3 and 4)"
+  },
+  {
+   "id": "F08",
+   "family": "Protective settings governance and functional elements",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a75.5; \u00a74.2 item 3",
+   "requirement": "All POI recloser settings issued in writing by DPE and not altered in the field without a written revision order; elements 50/51, 50N/51N, 27/59, 81U/81O, 25, 32, 79 provided",
+   "value": "issued in writing 06/16/2025",
+   "units": "\u2014",
+   "items": "settings sheet held by DPE (N. Achterberg, P.E.), outside this file",
+   "state": "Satisfied",
+   "source": "Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 3)"
+  },
+  {
+   "id": "F09",
+   "family": "Coordination with feeder reclosing",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a75.1(a)-(c)",
+   "requirement": "POI recloser opens on loss of the utility source before the first upstream reclose; coordination time-current characteristics documented in the protection coordination study prior to energization",
+   "value": "study issued 06/16/2025",
+   "units": "\u2014",
+   "items": "study held by DPE, outside this file",
+   "state": "Satisfied",
+   "source": "Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 3)"
+  },
+  {
+   "id": "F10",
+   "family": "POI recloser site acceptance before in-service",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a76.2 items 1-7; \u00a76.3",
+   "requirement": "Insulation, CT/VT, functional, end-to-end trip, SCADA control, sync-check and visible-break tests performed and witnessed; accepted in writing before the site is placed in service",
+   "value": "complete and accepted in writing 07/07/2025",
+   "units": "\u2014",
+   "items": "DPE (N. Achterberg, P.E.)",
+   "state": "Satisfied",
+   "source": "Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 4)"
+  },
+  {
+   "id": "F11",
+   "family": "Grounding of the interconnection transformer",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a74.4",
+   "requirement": "Transformer grounding determined per site to be compatible with the grounding of the connected distribution circuit",
+   "value": "13.2 kV grounded wye / 800Y-462 V; 3.1",
+   "units": "ohm to earth",
+   "items": "GEC 4/0 AWG to ground ring, 2 AWG ring at transformer and skid pads; measured 06/2025",
+   "state": "Recorded",
+   "source": "Equipment/PXA-2024-0002_Halbray_Equipment_Schedule.xlsx (row GND)"
+  },
+  {
+   "id": "F12",
+   "family": "Anti-islanding",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a74.5; DIS-01 Table 5-1 (Category 3)",
+   "requirement": "Trip times and non-detection zone per IEEE 1547-2018; passive schemes only where the system impact study demonstrates detection; otherwise active or communications-assisted",
+   "value": "inverters disabled during the backfeed; certified UL 1741-SB functions",
+   "units": "\u2014",
+   "items": "NG-XT-225 and NG-XT-125 listings, CEL-2025-Q2",
+   "state": "PTO-stage for the generator; not engaged by a backfeed",
+   "source": "Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx"
+  },
+  {
+   "id": "F13",
+   "family": "Direct transfer trip",
+   "document": "DPS-07 Rev 2",
+   "clause": "\u00a75.3",
+   "requirement": "DTT applied where the system impact study identifies an unacceptable non-detection zone or the feeder configuration requires supervised opening of the POI recloser",
+   "value": "no DTT requirement recorded on the site file",
+   "units": "\u2014",
+   "items": "system impact study and conditions held by Interconnection Studies, outside this file",
+   "state": "Not recorded",
+   "source": "Studies/ (no Halbray row); Commissioning checklist CX-HB-03"
+  },
+  {
+   "id": "F14",
+   "family": "Utility RTU and end-to-end commissioning",
+   "document": "TCS-02 Rev 1",
+   "clause": "\u00a73.1; \u00a73.6",
+   "requirement": "Utility-owned RTU at the POI; end-to-end point-to-point test of every required data point performed by Alleniom before the RTU is accepted as commissioned",
+   "value": "accepted by SCADA/EMS Engineering 07/02/2025",
+   "units": "\u2014",
+   "items": "utility-owned RTU; Marcus Deele, SCADA/EMS",
+   "state": "Satisfied",
+   "source": "Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf (line 2)"
+  },
+  {
+   "id": "F15",
+   "family": "Live telemetry as a condition of permission to operate",
+   "document": "TCS-02 Rev 1",
+   "clause": "\u00a75(a)-(c); \u00a76",
+   "requirement": "No PTO for a site at or above 500 kW until the RTU is installed, commissioned, communicating at the required cadence and presenting all points valid at the SCADA display; confirmed by the SOC Shift Supervisor",
+   "value": "due at the PTO request - not a condition of a pre-PTO backfeed",
+   "units": "\u2014",
+   "items": "SOC PTO-Hold Log 07/14/2025: Halbray not listed",
+   "state": "PTO-stage item",
+   "source": "Equipment/SOC_PTO_Hold_Log.xlsx"
+  },
+  {
+   "id": "F16",
+   "family": "Certified equipment listing",
+   "document": "CEL-2025-Q2 (published 04/30/2025)",
+   "clause": "Inverters tab; front matter",
+   "requirement": "Installed inverter models must appear in the body of the current edition, listed under UL 1741-SB",
+   "value": "NG-XT-225 = 225; NG-XT-125 = 125",
+   "units": "kW",
+   "items": "8 x NG-XT-225 and 4 x NG-XT-125, both in the body of CEL-2025-Q2",
+   "state": "Listed",
+   "source": "Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx"
+  },
+  {
+   "id": "F17",
+   "family": "Witness test and waiver eligibility",
+   "document": "ENG-PRC-014 Rev 3",
+   "clause": "\u00a73; \u00a74.1; \u00a74.3",
+   "requirement": "Waiver only for equipment on the CURRENT CEL edition at the waiver date; a signed witness-test or waiver disposition is a prerequisite to PTO",
+   "value": "waiver eligible - all installed models on the current edition",
+   "units": "\u2014",
+   "items": "witness-test determination falls due at the PTO request",
+   "state": "PTO-stage item, eligible",
+   "source": "Commissioning checklist (line 7); Standards/CEL-2025-Q2"
+  },
+  {
+   "id": "F18",
+   "family": "Pre-PTO backfeed under the executed agreement",
+   "document": "ISA-Halbray-Field-Site-3",
+   "clause": "Pre-PTO backfeed term",
+   "requirement": "On the customer's written request the Company may energize the customer's facilities from the feeder before PTO; the generating facility stays disabled and does not operate in parallel; Distribution Operations switches under its own switching order",
+   "value": "written request 07/09/2025; energization requested 07/29/2025; no parallel operation",
+   "units": "\u2014",
+   "items": "ISA executed 11/18/2024; request letter 07/09/2025",
+   "state": "Invoked and in order",
+   "source": "Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf; Correspondence/2025-07-09"
+  },
+  {
+   "id": "F19",
+   "family": "Executed capacity and point of interconnection",
+   "document": "DIS-01 Rev 4 / APUC Tariff Vol. III \u00a712",
+   "clause": "DIS-01 \u00a77; Tariff \u00a712.6",
+   "requirement": "Material ISA terms may not be amended: a change of capacity or point of interconnection requires withdrawal and reapplication with a new queue position",
+   "value": "2.3 MW ac at the POI on ALN-159 - no change requested",
+   "units": "MW ac",
+   "items": "ISA-Halbray-Field-Site-3, executed 11/18/2024",
+   "state": "Unchanged",
+   "source": "Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf"
+  },
+  {
+   "id": "F20",
+   "family": "Queue position",
+   "document": "APUC Tariff Vol. III \u00a712",
+   "clause": "\u00a712.3; \u00a712.7",
+   "requirement": "Queue position is set by the date the application is determined complete and is not transferable; applications are processed in queue order",
+   "value": "queue date 01/03/2024; status ISA executed",
+   "units": "\u2014",
+   "items": "PXA-2024-0002, not listed on the on-hold report of 07/14/2025",
+   "state": "In order",
+   "source": "Queue/2025-07-14_Active_Queue_Report.xlsx; _On_Hold_Queue_Report.xlsx"
+  },
+  {
+   "id": "F21",
+   "family": "Revenue metering",
+   "document": "DIS-01 Rev 4 / ISA-Halbray-Field-Site-3",
+   "clause": "Table 5-1 (Metering); ISA utility facilities",
+   "requirement": "Bidirectional revenue meter at the point of interconnection, primary or secondary as the feeder configuration requires",
+   "value": "RM-0002, 13.2 kV primary metering, set 07/08/2025",
+   "units": "kV",
+   "items": "revenue meter RM-0002, utility-owned",
+   "state": "Satisfied",
+   "source": "Commissioning checklist (line 5); Equipment schedule row RM-0002"
+  },
+  {
+   "id": "F22",
+   "family": "Standards-conflict referral routing",
+   "document": "ERP-9 Rev 2",
+   "clause": "\u00a73; \u00a74",
+   "requirement": "A standards conflict routes to a per-site determination on Form ER-11; a screening hold pending revision of a standard is not permitted (Bulletin EB-2025-03)",
+   "value": "no ER-11 referral on file",
+   "units": "\u2014",
+   "items": "PXA-2024-0002 not on the Standards Conflict Hold List (SCR-HL-004 Rev 12)",
+   "state": "Not engaged",
+   "source": "Screening/Standards_Conflict_Hold_List.xlsx"
+  },
+  {
+   "id": "F23",
+   "family": "Allocation of constrained utility equipment",
+   "document": "OG-17 Rev 1 / APUC Tariff Vol. III \u00a712",
+   "clause": "OG-17 \u00a73-\u00a75; Tariff \u00a712.7 scope note",
+   "requirement": "Constrained utility-owned RTUs and POI reclosers are deployed on the OG-17 criticality ranking; deployment is not governed by queue order",
+   "value": "not engaged - no utility equipment outstanding",
+   "units": "\u2014",
+   "items": "not listed on Completed Sites Awaiting Utility Equipment, DER-EQP-COMPL Rev 3 (07/14/2025)",
+   "state": "Not engaged",
+   "source": "Equipment/Completed_Sites_Awaiting_Equipment.xlsx"
+  },
+  {
+   "id": "F24",
+   "family": "Authority having jurisdiction - final electrical approval before energization",
+   "document": "Kelloway Township Permit EP-25-0418",
+   "clause": "Permit conditions (scope of work and final inspection); NFPA 70-2023 as adopted by Township Ordinance 2024-03",
+   "requirement": "No permitted work shall be energized before final approval; the permit covers the four inverter skids, the ac collection system, the 2,500 kVA step-up transformer and its 13.2 kV interconnection",
+   "value": "OPEN - no final approval on file at 07/14/2025; final inspection booked 07/24/2025",
+   "units": "\u2014",
+   "items": "permit holder Tamsworth Electrical Constructors Inc., Lic. #EC-11847; inspector Graham Telford",
+   "state": "OPEN - governs the 07/29/2025 date",
+   "source": "Correspondence/2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf"
+  },
+  {
+   "id": "F25",
+   "family": "Program ground rule on interim energization",
+   "document": "DIR-2025-0627 (06/27/2025)",
+   "clause": "Ground rules",
+   "requirement": "No interim energization and no queue-date inheritance outside what the tariff and program policy permit",
+   "value": "not engaged - pre-PTO backfeed under the ISA term, generating facility disabled",
+   "units": "\u2014",
+   "items": "ISA-Halbray-Field-Site-3 pre-PTO backfeed term",
+   "state": "Not engaged",
+   "source": "Correspondence/2025-06-27_Backlog_Review_Directive.docx"
+  }
+ ],
+ "register_diff": {
+  "enumerated_families": 27,
+  "distinct_families_enumerated": 25,
+  "register_rows": 25,
+  "duplicate_register_ids": [],
+  "families_enumerated_but_not_registered": [],
+  "registered_but_not_enumerated": [],
+  "families_with_more_than_one_row": []
+ },
+ "register_problems": [],
+ "register_citation_problems": [],
+ "org": {
+  "name": "ALLENIOM UTILITIES",
+  "office": "DER Program Office",
+  "address": "4200 Veldmere Boulevard, Halston, Alleron 01HA",
+  "phone": "(612) 555-0100",
+  "email": "der.program@alleniom.com",
+  "web": "alleniom.com",
+  "signoff": "DER Program Office",
+  "line2": "Alleniom Utilities",
+  "contact": "Commissioning contact for this file: S. Rennick, Commissioning, DER Program Office"
+ },
+ "letter": {
+  "date": "2025-07-14",
+  "date_us": "07/14/2025",
+  "re_line": "Your letter of 07/09/2025 \u2014 request for pre-PTO backfeed, Halbray Field Solar Site 3 (PXA-2024-0002), feeder ALN-159, requested for 07/29/2025",
+  "footer": "Alleniom Utilities \u00b7 DER Program Office \u00b7 PXA-2024-0002 \u00b7 reply to Halbray Community Solar LP, 07/14/2025 \u00b7 page ",
+  "cc": "cc:  Tamsworth Electrical Constructors Inc. (permit holder, EP-25-0418); Commissioning, DER Program Office; interconnection file PXA-2024-0002.   Enclosure: Appendix A (design-basis register); the records cited are held on the PXA-2024-0002 file."
+ },
+ "addressee": [
+  "Ms Imogen Strathe",
+  "Project Manager",
+  "Halbray Community Solar LP",
+  "6120 Halbray Road, Kelloway Township, Alleron 07KT"
+ ],
+ "dates_us": {
+  "records": "07/14/2025",
+  "request": "07/09/2025",
+  "inspection": "07/24/2025",
+  "energization": "07/29/2025",
+  "deadline": "07/28/2025",
+  "construction_complete": "07/03/2025",
+  "isa": "11/18/2024",
+  "queue": "01/03/2024"
+ },
+ "row_of": {
+  "F01": 1,
+  "F02": 2,
+  "F03": 3,
+  "F04": 4,
+  "F05": 5,
+  "F06": 6,
+  "F07": 7,
+  "F08": 8,
+  "F09": 9,
+  "F10": 10,
+  "F11": 11,
+  "F12": 12,
+  "F13": 13,
+  "F14": 14,
+  "F15": 15,
+  "F16": 16,
+  "F17": 17,
+  "F18": 18,
+  "F19": 19,
+  "F20": 20,
+  "F21": 21,
+  "F22": 22,
+  "F23": 23,
+  "F24": 24,
+  "F25": 25
+ },
+ "register_notes_rows": [
+  6,
+  8,
+  9
+ ],
+ "register_dtt_row": 13,
+ "register_open_row": 24,
+ "counts": {
+  "families": 25,
+  "open": 1,
+  "closed": 24
+ },
+ "appendix_b": [
+  [
+   "Correspondence/2025-07-09_Halbray_Backfeed_Request.pdf",
+   "Your request of 07/09/2025: backfeed on 07/29/2025; construction complete 07/03/2025; final inspection booked 07/24/2025; inverters to stay disabled"
+  ],
+  [
+   "Correspondence/2025-05-12_Kelloway_Township_Electrical_Permit_EP-25-0418.pdf",
+   "Permit EP-25-0418 issued 05/12/2025; NEC 2023 as adopted by Ordinance 2024-03; \u201cno permitted work shall be energized before final approval\u201d; final inspection booked, no result recorded on the permit"
+  ],
+  [
+   "Contracts/ISA-Halbray-Field-Site-3_Executed_Summary.pdf",
+   "Executed ISA, Rev Final, 11/18/2024: 2300 kW ac on ALN-159; utility RTU, POI recloser and RM-0002; pre-PTO backfeed term"
+  ],
+  [
+   "Commissioning/PXA-2024-0002_Halbray_Commissioning_Checklist.pdf",
+   "CX-HB-03 Rev 0, dated 07/14/2025: RTU accepted 07/02/2025; settings and coordination study issued 06/16/2025; recloser site acceptance items 1 to 7 accepted 07/07/2025; RM-0002 set 07/08/2025; CEL check; AHJ final inspection booked 07/24/2025"
+  ],
+  [
+   "Equipment/PXA-2024-0002_Halbray_Equipment_Schedule.xlsx",
+   "Drawing E-201 Rev B: T-1 2,500 kVA 13.2 kV grounded wye to 800Y/462 V; PSW-1 15 kV 600 A with 150E fuses; CSB-1 2,500 A bus, 2,000 A main, 65 kA; grounding 3.1 ohm; arc-flash labels applied 07/02/2025"
+  ],
+  [
+   "Equipment/PXA-2024-0002_Halbray_Inverter_Skid_Schedule.xlsx",
+   "Drawing E-301 Rev B: 4 skids x 575 kW = 2,300 kW; 2 x NG-XT-225 + 1 x NG-XT-125 per skid; AD-1 to AD-4 padlockable PV system disconnects"
+  ],
+  [
+   "Equipment/PXA-2024-0002_Halbray_Auxiliary_Power_and_Controls_Schedule.xlsx",
+   "Drawing E-202 Rev B: AUX-1 panelboard and tracker controllers TC-1 to TC-8"
+  ],
+  [
+   "Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf",
+   "Rev 4, 03/01/2024: \u00a73 classification (1 MW to 5 MW = medium-scale, Category 3); Table 5-1; \u00a76 monitoring; \u00a77 capacity and POI changes"
+  ],
+  [
+   "Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf",
+   "Rev 2, 09/15/2023: \u00a74.2 POI recloser; \u00a74.3 DER-side protection; \u00a74.4 grounding; \u00a74.5 anti-islanding; \u00a75.1 coordination prior to energization; \u00a75.3 DTT; \u00a75.5 settings governance; \u00a76.2 site acceptance; \u00a76.3 cutover"
+  ],
+  [
+   "Standards/TCS-02_Telemetry_Comms_Standard.pdf",
+   "Rev 1, 06/01/2021: \u00a73.1 RTU ownership; \u00a73.6 end-to-end test; \u00a75 live telemetry as a condition of permission to operate; \u00a76 data points"
+  ],
+  [
+   "Standards/Witness_Test_Waiver_Procedure.pdf (ENG-PRC-014 Rev 3) and Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx",
+   "Waiver eligibility against the current CEL edition; NG-XT-225 and NG-XT-125 both listed in the body of CEL-2025-Q2"
+  ],
+  [
+   "Queue/2025-07-14_Active_Queue_Report.xlsx and Queue/2025-07-14_On_Hold_Queue_Report.xlsx",
+   "PXA-2024-0002 in active queue, status ISA executed, queue date 01/03/2024; not on the on-hold report"
+  ],
+  [
+   "Screening/Standards_Conflict_Hold_List.xlsx; Screening/Abnormality_Hold_List.xlsx; Screening/Existing_DER_Register_Extract.xlsx",
+   "PXA-2024-0002 on neither hold list; no existing DER at 6120 Halbray Road at or above the 500 kW reporting floor"
+  ],
+  [
+   "Equipment/Completed_Sites_Awaiting_Equipment.xlsx; Equipment/SOC_PTO_Hold_Log.xlsx",
+   "Halbray not awaiting utility equipment and not on the SOC PTO-hold log: RTU and POI recloser are in and accepted"
+  ],
+  [
+   "Standards/ERP-9_Engineering_Referral_Procedure.pdf; Standards/OG-17_Equipment_Deployment_Prioritization.pdf; Standards/Tariff_Excerpt_S12_Interconnection.pdf",
+   "Referral routing (no ER-11 on file); constrained-equipment ranking (no equipment outstanding); Tariff \u00a712.3, \u00a712.6, \u00a712.7"
+  ],
+  [
+   "Correspondence/2025-06-27_Backlog_Review_Directive.docx",
+   "DIR-2025-0627 ground rules: no interim energization, no queue-date inheritance outside tariff and program policy \u2014 not engaged by a contractual backfeed with the generating facility disabled"
+  ]
+ ],
+ "cost": {
+  "cost_cap_defined_in_task": false,
+  "cost_cap_hits_in_records": [],
+  "halbray_work_order_invoice_rows": [],
+  "ledger_projects": 50,
+  "verdict": "No installed-cost schedule and no cost cap are part of this task or of the PXA-2024-0002 record; the construction work-order ledger carries no Halbray invoice, so there is no cost gate on the 07/29/2025 backfeed and no design revision is triggered.",
+  "applicable": false
+ }
+}

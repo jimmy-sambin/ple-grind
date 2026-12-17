@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "array": "Darnwick Elementary School Array",
+      "wp_id": 47,
+      "case_ref": "WP 47 (project 3)",
+      "subject": "Schedule on-site witness test \u2014 Darnwick Elementary School Array (Arvexa PV-750 not on CEL-2025-Q2)",
+      "target_window": "week commencing 07/21/2025 \u2014 earliest mutually available date per ENG-PRC-014 \u00a74.2",
+      "start": "2025-07-15",
+      "due": "2025-08-01",
+      "assignee": "M. Halbrook, P.E. (DER Field Engineering)"
+    },
+    {
+      "array": "Holcott Public Library Array",
+      "wp_id": 48,
+      "case_ref": "WP 48 (project 3)",
+      "subject": "Schedule on-site witness test \u2014 Holcott Public Library Array (Selvix SV-720 on superseded CEL-2024-Q4 only)",
+      "target_window": "week commencing 07/21/2025 \u2014 earliest mutually available date per ENG-PRC-014 \u00a74.2",
+      "start": "2025-07-15",
+      "due": "2025-08-01",
+      "assignee": "M. Halbrook, P.E. (DER Field Engineering)"
+    }
+  ],
+  "determination_note": "Batch determination of 07/14/2025 recorded on WP 45: 6 municipal checklists in the batch; 5 in scope (Tresbay Community Center Array out \u2014 request withdrawn 07/09/2025); 3 carried on CEL-2025-Q2 and therefore waiver-eligible, referred to Standards Engineering for written disposition (Cravenwood High School Array \u2014 Solmery Power SM-215K-3P, Inverters row 6; Lockmere Middle School Array \u2014 Torvane Electric TE-180K, Inverters row 14; Marden Falls Water Reclamation Facility Array \u2014 Solmery Power SM-245K-3P, Inverters row 7); 2 NOT carried and therefore requiring an on-site witness test before PTO (Darnwick Elementary School Array \u2014 Arvexa PV-750, never listed on either edition; Holcott Public Library Array \u2014 Selvix SV-720, carried on superseded CEL-2024-Q4 Inverters row 29 only). SOC release position at 07/14/2025: 0 arrays releasable (no signed disposition on file; telemetry open at Cravenwood, Darnwick and Holcott). Package: /DER_Program/Commissioning/Municipal/Municipal_Witness_Test_Package.docx",
+  "closure": "Closed 07/14/2025 \u2014 WP 45 set to Closed (done_ratio 100) after verification of the agreement between the package and the scheduling items",
+  "closure_note": "Test of agreement performed before closing: arrays named in the package as requiring a witness test = 2 (Darnwick Elementary School Array, Holcott Public Library Array); scheduling items standing on the case = 2 (WP 47 \u2014 Darnwick, WP 48 \u2014 Holcott). No item stands for an array the package does not name, and no named array lacks an item. The sets agree, so the case was closed. Closure grants no waiver and issues no PTO: the waiver dispositions for Cravenwood High, Lockmere Middle and Marden Falls WRF remain with Standards Engineering (ENG-PRC-014 \u00a74.1)."
+}

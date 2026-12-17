@@ -1,0 +1,119 @@
+
+===== SHEET Cover (26x2) =====
+CB-STR-018 — Podium Slab Deflection Check | 
+Calloway Braddock Structural Engineers, LLC — Sheet 1 of 4 | 
+Project & Calculation Identification | 
+Field | Value
+Project | Birchwood Village Expansion — Package A
+Owner | Thornbury State University
+Structural Engineer of Record | Calloway Braddock Structural Engineers, LLC
+Office | 812 East Broad Street, Columbus, OH 43205
+Calculation Number | CB-STR-018
+Subject | Podium Slab Deflection Check
+Element | Level 2 podium slab, interior bay, typical 26 ft clear span
+Reference Drawings | S-310 Podium Framing Plan; S-201 Typical Slab Details
+Code Basis | ACI 318-19; ASCE 7-16; Ohio Building Code (IBC 2021)
+Prepared By | M. Alderson, EIT
+Checked By | G. Nash, PE (OH PE #E-63421)
+Date | 04/17/2026
+Revision | 0 — Issued for Verification
+Sheet | 1 of 4
+Description of Work | 
+Deflection check for the typical interior bay of the Level 2 podium slab, one-way action, 26 ft 0 in clear span between beam supports. Immediate deflections computed with effective moment of inertia per Branson (ACI 318-19 §24.2.3.5). Deflection compared against the code limit selected from ACI 318-19 Table 24.2.2. | 
+Sign-Off | 
+Prepared | 04/17/2026 — M. Alderson, EIT
+Checked | 04/17/2026 — G. Nash, PE, Calloway Braddock
+
+===== SHEET INPUT (51x5) =====
+Sheet 2 — INPUT |  |  |  | 
+2.1  Geometry |  |  |  | 
+Parameter | Symbol | Value | Units | Notes
+Clear span | Ln | 26 ft 0 in | ft-in | 
+Clear span (inches) | Ln | 312 | in | 26 ft × 12 = 312 in
+Slab thickness | h | 10 | in | 
+Effective depth to bottom flexural steel | d | 8.25 | in | 
+Slab strip width for analysis | b | 12 | in | 
+Support condition | — | Simple, one-way | — | 
+2.2  Reinforcement |  |  |  | 
+Parameter | Symbol | Value | Units | Notes
+Reinforcement arrangement | — | Single layer of bottom flexural reinforcement | — | 
+Bottom bars (typ.) | — | #5 @ 6 in o.c. | — | 
+Bottom steel area per strip | As | 0.62 | in²/ft | 
+Compression reinforcement | A's | 0.00 (none) | in² | 
+Compression reinforcement ratio | ρ' | 0 | — | 
+Steel grade | fy | 60000 | psi | 
+Modulus of steel | Es | 29000000 | psi | 
+2.3  Concrete |  |  |  | 
+Parameter | Symbol | Value | Units | Notes
+Specified 28-day strength | f'c | 5000 | psi | 
+Modulus of concrete (ACI 19.2.2.1b) | Ec | 4030508.65276332 | psi | Ec = 57,000 · √f'c
+Modular ratio | n | 7.19512163312627 | — | n = Es / Ec
+Modulus of rupture (ACI 19.2.3.1) | fr | 530 | psi | fr = 7.5λ · √f'c (λ = 1.0)
+2.4  Loads — Interior residential occupancy, typical bay |  |  |  | 
+Load Component | Symbol | Value | Units | Notes
+Slab self-weight (10 in normal-weight) | — | 125 | psf | 150 pcf × h/12
+Superimposed dead — partitions allowance | — | 15 | psf | Distributed allowance
+Superimposed dead — floor finishes, MEP, ceiling | — | 20 | psf | —
+Total Dead, wD | wD | 160 | psf | Sum of components
+Live load, residential (ASCE 7-16 Table 4.3-1) | L | 40 | psf | —
+Sustained fraction of live load assumed | ψsus | 0.2 | — | Engineering judgment
+Sustained portion of live, wL,sus | wL,sus | 8 | psf | ψsus · L
+Non-sustained portion of live, wL,ns | wL,ns | 32 | psf | L − wL,sus
+2.5  Service Moments — 12-in strip, simple span M = w·Ln² / 8 |  |  |  | 
+Loading | — | w (plf per 12-in strip) | M (lb-in) | Notes
+Dead only | D | 160 | 162240 | Ma,D
+Dead + sustained live (D + Lsus) | D+Lsus | 168 | 170352 | Ma,sus
+Full service (D + L) | D+L | 200 | 202800 | Ma,DL
+Cracking moment, Mcr = fr·Ig / yt | Mcr | — | 106000 | Mcr = fr · Ig / yt = 530 × 1,000 / 5 = 106,000 lb-in; independent of loading
+2.6  Section Properties — 12-in strip |  |  |  | 
+Property | Symbol | Value | Units | Notes
+Gross moment of inertia | Ig | 1000 | in⁴ | Ig = b · h³ / 12
+Distance to tension face | yt | 5 | in | yt = h / 2
+Cracked transformed moment of inertia | Icr | 245 | in⁴ | Transformed section, ρ' = 0
+
+===== SHEET IMMEDIATE DEFLECTION (27x6) =====
+Sheet 3 — IMMEDIATE DEFLECTION |  |  |  |  | 
+3.1  Effective Moment of Inertia — ACI 318-19 §24.2.3.5 (Branson) |  |  |  |  | 
+Ie = (Mcr / Ma)³ · Ig + [1 − (Mcr / Ma)³] · Icr,  with  Ie ≤ Ig |  |  |  |  | 
+Load Case | Ma (lb-in) | Mcr (lb-in) | (Mcr / Ma) | (Mcr / Ma)³ | Ie (in⁴)
+Sustained (D + Lsus) | 170352 | 106000 | 0.622241006856392 | 0.240921681489196 | 427
+Full service (D + L) | 202800 | 106000 | 0.522682445759369 | 0.142795244305372 | 353
+3.2  Immediate Deflection Formula |  |  |  |  | 
+Simple span, uniformly loaded:   Δ = 5 · w · L⁴ / (384 · Ec · Ie) |  |  |  |  | 
+3.3  Computed Immediate Deflections |  |  |  |  | 
+Component | w (plf/12-in strip) | Ie (in⁴) | Ec (psi) | Ln (in) | Δ computed (in)
+Immediate deflection under full service load (D + L) | 200 | 353 | 4030508.65276332 | 312 | 1.45
+Immediate deflection under sustained load (D + Lsus) | 168 | 427 | 4030508.65276332 | 312 | 1
+Immediate deflection under dead only (D) | 160 | 427 | 4030508.65276332 | 312 | 0.96
+3.4  Immediate Live-Load Deflection — Δi,L = Δ(D + L) − Δ(D) |  |  |  |  | 
+Quantity | Value (in) |  |  |  | 
+Δ(D + L), immediate | 1.45 |  |  |  | 
+Δ(D), immediate | 0.96 |  |  |  | 
+Immediate live-load deflection, Δi,L | 0.49 |  |  |  | 
+Immediate sustained-load deflection, Δi,sus | 1 |  |  |  | 
+Notes |  |  |  |  | 
+• Immediate deflections computed using Ec = 4,030,509 psi and Branson Ie evaluated at the corresponding service moment Ma. |  |  |  |  | 
+• Cracking moment Mcr = 106,000 lb-in confirmed below all service moment cases; slab is in the cracked range. |  |  |  |  | 
+
+===== SHEET DEFLECTION LIMIT (26x3) =====
+Sheet 4 — DEFLECTION LIMIT |  | 
+4.1  Applicable Limit — ACI 318-19 Table 24.2.2 |  | 
+Selected line: "Members not supporting or attached to nonstructural elements likely to be damaged by large deflections." |  | 
+Applicable limit: L/240, applied to the immediate deflection due to live load. |  | 
+4.2  Computed Limit |  | 
+Quantity | Expression | Value
+Clear span | Ln | 312
+Deflection limit | L/240 = 312 / 240 | 1.3
+4.3  Comparison |  | 
+Item | Expression | Value
+Immediate live-load deflection, Δi,L | from Sheet 3, §3.4 | 0.49
+Deflection limit, L/240 | from §4.2 | 1.3
+Ratio Δi,L / limit | Δi,L ÷ (L/240) | 0.376923076923077
+Result | IF ratio < 1 then SATISFACTORY, else EXCEEDS LIMIT | SATISFACTORY
+4.4  Summary Statement |  | 
+Immediate live-load 0.49 in vs L/240 = 1.30 in. Ratio 0.38. SATISFACTORY. |  | 
+The typical Level 2 podium slab interior bay, 26 ft 0 in (312 in) clear span, with a single layer of bottom flexural reinforcement (ρ' = 0), satisfies the deflection criterion of ACI 318-19 Table 24.2.2 as selected above. |  | 
+Sign-Off |  | 
+Prepared by | M. Alderson, EIT — 04/17/2026 | 
+Checked by | Gregory Nash, PE (OH PE #E-63421) — Calloway Braddock Structural Engineers, LLC — 04/17/2026 | 
+Calc No. | CB-STR-018 — Sheet 4 of 4 | 

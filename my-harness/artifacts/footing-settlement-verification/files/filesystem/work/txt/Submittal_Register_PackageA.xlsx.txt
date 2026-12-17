@@ -1,0 +1,248 @@
+
+===== SHEET Cover (35x2) =====
+Submittal Register — Package A | 
+Birchwood Village Expansion Program — Package A | 
+Thornbury State University — Office of Capital Programs | 
+1802 Larchwood Avenue, Columbus, OH 43210 | 
+Prepared by: Thelbridge Project Management Services (Owner's Representative Engineer) | 
+500 South High Street, Suite 720, Columbus, OH 43215 | 
+Register period | 05/02/2025 through 07/13/2026
+Last updated | 07/13/2026
+Total entries | 214
+Prepared by | Thelbridge Project Management Services
+Register custodian | K. Tarbray, Materials / QA Reviewer
+Approving reviewer | A. Vance, Project Engineer
+Disposition legend | 
+NET | No Exception Taken (release for construction)
+NM | Note Markings (release for construction with reviewer's markings incorporated)
+R&R | Revise and Resubmit (not released; correct and resubmit)
+REJ | Rejected (not released; do not resubmit in current form)
+Reviewer initials | 
+EP | Elena Prokopiou (Structural)
+KT | Karen Tarbray (Materials / QA)
+DM | Daniel Moore (Waterproofing / Envelope)
+RN | Rahul Nimkar (Geotechnical)
+AV | Adrian Vance (Project Engineer)
+Submitter shorthand | 
+RBC | Rowan Bay Constructors, Inc. (General Contractor)
+HRM | Haldenbrook Ready-Mix, LLC
+WSM | Wexbridge Steel Mill, Inc.
+ORD | Ordvale Building Products, Inc.
+KES | Kesterline Engineering, PC (delegated design)
+
+===== SHEET REGISTER (215x10) =====
+Submittal # | Spec Section | Title | Submitted by | Received date | Reviewed by | Reviewed date | Disposition | Rev # | Comments
+01-SP-A | 01 33 00 | Submittal Procedures Schedule of Values | RBC | 05/12/2025 | AV | 05/23/2025 | NET | 0 | Baseline schedule accepted.
+01-QC-A | 01 45 00 | Quality Control Program — Package A | RBC | 05/14/2025 | KT | 05/28/2025 | NM | 0 | Frequencies noted; align with Lab scope.
+01-SF-A | 01 35 23 | Site Safety Plan — Package A | RBC | 05/16/2025 | AV | 05/29/2025 | NET | 0 | OSHA appendices complete.
+01-SC-A | 01 32 16 | Baseline Construction Schedule (CPM) | RBC | 05/19/2025 | AV | 06/02/2025 | NM | 0 | Level-3 pour tied to hold-point.
+01-EN-A | 01 57 19 | Erosion & Sediment Control Plan | RBC | 05/21/2025 | RN | 06/03/2025 | NET | 0 | NPDES coverage referenced.
+31-DW-A | 31 23 19 | Dewatering and Groundwater Control Plan Rev.1 | RBC | 06/04/2025 | RN | 06/04/2025 | NM | 1 | Coverage limited to Block A footprint; Block B addressed by shoring cutoff (31-SH-B).
+31-EX-A | 31 20 00 | Excavation and Backfill Procedures | RBC | 06/02/2025 | RN | 06/12/2025 | NET | 0 | Lift thicknesses per 3.4.B.
+31-BR-A | 31 20 00 | Structural Fill Borrow Source Qualification | RBC | 06/09/2025 | KT | 06/19/2025 | R&R | 0 | Proctor test not yet performed on submitted source.
+31-BR-A | 31 20 00 | Structural Fill Borrow Source Qualification | RBC | 07/07/2025 | KT | 07/17/2025 | NM | 1 | Modified Proctor scheduled with Vantree.
+01-DR-A | 01 78 39 | Project Record Documents Procedures | RBC | 06/11/2025 | AV | 06/25/2025 | NET | 0 | As-built distribution to Thelbridge weekly.
+01-CO-A | 01 26 00 | Contract Modification Procedures | RBC | 06/13/2025 | AV | 06/27/2025 | NET | 0 | Change order log format accepted.
+31-DM-A | 31 25 00 | Sediment and Dust Control Measures | RBC | 06/16/2025 | RN | 06/30/2025 | NM | 0 | Wheel-wash location adjusted.
+31-SH-B | 31 41 00 | Temporary Shoring — Block B Perimeter (Delegated Design) | KES via RBC | 06/23/2025 | EP | 07/09/2025 | R&R | 0 | Reviewed 05/28/2026; review comments issued separately to the Contractor.
+31-SH-B | 31 41 00 | Temporary Shoring — Block B Perimeter (Delegated Design, Sealed) | KES via RBC | 07/29/2025 | EP | 08/12/2025 | R&R | 0 | Sealed calculations issued 06/02/2026; review comments issued separately.
+31-SH-B | 31 41 00 | Temporary Shoring — Block B Perimeter (Delegated Design, Rev.1 Resubmittal) | KES via RBC | 06/11/2026 | EP | — | Under review | 1 | Rev.1 resubmitted 06/11/2026; under review as of 07/13/2026.
+01-EM-A | 01 43 00 | Environmental Management Plan | RBC | 06/27/2025 | RN | 07/11/2025 | NET | 0 | Air-quality monitoring points identified.
+31-TR-A | 31 20 00 | Traffic Control Plan — Larchwood Ave Interface | RBC | 07/02/2025 | AV | 07/16/2025 | NM | 0 | Coordinate with campus operations.
+03-FR-A | 03 11 00 | Concrete Formwork Design (Delegated) | RBC | 07/07/2025 | EP | 07/21/2025 | NM | 0 | Shore removal criteria tied to strength gain.
+03-CA-A | 03 15 00 | Concrete Accessories — Chairs, Bar Supports, Ties | RBC | 07/10/2025 | KT | 07/24/2025 | NET | 0 | Plastic-tipped chairs required for exposed faces.
+03-CJ-A | 03 15 00 | Construction Joint Schedule — Basement Mat and Walls | RBC | 07/14/2025 | EP | 07/28/2025 | R&R | 0 | Joint locations to be reconciled with EOR (see RFI 104).
+31-PL-B | 31 62 00 | Driven Pile Installation Procedure — Block B | RBC | 07/16/2025 | EP | 07/30/2025 | NM | 0 | Driving criteria per pile design.
+31-PL-B | 31 62 00 | Driven Pile Installation Procedure — Block B | RBC | 08/06/2025 | EP | 08/20/2025 | NET | 1 | Wave-equation analysis appended.
+31-PD-B | 31 62 00 | Pile Driving Records Format and Logs | RBC | 08/11/2025 | EP | 08/22/2025 | NET | 0 | Daily submission required.
+31-BM-A | 31 09 00 | Geotechnical Instrumentation and Monitoring Plan | RBC | 08/14/2025 | RN | 08/28/2025 | NM | 0 | Piezometer schedule confirmed.
+03-CD-B | 03 30 00 | Concrete Mix Design 4,000 psi — Interior Slabs on Grade | HRM via RBC | 08/18/2025 | KT | 08/29/2025 | NM | 0 | Non-earth-contact exposure class F0/S0/W0/C1.
+03-CD-C | 03 30 00 | Concrete Mix Design 3,000 psi — Sitework Curbs, Non-Structural | HRM via RBC | 08/20/2025 | KT | 09/02/2025 | NET | 0 | Sitework mix only.
+05-EM-A | 05 05 23 | Concrete-Embedded Metal Anchors — Loading Dock | RBC | 08/25/2025 | EP | 09/05/2025 | NET | 0 | ICC-ES ESR references included.
+05-SS-A | 05 12 00 | Structural Steel — Miscellaneous Podium Framing | RBC | 08/28/2025 | EP | 09/11/2025 | R&R | 0 | Missing weld procedure specifications.
+05-SS-A | 05 12 00 | Structural Steel — Miscellaneous Podium Framing | RBC | 09/19/2025 | EP | 10/02/2025 | NM | 1 | WPS forms appended; conformance accepted.
+03-RB-P | 03 20 00 | Rebar Shop Drawings — Block B Pile Caps and Grade Beams | RBC | 09/02/2025 | EP | 09/16/2025 | NM | 0 | Cover callouts against S-201 general note; see 03-CV-A.
+03-CV-A | 03 20 00 | Clear Cover Interpretation Memorandum — Coordination Item | RBC | 09/04/2025 | EP | 09/17/2025 | NET | 0 | Reviewed; refer to Section 03 20 00 for the specified requirement.
+31-PR-A | 31 20 00 | Modified Proctor Test Report — Package A Borrow | Vantree via RBC | 09/12/2025 | KT | 09/22/2025 | NET | 0 | Modified Proctor report received; test data attached to the submittal.
+03-CU-A | 03 39 00 | Concrete Curing Procedures and Compounds | RBC | 09/15/2025 | KT | 09/26/2025 | NM | 0 | Wet cure required for mat and walls.
+31-FL-B | 31 20 00 | Engineered Fill Placement Plan — Block B (12 ft over clay) | RBC | 09/22/2025 | RN | 10/03/2025 | R&R | 0 | Lift plan acceptable; surcharge consequence to be noted for record.
+31-FL-B | 31 20 00 | Engineered Fill Placement Plan — Block B | RBC | 10/01/2025 | RN | 10/05/2025 | NM | 1 | Released to proceed 10/06/2025.
+03-RB-C | 03 20 00 | Rebar Shop Drawings — Basement Walls | RBC | 10/06/2025 | EP | 10/20/2025 | NM | 0 | Bar bends checked; splice locations acceptable.
+03-CD-A | 03 30 00 | Concrete Mix Design 5,000 psi — Package A Structure | HRM via RBC | 10/09/2025 | KT | 10/22/2025 | R&R | 0 | Trial mix data pending; resubmit with 28-day strengths.
+07-DP-A | 07 11 13 | Bituminous Damp-Proofing — Product Data (Ordvale) | ORD via RBC | 10/13/2025 | DM | 10/24/2025 | NM | 0 | Manufacturer's product data sheet attached; reviewed as submitted.
+07-WS-A | 07 92 00 | Waterstops — PVC Non-Swelling and Hydrophilic Types | RBC | 10/15/2025 | DM | 10/27/2025 | NM | 0 | Type by joint location per approved details.
+07-WP-A | 07 13 26 | Waterproofing Products and Details — Below-Grade (Ordvale) | ORD via RBC | 12/03/2025 | DM | 12/17/2025 | NM | 0 | Product data appended; joint-by-joint detail matrix per architectural set.
+03-RB-M | 03 20 00 | Rebar Shop Drawings — Basement Mat | RBC | 10/22/2025 | EP | 11/04/2025 | NM | 0 | Placement drawings coordinated with waterstop layout.
+03-AD-A | 03 30 00 | Concrete Admixtures — Water Reducer and Air-Entrainer | RBC | 10/24/2025 | KT | 11/06/2025 | NET | 0 | Manufacturer certifications complete.
+03-CD-A | 03 30 00 | Concrete Mix Design 5,000 psi — Package A Structure | HRM via RBC | 11/03/2025 | KT | 11/17/2025 | MCN | 1 | Released for substructure placements only — pile caps, basement mat and basement walls — with corrections noted. Podium and elevated-slab use withheld pending final 28-day trial-batch data.
+05-EM-B | 05 05 23 | Concrete-Embedded Anchor Bolts — Podium Columns | RBC | 11/06/2025 | EP | 11/19/2025 | NM | 0 | Anchor projection per S-310.
+31-PT-B | 31 62 00 | Pile Test — Dynamic (PDA) Program, Block B | RBC | 11/10/2025 | EP | 11/24/2025 | NET | 0 | Two production piles tested.
+03-RB-L2 | 03 20 00 | Rebar Shop Drawings — Level-2 Slab and Beams | RBC | 11/13/2025 | EP | 11/27/2025 | NM | 0 | Bar list checked; splice zones flagged.
+03-JT-A | 03 15 00 | Control Joint Sealant — Slab-on-Grade | RBC | 11/17/2025 | DM | 12/01/2025 | NET | 0 | Product per 07 92 00.
+31-PC-B | 31 62 00 | Pile Cutoff and Cap Preparation Procedures | RBC | 11/20/2025 | EP | 12/02/2025 | NET | 0 | Cutoff elevation confirmed.
+03-CD-A | 03 30 00 | Concrete Mix Design 5,000 psi — Package A Structure | HRM via RBC | 11/24/2025 | KT | 12/08/2025 | R&R | 2 | Air content window at upper bound for elevated-slab service; retest coarse aggregate absorption. Substructure release under Rev.1 unaffected.
+07-WP-A | 07 13 26 | Waterproofing Details — Wall-to-Mat Joints (Detail Set) | ORD via RBC | 12/03/2025 | DM | 12/17/2025 | R&R | 1 | Reviewed; joint locations to be reconciled against the joint schedule.
+03-EM-A | 05 05 23 | Embed Plates — Podium Slab | RBC | 12/05/2025 | EP | 12/18/2025 | NET | 0 | Coordinated with MEP hangers.
+03-RB-L2 | 03 20 00 | Rebar Shop Drawings — Level-2 Columns | RBC | 12/09/2025 | EP | 12/22/2025 | NM | 0 | Column ties per S-310.
+04-CMU-A | 04 22 00 | Concrete Masonry Unit — Standard Block | RBC | 12/11/2025 | KT | 12/23/2025 | NET | 0 | ASTM C90 certifications received.
+04-CMU-B | 04 22 00 | Concrete Masonry Unit — Splitface Block (Exterior Accent) | RBC | 12/12/2025 | KT | 12/29/2025 | NM | 0 | Range submittal required prior to installation.
+04-MG-A | 04 05 13 | Masonry Mortar and Grout Mixes | RBC | 12/15/2025 | KT | 01/05/2026 | NET | 0 | Type S mortar accepted.
+04-RF-A | 04 05 19 | Masonry Reinforcing — Joint Reinforcement and Anchors | RBC | 12/17/2025 | EP | 01/07/2026 | NET | 0 | Hot-dip galvanized where earth-adjacent.
+04-FL-A | 04 05 23 | Masonry Flashing Materials | RBC | 12/19/2025 | DM | 01/09/2026 | NM | 0 | Stainless-steel flashing at parapets.
+03-CD-A | 03 30 00 | Concrete Mix Design 5,000 psi — Package A Structure | HRM via RBC | 12/22/2025 | KT | 01/12/2026 | R&R | 3 | Air-entrainer dosage revised; awaiting trial batch data.
+03-CU-B | 03 39 00 | Cold-Weather Concreting Procedures | RBC | 12/23/2025 | KT | 01/13/2026 | NM | 0 | Applies through 03/15/2026.
+05-SM-A | 05 50 00 | Metal Fabrications — Handrails and Guardrails | RBC | 01/05/2026 | EP | 01/19/2026 | NM | 0 | Loads per IBC 1607.8.
+05-SM-B | 05 50 00 | Metal Fabrications — Loading Dock Bumpers | RBC | 01/07/2026 | EP | 01/20/2026 | NET | 0 | Anchor detail confirmed.
+05-SM-C | 05 51 00 | Metal Stairs — Egress Stair Assemblies | RBC | 01/12/2026 | EP | 01/26/2026 | R&R | 0 | Missing stringer connection detail at podium.
+05-SM-C | 05 51 00 | Metal Stairs — Egress Stair Assemblies | RBC | 02/09/2026 | EP | 02/20/2026 | NM | 1 | Connection detail added.
+06-RC-A | 06 10 00 | Rough Carpentry — Blocking and Nailers | RBC | 01/14/2026 | EP | 01/27/2026 | NET | 0 | Preservative treatment where exposed.
+06-FC-A | 06 20 00 | Finish Carpentry — Interior Millwork Standards | RBC | 01/16/2026 | KT | 01/28/2026 | NM | 0 | AWI Custom Grade.
+03-PT-A | 03 35 00 | Concrete Finishes and Surface Preparation | RBC | 01/19/2026 | KT | 01/30/2026 | NM | 0 | Floor finish tolerances per ACI 117.
+07-IR-A | 07 21 00 | Thermal Insulation — Rigid Perimeter and Below-Slab | RBC | 01/22/2026 | DM | 02/03/2026 | NET | 0 | XPS Type IV certified compressive.
+07-IB-A | 07 21 00 | Thermal Insulation — Batt in Framed Cavities | RBC | 01/23/2026 | DM | 02/04/2026 | NET | 0 | Mineral wool where fire rating required.
+07-AB-A | 07 27 00 | Air Barrier — Fluid-Applied System (Exterior Walls) | RBC | 01/26/2026 | DM | 02/06/2026 | NM | 0 | Applicator certification submitted with product data.
+07-VB-A | 07 26 00 | Below-Slab Vapor Retarder | RBC | 01/28/2026 | DM | 02/09/2026 | NET | 0 | Class A, 15 mil.
+07-EF-A | 07 24 00 | Exterior Insulation and Finish System (Accent Panels) | RBC | 02/02/2026 | DM | 02/13/2026 | R&R | 0 | Missing NFPA 285 assembly listing.
+07-EF-A | 07 24 00 | Exterior Insulation and Finish System (Accent Panels) | RBC | 02/27/2026 | DM | 03/12/2026 | NM | 1 | Assembly listing appended.
+07-MB-A | 07 52 00 | Modified Bituminous Membrane Roofing | RBC | 02/06/2026 | DM | 02/19/2026 | NM | 0 | Assembly UL listing verified.
+07-RI-A | 07 22 00 | Roof Insulation — Polyiso Board and Cover Board | RBC | 02/09/2026 | DM | 02/20/2026 | NET | 0 | LTTR values per manufacturer.
+07-FL-A | 07 62 00 | Sheet Metal Flashing and Trim | RBC | 02/11/2026 | DM | 02/23/2026 | NM | 0 | 24-ga finish per architectural set.
+07-EJ-A | 07 95 00 | Expansion Joint Cover Assemblies (Roof and Floor) | RBC | 02/13/2026 | DM | 02/24/2026 | NM | 0 | Coordination with structural joint locations.
+07-SL-A | 07 92 00 | Interior and Exterior Joint Sealants | RBC | 02/16/2026 | DM | 02/26/2026 | NET | 0 | Silicone at exterior; urethane at pavements.
+07-FS-A | 07 84 00 | Firestopping Systems | RBC | 02/17/2026 | KT | 02/27/2026 | NM | 0 | UL system numbers to be posted at each penetration.
+08-HM-A | 08 11 13 | Hollow Metal Doors and Frames | RBC | 02/19/2026 | EP | 03/03/2026 | NET | 0 | Frames grouted where in masonry.
+08-WD-A | 08 14 16 | Flush Wood Doors — Interior | RBC | 02/23/2026 | EP | 03/06/2026 | NM | 0 | Fire-rated cores where required.
+08-AL-A | 08 41 13 | Aluminum-Framed Entrances and Storefronts | RBC | 02/26/2026 | EP | 03/11/2026 | NM | 0 | Thermal performance meets 90.1.
+08-CW-A | 08 44 13 | Glazed Aluminum Curtain Walls | RBC | 03/02/2026 | EP | 03/16/2026 | R&R | 0 | Structural silicone joint calculations pending.
+08-CW-A | 08 44 13 | Glazed Aluminum Curtain Walls | RBC | 04/02/2026 | EP | 04/15/2026 | NM | 1 | Calcs sealed; NM markings on anchor spacing.
+08-GL-A | 08 80 00 | Glazing — Insulating Glass Units | RBC | 03/04/2026 | DM | 03/17/2026 | NM | 0 | Low-E per performance specification.
+08-DH-A | 08 71 00 | Door Hardware Schedule | RBC | 03/06/2026 | AV | 03/19/2026 | R&R | 0 | Function conflicts on cross-corridor pairs.
+08-DH-A | 08 71 00 | Door Hardware Schedule | RBC | 04/03/2026 | AV | 04/17/2026 | NM | 1 | Conflicts resolved; keying schedule appended.
+08-AC-A | 08 71 00 | Access Control Interface — Hardware Coordination Matrix | RBC | 03/09/2026 | AV | 03/20/2026 | NM | 0 | Cross-referenced with Div 28 submittals.
+03-CD-A | 03 30 00 | Concrete Mix Design 5,000 psi — Package A Structure | HRM via RBC | 02/09/2026 | KT | 02/23/2026 | R&R | 4 | Coarse aggregate absorption within limits; slag replacement adjusted to 20%. Retest air content.
+03-CD-A | 03 30 00 | Concrete Mix Design 5,000 psi — Package A Structure | HRM via RBC | 03/16/2026 | KT | 04/03/2026 | R&R | 5 | Trial batch cylinders trending; awaiting final 28-day report.
+03-CD-A | 03 30 00 | Concrete Mix Design 5,000 psi — Package A Structure | HRM via RBC | 04/08/2026 | KT | 04/22/2026 | NM | 6 | Approved for all Package A structural concrete, including podium and elevated slabs. Final trial mix acceptance recorded.
+09-GB-A | 09 21 16 | Gypsum Board Assemblies and Partitions | RBC | 03/11/2026 | EP | 03/24/2026 | NM | 0 | Rated assemblies keyed to UL numbers.
+09-MF-A | 09 22 16 | Non-Structural Metal Framing | RBC | 03/13/2026 | EP | 03/25/2026 | NET | 0 | Gauge schedule per interior partition types.
+09-CT-A | 09 30 13 | Ceramic Tile — Bathrooms and Wet Areas | RBC | 03/17/2026 | KT | 03/30/2026 | NM | 0 | Setting materials per TCNA.
+09-AC-A | 09 51 13 | Acoustical Panel Ceilings | RBC | 03/19/2026 | KT | 04/01/2026 | NET | 0 | Suspension grid per SDI.
+09-RB-A | 09 65 13 | Resilient Base and Accessories | RBC | 03/23/2026 | KT | 04/03/2026 | NET | 0 | 4 in cove base standard.
+09-LT-A | 09 65 19 | Luxury Vinyl Tile — Corridor Finish | RBC | 03/25/2026 | KT | 04/06/2026 | NM | 0 | Attach schedule per manufacturer.
+09-CP-A | 09 68 13 | Tile Carpeting | RBC | 03/27/2026 | KT | 04/08/2026 | NET | 0 | Static dissipative pattern in IT rooms.
+09-PT-A | 09 91 23 | Interior Painting Schedule | RBC | 03/31/2026 | KT | 04/10/2026 | NET | 0 | Low-VOC per LEED.
+09-EP-A | 09 96 00 | High-Performance Coatings — Loading Dock and Trash Rooms | RBC | 04/02/2026 | KT | 04/13/2026 | NM | 0 | Epoxy floor coating spec confirmed.
+09-WW-A | 09 72 16 | Wall Coverings — Public Corridors | RBC | 04/06/2026 | KT | 04/16/2026 | NET | 0 | Type II vinyl.
+09-SF-A | 09 84 33 | Sound-Absorbing Wall Units — Community Rooms | RBC | 04/08/2026 | KT | 04/20/2026 | NM | 0 | NRC 0.85 minimum.
+10-TP-A | 10 21 13 | Toilet Compartments and Partitions | RBC | 04/10/2026 | AV | 04/22/2026 | NET | 0 | Solid phenolic panels.
+10-TA-A | 10 28 00 | Toilet, Bath, and Laundry Accessories | RBC | 04/13/2026 | AV | 04/24/2026 | NET | 0 | ADA mounting heights confirmed.
+10-FE-A | 10 44 00 | Fire Extinguishers and Cabinets | RBC | 04/15/2026 | AV | 04/27/2026 | NET | 0 | K-Class in kitchens.
+10-SG-A | 10 14 00 | Signage — Interior Wayfinding | RBC | 04/17/2026 | AV | 04/29/2026 | NM | 0 | Braille compliance verified.
+10-LK-A | 10 51 13 | Metal Lockers — Amenity Spaces | RBC | 04/20/2026 | AV | 05/01/2026 | NET | 0 | Ventilated lockers.
+12-WB-A | 12 24 00 | Window Blinds — Roller Shades | RBC | 04/22/2026 | AV | 05/04/2026 | NM | 0 | Motorized at community rooms only.
+12-CS-A | 12 21 13 | Casework — Community Kitchens | RBC | 04/24/2026 | AV | 05/06/2026 | NM | 0 | AWI Custom Grade.
+12-EF-A | 12 48 13 | Entrance Floor Mats and Frames | RBC | 04/27/2026 | AV | 05/08/2026 | NET | 0 | Recessed frame flush with adjacent finish.
+22-PL-A | 22 11 00 | Domestic Water Piping (Copper and PEX) | RBC | 04/29/2026 | AV | 05/11/2026 | NM | 0 | Uponor PEX-a for branch lines.
+22-PV-A | 22 05 23 | Plumbing Valves — Ball, Butterfly, Check | RBC | 05/01/2026 | AV | 05/13/2026 | NET | 0 | Lead-free compliant.
+22-PH-A | 22 05 29 | Plumbing Hangers and Supports | RBC | 05/04/2026 | AV | 05/15/2026 | NET | 0 | Seismic bracing per Div 22.
+22-DR-A | 22 13 00 | Sanitary Drainage and Waste Piping | RBC | 05/06/2026 | AV | 05/18/2026 | NM | 0 | Cast-iron below slab; PVC above.
+22-ST-A | 22 14 00 | Storm Drainage Piping and Roof Drains | RBC | 05/08/2026 | AV | 05/20/2026 | NM | 0 | Overflow drains per code.
+22-IN-A | 22 07 00 | Plumbing Insulation | RBC | 05/11/2026 | AV | 05/22/2026 | NET | 0 | Fiberglass with ASJ jacket.
+22-WH-A | 22 33 00 | Electric Water Heaters | RBC | 05/13/2026 | AV | 05/25/2026 | NM | 0 | ASHRAE efficiency confirmed.
+22-BF-A | 22 34 00 | Boiler Feed and Recirculation Pumps | RBC | 05/15/2026 | AV | 05/27/2026 | NM | 0 | Wet-rotor bronze.
+22-FX-A | 22 40 00 | Plumbing Fixtures — Standard Suite | RBC | 05/18/2026 | AV | 05/29/2026 | R&R | 0 | Faucet flow rates exceed WaterSense.
+22-FX-A | 22 40 00 | Plumbing Fixtures — Standard Suite | RBC | 06/12/2026 | AV | 06/24/2026 | NM | 1 | Flow rates within spec; approved model list appended.
+22-FX-B | 22 40 00 | Plumbing Fixtures — Community Kitchens | RBC | 05/20/2026 | AV | 06/01/2026 | NET | 0 | Commercial-grade.
+22-FX-C | 22 40 00 | Plumbing Fixtures — Accessible Rooms | RBC | 05/22/2026 | AV | 06/03/2026 | NM | 0 | ANSI A117.1 confirmed.
+22-BP-A | 22 11 19 | Backflow Preventer Assemblies | RBC | 05/26/2026 | AV | 06/05/2026 | NET | 0 | RPZ at incoming service.
+22-GT-A | 22 13 19 | Grease Interceptors | RBC | 05/28/2026 | AV | 06/08/2026 | NET | 0 | Sized per commercial kitchen count.
+22-FP-A | 21 13 13 | Fire Sprinkler Piping and Heads (Wet Pipe) | RBC | 06/01/2026 | AV | 06/11/2026 | NM | 0 | Hydraulic calcs sealed.
+22-FS-A | 21 05 00 | Fire Suppression Coordination Drawings | RBC | 06/03/2026 | AV | 06/15/2026 | NM | 0 | Coordinated with structural and MEP.
+23-DC-A | 23 31 00 | HVAC Ducts and Casings — Sheet Metal | RBC | 06/05/2026 | AV | 06/17/2026 | NET | 0 | SMACNA construction class per pressure.
+23-DI-A | 23 07 13 | Ductwork Insulation | RBC | 06/08/2026 | AV | 06/18/2026 | NET | 0 | R-6 minimum on supply.
+23-DP-A | 23 33 00 | Duct Accessories — Dampers, Diffusers, Grilles | RBC | 06/10/2026 | AV | 06/22/2026 | NM | 0 | Fire and smoke dampers per code.
+23-PI-A | 23 21 13 | Hydronic Piping and Accessories | RBC | 06/12/2026 | AV | 06/23/2026 | NET | 0 | Type L copper up to 3 in; steel above.
+23-PV-A | 23 21 14 | Hydronic Valves and Specialties | RBC | 06/15/2026 | AV | 06/25/2026 | NET | 0 | Bronze ball valves standard.
+23-PU-A | 23 21 23 | Hydronic Pumps | RBC | 06/17/2026 | AV | 06/29/2026 | NM | 0 | VFD-driven; performance curves accepted.
+23-CT-A | 23 25 00 | Chemical Water Treatment | RBC | 06/19/2026 | AV | 07/01/2026 | NET | 0 | Automatic feed system.
+23-AH-A | 23 74 00 | Rooftop Air Handling Units | RBC | 06/22/2026 | AV | 07/02/2026 | NM | 0 | Selection sheets confirm capacity.
+23-FC-A | 23 82 19 | Fan Coil Units — Residential Suites | RBC | 06/24/2026 | AV | 07/06/2026 | NM | 0 | Sound data appended.
+23-EF-A | 23 34 00 | Exhaust Fans — Toilet and Kitchen | RBC | 06/26/2026 | AV | 07/07/2026 | NET | 0 | Backdraft dampers required.
+23-CH-A | 23 64 26 | Air-Cooled Chillers | RBC | 06/29/2026 | AV | 07/09/2026 | NM | 0 | Efficiency exceeds baseline.
+23-BO-A | 23 52 00 | Heating Boilers — Condensing Gas | RBC | 07/01/2026 | AV | 07/11/2026 | NM | 0 | Venting per manufacturer.
+23-CO-A | 23 09 23 | Direct-Digital Controls (BAS Integration) | RBC | 07/03/2026 | AV | 07/13/2026 | R&R | 0 | Points list incomplete; sequences to be re-issued with T&B interface.
+23-TB-A | 23 05 93 | Testing, Adjusting, and Balancing Plan | RBC | 07/06/2026 | AV | 07/13/2026 | NM | 0 | Agency certification submitted.
+23-VF-A | 23 82 39 | Unit Ventilators and Cabinet Heaters | RBC | 06/12/2026 | AV | 06/24/2026 | NET | 0 | Coil selection accepted.
+23-VD-A | 23 33 13 | Variable Air Volume Terminal Units | RBC | 06/16/2026 | AV | 06/26/2026 | NM | 0 | Sound and pressure data submitted.
+23-RF-A | 23 05 48 | Vibration Isolation for HVAC | RBC | 06/18/2026 | AV | 06/30/2026 | NET | 0 | Spring isolators at rotating equipment.
+23-EN-A | 23 07 19 | HVAC Piping Insulation | RBC | 06/22/2026 | AV | 07/02/2026 | NET | 0 | Thickness per ASHRAE 90.1.
+23-SM-A | 23 05 13 | Motor Starters and Disconnects (HVAC) | RBC | 06/24/2026 | AV | 07/06/2026 | NM | 0 | Coordinated with Div 26.
+26-SG-A | 26 05 00 | Electrical Coordination and Short-Circuit Study | RBC | 05/04/2026 | EP | 05/18/2026 | NM | 0 | Selective coordination verified.
+26-CB-A | 26 05 19 | Low-Voltage Power Conductors and Cables | RBC | 05/07/2026 | AV | 05/19/2026 | NET | 0 | XHHW-2 copper.
+26-GD-A | 26 05 26 | Grounding and Bonding | RBC | 05/11/2026 | AV | 05/22/2026 | NET | 0 | Ufer ground at service.
+26-RC-A | 26 05 33 | Raceways and Boxes | RBC | 05/13/2026 | AV | 05/26/2026 | NET | 0 | EMT interior, PVC-coated where damp.
+26-ID-A | 26 05 53 | Electrical Identification and Labeling | RBC | 05/15/2026 | AV | 05/27/2026 | NET | 0 | Arc-flash labels included.
+26-SW-A | 26 24 13 | Switchboards and Distribution Panels | RBC | 05/18/2026 | AV | 05/29/2026 | NM | 0 | Series-rated combinations verified.
+26-PB-A | 26 24 16 | Panelboards — Branch Circuit | RBC | 05/20/2026 | AV | 06/01/2026 | NET | 0 | 22 kAIC minimum at basement level.
+26-TR-A | 26 22 00 | Dry-Type Transformers | RBC | 05/22/2026 | AV | 06/03/2026 | NM | 0 | K-rated at IT rooms.
+26-CS-A | 26 27 26 | Wiring Devices — Standard and Weather-Resistant | RBC | 05/26/2026 | AV | 06/05/2026 | NET | 0 | Tamper-resistant per NEC 406.12.
+26-OC-A | 26 09 33 | Lighting Control System | RBC | 05/28/2026 | AV | 06/08/2026 | R&R | 0 | Occupancy sensor coverage gaps at community rooms.
+26-OC-A | 26 09 33 | Lighting Control System | RBC | 06/23/2026 | AV | 07/06/2026 | NM | 1 | Sensor layout revised.
+26-EM-A | 26 32 13 | Emergency Standby Diesel Generator | RBC | 06/01/2026 | AV | 06/12/2026 | NM | 0 | Emissions tier verified.
+26-TS-A | 26 36 23 | Automatic Transfer Switches | RBC | 06/03/2026 | AV | 06/15/2026 | NM | 0 | Withstand ratings meet study.
+26-LT-A | 26 51 00 | Interior Lighting Fixtures | RBC | 06/05/2026 | AV | 06/17/2026 | NM | 0 | LED drivers; color temp per architectural.
+26-EX-A | 26 52 00 | Emergency and Exit Lighting | RBC | 06/08/2026 | AV | 06/19/2026 | NET | 0 | 90-minute battery backup.
+26-XL-A | 26 56 00 | Exterior Lighting — Pole and Wall Pack | RBC | 06/10/2026 | AV | 06/22/2026 | NM | 0 | Dark-sky compliant fixtures.
+26-FA-A | 28 31 00 | Fire Alarm System — Devices and Panel | RBC | 06/12/2026 | AV | 06/23/2026 | NM | 0 | Class B addressable; matrix appended.
+26-SM-B | 28 26 00 | Electrical Interlocks for Smoke Control | RBC | 06/15/2026 | AV | 06/25/2026 | NET | 0 | Coordinated with fire alarm.
+27-CB-A | 27 15 00 | Communications Horizontal Cabling — Cat 6A | RBC | 06/16/2026 | AV | 06/26/2026 | NET | 0 | Backbone fiber to be issued separately.
+27-FB-A | 27 13 23 | Communications Backbone Cabling — Fiber Optic | RBC | 06/19/2026 | AV | 06/30/2026 | NM | 0 | OM4 multimode confirmed.
+27-RA-A | 27 11 00 | Communications Equipment Room Fittings | RBC | 06/22/2026 | AV | 07/02/2026 | NET | 0 | Ladder rack and grounding submitted.
+27-DA-A | 27 41 16 | Distributed Antenna System (DAS) — Public Safety | RBC | 06/24/2026 | AV | 07/06/2026 | NM | 0 | Coverage plan per AHJ.
+27-WA-A | 27 21 00 | Wireless Access Point Coordination | RBC | 06/26/2026 | AV | 07/07/2026 | NET | 0 | Locations coordinated with lighting.
+27-AV-A | 27 41 33 | Audio-Visual Equipment — Community Rooms | RBC | 06/29/2026 | AV | 07/09/2026 | NM | 0 | Rack elevations submitted.
+28-AC-A | 28 13 00 | Access Control System — Field Devices and Panels | RBC | 06/12/2026 | AV | 06/23/2026 | NM | 0 | Reader models coordinated with door hardware.
+28-VS-A | 28 23 00 | Video Surveillance — Camera Schedule and NVR | RBC | 06/15/2026 | AV | 06/26/2026 | NET | 0 | IP camera model list accepted.
+28-IN-A | 28 46 00 | Intrusion Detection System | RBC | 06/17/2026 | AV | 06/29/2026 | NET | 0 | Interior contacts and glass-break.
+28-ER-A | 28 26 00 | Emergency Responder Radio Coverage Study | RBC | 06/22/2026 | AV | 07/03/2026 | NM | 0 | Signal survey acceptable per AHJ.
+31-BM-B | 31 09 00 | Settlement Monitoring Program — Block C | RBC | 12/03/2025 | RN | 12/15/2025 | NM | 0 | Monument installation locations set.
+31-VB-A | 31 20 00 | Vibration Monitoring Plan — Pile Driving | RBC | 10/28/2025 | RN | 11/05/2025 | NET | 0 | Threshold values per AASHTO.
+32-AC-A | 32 12 16 | Asphalt Concrete Paving — Site and Fire Lanes | RBC | 05/06/2026 | RN | 05/18/2026 | NET | 0 | Mix design ODOT 448.
+32-CN-A | 32 13 13 | Concrete Paving — Curbs, Gutters, Walks | RBC | 05/08/2026 | KT | 05/20/2026 | NM | 0 | 4,000 psi mix per Div 03.
+32-JS-A | 32 13 73 | Concrete Paving Joint Sealants | RBC | 05/11/2026 | DM | 05/21/2026 | NET | 0 | Silicone at expansion joints.
+32-PS-A | 32 17 23 | Pavement Markings | RBC | 05/14/2026 | AV | 05/26/2026 | NET | 0 | Thermoplastic per ODOT.
+32-LP-A | 32 84 00 | Site Irrigation — Landscape Planting | RBC | 05/18/2026 | AV | 05/29/2026 | NM | 0 | Rain-sensor override required.
+32-SD-A | 32 92 19 | Seeding and Erosion Control Blankets | RBC | 05/20/2026 | RN | 06/01/2026 | NET | 0 | Native seed mix.
+32-LT-A | 32 93 00 | Trees and Shrubs — Landscape Planting | RBC | 05/22/2026 | AV | 06/03/2026 | NET | 0 | Nursery stock per specification.
+03-SD-L2 | 03 20 00 | Rebar Shop Drawings — Level-2 Podium Slab Overlays | RBC | 04/13/2026 | EP | 04/27/2026 | NM | 0 | Splice zones checked.
+03-SD-L3 | 03 20 00 | Rebar Shop Drawings — Level-3 Slab and Beams | RBC | 05/26/2026 | EP | 06/09/2026 | R&R | 0 | General cover note (S-201 "1½ in typical U.N.O.") flagged; add exposure classification per element.
+03-SD-L3 | 03 20 00 | Rebar Shop Drawings — Level-3 Slab and Beams | RBC | 06/05/2026 | EP | 06/18/2026 | NM | 1 | Reviewed for release; cover to be verified in the field — see the pre-pour inspection record.
+03-RB-B | 03 20 00 | Rebar Delivery Lot — Block B Pile Caps (Traceability Set) | WSM via RBC | 11/25/2025 | KT | 12/02/2025 | NM | 0 | Heat numbers matched to bundle tags.
+03-RB-M2 | 03 20 00 | Rebar Delivery Lot — Basement Mat (Placement Batch 1) | WSM via RBC | 12/09/2025 | KT | 12/15/2025 | NET | 0 | Certificates conform to A706.
+03-RB-M3 | 03 20 00 | Rebar Delivery Lot — Basement Walls (Batch A) | WSM via RBC | 01/28/2026 | KT | 02/05/2026 | NM | 0 | Certificates verified.
+03-RB-L2A | 03 20 00 | Rebar Delivery Lot — Level-2 Slab (Batch A) | WSM via RBC | 04/22/2026 | KT | 05/01/2026 | NET | 0 | Heat traceability complete.
+03-RB-L2B | 03 20 00 | Rebar Delivery Lot — Level-2 Columns (Batch B) | WSM via RBC | 05/06/2026 | KT | 05/13/2026 | NET | 0 | Certificates verified.
+04-RB-L3 | 03 20 00 | Rebar Delivery Lot 2026-0710 — Level-3 Slab and Beams (Transmittal, Lot 2026-0710) | WSM via RBC | 07/10/2026 | KT | — | Under review | 0 | Under review as of 07/13/2026 — awaiting heat-by-heat verification against A706 requirements; MTR Heat 4L2287, MTR Heat 4L2288, MTR Heat 4L2290 attached; heat 4L2291 MTR marked pending.
+03-EM-B | 05 05 23 | Embed Plates — Level-3 Slab | RBC | 05/11/2026 | EP | 05/22/2026 | NET | 0 | Anchor detail matches structural.
+03-BL-A | 03 30 00 | Concrete Blockouts and Sleeves — Coordination Matrix | RBC | 05/13/2026 | EP | 05/26/2026 | NM | 0 | MEP coordination submitted.
+03-BM-A | 03 62 00 | Non-Shrink Grout — Column Base Plates | RBC | 05/15/2026 | KT | 05/27/2026 | NET | 0 | Compressive strength certified.
+03-CB-A | 03 21 00 | Reinforcing Bar Couplers — Type 2 Mechanical Splices | RBC | 05/18/2026 | EP | 05/29/2026 | NM | 0 | ICC-ES report attached.
+03-RB-L3B | 03 20 00 | Rebar Delivery Lot — Level-3 Columns (Batch B) | WSM via RBC | 06/29/2026 | KT | 07/07/2026 | NET | 0 | Certificates verified.
+03-EX-A | 03 47 13 | Architectural Concrete Formliner (Exterior Accents) | RBC | 05/22/2026 | KT | 06/03/2026 | NM | 0 | Mock-up required prior to production.
+07-MK-A | 07 13 26 | Waterproofing Mock-Up — Wall-to-Mat Joint Assembly | ORD via RBC | 01/07/2026 | DM | 01/19/2026 | NM | 0 | Mock-up to be inspected before general application.
+07-JD-A | 07 13 26 | Waterproofing Joint Details (Detail Sheets — Rev.3) | ORD via RBC | 01/16/2026 | DM | 01/28/2026 | NM | 0 | Detail set Sheet A-501 issued as reference; joint-by-joint mapping to Zone 1 and Zone 2.
+07-DR-A | 33 46 16 | Foundation Drainage — Perimeter Drain and Filter Fabric | RBC | 01/20/2026 | RN | 01/30/2026 | NET | 0 | Filter fabric ASTM D4491.
+07-DP-B | 07 11 13 | Damp-Proofing Applicator Qualifications | RBC | 01/22/2026 | DM | 02/02/2026 | NET | 0 | Applicator certified by Ordvale.
+22-MP-A | 22 07 19 | Plumbing Piping Identification | RBC | 06/05/2026 | AV | 06/17/2026 | NET | 0 | ANSI banding accepted.
+22-VP-A | 22 05 19 | Meters and Gauges (Domestic Water and Storm) | RBC | 06/08/2026 | AV | 06/19/2026 | NET | 0 | Utility interface confirmed.
+23-DS-A | 23 33 46 | Flexible Duct Connectors | RBC | 07/01/2026 | AV | 07/10/2026 | NET | 0 | 6-in maximum length.
+23-CU-A | 23 09 43 | Sequences of Operation | RBC | 07/08/2026 | AV | — | Under review | 0 | Under review; T&B interface being finalized.
+26-BT-A | 26 33 53 | UPS — IT Backup Power | RBC | 07/01/2026 | AV | 07/10/2026 | NM | 0 | Battery cabinet ventilation coordinated.
+26-PB-B | 26 24 16 | Panelboards — Distribution (Roof and Mechanical Rooms) | RBC | 07/06/2026 | AV | — | Under review | 0 | Under review; awaiting revised load calculations.
+27-CB-B | 27 15 00 | Communications Cable Tray and Support | RBC | 07/03/2026 | AV | 07/13/2026 | NET | 0 | Coordination drawings included.
+28-VS-B | 28 23 00 | Video Management System Software | RBC | 07/06/2026 | AV | — | Under review | 0 | Under review; version confirmation requested.
+31-PC-A | 31 22 00 | Grading Plan — Site Rough Grade | RBC | 08/25/2025 | RN | 09/05/2025 | NET | 0 | Match to civil design set.
+31-DR-A | 33 41 00 | Storm Drainage Structures — Manholes and Catch Basins | RBC | 09/08/2025 | RN | 09/19/2025 | NET | 0 | Precast per ODOT standards.
+31-UT-A | 33 05 00 | Site Utility Coordination — Domestic Water and Sanitary Interfaces | RBC | 09/25/2025 | RN | 10/07/2025 | NM | 0 | Utility easement crossings noted.
+31-RT-A | 31 34 00 | Modular Retaining Wall System — Loading Dock Ramp | RBC | 03/09/2026 | EP | 03/20/2026 | NM | 0 | Geogrid layout per delegated design.
+03-RB-L3A | 03 20 00 | Rebar Delivery Lot — Level-3 Slab (Batch A, pre-lot 2026-0710) | WSM via RBC | 06/22/2026 | KT | 06/30/2026 | NM | 0 | Certificates verified; supplements pending Lot 2026-0710.
+01-CL-A | 01 74 00 | Construction Waste Management Plan | RBC | 05/28/2025 | AV | 06/09/2025 | NET | 0 | 75% diversion target.

@@ -1,0 +1,181 @@
+
+===== PAGE 1 =====
+VANTREE MATERIALS TESTING, LLC
+Independent Construction Materials Testing Laboratory
+3210 Refugee Road, Columbus, OH 43232
+Telephone: (614) 555-0217  |  www.vantreetesting.com
+CONCRETE COMPRESSIVE STRENGTH TEST REPORT
+Report No.: VMT-BV-26-105
+Report Date: 07/06/2026
+Page: 1 of 3
+PROJECT IDENTIFICATION
+Project:
+Birchwood Village Expansion — Package A
+Owner:
+Thornbury State University
+Site Address:
+1802 Larchwood Avenue, Columbus, OH 43210
+General Contractor:
+Rowan Bay Constructors, Inc.
+Concrete Supplier:
+Haldenbrook Ready-Mix, LLC
+Laboratory Client:
+Thornbury State University (Owner)
+Report Requested By:
+Adrian Vance, Thelbridge Project Management Services
+PLACEMENT IDENTIFICATION
+Placement Area:
+Level-2 Slab
+Placement Set:
+Level-2 Placement — Set 5
+Mix Design No.:
+03-CD-A
+Specified Compressive Strength
+(f’c):
+5,000 psi at 28 days
+Specified Slump:
+5 ± 1 in
+Specified Air Content:
+6 ± 1.5 %
+Nominal Maximum Aggregate:
+¾ in
+Water/Cementitious Ratio (max):
+0.40
+Cementitious:
+Type I/II portland cement with 20% slag replacement
+Ticket / Load Reference:
+Set 5
+SAMPLING DATA
+Sample Date / Date Cast:
+06/05/2026
+Sample Location:
+Point of placement, Level-2 slab
+Sample Method:
+ASTM C172/C172M
+Specimen Type:
+6 in × 12 in cylinders
+Cylinder Fabrication & Field
+Curing:
+ASTM C31/C31M — field-cured 24 hr, then transported to laboratory
+Standard Laboratory Cure:
+73.5 ± 3.5 °F, moist storage per ASTM C31/C31M §10
+Number of Cylinders Cast:
+4 (2 for 7-day information; 2 for 28-day acceptance)
+Cylinders Reported Herein:
+2 (28-day acceptance)
+
+===== PAGE 2 =====
+Sampled By:
+Vantree field technician
+FRESH CONCRETE PROPERTIES (AT TIME OF CASTING)
+Property
+Method
+Result
+Slump
+ASTM C143/C143M
+4¾ in
+Air Content
+ASTM C231/C231M
+6.2 %
+Concrete Temperature
+ASTM C1064/C1064M
+78 °F
+Ambient Temperature
+—
+81 °F
+Unit Weight
+ASTM C138/C138M
+145.6 pcf
+TEST DATA — 28-DAY COMPRESSIVE STRENGTH
+Test Method: ASTM C39/C39M — Standard Test Method for Compressive Strength of Cylindrical Concrete
+Specimens.
+Capping Method: ASTM C617/C617M (sulfur mortar capping).
+Loading Rate: 35 ± 7 psi/s. Individual cylinder diameters were measured to the nearest 0.01 in prior to loading;
+cross-sectional areas were computed from the average measured diameter of each specimen.
+Test Date: 07/03/2026  |  Age at Test: 28 days
+Cylinder ID
+Diameter
+(in)
+Length
+(in)
+Cross-Sectional
+Area (in²)
+Maximum Load
+(lb)
+Compressive
+Strength (psi)
+Fracture Type
+L2-05A-1
+6.00
+12.00
+28.27
+147,287
+5,210
+Type 2
+L2-05A-2
+6.00
+12.00
+28.27
+151,810
+5,370
+Type 3
+TEST AVERAGE (28-day):  5,290 psi
+Individual cylinder results reported to the nearest 10 psi in accordance with ASTM C39/C39M §9. Per ACI 318-19
+§26.12.3.1(a), a strength test is defined as the average of the strengths of at least two 6 × 12 in cylinders of the same
+sample tested at 28 days. The value reported above constitutes one such strength test for Set 5.
+SPECIFICATION COMPARISON
+Parameter
+Specified
+Result
+Notes
+f’c at 28 days
+5,000 psi
+5,290 psi (test average)
+Data reported; acceptance per ACI 318-19
+§26.12.3.1 to be evaluated by Engineer of
+Record / Owner’s Representative
+METHODS AND REFERENCES
+• ASTM C31/C31M — Standard Practice for Making and Curing Concrete Test Specimens in the Field
+• ASTM C39/C39M — Standard Test Method for Compressive Strength of Cylindrical Concrete Specimens
+• ASTM C138/C138M — Density (Unit Weight), Yield, and Air Content of Concrete
+• ASTM C143/C143M — Slump of Hydraulic-Cement Concrete
+• ASTM C172/C172M — Standard Practice for Sampling Freshly Mixed Concrete
+• ASTM C231/C231M — Air Content of Freshly Mixed Concrete by the Pressure Method
+• ASTM C617/C617M — Standard Practice for Capping Cylindrical Concrete Specimens
+• ASTM C1064/C1064M — Temperature of Freshly Mixed Hydraulic-Cement Concrete
+• ACI 318-19, Chapter 26 — Construction Documents and Inspection (Acceptance criteria §26.12.3.1)
+• Specification Section 03 30 00 — Cast-in-Place Concrete, Article 3.7
+
+===== PAGE 3 =====
+LABORATORY CERTIFICATIONS
+Vantree Materials Testing, LLC operates under AASHTO re:source and CCRL inspection programs. Field and
+laboratory personnel performing this work hold current ACI Concrete Field Testing Technician — Grade I and ACI
+Concrete Strength Testing Technician certifications.
+INDEPENDENCE AND SCOPE STATEMENT
+Vantree Materials Testing, LLC is retained by and reports directly to Thornbury State University. Vantree Materials
+Testing, LLC has no contractual, financial, or ownership relationship with Rowan Bay Constructors, Inc., Haldenbrook
+Ready-Mix, LLC, or any subcontractor or supplier on the Project. The laboratory technicians who performed the field
+sampling, transport, curing, and machine loading described herein are employees of Vantree Materials Testing, LLC.
+The results reported apply only to the specimens tested. This report shall not be reproduced except in full without the
+written approval of the laboratory. The laboratory offers no opinion herein regarding acceptance or rejection of the
+placement; that determination rests with the Owner’s Representative on application of the acceptance criteria of ACI
+318-19 §26.12.3.1 and Specification Section 03 30 00 to this and other strength tests of record.
+DISTRIBUTION
+ — Thelbridge Project Management Services (Owner’s Representative)
+Rachel Marlbeck — Thornbury State University (Owner)
+Gregory Nash, PE — Calloway Braddock Structural Engineers (EOR)
+Steven Kendrow — Rowan Bay Constructors, Inc. (Contractor)
+REPORT ISSUANCE
+Report Issued: 07/06/2026
+Respectfully submitted,
+VANTREE MATERIALS TESTING, LLC
+_______________________________________
+Talia Brennard, PE
+Testing-Lab Engineer
+Ohio Professional Engineer
+Vantree Materials Testing, LLC
+tbrennard@vantreetesting.com  |  (614) 555-0217 x306
+This report pertains only to the specimens tested. Reproduction of this report, except in full, is not authorized without the written
+approval of Vantree Materials Testing, LLC.
+End of Report — Level-2 Placement Set 5, Mix 03-CD-A, f’c = 5,000 psi at 28 days.
+Adrian Vance

@@ -1,0 +1,94 @@
+
+===== SHEET Cover (32x2) =====
+Fill Placement and Grading Records — Block B | 
+Rowan Bay Constructors, Inc. — Field Engineering | 
+4400 Alum Creek Drive, Columbus, OH 43207 · (614) 555-0192 | 
+Record No.: RB-FPR-BB-2025 | 
+Record Period: 10/06/2025 – 11/02/2025 | 
+Field | Entry
+Project | Birchwood Village Expansion Program — Package A
+Site | 1802 Larchwood Avenue, Columbus, OH 43210
+Owner | Thornbury State University
+Contractor | Rowan Bay Constructors, Inc.
+Area of work | Block B footprint (structural fill pad for pile-supported foundation)
+Superintendent | Marcus Whitfield
+Field engineer of record (Contractor) | E. Halstrom, Rowan Bay Field Engineering
+Record type | Daily fill placement and grading log — Block B mass fill
+Placement start | 10/06/2025
+Placement complete | 11/02/2025
+Elevation range | From stripped clay surface El. 738.0 to working grade El. 750.0
+Total thickness | 12 ft
+Number of lifts | 14 lifts
+Nominal lift thickness | ~12 in loose; ~9.5–11 in compacted
+Borrow source | Larchwood Pit — Package A structural fill
+Governing Proctor reference | Vantree Materials Testing Report VMT-25-0918-P04, ASTM D1557 Method C, γd,max = 128.4 pcf, wopt = 9.2%
+Compaction acceptance basis | Specification Section 31 20 00, Article 3.4.B
+Subgrade preparation | Topsoil stripped from Block B footprint (former drainage area); fill placed directly on stripped clay surface — no over-excavation and no subgrade replacement below El. 738.0
+Working grade / next operation | El. 750.0, pile driving working platform
+Compaction equipment | Caterpillar CS56B smooth-drum vibratory roller (primary); Caterpillar CP56B padfoot vibratory roller (perimeter and around pile-driving templates); Wacker DPU 6555 walk-behind plate at tie-ins
+Field density testing | ASTM D6938 nuclear gauge, performed by Vantree Materials Testing (Owner's testing lab)
+Cross-reference — density reports | Field Density Report series FDR-BB-01 through FDR-BB-14, issued lift-by-lift. This series covers the Block B mass fill only.
+Block B footprint (approximate net fill area): 14,120 sf. Perimeter benched into surrounding sand shoulder to develop keyed edge with Blocks A and C pads. | 
+
+===== SHEET Daily Placement Log (42x13) =====
+Daily Placement Log — Block B Mass Fill |  |  |  |  |  |  |  |  |  |  |  | 
+Column Key |  |  |  |  |  |  |  |  |  |  |  | 
+Lift | Sequential lift number, bottom-up. |  |  |  |  |  |  |  |  |  |  | 
+Date | Date of lift placement and compaction. |  |  |  |  |  |  |  |  |  |  | 
+Working El. (top of lift, ft) | Nominal top-of-compacted-lift elevation. |  |  |  |  |  |  |  |  |  |  | 
+Loose thk (in) | Average loose lift thickness spread by dozer prior to compaction. |  |  |  |  |  |  |  |  |  |  | 
+Compacted thk (in) | Average measured lift thickness after acceptance-pass compaction. |  |  |  |  |  |  |  |  |  |  | 
+Area covered (sf) | Plan area of Block B footprint filled that day. |  |  |  |  |  |  |  |  |  |  | 
+Loads | Number of loaded truck trips received from Larchwood Pit (nominal 14 CY per truck). |  |  |  |  |  |  |  |  |  |  | 
+Weather | General daytime conditions on site (temperature °F range, precipitation, wind). |  |  |  |  |  |  |  |  |  |  | 
+Passes — smooth drum | Number of coverage passes with the CS56B vibratory smooth drum (primary compactor). |  |  |  |  |  |  |  |  |  |  | 
+Passes — padfoot / plate | Number of coverage passes with the CP56B padfoot roller or walk-behind plate at perimeter and tie-in areas. |  |  |  |  |  |  |  |  |  |  | 
+Operator initials | Roller operator on shift (RB employee). |  |  |  |  |  |  |  |  |  |  | 
+Density tests taken | Field density report identifiers, in-lift, taken by Vantree during or immediately after lift completion. |  |  |  |  |  |  |  |  |  |  | 
+Remarks | Field notes. |  |  |  |  |  |  |  |  |  |  | 
+Lift | Date | Working El. (ft) | Loose thk (in) | Compacted thk (in) | Area covered (sf) | Loads | Weather | Passes — smooth drum | Passes — padfoot / plate | Operator initials | Density tests taken | Remarks
+1 | 10/06/2025 | 738.9 | 12 | 10.8 | 14120 | 44 | Clear, 58–71°F, calm | 6 | 4 (perimeter) | J.T.M. | FDR-BB-01 (3 tests) | Placement commenced directly on stripped clay surface at El. 738.0. Grade-control stakes checked by field eng. E.H. Surface proof-rolled with loaded tandem prior to first lift; no soft spots keyed out.
+2 | 10/08/2025 | 739.7 | 12 | 9.6 | 14120 | 46 | Overcast, 54–66°F, trace drizzle AM | 6 | 4 | J.T.M. | FDR-BB-02 (3 tests) | Moisture on delivery slightly wet of optimum; borrow face allowed to drain before loading resumed 0930.
+3 | 10/10/2025 | 740.6 | 12 | 10.8 | 14120 | 45 | Partly cloudy, 51–63°F, breezy W | 6 | 4 | R.K.S. | FDR-BB-03 (3 tests) | Routine placement. Two rework passes at grid B-3 for isolated soft reading — retest passed.
+4 | 10/13/2025 | 741.4 | 12 | 9.6 | 14120 | 46 | Clear, 47–62°F, calm | 6 | 4 | R.K.S. | FDR-BB-04 (3 tests) | No work 10/11–10/12 (weekend, minor rain overnight 10/11). Surface scarified 2 in AM prior to next-lift bond.
+5 | 10/15/2025 | 742.3 | 12 | 10.8 | 14120 | 45 | Overcast, 45–59°F, light rain 1400–1530 | 6 | 4 | J.T.M. | FDR-BB-05 (3 tests) | Placement paused 1400–1530 for rain shower; surface bladed and re-rolled after rain. Lift top at El. 742.3 crosses the nominal groundwater elevation (El. 742.0) — no seepage or heave observed at the fill face; fill remains dry, no dewatering active in Block B footprint. Cumulative fill now at El. 742.3, ≈ 4.3 ft above stripped clay surface.
+6 | 10/17/2025 | 743.1 | 12 | 9.6 | 14120 | 47 | Clear, 43–58°F, calm | 6 | 4 | M.S.B. | FDR-BB-06 (3 tests) | Routine placement. No rework required; all three in-lift density tests passed on first reading.
+7 | 10/20/2025 | 744 | 12 | 10.8 | 14120 | 46 | Partly cloudy, 46–61°F, calm | 6 | 4 | M.S.B. | FDR-BB-07 (3 tests) | No work 10/18–10/19 (weekend). Surface scarified 2 in AM.
+8 | 10/22/2025 | 744.9 | 12 | 10.8 | 14120 | 45 | Clear, 44–59°F, breezy | 7 | 4 | R.K.S. | FDR-BB-08 (3 tests) | One rework pass covering ~1,200 sf near grid E-5 for moisture correction (dry side); water truck applied and re-rolled.
+9 | 10/24/2025 | 745.7 | 12 | 9.6 | 14120 | 47 | Overcast, 41–55°F, calm | 6 | 4 | R.K.S. | FDR-BB-09 (3 tests) | Routine placement. Pile-driving template layout stakes installed by survey crew at end of shift; fill within template footprints continues to full grade.
+10 | 10/27/2025 | 746.6 | 12 | 10.8 | 14120 | 46 | Clear, 38–52°F, calm | 6 | 4 | J.T.M. | FDR-BB-10 (3 tests) | No work 10/25–10/26 (weekend). Surface scarified 2 in AM. Cumulative fill now at El. 746.6, ≈ 8.6 ft above stripped clay surface.
+11 | 10/29/2025 | 747.4 | 12 | 9.6 | 14120 | 47 | Overcast, 40–54°F, light rain AM | 6 | 4 | J.T.M. | FDR-BB-11 (3 tests) | Placement delayed 2 hr for AM rain; surface bladed prior to placement.
+12 | 10/31/2025 | 748.3 | 12 | 10.8 | 14120 | 45 | Partly cloudy, 42–56°F, breezy NW | 7 | 4 | M.S.B. | FDR-BB-12 (3 tests) | Routine placement. Two-lift rework at grid H-2 tie-in against Block C pad shoulder — retest passed.
+13 | 11/01/2025 | 749.1 | 12 | 9.6 | 14120 | 46 | Clear, 44–58°F, calm | 8 | 5 | M.S.B. | FDR-BB-13 (4 tests) | Additional smooth-drum passes added by direction of Superintendent ahead of the final lift; density retested at two further locations to confirm full-depth compaction.
+14 | 11/02/2025 | 750 | 12 | 10.8 | 14120 | 46 | Clear, 45–61°F, calm | 6 | 4 | R.K.S. | FDR-BB-14 (4 tests, including pile-template locations) | Final lift completed to working grade El. 750.0. Surface graded to +/− 0.1 ft of design working grade; template pads dressed for pile-driving rig setup. Placement complete.
+Totals (Block B mass fill, 10/06/2025 – 11/02/2025) |  |  |  |  |  |  |  |  |  |  |  | 
+Item |  |  |  |  |  | Value |  |  |  |  |  | 
+Total lifts placed |  |  |  |  |  | 14 lifts |  |  |  |  |  | 
+Nominal thickness placed |  |  |  |  |  | 12 ft (El. 738.0 to El. 750.0) |  |  |  |  |  | 
+Total loose truck loads received (Larchwood Pit) |  |  |  |  |  | 641 loads (nominal 14 CY/load, ≈ 8,974 CY loose) |  |  |  |  |  | 
+Total field density reports issued for Block B fill |  |  |  |  |  | 14 (FDR-BB-01 through FDR-BB-14) |  |  |  |  |  | 
+Working shifts worked |  |  |  |  |  | 14 (Mon–Fri and one Saturday partial 11/01) |  |  |  |  |  | 
+
+===== SHEET Notes (12x2) =====
+Notes | 
+No. | Note
+1 | Fill placed directly on stripped clay surface after topsoil removal only. Full 12 ft is a net surcharge on the underlying CL layer.
+2 | Placement began at El. 738.0 (top of stripped clay surface in the Block B footprint, formerly a drainage swale) and ended at El. 750.0 (working grade matched to surrounding Blocks A and C pads). Elevation range placed: El. 738.0 to El. 750.0. Number of lifts: 14 lifts. Total thickness: 12 ft.
+3 | Structural fill is from the Larchwood Pit borrow source, Package A structural fill. Governing laboratory Proctor is Vantree Materials Testing Report VMT-25-0918-P04 dated 09/18/2025, ASTM D1557 Method C, γd,max = 128.4 pcf, wopt = 9.2%. Lift acceptance was evaluated by the Owner's testing laboratory against these values in accordance with Specification Section 31 20 00, Article 3.4.B. Field density test reports FDR-BB-01 through FDR-BB-14 issued lift-by-lift.
+4 | Field density tests recorded on this log are for the Block B mass fill lifts only. Density testing performed later at the podium slab-on-grade subgrade is separate work and is not part of this record.
+5 | Groundwater / seepage: no free water observed at the working face during placement of any lift, including lifts crossing the nominal groundwater elevation (El. 742.0). No dewatering was active in the Block B footprint during the placement period.
+6 | Weather delays: no full shifts lost; partial delays for rain noted on 10/08/2025, 10/15/2025, and 10/29/2025.
+7 | Pile driving Block B commenced 11/06/2025 per pile subcontractor. Working grade El. 750.0 was maintained through hand-off to the pile-driving operation.
+8 | Retest and rework: all lift acceptances documented on this log reflect the final passing test for each lift; interim rework passes (moisture correction, additional roller coverage, isolated re-roll of soft readings) are noted in the Remarks column and are covered in more detail in the daily field density reports.
+9 | Distribution: original filed with Rowan Bay field engineering; copy transmitted to Thelbridge Project Management Services (Owner's Representative) and to Vantree Materials Testing for correlation with the field density report series.
+
+===== SHEET Signature (12x2) =====
+Signature | 
+Records prepared and certified true and complete by: | 
+Signature: | /s/ Marcus Whitfield, Superintendent
+Name | Marcus Whitfield
+Title | Superintendent
+Company | Rowan Bay Constructors, Inc.
+Field trailer | (614) 555-0192 x811
+Email | mwhitfield@rowanbay.com
+Date of signature | 11/02/2025

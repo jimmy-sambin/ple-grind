@@ -1,0 +1,29 @@
+ACCEPTANCE PROTOCOL — Bramwick_Commons_Screen_Memo.docx
+==============================================================================
+
+[PASS] 2 AGREEMENT     engine runs clean (exit 0, no traceback)                                    exit 0/0
+[PASS] 2 AGREEMENT     engine output deterministic (two runs, byte-identical results file)         23798 bytes
+[PASS] 2 AGREEMENT     memo regenerates from engine output without change                          exit 0; text identical: True
+[PASS] 2 AGREEMENT     filed copy in Studies/ is byte-identical to the primary deliverable         md5 compared
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Screen D governing minimum (kW)            2400 == 2400
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Screen D requested (kW)                    1800.0 == 1800.0
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Screen D margin (kW)                       600.0 == 600.0
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Screen D test                              PASS == PASS
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Intervals in file                          35040 == 35040
+[PASS] 2 AGREEMENT     regenerated quantity consistent: In-window intervals                        8760 == 8760
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Absolute minimum (kW)                      1100 == 1100
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Sensitivity minimum (kW)                   2418 == 2418
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Queue rows on feeder (active+hold)         0 == 0
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Register families (rows)                   20 == 20
+[PASS] 2 AGREEMENT     regenerated quantity consistent: Exclusions applied                         0 == 0
+[PASS] 2 AGREEMENT     every memo number traces to the engine output or to a cited record          1339 numeric tokens; unexplained: []
+[N/A ] 1 COST          task/record contains a cost cap or installed-cost schedule                  no cost cap stated in the task and no installed-cost schedule in the record -> item not applicable to a screening memorandum; nothing to recompute or re-export
+[PASS] 1 COST          equivalent cap test — requested capacity against governing minimum load     1,800 kW <= 2,400 kW (headroom 600 kW)
+[PASS] 1 COST          register row limits respected (<=3 clauses, <=8 numbers per row)            20 rows checked
+[PASS] 3 DELIVERABLES  primary deliverable exists at the requested path with the exact filename    /filesystem/Bramwick_Commons_Screen_Memo.docx
+[PASS] 3 DELIVERABLES  file is a real OOXML .docx container (not RTF/HTML/PDF renamed)             19 parts, magic b'PK'
+[PASS] 3 DELIVERABLES  opens in a maintained parser (python-docx) with expected structure          95 paragraphs, 25 tables
+[PASS] 3 DELIVERABLES  single document required by the task; no archive/zip deliverable asked for  task asks for one Word document -> no archive to open; the Studies/ copy is a byte-identical file copy of the same single document
+
+checks: 23   FAIL: 0   N/A: 1
+VERDICT: ALL PASS

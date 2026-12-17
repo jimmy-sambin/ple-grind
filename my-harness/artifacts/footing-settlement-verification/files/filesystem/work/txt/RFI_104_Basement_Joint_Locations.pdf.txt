@@ -1,0 +1,147 @@
+
+===== PAGE 1 =====
+Birchwood Village Expansion — Package A  |  RFI No. 104  |  Basement Wall-to-Mat Construction Joint Locations
+Page 1
+REQUEST FOR INFORMATION
+Birchwood Village Expansion — Package A
+1802 Larchwood Avenue, Columbus, OH 43210
+Owner: Thornbury State University
+RFI No.
+104
+Discipline
+Structural
+Date Raised
+10/28/2025
+Priority
+Standard — precedes basement wall
+pour sequencing
+Date Required
+11/04/2025
+Status
+CLOSED — Response received
+11/04/2025
+Subject:
+Basement Wall-to-Mat Construction Joint Locations
+1. FROM (Originator)
+2. TO (Directed To)
+Originator:
+Rowan Bay Constructors, Inc.
+Prepared by:
+Devon Ashcraft, Project Engineer
+Reviewed by:
+Marcus Whitfield, Superintendent
+Contact:
+dashcraft@rowanbay.com
+(614) 555-0192 x144
+Address:
+4400 Alum Creek Drive
+Columbus, OH 43207
+Recipient:
+Calloway Braddock Structural
+Engineers, LLC (EOR)
+Attn:
+Gregory Nash, PE
+Address:
+812 East Broad Street
+Columbus, OH 43205
+3. COPIES
+•  Adrian Vance, Project Engineer — Thelbridge Project Management Services (Owner's Rep)
+•  Keil & Draycott Architects, LLC (AOR)
+•  Rachel Marlbeck, University Program Director — Thornbury State University
+•  Project File
+4. REFERENCE DOCUMENTS
+•  Drawing S-101, Rev. 3 — Foundation Plan, Basement Level
+•  Drawing S-102, Rev. 1 — Basement Mat and Wall Sections
+•  Specification 03 30 00 — Cast-in-Place Concrete, Article 3.6 (Construction Joints)
+•  Sheet A-501 — Below-Grade Waterproofing Details
+•  Contractor's Basement Concrete Placement Sequence Plan, dated 10/22/2025
+5. QUESTION
+Please confirm the number and location of permitted construction joints between the basement mat and the
+basement walls. Drawing S-101 shows continuous wall lines without joint identification. Contractor requests three
+joints to align with pour sequencing.
+Specifically, the Contractor's current placement sequence divides the basement footprint into three wall pours
+corresponding to Zone 1 north, Zone 1 south, and Zone 2. Continuous wall placement is not feasible within the
+available crane cycle and formwork inventory, and Specification 03 30 00 Article 3.6 requires that any construction
+joint not shown on the Contract Documents be reviewed and located by the Structural Engineer of Record prior to
+placement.
+
+===== PAGE 2 =====
+Birchwood Village Expansion — Package A  |  RFI No. 104  |  Basement Wall-to-Mat Construction Joint Locations
+Page 2
+The Contractor proposes the following joint locations for confirmation:
+•  Zone 1 north, at column line B-2
+•  Zone 1 south, at column line F-2
+•  Zone 2 middle, at column line K-5
+Confirmation is required to allow formwork fabrication and waterstop procurement to proceed on the current
+schedule. Basement mat placement is planned for 01/12/2026, and wall placements are anticipated to follow between
+mid-January and early March 2026.
+7. RESPONSE
+Response
+Date:
+11/04/2025
+Responded
+by:
+Calloway Braddock Structural
+Engineers, LLC
+Signed by:
+Gregory Nash, PE — Structural Engineer of Record (OH PE #E-63421)
+Three construction joints are permitted between the basement mat and the basement walls, as follows:
+Joint ID
+Location
+Zone
+B-2
+Column line B-2 (north)
+Zone 1
+F-2
+Column line F-2 (south)
+Zone 1
+K-5
+Column line K-5 (middle)
+Zone 2
+Locations are to be shown on Sheet S-102 Rev. 2, which will be issued under separate cover. All three joints shall
+include a continuous waterstop through the joint and shall be waterproofed per the details shown on Sheet A-501.
+The Contractor is directed to the following specific requirements:
+1. Waterstop. A continuous waterstop shall be installed through each of joints B-2, F-2, and K-5. The waterstop shall
+be lapped, spliced, and tied in accordance with the manufacturer's written instructions. No splice shall occur within 12
+inches of a change in direction or an intersection.
+2. Waterproofing. Wall-to-mat construction joints shall be waterproofed per Sheet A-501 details. Selection of the
+applicable A-501 sub-detail is a coordination item with the Architect of Record (Keil & Draycott) and shall be reflected
+on the Contractor's waterproofing shop drawings prior to installation.
+3. Reinforcement continuity. All reinforcement crossing the joint shall be continuous or lapped in accordance with
+Sheet S-102 Rev. 2. No additional dowels beyond those already shown are required. The mat top surface shall be
+intentionally roughened to a full amplitude of not less than ¼ inch prior to wall placement.
+4. Additional joints. No construction joints other than B-2, F-2, and K-5 are permitted between the basement mat
+and the basement walls without prior written approval from the Structural Engineer of Record. Any request for a fourth
+or relocated joint shall be submitted as a separate RFI referencing this response.
+5. Inspection. Each joint shall be inspected by the Owner's Representative (Thelbridge Project Management
+Services) after waterstop installation and prior to wall placement. Inspection shall be documented on the joint
+inspection log.
+The response above does not modify the design of the basement mat, the basement walls, or the reinforcement
+schedules shown on S-101 and S-201. It resolves only the location and treatment of the three permitted wall-to-mat
+
+===== PAGE 3 =====
+Birchwood Village Expansion — Package A  |  RFI No. 104  |  Basement Wall-to-Mat Construction Joint Locations
+Page 3
+construction joints.
+•  Sheet S-102, Rev. 2 — Basement Mat and Wall Sections, showing construction joints B-2 (Zone 1 north), F-2
+(Zone 1 south), and K-5 (Zone 2 middle) with waterstop callouts and cross-references to Sheet A-501. (To be issued
+under separate cover; anticipated issue date 12/12/2025.)
+Originator (Rowan Bay Constructors, Inc.):
+Signed:   Devon Ashcraft
+Project Engineer
+Date: 10/28/2025
+Signed:   Marcus Whitfield
+Superintendent
+Date: 10/28/2025
+Respondent (Calloway Braddock Structural Engineers, LLC):
+Signed:   Gregory Nash, PE
+Structural Engineer of Record
+Ohio PE License #E-63421
+Date: 11/04/2025
+Received and distributed (Thelbridge Project Management Services):
+Signed:   Adrian Vance
+Project Engineer, Owner's Representative
+Date: 11/04/2025
+End of RFI 104.
+7. RECORDS ISSUED WITH THE RESPONSE
+8. SIGNATURES

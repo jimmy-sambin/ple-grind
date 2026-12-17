@@ -1,0 +1,188 @@
+{
+ "feeder": "ALN-108",
+ "as_of": "2025-07-14",
+ "request_date": "2025-07-02",
+ "published": {
+  "feeder": "ALN-108",
+  "substation": "Elderpine",
+  "kv": "13.2 kV",
+  "published_mw": 3.0,
+  "category": "Pure Generation",
+  "last_study": "04/2024",
+  "doc_no": "Doc no. HCM-2024-Q2 \u00b7 Rev 1 \u00b7 Date 05/15/2024 \u00b7 Owner June Halloway",
+  "published_label": "05/15/2024",
+  "refresh_commitment": "Quarterly refresh commitment. The map is republished on a quarterly cadence with updated published available capacity values incorporating incremental planning studies and material queue additions since the prior release.",
+  "refresh_priority": "Refresh prioritization criteria: application date, capacity requested, DER category (net metering vs pure generation). Feeders with the earliest pending pre-application or application date receive priority for re-study, followed by feeders where the requested capacity is largest relative to the currently published available figure, followed by DER category weighting per the net metering vs pure generation distinction (pure-generation queue entries are weighted more heavily against feeder headroom than net-metering behind-the-meter entries at equivalent nameplate).",
+  "applicability": "Values are the published available capacity figures as of the publication date shown above. Applicants and pre-application requesters should consult Distribution Planning for confirmation before finalizing project sizing decisions on any feeder shown. Published values do not reflect interconnection queue activity recorded after the publication date; the active-queue register maintained by the DER Program Office is the record of that activity. A pre-application capacity response is prepared against the published value as adjusted for queue entries added since publication."
+ },
+ "publication_date": "2024-05-15",
+ "queue_entries": [
+  {
+   "project_id": "PXA-2023-0894",
+   "customer": "Ravenford Data Services",
+   "site": "Ravenford Campus Rooftop PV",
+   "capacity_mw": 1.1,
+   "capacity_as_filed": "1.1 MW",
+   "queue_date": "2023-11-20",
+   "status": "ISA executed",
+   "post_publication": false
+  },
+  {
+   "project_id": "PXA-2024-0091",
+   "customer": "Fenwyn Industries Corp",
+   "site": "Fenwyn Facility 3 Array",
+   "capacity_mw": 0.69,
+   "capacity_as_filed": "690 kW",
+   "queue_date": "2024-04-03",
+   "status": "construction",
+   "post_publication": false
+  },
+  {
+   "project_id": "PXA-2024-0231",
+   "customer": "Grantwyck Solar LLC",
+   "site": "Grantwyck ALN-108 Field Solar",
+   "capacity_mw": 1.2,
+   "capacity_as_filed": "1.2 MW",
+   "queue_date": "2024-09-18",
+   "status": "system impact study",
+   "post_publication": true
+  },
+  {
+   "project_id": "PXA-2025-0044",
+   "customer": "Cindermere Renewables LLC",
+   "site": "Cindermere Feeder Site A",
+   "capacity_mw": 1.0,
+   "capacity_as_filed": "1.0 MW",
+   "queue_date": "2025-02-06",
+   "status": "technical screening",
+   "post_publication": true
+  }
+ ],
+ "pre_publication": [
+  {
+   "project_id": "PXA-2023-0894",
+   "customer": "Ravenford Data Services",
+   "site": "Ravenford Campus Rooftop PV",
+   "capacity_mw": 1.1,
+   "capacity_as_filed": "1.1 MW",
+   "queue_date": "2023-11-20",
+   "status": "ISA executed",
+   "post_publication": false
+  },
+  {
+   "project_id": "PXA-2024-0091",
+   "customer": "Fenwyn Industries Corp",
+   "site": "Fenwyn Facility 3 Array",
+   "capacity_mw": 0.69,
+   "capacity_as_filed": "690 kW",
+   "queue_date": "2024-04-03",
+   "status": "construction",
+   "post_publication": false
+  }
+ ],
+ "post_publication": [
+  {
+   "project_id": "PXA-2024-0231",
+   "customer": "Grantwyck Solar LLC",
+   "site": "Grantwyck ALN-108 Field Solar",
+   "capacity_mw": 1.2,
+   "capacity_as_filed": "1.2 MW",
+   "queue_date": "2024-09-18",
+   "status": "system impact study",
+   "post_publication": true
+  },
+  {
+   "project_id": "PXA-2025-0044",
+   "customer": "Cindermere Renewables LLC",
+   "site": "Cindermere Feeder Site A",
+   "capacity_mw": 1.0,
+   "capacity_as_filed": "1.0 MW",
+   "queue_date": "2025-02-06",
+   "status": "technical screening",
+   "post_publication": true
+  }
+ ],
+ "pre_publication_mw": 1.79,
+ "post_publication_mw": 2.2,
+ "total_queued_mw": 3.99,
+ "on_hold_on_feeder": [],
+ "withdrawn_on_feeder": [],
+ "existing_der_hits": [],
+ "interim_memo": {
+  "doc_no": "PLN-ALN-108-2024-10",
+  "date": "2024-10-15",
+  "baseline_mw": 3.0,
+  "queue_date": "09/18/2024",
+  "queue_mw": 1.2,
+  "queue_category": "Pure Generation",
+  "interim_mw": 1.8,
+  "interim_text": "Interim available capacity: 3.0 MW \u2212 1.2 MW = 1.8 MW.",
+  "queue_adds_after_memo": [
+   {
+    "project_id": "PXA-2025-0044",
+    "customer": "Cindermere Renewables LLC",
+    "site": "Cindermere Feeder Site A",
+    "capacity_mw": 1.0,
+    "capacity_as_filed": "1.0 MW",
+    "queue_date": "2025-02-06",
+    "status": "technical screening",
+    "post_publication": true
+   }
+  ]
+ },
+ "request": {
+  "feeder": "ALN-108",
+  "mw": 3.0,
+  "dc_mw": 3.9,
+  "kw": 3000.0,
+  "dc_kw": 3900.0
+ },
+ "determination": {
+  "available_mw": 0.8,
+  "available_kw": 800.0,
+  "shortfall_mw": 2.2,
+  "shortfall_kw": 2200.0,
+  "utilisation_ratio": 3.75,
+  "pct_of_request_available": 26.67,
+  "memo_vs_now_mw": 1.0,
+  "confirm_3mw": false,
+  "call": "NOT CONFIRMED",
+  "published_age_days": 425,
+  "refresh_cycles_elapsed": 4,
+  "request_ratio_to_published": 1.0
+ },
+ "reconciliation": [
+  {
+   "item": "Published available capacity, HCM-2024-Q2, dated 05/15/2024",
+   "mw": 3.0,
+   "component": true
+  },
+  {
+   "item": "- PXA-2024-0231 Grantwyck Solar LLC, 1.20 MW, queued 09/18/2024 (post-publication queue entry)",
+   "mw": -1.2,
+   "component": true,
+   "project_id": "PXA-2024-0231"
+  },
+  {
+   "item": "- PXA-2025-0044 Cindermere Renewables LLC, 1.00 MW, queued 02/06/2025 (post-publication queue entry)",
+   "mw": -1.0,
+   "component": true,
+   "project_id": "PXA-2025-0044"
+  },
+  {
+   "item": "= Available capacity for a new pure-generation request, as of 07/14/2025",
+   "mw": 0.8,
+   "component": false
+  },
+  {
+   "item": "Requested project capacity, Northline Renewables LLC, request dated 07/02/2025",
+   "mw": -3.0,
+   "component": false
+  },
+  {
+   "item": "= Capacity requested in excess of available headroom",
+   "mw": -2.2,
+   "component": false
+  }
+ ]
+}

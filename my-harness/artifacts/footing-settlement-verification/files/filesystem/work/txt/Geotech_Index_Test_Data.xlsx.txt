@@ -1,0 +1,139 @@
+
+===== SHEET Cover (47x2) =====
+Geotechnical Laboratory Index Test Data — Package A | 
+Workbook: Geotech_Index_Test_Data.xlsx | 
+Field | Value
+Project | Birchwood Village Expansion Program — Package A
+Site | 1802 Larchwood Avenue, Columbus, Ohio 43210
+Owner | Thornbury State University, Office of Capital Programs
+Contracted to | Thornbury State University (Owner)
+Laboratory | Vantree Materials Testing, LLC
+Laboratory address | 3210 Refugee Road, Columbus, Ohio 43232
+Laboratory telephone | (614) 555-0217
+Laboratory project number | VMT-2024-0917-PkgA-INDEX
+Companion geotechnical report | Kelbrook Geotechnical, Inc. — KGI-2024-0417, Rev.2 (02/14/2025)
+Sample source | Split-spoon and thin-walled Shelby-tube samples from Borings B-01 through B-09
+Sampling program dates | 10/28/2024 through 11/22/2024
+Samples received at laboratory | 11/25/2024
+Testing period | 12/02/2024 through 01/07/2025
+Report date | 01/09/2025
+Report prepared by | Talia Brennard, PE — Vantree Materials Testing, LLC
+Report signed by | Talia Brennard, PE — Ohio
+Contact | tbrennard@vantreetesting.com — (614) 555-0217 x306
+Scope | 
+Vantree Materials Testing, LLC ("Vantree" or "the Laboratory") was contracted to the Owner, Thornbury State University, to perform geotechnical laboratory index testing on samples recovered by Kelbrook Geotechnical, Inc. from Borings B-01 through B-09 drilled at the Package A site during the field exploration period 10/28/2024 through 11/22/2024. Samples were received under chain-of-custody on 11/25/2024, logged in as project VMT-2024-0917-PkgA-INDEX, and stored at the Laboratory's climate-controlled sample room until testing. The results are presented in the INDEX TESTS sheet, with Package A design unit weights compiled in the SUMMARY sheet. | 
+ASTM test methods | 
+The following ASTM standards apply to the tests reported in this workbook: | 
+Method | Title
+ASTM D422 | Standard Test Method for Particle-Size Analysis of Soils (grain-size distribution; sieve and hydrometer)
+ASTM D4318 | Standard Test Methods for Liquid Limit, Plastic Limit, and Plasticity Index of Soils (Atterberg limits)
+ASTM D2216 | Standard Test Methods for Laboratory Determination of Water (Moisture) Content of Soil and Rock by Mass
+ASTM D854 | Standard Test Methods for Specific Gravity of Soil Solids by Water Pycnometer
+ASTM D7263 | Standard Test Methods for Laboratory Determination of Density (Unit Weight) of Soil Specimens
+ASTM D2487 | Standard Practice for Classification of Soils for Engineering Purposes (Unified Soil Classification System) — used to assign USCS group symbols
+Grain-size distributions in the INDEX TESTS sheet were determined in accordance with ASTM D422. Atterberg limits (LL, PL, PI) were determined in accordance with ASTM D4318, Method A (multipoint liquid-limit method) for the cohesive samples; the granular SP-SM and SW-GW samples are non-plastic (NP) as determined by the plastic-limit test in accordance with ASTM D4318. Natural moisture contents were determined on the recovered field mass in accordance with ASTM D2216. Specific gravity of solids was determined on representative fines in accordance with ASTM D854. Total (moist) unit weight was determined on trimmed sub-specimens of the thin-walled Shelby-tube samples in accordance with ASTM D7263. | 
+Sample inventory | 
+Samples tested comprise (a) recovered split-spoon (SPT) sub-samples from all nine borings for classification, moisture and grain-size analysis, and (b) thin-walled Shelby-tube (undisturbed) sub-specimens from the clay aquitard for unit-weight determination. The Shelby-tube samples designated B-04 U-1, B-06 U-1, B-06 U-2, B-06 U3, B-08 U-1, and B-08 U2 were received. Of these, B-06 U3 and B-08 U2 were also forwarded to the Laboratory's consolidation test bench for ASTM D2435 one-dimensional consolidation testing; the D2435 results are reported separately in workbook Consolidation_Test_Data_D2435.xlsx (Vantree Laboratory Report No. VMT-2025-0109-CON). Trimmings from B-06 U3 and B-08 U2 were retained for the index tests reported herein so that the soil classification and Atterberg limits are common between the two reports. Natural moisture content and density were determined independently on each test bench, on separate trimmings taken at different levels within the tube, and are reported as measured by each; the unit weights tabulated herein are the values furnished for design use in the stratum. | 
+Signature block | 
+Prepared and reviewed by: | 
+Talia Brennard, PE | 
+Vantree Materials Testing, LLC | 
+Report date: 01/09/2025 | 
+
+===== SHEET INDEX TESTS (69x14) =====
+INDEX TESTS — Laboratory Test Data |  |  |  |  |  |  |  |  |  |  |  |  | 
+Column key |  |  |  |  |  |  |  |  |  |  |  |  | 
+Boring / Sample | boring designation and split-spoon (S) or thin-walled Shelby-tube (U) sample identifier |  |  |  |  |  |  |  |  |  |  |  | 
+Depth (ft) | depth interval below existing ground surface at that boring |  |  |  |  |  |  |  |  |  |  |  | 
+Elev (ft) | approximate mid-sample elevation, ft (site coordinate datum) |  |  |  |  |  |  |  |  |  |  |  | 
+USCS | group symbol per ASTM D2487 |  |  |  |  |  |  |  |  |  |  |  | 
+w (%) | natural moisture content, ASTM D2216 |  |  |  |  |  |  |  |  |  |  |  | 
+LL | liquid limit, ASTM D4318 |  |  |  |  |  |  |  |  |  |  |  | 
+PL | plastic limit, ASTM D4318 |  |  |  |  |  |  |  |  |  |  |  | 
+PI | plasticity index, ASTM D4318 |  |  |  |  |  |  |  |  |  |  |  | 
+D10 (mm) | grain diameter at 10% passing, ASTM D422 |  |  |  |  |  |  |  |  |  |  |  | 
+D30 (mm) | grain diameter at 30% passing, ASTM D422 |  |  |  |  |  |  |  |  |  |  |  | 
+D60 (mm) | grain diameter at 60% passing, ASTM D422 |  |  |  |  |  |  |  |  |  |  |  | 
+γ_total (pcf) | total (moist) unit weight, ASTM D7263 (reported on Shelby-tube specimens only; blank for split-spoon samples where undisturbed unit weight was not obtained) |  |  |  |  |  |  |  |  |  |  |  | 
+Gs | specific gravity of solids, ASTM D854 |  |  |  |  |  |  |  |  |  |  |  | 
+Notes | sample-specific remarks |  |  |  |  |  |  |  |  |  |  |  | 
+Entries "NP" denote non-plastic per ASTM D4318. Entries "—" indicate not applicable or below the resolution of the D422 hydrometer for the fines-dominant CL samples (more than 90% passing the No. 200 sieve). |  |  |  |  |  |  |  |  |  |  |  |  | 
+Boring / Sample | Depth (ft) | Elev (ft) | USCS | w (%) | LL | PL | PI | D10 (mm) | D30 (mm) | D60 (mm) | γ_total (pcf) | Gs | Notes
+B-01 S-2 | 4.0–5.5 | 745.4 | SP-SM | 11 | NP | NP | NP | 0.085 | 0.22 | 0.48 | — | 2.66 | Upper sand; medium-dense, moist
+B-01 S-3 | 7.5–9.0 | 741.9 | SP-SM | 18 | NP | NP | NP | 0.082 | 0.21 | 0.46 | — | 2.66 | Upper sand; wet below El. 742
+B-01 S-5 | 12.5–14.0 | 736.9 | CL | 26 | 41 | 20 | 21 | — | — | — | — | 2.72 | Clay aquitard; medium plasticity
+B-01 S-7 | 22.5–24.0 | 726.9 | CL | 27 | 40 | 19 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-01 S-9 | 30.0–31.5 | 719.4 | SW-GW | 8 | NP | NP | NP | 0.32 | 2.6 | 8.1 | — | 2.68 | Confined aquifer; well-graded sand and gravel
+B-02 S-2 | 4.0–5.5 | 745.1 | SP-SM | 10 | NP | NP | NP | 0.086 | 0.22 | 0.49 | — | 2.66 | Upper sand
+B-02 S-5 | 12.5–14.0 | 736.6 | CL | 26 | 40 | 19 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-02 S-7 | 22.5–24.0 | 726.6 | CL | 26 | 41 | 20 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-02 S-9 | 30.0–31.5 | 719.1 | SW-GW | 8 | NP | NP | NP | 0.31 | 2.5 | 7.9 | — | 2.68 | Confined aquifer
+B-03 S-2 | 3.0–4.5 | 743.6 | SP-SM | 11 | NP | NP | NP | 0.084 | 0.21 | 0.47 | — | 2.66 | Upper sand
+B-03 S-3 | 6.0–7.5 | 740.6 | SP-SM | 20 | NP | NP | NP | 0.081 | 0.2 | 0.45 | — | 2.66 | Upper sand; wet below El. 742
+B-03 S-4 | 7.5–9.0 | 737.9 | CL | 25 | 40 | 19 | 21 | — | — | — | — | 2.72 | Top of clay aquitard
+B-03 S-6 | 12.5–14.0 | 732.4 | CL | 27 | 41 | 20 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-03 S-9 | 25.4–26.9 | 719.3 | SW-GW | 7 | NP | NP | NP | 0.3 | 2.5 | 7.8 | — | 2.68 | Confined aquifer
+B-04 S-1 | 1.0–2.5 | 736.9 | CL | 24 | 40 | 19 | 21 | — | — | — | — | 2.72 | Top of clay aquitard
+B-04 S-3 | 5.0–6.5 | 732.4 | CL | 27 | 41 | 20 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-04 U-1 | 7.5–10.0 | 729.7 | CL | 27 | 41 | 20 | 21 | — | — | — | 120 | 2.72 | Thin-walled Shelby tube; undisturbed
+B-04 S-5 | 12.5–14.0 | 724.9 | CL | 26 | 40 | 19 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-04 S-7 | 18.2–19.7 | 719.2 | SW-GW | 8 | NP | NP | NP | 0.32 | 2.6 | 8 | — | 2.68 | Confined aquifer; artesian rise noted
+B-05 S-1 | 0.8–2.5 | 736.5 | CL | 25 | 40 | 19 | 21 | — | — | — | — | 2.72 | Top of clay aquitard
+B-05 S-2 | 2.5–4.0 | 735.2 | CL | 26 | 41 | 20 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-05 S-4 | 7.5–9.0 | 730.2 | CL | 27 | 40 | 19 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-05 S-7 | 18.5–20.0 | 719.2 | SW-GW | 8 | NP | NP | NP | 0.31 | 2.5 | 7.9 | — | 2.68 | Confined aquifer
+B-06 S-1 | 1.0–2.5 | 736.4 | CL | 24 | 40 | 19 | 21 | — | — | — | — | 2.72 | Top of clay aquitard
+B-06 U-1 | 2.5–5.0 | 731.6 | CL | 26 | 40 | 19 | 21 | — | — | — | 120 | 2.72 | Thin-walled Shelby tube
+B-06 U-2 | 7.5–10.0 | 729.6 | CL | 27 | 41 | 20 | 21 | — | — | — | 120 | 2.72 | Thin-walled Shelby tube
+B-06 U3 | 10.0–12.5 | 729.5 | CL | 27 | 41 | 20 | 21 | — | — | — | 120 | 2.72 | Thin-walled Shelby tube; also submitted for ASTM D2435 consolidation (Report VMT-2025-0109-CON)
+B-06 S-3 | 12.5–14.0 | 724.9 | CL | 26 | 40 | 19 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-06 S-5 | 18.1–19.6 | 719.1 | SW-GW | 8 | NP | NP | NP | 0.3 | 2.5 | 7.8 | — | 2.68 | Confined aquifer
+B-07 S-2 | 4.0–5.5 | 745.3 | SP-SM | 11 | NP | NP | NP | 0.085 | 0.22 | 0.48 | — | 2.66 | Upper sand
+B-07 S-3 | 7.5–9.0 | 741.8 | SP-SM | 20 | NP | NP | NP | 0.083 | 0.21 | 0.46 | — | 2.66 | Upper sand; wet below El. 742
+B-07 S-5 | 12.5–14.0 | 736.8 | CL | 26 | 40 | 19 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-07 S-9 | 30.0–31.5 | 719.3 | SW-GW | 8 | NP | NP | NP | 0.32 | 2.6 | 8 | — | 2.68 | Confined aquifer
+B-08 S-1 | 0.6–2.5 | 737.1 | CL | 25 | 40 | 19 | 21 | — | — | — | — | 2.72 | Top of clay aquitard
+B-08 U-1 | 2.5–5.0 | 733.1 | CL | 26 | 41 | 20 | 21 | — | — | — | 120 | 2.72 | Thin-walled Shelby tube
+B-08 U2 | 7.5–10.0 | 728.7 | CL | 27 | 41 | 20 | 21 | — | — | — | 120 | 2.72 | Thin-walled Shelby tube; also submitted for ASTM D2435 consolidation (Report VMT-2025-0109-CON)
+B-08 S-4 | 12.5–14.0 | 725.1 | CL | 26 | 40 | 19 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-08 S-6 | 18.6–20.1 | 719.3 | SW-GW | 8 | NP | NP | NP | 0.31 | 2.5 | 7.9 | — | 2.68 | Confined aquifer
+B-09 S-2 | 4.0–5.5 | 745.2 | SP-SM | 11 | NP | NP | NP | 0.084 | 0.21 | 0.47 | — | 2.66 | Upper sand
+B-09 S-3 | 7.5–9.0 | 741.7 | SP-SM | 19 | NP | NP | NP | 0.082 | 0.21 | 0.46 | — | 2.66 | Upper sand; wet below El. 742
+B-09 S-5 | 12.5–14.0 | 736.7 | CL | 26 | 41 | 20 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-09 S-7 | 22.5–24.0 | 726.7 | CL | 26 | 40 | 19 | 21 | — | — | — | — | 2.72 | Clay aquitard
+B-09 S-9 | 30.0–31.5 | 719.2 | SW-GW | 8 | NP | NP | NP | 0.31 | 2.5 | 7.9 | — | 2.68 | Confined aquifer
+Notes on the INDEX TESTS sheet |  |  |  |  |  |  |  |  |  |  |  |  | 
+1. Grain-size D10, D30, and D60 values were read from the D422 particle-size curves plotted for each granular sub-sample. For the CL cohesive samples, more than 90% of the material passes the No. 200 (0.075 mm) sieve, so the characteristic diameters cannot be reported from the sieve portion; the hydrometer analysis places the fine material predominantly in the clay-size range (< 0.002 mm). Cells are shown as "—" for those samples. |  |  |  |  |  |  |  |  |  |  |  |  | 
+2. Total (moist) unit weight per ASTM D7263 is reported only for the Shelby-tube undisturbed sub-specimens (samples designated "U"). Total unit weight is not reported for the split-spoon samples because SPT recovery is disturbed and inappropriate for a D7263 determination. |  |  |  |  |  |  |  |  |  |  |  |  | 
+3. Sample designations B-06 U3 and B-08 U2 are the same physical samples forwarded to the Laboratory's D2435 consolidation test bench. Companion consolidation test results are reported in Vantree Laboratory Report No. VMT-2025-0109-CON (Consolidation_Test_Data_D2435.xlsx). |  |  |  |  |  |  |  |  |  |  |  |  | 
+4. Specific gravity Gs values reported to two decimal places are the average of triplicate D854 determinations on representative material for each stratum: 2.66 for the SP-SM sand fraction, 2.72 for the CL clay fines, and 2.68 for the SW-GW aquifer material. |  |  |  |  |  |  |  |  |  |  |  |  | 
+
+===== SHEET SUMMARY (34x5) =====
+SUMMARY — Package A Design Unit Weights |  |  |  | 
+Package A design unit weights |  |  |  | 
+Based on the ASTM D7263 total (moist) unit-weight determinations tabulated in the INDEX TESTS sheet, together with the ASTM D2487 USCS classifications assigned to each stratum, the following design total unit weights are compiled for use in Package A geotechnical and foundation analyses. |  |  |  | 
+Stratum | USCS | Elevation range (ft) | Design γ_total (pcf) | Source samples
+Upper sand | SP-SM | El. 750.0 (grade less fill/topsoil to El. 746.0) down to El. 738.0 | 118 | Split-spoon SP-SM samples from B-01, B-02, B-03, B-07, B-09; Gs = 2.66
+Clay aquitard | CL | El. 738.0 down to El. 720.0 | 120 | Shelby-tube undisturbed samples B-04 U-1, B-06 U-1, B-06 U-2, B-06 U3, B-08 U-1, B-08 U2; Gs = 2.72; ASTM D7263 determinations
+Dense sand and gravel (confined aquifer) | SW-GW | Below El. 720.0 | 130 | Split-spoon SW-GW samples from all nine borings; Gs = 2.68
+Basis of design unit weights |  |  |  | 
+Upper sand (SP-SM), 118 pcf. |  |  |  | 
+The upper sand exists in two states within the Package A profile: (i) moist medium-dense above the phreatic surface at El. 742.0, with in-situ moisture 10 to 13% from the D2216 measurements, and (ii) saturated below El. 742.0 down to the contact with the CL clay at El. 738.0, with moisture 18 to 22%. The design total unit weight of 118 pcf represents an average moist-plus-saturated bulk condition appropriate for the Package A upper-sand thickness (approximately El. 750.0 down to El. 738.0 net of stripped topsoil / fill). |  |  |  | 
+Clay aquitard (CL), 120 pcf. |  |  |  | 
+The design total unit weight of 120 pcf is the average of the six ASTM D7263 determinations on the undisturbed Shelby-tube samples across the aquitard thickness. Individual specimen determinations clustered tightly and are reported as 120 pcf in the INDEX TESTS sheet for all six specimens. Atterberg limits (LL ≈ 40, PL ≈ 19, PI ≈ 21) indicate medium plasticity, consistent with the D2487 CL classification. Natural moistures 24 to 28% and Gs = 2.72 place the in-situ void ratio in the range consistent with normally-consolidated stratigraphy. |  |  |  | 
+Dense sand and gravel (SW-GW), 130 pcf. |  |  |  | 
+The confined aquifer material below El. 720.0 was recovered as disturbed split-spoon material only (SPT refusal encountered on penetration); undisturbed sampling was not attempted. The 130 pcf design total unit weight is a conservative correlation from grain-size, D854 specific gravity (2.68), and moisture (7 to 9%) consistent with dense to very dense well-graded sand and gravel of the type recovered. |  |  |  | 
+Referenced ASTM standards (summary) |  |  |  | 
+Standard | Applied to |  |  | 
+ASTM D422 | Grain-size distribution (SP-SM and SW-GW granular samples) |  |  | 
+ASTM D4318 | Atterberg limits (CL cohesive samples) |  |  | 
+ASTM D2216 | Natural moisture content (all samples) |  |  | 
+ASTM D854 | Specific gravity of solids (all strata) |  |  | 
+ASTM D7263 | Total (moist) unit weight (Shelby-tube CL specimens) |  |  | 
+ASTM D2487 | USCS classification (all samples) |  |  | 
+Report closure |  |  |  | 
+The design unit weights set out above are furnished by the Laboratory for use by Kelbrook Geotechnical, Inc. in the preparation of the Geotechnical Investigation Report (KGI-2024-0417) and, downstream of that report, by the Owner's design and review consultants for Package A foundation and excavation analyses. Companion consolidation parameters for the CL clay aquitard are reported separately in the Laboratory's ASTM D2435 consolidation test report (Vantree Laboratory Report No. VMT-2025-0109-CON) based on samples B-06 U3 and B-08 U2. |  |  |  | 
+Talia Brennard, PE |  |  |  | 
+Vantree Materials Testing, LLC |  |  |  | 
+3210 Refugee Road, Columbus, Ohio 43232 |  |  |  | 
+01/09/2025 |  |  |  | 

@@ -1,0 +1,73 @@
+
+===== SHEET Cover (21x2) =====
+Rebar Receiving Log — Package A | 
+Project Header | 
+Field | Value
+Project | Birchwood Village Expansion — Package A
+Site | 1802 Larchwood Avenue, Columbus, OH 43210
+Owner | Thornbury State University
+General Contractor | Rowan Bay Constructors, Inc.
+GC Job No. | RB-25-118-A
+Superintendent | Marcus Whitfield
+Field Trailer | (614) 555-0192 x811
+Log Coverage | 06/02/2026 through 07/10/2026
+Log Rev. | 3 (running)
+Date Printed | 07/13/2026
+Supplier of Record | Wexbridge Steel Mill, Inc. (Lorain, OH)
+Specified Material | ASTM A706/A706M Grade 60
+Placement Package | Basement mat, Blocks A & B walls, Level-2 slab, Level-3 slab cage
+Purpose. | Chronological receiving log kept at the field trailer for all reinforcing-steel deliveries to Package A. Each bundle tag is checked against the transmitted certified mill test report (CMTR) at the tailgate; the CMTR reference is entered against the tag before the bundle is stored or released to a cage. Bundles without a CMTR reference on delivery are held; where the mill has committed to forward a certificate, the tag is annotated "N — pending" with the follow-up owner.
+Keeper. | Marcus Whitfield, Superintendent, Rowan Bay Constructors, Inc.
+
+===== SHEET Deliveries (21x13) =====
+Deliveries Log — Package A Rebar |  |  |  |  |  |  |  |  |  |  |  | 
+Delivery Date | Truck # | Supplier | Lot | Bar Size | Bundle Tag | Heat # | Qty Bundles | CMTR Received (Y/N/Ref) | Reviewer Initials | Cage / Location Released To | Release Date | Comments
+06/02/2026 | T-4118 | Wexbridge Steel | 2026-0602 | #8 | 4L2201 | 4L2201 | 6 | Y — ref MTR Heat 4L2201 | MW | Block A basement wall east lift 3 | 06/02/2026 | Straight bars, 60 ft
+06/02/2026 | T-4118 | Wexbridge Steel | 2026-0602 | #8 | 4L2203 | 4L2203 | 4 | Y — ref MTR Heat 4L2203 | MW | Block A basement wall east lift 3 | 06/02/2026 | Straight bars, 60 ft
+06/12/2026 | T-4152 | Wexbridge Steel | 2026-0612 | #8 | 4L2231 | 4L2231 | 5 | Y — ref MTR Heat 4L2231 | MW | Block B basement wall west lift 2 | 06/12/2026 | Straight bars, 60 ft; 2 pcs damaged in transit — returned to mill, not released
+06/12/2026 | T-4152 | Wexbridge Steel | 2026-0612 | #6 | 4L2233 | 4L2233 | 3 | Y — ref MTR Heat 4L2233 | JR | Block B pile-cap dowels touch-up | 06/12/2026 | Balance of pile-cap dowel order
+06/18/2026 | T-4177 | Wexbridge Steel | 2026-0618 | #8 | 4L2258 | 4L2258 | 7 | Y — ref MTR Heat 4L2258 | MW | Level-2 slab bottom cage, grid B–D | 06/18/2026 | Cut & bent, tagged to mark sheet L2-01
+06/18/2026 | T-4177 | Wexbridge Steel | 2026-0618 | #8 | 4L2260 | 4L2260 | 6 | Y — ref MTR Heat 4L2260 | MW | Level-2 slab bottom cage, grid D–G | 06/18/2026 | Cut & bent, tagged to mark sheet L2-01
+06/23/2026 | T-4196 | Wexbridge Steel | 2026-0623 | #5 | 4L2274 | 4L2274 | 8 | Y — ref MTR Heat 4L2274 | JR | Level-2 slab top stirrups & ties | 06/23/2026 | Bundle count reconciled at 08:20
+06/23/2026 | T-4196 | Wexbridge Steel | 2026-0623 | #8 | 4L2276 | 4L2276 | 5 | Y — ref MTR Heat 4L2276 | MW | Level-2 slab top mat, grid B–G | 06/23/2026 | Cut & bent, tagged to mark sheet L2-02
+07/10/2026 | T-4241 | Wexbridge Steel | 2026-0710 | #8 | 4L2287 | 4L2287 | 5 | Y — ref MTR Heat 4L2287 | MW | Level-3 slab cage stockpile Bay 4 | 07/10/2026 | Level-3 pour prep; bundles staged for cage build 07/11–07/13
+07/10/2026 | T-4241 | Wexbridge Steel | 2026-0710 | #8 | 4L2288 | 4L2288 | 4 | Y — ref MTR Heat 4L2288 | MW | Level-3 slab cage stockpile Bay 4 | 07/10/2026 | Level-3 pour prep; bundles staged for cage build 07/11–07/13
+07/10/2026 | T-4241 | Wexbridge Steel | 2026-0710 | #8 | 4L2290 | 4L2290 | 3 | Y — ref MTR Heat 4L2290 | MW | Level-3 slab cage stockpile Bay 4 | 07/10/2026 | Level-3 pour prep; bundles staged for cage build 07/11–07/13
+07/10/2026 | T-4241 | Wexbridge Steel | 2026-0710 | #8 | 4L2291 | 4L2291 | 2 | N — pending, mill to forward, released to cage 07/12 | MW | Level-3 slab cage, grid E–F bottom mat | 07/12/2026 | See MW comment below
+ |  |  |  |  |  | Total Bundles | 58 |  |  |  |  | 
+Reviewer initials key. | MW — Marcus Whitfield, Superintendent. JR — Jesse Ramos, Assistant Superintendent (Rowan Bay). |  |  |  |  |  |  |  |  |  |  | 
+Comment — 4L2291 (MW, 07/12/2026, 06:40). |  |  |  |  |  |  |  |  |  |  |  | 
+"Two bundles on the 07/10/2026 truck tagged 4L2291 came in without the CMTR sheet in the folder. Wexbridge dispatch called at 15:20 on 07/10 to say the mill certificate for that heat was still with QA at Lorain and would be transmitted the following business day. Marked N — pending, mill to forward. Level-3 cage build starts 07/11 morning; short of these two bundles the east strip is a piece-shy on the bottom mat by shift end 07/12. Released to cage 07/12 on the basis paperwork is catching up. Following up with Wexbridge to close out the CMTR reference before pour." |  |  |  |  |  |  |  |  |  |  |  | 
+
+===== SHEET Lot 2026-0710 Summary (23x5) =====
+Lot 2026-0710 — Summary |  |  |  | 
+Line | Value |  |  | 
+Lot Number | 2026-0710 |  |  | 
+Delivery Date | 07/10/2026 |  |  | 
+Truck # | T-4241 |  |  | 
+Supplier | Wexbridge Steel Mill, Inc. |  |  | 
+Bar Size | #8 |  |  | 
+Total Bundles Delivered | 14 bundles |  |  | 
+Heats on Truck | 4L2287, 4L2288, 4L2290, 4L2291 |  |  | 
+Transmittal Reference | Transmittal, Lot 2026-0710 (Wexbridge Steel transmittal, 07/10/2026) |  |  | 
+Cage Assignment | Level-3 slab, Blocks A & B, bottom mat |  |  | 
+Superintendent Sign-Off | Marcus Whitfield |  |  | 
+Bundle count by heat. |  |  |  | 
+Heat # | Bundles | CMTR Ref | CMTR Date | Cage Release Date
+4L2287 | 5 | MTR Heat 4L2287 | 06/26/2026 | 07/10/2026
+4L2288 | 4 | MTR Heat 4L2288 | 06/26/2026 | 07/10/2026
+4L2290 | 3 | MTR Heat 4L2290 | 06/26/2026 | 07/10/2026
+4L2291 | 2 | N — pending, mill to forward | — | 07/12/2026
+Totals check | 14 | — | — | —
+Truck count reconciled to transmittal Transmittal, Lot 2026-0710 at the tailgate: 14 bundles received, 14 bundles listed. Bundle tags photographed at receiving and filed to trailer folder RB-25-118-A / 05-Field / Rebar-Photos / 2026-07-10. |  |  |  | 
+
+===== SHEET Signature (12x6) =====
+Signature |  |  |  |  | 
+Log kept by: |  |  |  |  | 
+Marcus Whitfield |  |  |  |  | 
+Superintendent, Rowan Bay Constructors, Inc. |  |  |  |  | 
+Field trailer: (614) 555-0192 x811 |  |  |  |  | 
+Mobile: (614) 555-3302 |  |  |  |  | 
+mwhitfield@rowanbay.com |  |  |  |  | 
+Initials: | MW | Date: | 07/13/2026 |  | 
+Log is a running record; entries are made at the tailgate at time of delivery and countersigned by the receiving superintendent. CMTR references are entered when the mill certificate arrives at the trailer and are cross-checked against the bundle tag heat number before the tag is filed to the closed folder. |  |  |  |  | 

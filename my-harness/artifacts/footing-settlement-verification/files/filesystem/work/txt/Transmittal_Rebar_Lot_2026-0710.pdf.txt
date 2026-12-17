@@ -1,0 +1,173 @@
+
+===== PAGE 1 =====
+Rowan Bay Constructors, Inc. — Transmittal RB-TR-BWV-A-2026-0247
+Page 1
+ROWAN BAY CONSTRUCTORS, INC.
+General Contractor
+4400 Alum Creek Drive, Columbus, OH 43207
+Main (614) 555-0192 · rowanbay.com
+LETTER OF TRANSMITTAL AND CONFORMANCE COVER
+Transmittal No.: RB-TR-BWV-A-2026-0247
+Date:
+07/10/2026
+Project:
+Birchwood Village Expansion — Package
+A
+Project No.:
+RB-BWV-PA
+Submittal Ref.:
+04-RB-L3
+Delivery Ticket /
+BOL:
+WSM-BOL-072026-0710
+(Consol.)
+Subject:
+Reinforcing Bar — Lot 2026-0710, Level-3 Slab (Bar Size #8)
+TO:
+Karen Tarbray
+Materials / QA Reviewer
+Thelbridge Project Management Services
+500 South High Street, Suite 720
+Columbus, OH 43215
+ktarbray@thelbridgepm.com
+CC:
+ — Project Engineer, Thelbridge Project Management Services
+Steven Kendrow — Project Executive, Rowan Bay Constructors, Inc.
+We are transmitting to you the following via: [ X ] Hand Delivery    [   ] Courier    [   ] Email (PDF companion)
+Copies
+Date
+No.
+Description
+1
+06/26/2026
+WSM-2026-06-4L2287
+Certified Mill Test Report — Heat 4L2287, Lot 2026-0710 (5
+bundles) — Wexbridge Steel Mill, Inc.
+1
+06/26/2026
+WSM-2026-06-4L2288
+Certified Mill Test Report — Heat 4L2288, Lot 2026-0710 (4
+bundles) — Wexbridge Steel Mill, Inc.
+1
+06/26/2026
+WSM-CMTR-06262026-4L2290 Certified Mill Test Report — Heat 4L2290, Lot 2026-0710 (3
+bundles) — Wexbridge Steel Mill, Inc.
+—
+—
+(pending)
+Certified Mill Test Report — Heat 4L2291, Lot 2026-0710 (2
+bundles) — CMTR pending, mill to forward
+1
+07/10/2026
+RB-RCV-2026-0710
+Bundle Receiving Log — Lot 2026-0710 (Rowan Bay
+Constructors — Superintendent)
+1
+07/10/2026
+WSM-BOL-072026-0710
+Bill of Lading, consolidated delivery (Wexbridge Steel Mill,
+Inc.)
+These are transmitted as checked below:
+[ X ] For your use and review     [ X ] For approval / verification     [   ] For your files
+[   ] As requested     [   ] For distribution
+1. TRANSMITTAL SUMMARY
+Enclosed please find the mill certified test reports for Reinforcing Bar Lot 2026-0710 (14 bundles, #8 bars) delivered to site on
+07/10/2026. Heats included: 4L2287 (5 bundles), 4L2288 (4 bundles), 4L2290 (3 bundles), 4L2291 (2 bundles).
+Adrian Vance
+
+===== PAGE 2 =====
+Rowan Bay Constructors, Inc. — Transmittal RB-TR-BWV-A-2026-0247
+Page 2
+The material was shipped from Wexbridge Steel Mill, Inc., 6800 Industrial Parkway, Lorain, OH 44053, under Bill of Lading
+WSM-BOL-072026-0710, and received at the Birchwood Village — Package A Site, 1802 Larchwood Avenue, Columbus, OH
+43210, on the delivery date shown above. Bundle tags were verified against the packing list at the receiving gate; a tally is
+recorded on Bundle Receiving Log RB-RCV-2026-0710, forwarded herewith.
+Lot composition (as delivered 07/10/2026):
+Heat No.
+Bar Size
+Bundles
+Bundle Tags
+4L2287
+#8
+5
+WSM-B-4471 / WSM-B-4472 / WSM-B-4473 / WSM-B-4474 /
+WSM-B-4475
+4L2288
+#8
+4
+(per attached CMTR WSM-2026-06-4L2288, Load 4L2288-A)
+4L2290
+#8
+3
+LR-4L2290-A / LR-4L2290-B / LR-4L2290-C
+4L2291
+#8
+2
+(bundle tags LR-4L2291-A / LR-4L2291-B; CMTR to follow)
+Total
+#8
+14
+2. CONFORMANCE COVER
+All material supplied under this order meets or exceeds ASTM A615/A615M-22 Grade 60.
+The reinforcement furnished under Lot 2026-0710 was manufactured, sampled, tested, and inspected in accordance with the
+referenced standard by Wexbridge Steel Mill, Inc. at its Lorain, Ohio facility. Melt, cast, and roll of the steel occurred wholly
+within the United States. Mill certificates for the heats identified in Section 3 accompany this cover; a fourth certificate (Heat
+4L2291) is pending mill issuance and will be forwarded upon receipt.
+3. ATTACHED CERTIFICATE LIST
+The following certificates are enclosed with this transmittal:
+(a) Wexbridge Steel Mill, Inc. — Certified Mill Test Report WSM-2026-06-4L2287, dated 06/26/2026, covering Heat 4L2287,
+Lot 2026-0710, 5 bundles / 280 pieces / 29,904 lb, #8 × 40'-0". (Cross-reference: MTR Heat 4L2287.)
+(b) Wexbridge Steel Mill, Inc. — Certified Mill Test Report WSM-2026-06-4L2288, dated 06/26/2026, covering Heat 4L2288,
+Lot 2026-0710, 4 bundles / 200 pieces / 32,040 lb, #8 × 60'-0". (Cross-reference: MTR Heat 4L2288.)
+(c) Wexbridge Steel Mill, Inc. — Certified Mill Test Report WSM-CMTR-06262026-4L2290, dated 06/26/2026, covering
+Heat 4L2290, Lot 2026-0710, 3 bundles / 120 pieces / 19,224 lb, #8 × 60'-0". (Cross-reference: Thelbridge document register
+MTR Heat 4L2290.)
+(d) CMTR for Heat 4L2291 pending — to follow. The mill's laboratory report for this heat had not been released at the time of
+shipment; Wexbridge Steel has advised that the certificate will be forwarded under separate cover upon completion of file
+review. Two bundles under Heat 4L2291 (tags LR-4L2291-A and LR-4L2291-B) were included in the 07/10/2026 delivery to
+complete the ordered quantity for Level-3 cage fabrication.
+4. NOTES
+4.1  Bundle tags were legible and matched the packing list at receiving. Any tag replaced in transit is noted on the Bundle
+Receiving Log.
+4.2  Storage: bars are staged on the north laydown pad on dunnage, covered pending fabrication. Marcus Whitfield
+(Superintendent) has custody of the receiving records.
+4.3  Fabrication scheduled to commence on 07/11/2026 in support of the Level-3 pour hold-point on 07/22/2026.
+4.4  Please return a stamped copy of this transmittal to the Rowan Bay project office at your convenience.
+
+===== PAGE 3 =====
+Rowan Bay Constructors, Inc. — Transmittal RB-TR-BWV-A-2026-0247
+Page 3
+5. MILL CERTIFICATION — WEXBRIDGE STEEL MILL, INC.
+I certify that the material described in the enclosed Certified Mill Test Reports has been produced, sampled, tested, and
+inspected under the Wexbridge Steel Mill Quality Manual and that the results shown on the accompanying reports are true and
+correct as taken from the mill's records. The material was melted and manufactured in the United States of America. No weld
+repair was performed. Mill certification complies with EN 10204 – 3.1.
+Signed:
+/s/ Harold R. Bexley
+Name:
+Harold R. Bexley
+Title:
+Quality Manager — Wexbridge Steel Mill, Inc.
+Registration:
+ASQ CQE #47119
+Location:
+Lorain, Ohio
+Date:
+07/10/2026
+6. FORWARDING SIGNATURE — ROWAN BAY CONSTRUCTORS, INC.
+Forwarded to Thelbridge Project Management Services in accordance with the Submittal Schedule for Package A, Section 04 —
+Materials.
+Signed:
+/s/ Steven Kendrow
+Name:
+Steven Kendrow
+Title:
+Project Executive — Rowan Bay Constructors, Inc.
+Phone:
+(614) 555-0192 x120
+Email:
+skendrow@rowanbay.com
+Date:
+07/10/2026
+End of Transmittal RB-TR-BWV-A-2026-0247 — Reinforcing Bar Lot 2026-0710, 14 bundles, #8 bars — Birchwood Village Expansion —
+Package A.

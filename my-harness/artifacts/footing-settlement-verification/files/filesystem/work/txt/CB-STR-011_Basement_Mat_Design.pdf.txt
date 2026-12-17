@@ -1,0 +1,500 @@
+
+===== PAGE 1 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 1
+CALLOWAY BRADDOCK
+STRUCTURAL ENGINEERS, LLC
+812 East Broad Street · Columbus, OH 43205 · (614) 555-0163 · callowaybraddock.com
+STRUCTURAL CALCULATION PACKAGE
+Project:
+Birchwood Village Expansion Program — Package A
+Owner:
+Thornbury State University
+Site:
+1802 Larchwood Avenue, Columbus, OH 43210
+Calc No.:
+CB-STR-011
+Subject:
+Basement Mat — Global and Local Design
+Blocks:
+A and B (shared basement level)
+Sheet Reference:
+S-101, S-102
+Role
+Name
+Date
+Prepared by
+K. Sørensen, EI
+12/03/2025
+Checked by
+J. Halbrecht, PE
+12/04/2025
+Approved / Sealed by
+Gregory Nash, PE
+12/05/2025
+License
+Ohio PE #E-63421
+—
+Revision
+0 — Original Issue
+12/05/2025
+Governing Codes: Ohio Building Code (2024 OBC, adopting IBC 2021); ACI 318-19; ASCE/SEI 7-16.
+PROFESSIONAL ENGINEER'S SEAL
+STATE OF OHIO
+GREGORY NASH, P.E.
+License No. E-63421
+Signed and sealed 12/05/2025
+Distribution:
+  •  Thornbury State University — Office of Capital Programs (Owner)
+  •  Thelbridge Project Management Services (Owner's Representative)
+  •  Rowan Bay Constructors, Inc. (General Contractor)
+  •  Keil & Draycott Architects, LLC (AOR)
+  •  Project file — Calloway Braddock
+
+===== PAGE 2 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 2
+TABLE OF CONTENTS
+1.
+Design Basis and Inputs
+2.
+Uplift Check (Global Equilibrium)
+3.
+Bearing Pressure Check
+4.
+Mat Flexural Design
+5.
+Column Punching-Shear Check
+6.
+Local Design at Column Line 4 (Interior Bay)
+7.
+Reinforcement Summary
+8.
+Conclusion
+1. DESIGN BASIS AND INPUTS
+1.1 Structure Description
+The Blocks A and B basement mat is a conventionally reinforced, cast-in-place concrete raft foundation supporting the
+shared podium transfer structure and the six-story residential towers of Blocks A and B. The mat is founded within the
+SP-SM upper sand (Stratum 1 per KGI-2024-0417 Rev. 2) at the design underside elevation.
+1.2 Geometry
+Parameter
+Symbol
+Value
+Mat underside elevation
+zb
+El. 731.5
+Mat thickness
+tmat
+3.0 ft
+Mat top-of-slab elevation
+zt
+El. 734.5
+Design finished floor elevation (basement
+slab-on-mat)
+—
+El. 734.5 (topping to El. 735.1 at perimeter
+Zone 1 low-point per drainage layout)
+Plan extent
+—
+See sheet S-102
+1.3 Materials
+Item
+Specification
+Concrete
+f′c = 5,000 psi at 28 days; Type I/II with 20% slag; w/cm ≤ 0.40;
+exposure classes F2/S0/W1/C2 (mix 03-CD-A)
+Reinforcement
+ASTM A706/A706M Grade 60; A615 substitution not permitted
+Concrete unit weight (reinforced, wet)
+γc = 150 pcf
+Water unit weight
+γw = 62.4 pcf
+Cast-against-earth cover
+3 in (ACI 318-19 Table 20.5.1.3)
+Formed cover, earth-exposed, #6+
+2 in
+1.4 Geotechnical Basis
+Source: Kelbrook Geotechnical Report KGI-2024-0417, Rev. 2, 02/14/2025.
+
+===== PAGE 3 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 3
+Item
+Value
+Design water table
+El. 742.0
+Bearing stratum
+SP-SM upper sand (γ = 118 pcf)
+Allowable bearing pressure at El. 731.5 (Kelbrook §9.2)
+4,500 psf (service, ASD)
+Top of CL clay aquitard
+El. 738.0
+Confined piezometric head (deep SW-GW aquifer)
+El. 738.0
+The design water table El. 742.0 is stable across the Kelbrook monitoring period (11/2024 through 02/2025). No
+seasonal adjustment above El. 742.0 has been applied, consistent with §7.1 of the Geotechnical Report.
+1.5 Permanent Loads Resisting Uplift
+Loads acting downward on a unit area of the mat, sustained at all times after construction:
+Component
+Load (psf)
+Basis
+Mat self-weight (150 pcf × 3.0 ft)
+450
+γc · tmat
+Floor topping / setting bed
+50
+AOR finish schedule (finish flooring
+over mat)
+Superimposed permanent (partitions, MEP, permanent
+ballast)
+200
+ASCE 7-16 Ch. 3; podium build-up
+above mat, sustained portion only
+Total permanent resisting load, D
+700
+Σ
+This check is made on the panel of mat spanning between column footprints. That panel carries no superstructure
+column and must resist uplift on its own sustained weight; column loads arrive as point reactions at the footprints
+and do not relieve uplift on the panel between them. Live load, wind and other transient actions are excluded.
+1.6 Hydrostatic Head at Underside of Mat
+Head of design water above the underside of the mat:
+h = zWT − zb = 742.0 − 731.5 = 10.5 ft
+Hydrostatic uplift pressure at the underside of the mat (buoyant water column acting upward):
+u = γw · h = 62.4 × 10.5 = 655.2 psf
+Applied uniformly across the mat footprint.
+
+===== PAGE 4 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 4
+2. UPLIFT CHECK (GLOBAL EQUILIBRIUM)
+2.1 Statement
+Verify that the sustained permanent load acting downward on the mat resists the hydrostatic uplift pressure applied at
+the underside of the mat.
+2.2 Check
+Compare permanent load resisting to hydrostatic uplift:
+    D  =  700.0 psf   (Section 1.5)
+    u  =  655.2 psf   (Section 1.6)
+Demand vs. capacity:
+D = 700 psf > u = 655.2 psf   
+Ratio D / u = 700 / 655.2 = 1.07
+2.3 Result
+The permanent resisting load exceeds the hydrostatic uplift pressure. Global equilibrium against upward water pressure
+is satisfied.
+UPLIFT CHECK: ADEQUATE.
+No supplemental tension elements (rock anchors, tension piles) are required at the basement mat under Blocks A and B
+for the sustained loading condition described above.
+3. BEARING PRESSURE CHECK
+3.1 Load Cases at Mat Underside (Service)
+Under the full service condition after building fit-out, the mat beneath the podium transfer footprint transmits
+the following average pressures to the underlying SP-SM sand:
+Component
+Pressure at mat underside
+(psf)
+Podium and superstructure (D, service, spread over mat footprint)
+1,850
+Floor topping over mat
+50
+Mat self-weight
+450
+Superimposed permanent
+200
+Live load (L, ASCE 7-16 Table 4.3-1, weighted areal average)
+350
+Total service bearing pressure
+2,900
+Less water buoyancy relief at underside
+(655.2)
+Net effective bearing on soil, service
+≈ 2,245
+Allowable bearing pressure per Kelbrook §9.2: 4,500 psf.
+Bearing capacity: ADEQUATE (2,245 psf < 4,500 psf).
+3.2 Local Bearing at Column Footprints
+
+===== PAGE 5 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 5
+Column reactions are distributed by the mat's flexural stiffness. Local peaks under primary columns (Block A/B
+interior grid at 30 ft × 28 ft typical bay) are checked in Section 6 by finite-element extract; peak service pressure at
+column D-4 is 3,820 psf, still below the 4,500 psf allowable.
+
+===== PAGE 6 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 6
+4. MAT FLEXURAL DESIGN
+4.1 Analysis Approach
+The mat has been modeled as a plate on a Winkler-type elastic subgrade in SAFE v22 (Computers & Structures, Inc.),
+with the following inputs:
+Input
+Value
+Basis
+Modulus of subgrade reaction, k
+150 pci
+SP-SM at 3 ft width, correlation with
+allowable bearing
+Slab thickness
+36 in
+Section 1.2
+f′c
+5,000 psi
+Section 1.3
+Ec
+4,030 ksi
+57,000·√f′c
+Poisson's ratio
+0.20
+ACI 318-19
+Uplift pressure (service and factored, upward
+face load)
+655.2 psf
+Section 1.6
+Column and wall reactions from the ETABS superstructure model (Job No. CB-2024-0417, Analysis Run R-041 dated
+11/28/2025) were applied as concentrated loads at the mat top surface. Load combinations per ASCE 7-16 §2.3
+(strength design) and §2.4 (service).
+4.2 Governing Factored Load Combinations
+For flexure and shear in the mat, the following ASCE 7-16 strength combinations are considered:
+  LC-1:  1.4D
+  LC-2:  1.2D + 1.6L
+  LC-3:  1.2D + 1.0W + 1.0L
+  LC-4:  1.2D + 1.0E + 1.0L
+The buoyancy pressure from the design water table is applied as a permanent upward surface load; the corresponding
+load factor for water pressure has been taken as 1.0 in all combinations (following the treatment recommended in ACI
+318-19 R5.3.6 for permanent hydrostatic pressure). LC-2 governs for interior-bay bottom flexure; LC-4 governs at
+perimeter columns.
+4.3 Design Moments (Extract)
+Location
+Mu (kip-ft/ft)
+Face
+Column strip, Grid 4 (interior)
++142
+Bottom
+Middle strip, Grid 4
++78
+Bottom
+Over column D-4 (drop moment)
+−186
+Top
+Perimeter, Grid A / Grid 1
++96
+Bottom
+Perimeter, over wall
+−114
+Top
+4.4 Flexural Reinforcement — Interior Bay Bottom (Governing)
+At column strip, Grid 4:
+ •  Mu = 142 kip-ft/ft
+ •  d ≈ 32.5 in (3.0 ft slab, 3 in bottom cover cast against earth, #9 bar, first layer)
+ •  Rn = Mu / (φ · b · d²) = 142,000·12 / (0.90 · 12 · 32.5²) = 149 psi
+ •  ρreq ≈ 0.00257
+
+===== PAGE 7 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 7
+ •  As,req = ρ · b · d = 0.00257 · 12 · 32.5 = 1.00 in²/ft
+Provide: #9 @ 12 in o.c. each way, bottom (As = 1.00 in²/ft). Additional #9 @ 12 in o.c. bottom band under column
+strips (2 layers where required); development lap 60 in per ACI 318-19 §25.4.
+4.5 Flexural Reinforcement — Top Face at Columns
+At column D-4 (governing top steel):
+ •  Mu = 186 kip-ft/ft
+ •  As,req ≈ 1.32 in²/ft
+Provide: #10 @ 12 in o.c. each way, top, banded within 1.5·h either side of column centerline (As = 1.27 in²/ft;
+supplement with additional #8 @ 12 in o.c. in the banded region).
+4.6 Minimum Reinforcement Check
+ACI 318-19 §7.6.1.1 minimum flexural reinforcement for mats:
+As,min = 0.0018 · b · h = 0.0018 · 12 · 36 = 0.78 in²/ft
+Provided steel at all locations exceeds 0.78 in²/ft each way, top and bottom.
+4.7 Crack Control (ACI 318-19 §24.3)
+Bar spacing s ≤ min[ 15·(40,000/fs) − 2.5·cc ; 12·(40,000/fs) ]
+Taking fs = 40,000 psi (2/3 · fy) and cc = 3 in:
+s ≤ min[ 7.5 in, 12 in ] — not satisfied by 12 in spacing.
+Where the top face is exposed to interior conditions with a topping only, s = 12 in is acceptable per §24.3.2 exception
+for interior members not exposed to weather.
+For the bottom face (cast against earth, W1 exposure), reinforcement has been rearranged as #9 @ 6 in o.c. in the
+column strip bands to satisfy the crack-control spacing in the governing regions. See §7, Reinforcement Summary.
+
+===== PAGE 8 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 8
+5. COLUMN PUNCHING-SHEAR CHECK
+5.1 Interior Column D-4
+Governing interior column, Block A/B intersection at podium transfer.
+Parameter
+Value
+Column size
+30 in × 30 in
+Factored axial reaction, Vu (LC-2)
+1,780 kips
+Effective depth, d (avg two orthogonal layers)
+32.0 in
+Critical perimeter b0 at d/2
+b0 = 4·(30 + d) = 4·(30 + 32) = 248 in
+β (long/short = 1.0)
+1.0
+αs (interior)
+40
+λ (normal-weight concrete)
+1.0
+5.2 Two-Way Shear Capacity (ACI 318-19 §22.6.5)
+Three expressions govern:
+ •  vc1 = 4·λ·√f′c = 4·(1.0)·√5000 = 283 psi
+ •  vc2 = (2 + 4/β)·λ·√f′c = 6·1.0·√5000 = 424 psi
+ •  vc3 = (αs·d/b0 + 2)·λ·√f′c = (40·32/248 + 2)·√5000 = (5.16 + 2)·70.7 = 506 psi
+Governing vc = 283 psi.
+φVc = φ · vc · b0 · d = 0.75 · 283 · 248 · 32 / 1000 = 1,684 kips
+5.3 Demand vs. Capacity
+Vu = 1,780 kips > φVc = 1,684 kips → punching-shear reinforcement required.
+5.4 Punching Reinforcement
+Provide four rails of #5 shear studs at 6 in on center, extending 4·d from the column face on each of the four sides. Stud
+head area Ab = 0.31 in² per stud, four studs per rail per side.
+Contribution: φVs = φ · Av · fyt · d / s = 0.75 · (4·4·0.31) · 60,000 · 32 / 6 /
+1000 = 1,190 kips
+Combined:
+φ(Vc + Vs) = φ · vc,with stirrups · b0 · d + φVs
+With vc,stir = 3·λ·√f′c = 212 psi:
+φVc,stir = 0.75 · 212 · 248 · 32 / 1000 = 1,262 kips
+Total: 1,262 + 1,190 = 2,452 kips > 1,780 kips 
+Upper limit check (ACI 318-19 §22.6.6.3): vu ≤ 6·λ·√f′c = 424 psi.
+Actual vu = 1,780,000 / (248 · 32) = 224 psi < 424 psi 
+Punching-shear design: ADEQUATE with stud rail reinforcement as detailed on S-201.
+5.5 Perimeter Column A-1
+Corner column, Block A. Vu = 620 kips.
+Item
+Value
+
+===== PAGE 9 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 9
+Column size
+24 in × 24 in
+αs (corner)
+20
+b0
+2·(24 + d/2) + 2·(24 + d/2) — corner, three-sided = 2·(24+16) + (24+32) = 136 in
+vc (governing)
+~275 psi
+φVc
+0.75 · 275 · 136 · 32 / 1000 = 898 kips > 620 kips 
+No supplemental punching reinforcement required at A-1.
+
+===== PAGE 10 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 10
+6. LOCAL DESIGN AT COLUMN LINE 4 (INTERIOR BAY)
+6.1 Bay Description
+ •  Grid spacing: 30 ft (Grid 3 to 4) × 28 ft (Grid C to D)
+ •  Governing column: D-4, 30 in × 30 in reinforced concrete, service axial 1,240 kips (D+L), factored 1,780 kips
+(LC-2)
+6.2 Column Strip Bottom Reinforcement (Repeated for Grid 4)
+From §4.4:
+ •  Provided: #9 @ 6 in o.c. bottom, banded 30 in either side of column centerline; #9 @ 12 in o.c. across remainder of
+column strip.
+ •  Development length beyond critical section: 60 in provided; ld required = 54 in (ACI 318-19 §25.4.2, epoxy-coated
+correction factor 1.0, top-bar factor N/A).
+6.3 Middle Strip Bottom Reinforcement (Grid 4)
+ •  Mu = 78 kip-ft/ft
+ •  As,req = 0.55 in²/ft
+ •  Provided: #8 @ 12 in o.c. bottom (As = 0.79 in²/ft) 
+6.4 Wall-to-Mat Interface (Grid 1, exterior basement wall)
+The exterior basement wall bears on the mat at Grid 1. Continuity is achieved via dowels U-bent into the wall footing
+region. Development of the wall vertical reinforcement into the mat: 60 in embedment provided for #8 wall verticals (ld
+req = 47 in with hooks, per §25.4.3). Waterstop and joint treatment at the wall-to-mat interface are detailed by AOR
+(Keil & Draycott); see AOR Detail 1 (Joints B-2, K-5) and AOR Detail 3 (Joint F-2). Coordination reference: RFI 104,
+answered 11/04/2025.
+7. REINFORCEMENT SUMMARY
+7.1 Mat Bottom Face (cast against earth, 3 in cover)
+Location
+Reinforcement
+Column strip band (5 ft width centered on column line, both directions)
+#9 @ 6 in o.c. E.W.
+Balance of column strip
+#9 @ 12 in o.c. E.W.
+Middle strip
+#8 @ 12 in o.c. E.W.
+Additional under column D-4 (band)
+(2)-#9 @ 6 in o.c., bottom pair
+7.2 Mat Top Face (interior exposure with topping, 2 in cover)
+Location
+Reinforcement
+Over column D-4 (band, 1.5·h either side)
+#10 @ 12 in o.c. E.W. + #8 @ 12 in supplement
+Over other interior columns
+#9 @ 12 in o.c. E.W.
+Perimeter over wall
+#9 @ 12 in o.c. E.W. (T&B doubling within 5 ft of
+wall)
+Elsewhere (min)
+#6 @ 12 in o.c. E.W.
+7.3 Punching Shear Reinforcement
+
+===== PAGE 11 =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+Calc No. CB-STR-011  |  Rev. 0
+Birchwood Village Expansion Program — Package A  |  Basement Mat Design
+Sealed 12/05/2025 — G. Nash, PE, OH #E-63421
+Page 11
+Column
+Detail
+D-4 (and typical interior 30×30 columns)
+4 rails of (4)-#5 studs @ 6 in, 4·d extent each side
+C-3, C-4, D-3 (secondary interior)
+4 rails of (4)-#5 studs @ 6 in, 3·d extent each side
+Perimeter and corner columns
+Not required by analysis
+7.4 Reinforcement Grade and Traceability
+All flexural and shear reinforcement to be ASTM A706/A706M Grade 60 per Spec 03 20 00 Article 2.1. A615
+substitution is NOT permitted. Delivered bundle tag heat numbers to be verified against certified heats per Spec 03 20
+00 Article 1.5 (Submittals) prior to placement.
+8. CONCLUSION
+The Blocks A and B basement mat, 3.0 ft thick, top of mat at El. 734.5 and underside at El. 731.5, has been designed
+for the load conditions and materials described in this package.
+Global equilibrium against upward hydrostatic pressure from the design water table at El. 742.0 has been examined at
+Section 2. The permanent load resisting uplift is 700 psf (mat self-weight 450 psf + floor topping 50 psf +
+superimposed permanent 200 psf). The hydrostatic uplift pressure at the underside of the mat, for a head of 10.5 ft of
+water above the underside, is 655.2 psf. The comparison yields a ratio of resisting-to-uplift of 1.07 and is reported here
+as ADEQUATE.
+Bearing pressure on the SP-SM upper sand at service loading is within the allowable value published in the
+Geotechnical Investigation Report. Flexural design of the mat under factored strength combinations satisfies ACI
+318-19; reinforcement is summarized in Section 7. Two-way (punching) shear at the governing interior column D-4
+requires stud-rail reinforcement as detailed; capacity with the rails installed exceeds the factored demand with an
+appropriate margin. Corner and perimeter columns are adequate without supplemental punching reinforcement.
+The below-grade waterproofing envelope and the wall-to-mat construction joint details are the responsibility of the
+Architect of Record and are outside the scope of this calculation.
+Sealed and issued 12/05/2025.
+Calloway Braddock Structural Engineers, LLC
+Gregory Nash, PE — Ohio License #E-63421
+Structural Engineer of Record — Birchwood Village Package A
+PROFESSIONAL ENGINEER'S SEAL
+STATE OF OHIO
+GREGORY NASH, P.E.
+License No. E-63421
+Signed 12/05/2025
+End of Calculation CB-STR-011.

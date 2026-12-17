@@ -1,0 +1,153 @@
+
+===== PAGE 1 =====
+VANTREE
+MATERIALS TESTING, LLC
+Construction Materials
+Geotechnical  •  Special Inspections
+3210 Refugee Road
+Columbus, Ohio 43232
+Office: (614) 555-0217
+vantreetesting.com
+Services
+Concrete & Aggregate Testing
+Soils & Geotechnical Testing
+Special Inspections (IBC Ch. 17)
+Licensed in:
+Ohio  •  Indiana  •  Kentucky
+Pennsylvania  •  West Virginia
+www.vantreetesting.com
+Concrete Cylinder Compressive Strength Test (ASTM C39)
+PROJECT AND CLIENT INFORMATION
+PROJECT NAME: Birchwood Village — Package A
+REPORT NO: VMT-BV-26-101
+PROJECT LOCATION: 1802 Larchwood Avenue, Columbus, OH 43210
+OWNER / CLIENT: Thornbury State University — Office of Capital Programs
+OWNER'S REP: Thelbridge Project Management Services
+STRUCTURAL EOR: Calloway Braddock Structural Engineers, LLC
+SAMPLED LOCATION: Level-2 slab (podium level)
+CONTRACTOR: Rowan Bay Constructors, Inc.
+CONCRETE / TICKET INFORMATION
+CONCRETE SUPPLIER: Haldenbrook Ready-Mix, LLC
+MIX ID: 03-CD-A
+DESIGN STRENGTH (f'c): 5,000 psi @ 28 days
+SPEC REFERENCE: Spec 03 30 00 §3.7 (ACI 318-19 §26.12.3.1)
+POUR CARD / TICKET LOG: CPR-L2-2026
+DATE CAST / SAMPLED: 05/18/2026
+SAMPLING / MOLDING STD: ASTM C31 (field-molded, standard cure)
+COMP. STRENGTH TEST STD: ASTM C39
+LABORATORY INFORMATION
+DATE ISSUED: 07/06/2026
+PLACEMENT SET: Set 1
+LABORATORY: Vantree Materials Testing
+CONTRACTED TO: Owner (Thornbury State U.)
+RESPONSIBLE ENGINEER: Talia Brennard, PE
+FIELD TECHNICIAN: ACI Grade I, Field Testing
+LAB TECHNICIAN: ACI Strength Testing Tech.
+TICKET/POUR REF: CPR-L2-2026
+LABORATORY AND FIELD TESTING PERFORMED BY VANTREE MATERIALS TESTING, LLC
+FIELD TEST RESULTS
+PROJECT SPECIFICATIONS (Mix 03-CD-A)
+Noted Additives / Cement Info
+Laboratory Unit Weight
+Slump (in): 5.25
+Air Content (%): 6.2
+Ambient Temp (°F): 71
+Concrete Temp (°F): 74
+Unit Weight (pcf): 146.1
+Specified f'c (28-day): 5,000 psi
+W/C Ratio (max): 0.40
+Cement: Type I/II + 20% slag
+Coarse Aggregate: 0.75 in nominal
+Target Slump / Air: 5 ± 1 in  /  6 ± 1.5 %
+Cement: Type I/II Portland, 20% slag replacement.
+Aggregate: Normal-weight, 0.75 in nom. max.
+Admixtures: Mid-range water reducer; AEA
+dosed to 6 ± 1.5% air. No field water added.
+Notes: Placed per Spec 03 30 00 Art. 3.7.
+Cylinder Tested: L2-01A-1
+Weight of Cylinder (lbs): 8.17
+Unit Weight (pcf): 146.1
+Cylinder Mold Type: Single-use plastic
+Transport to Lab: 05/19/2026
+Cylinder
+ID #
+Date
+Received
+Type of Cure
+(Lab / Field)
+Cylinder
+Diameter (in)
+Cylinder
+Height (in)
+Area
+(sq. in.)
+Test Age
+(Days)
+Date
+Tested
+Load
+(lb)
+Strength
+(psi)
+Fracture
+Type
+L2-01A-1
+05/19/2026
+Lab
+6.00
+12.00
+28.27
+28
+06/15/2026
+150,962
+5,340
+2
+L2-01A-2
+05/19/2026
+Lab
+6.00
+12.00
+28.27
+28
+06/15/2026
+154,920
+5,480
+2
+28-day TEST AVERAGE
+152,941
+5,410
+Cylinders molded per ASTM C31; compressive strength per ASTM C39. Cylinder nominal diameter 6.00 in; cross-sectional area 28.27 sq. in. Fracture types per ASTM C39 Fig. 2: (1) Cone, (2) Cone & Split, (3) Cone & Shear, (4) Sh
+REMARKS  |  CURING & HANDLING  |  DISTRIBUTION
+Curing Method: Standard, per ASTM C31
+Initial Curing (0–48 hr): Insulated curing box, temperature-controlled per ASTM C31 §10.1.2
+Min / Max Field Temp (°F): 63.4  /  78.2
+Final Curing (Lab): Temperature-controlled water bath, 73 ± 3 °F, per ASTM C31 §10.2
+Cylinder Mold Type: Single-use plastic
+Remarks / Comments:
+The two cylinders comprising this strength test were cast from a single sample of concrete delivered to the Level-2 podium slab on
+05/18/2026, per pour card / ticket log CPR-L2-2026. Cylinders were molded and cured per ASTM C31; compressive strength was
+determined per ASTM C39. Per ACI 318-19 §26.12.3.1 and Spec 03 30 00 Art. 3.7, a strength test is the average of at least two
+cylinders of the same sample tested at 28 days; the 28-day TEST AVERAGE of 5,410 psi is that strength test result. No 7-day
+cylinder was cast for this set. This report relates only to the cylinders identified above.
+Distribution:R. Marlbeck (TSU-Owner);  A. Vance (Thelbridge-Owner's Rep);  K. Tarbray (Thelbridge-QA);
+G. Nash, PE (Calloway Braddock-EOR);  S. Kendrow (Rowan Bay-Contractor);  File VMT-BV-26-101
+FRACTURE TYPES (ASTM C39, Fig. 2)
+1
+Cone
+2
+Cone /
+Split
+3
+Cone /
+Shear
+4
+Shear
+5
+Columnar
+6
+Pointed
+Talia Brennard
+Talia Brennard, PE  —  Testing-Lab Engineer
+Vantree Materials Testing, LLC
+tbrennard@vantreetesting.com  |  (614) 555-0217 x306
+Report Date: 07/06/2026

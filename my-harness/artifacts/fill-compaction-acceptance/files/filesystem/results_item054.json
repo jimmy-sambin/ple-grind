@@ -1,0 +1,324 @@
+{
+  "meta": {
+    "item": "054",
+    "register": "Thelbridge Verification Register \u2014 Package A",
+    "discipline": "Materials / QA",
+    "reviewer": "K. Tarbray \u2014 Materials / QA Reviewer, Thelbridge",
+    "record_date": "2026-07-16",
+    "required_by": "07/20/2026",
+    "subject": "Block A slab-on-grade structural fill \u2014 compaction acceptance, Lift 6, Tests FD-14 to FD-17 (Report SF-26-0708)"
+  },
+  "basis": {
+    "standard": "ASTM D1557 Method C (modified Proctor, 56,000 ft-lbf/ft3)",
+    "spec_articles": [
+      "1.2.A.1",
+      "1.2.A.2",
+      "1.4.C",
+      "2.1.D",
+      "3.4.B",
+      "3.4.C",
+      "3.4.D",
+      "3.7.B",
+      "3.7.C"
+    ],
+    "field_method": "ASTM D6938, nuclear gauge, direct transmission",
+    "denominator_report": "VMT-25-0918-P04 dated 09/18/2025",
+    "denominator_source": "Larchwood Pit \u2014 Package A structural fill",
+    "mdd_pcf": 128.4,
+    "effort_ftlb_ft3": 56000.0,
+    "sample_id": "LWP-PA-SF-2025-01",
+    "pct_passing_200": 9.4,
+    "omc_pct": 9.2,
+    "declared_by_contractor": "Vantree Materials Testing Report VMT-25-0918-P04, ASTM D1557 Method C, \u03b3d,max = 128.4 pcf, wopt = 9.2%",
+    "reported_basis_in_fdr": "ASTM D698 Method A (standard Proctor); 118.6 pcf / 12.1%, curve of record VMT-2024-0403-P1B (04/03/2024) \u2014 Wexford Ridge, CL-ML \u2014 silty clay of low plasticity"
+  },
+  "limits": {
+    "min_dry_density_pcf": 121.98,
+    "min_pct_compaction": 95.0,
+    "moisture_window_pct": [
+      8.2,
+      11.2
+    ],
+    "moisture_window_rule": "9.2% -1.0% / +2.0%",
+    "max_loose_lift_in": 12.0,
+    "tests_required_per_lift": 3,
+    "tests_required_basis": "11,400 sf / 5,000 sf per test = 2.28 -> 3; minimum 3.0 per lift governs",
+    "report_deadline_hours": 24.0
+  },
+  "tests": [
+    {
+      "id": "FD-14",
+      "elev_ft": 748.6,
+      "location": "Block A, Grid B-3, slab-on-grade subgrade",
+      "lift": "Lift 6",
+      "dry_density_pcf": 124.8,
+      "moisture_pct": 6.1,
+      "pct_compaction_d1557": 97.2,
+      "pct_compaction_reported_d698": 105.2,
+      "overstatement_pp": 8.0,
+      "density_margin_pcf": 2.82,
+      "moisture_dev_pp": -3.1,
+      "density_criterion": "PASS",
+      "moisture_criterion": "FAIL",
+      "overall": "FAIL",
+      "reported_disposition": "PASS",
+      "saturation_pct": 48.1,
+      "zav_pcf": 143.7,
+      "wet_density_pcf": 132.4,
+      "lab_curve_rd_at_w": 124.5,
+      "rd_minus_lab_curve": 0.3,
+      "water_to_window_lb_per_cy": 70.8,
+      "water_to_window_gal_per_cy": 8.5,
+      "dry_of_window_by_pp": 2.1
+    },
+    {
+      "id": "FD-15",
+      "elev_ft": 748.6,
+      "location": "Block A, Grid D-5, slab-on-grade subgrade",
+      "lift": "Lift 6",
+      "dry_density_pcf": 123.5,
+      "moisture_pct": 9.8,
+      "pct_compaction_d1557": 96.2,
+      "pct_compaction_reported_d698": 104.1,
+      "overstatement_pp": 7.9,
+      "density_margin_pcf": 1.52,
+      "moisture_dev_pp": 0.6,
+      "density_criterion": "PASS",
+      "moisture_criterion": "PASS",
+      "overall": "PASS",
+      "reported_disposition": "PASS",
+      "saturation_pct": 74.2,
+      "zav_pcf": 132.4,
+      "wet_density_pcf": 135.6,
+      "lab_curve_rd_at_w": 128.0,
+      "rd_minus_lab_curve": -4.5,
+      "water_to_window_lb_per_cy": 0.0,
+      "water_to_window_gal_per_cy": 0.0,
+      "dry_of_window_by_pp": 0.0
+    },
+    {
+      "id": "FD-16",
+      "elev_ft": 748.6,
+      "location": "Block A, Grid F-4, slab-on-grade subgrade",
+      "lift": "Lift 6",
+      "dry_density_pcf": 122.9,
+      "moisture_pct": 10.4,
+      "pct_compaction_d1557": 95.7,
+      "pct_compaction_reported_d698": 103.6,
+      "overstatement_pp": 7.9,
+      "density_margin_pcf": 0.92,
+      "moisture_dev_pp": 1.2,
+      "density_criterion": "PASS",
+      "moisture_criterion": "PASS",
+      "overall": "PASS",
+      "reported_disposition": "PASS",
+      "saturation_pct": 77.3,
+      "zav_pcf": 130.8,
+      "wet_density_pcf": 135.7,
+      "lab_curve_rd_at_w": 127.4,
+      "rd_minus_lab_curve": -4.5,
+      "water_to_window_lb_per_cy": 0.0,
+      "water_to_window_gal_per_cy": 0.0,
+      "dry_of_window_by_pp": 0.0
+    },
+    {
+      "id": "FD-17",
+      "elev_ft": 748.6,
+      "location": "Block A, Grid G-2, slab-on-grade subgrade",
+      "lift": "Lift 6",
+      "dry_density_pcf": 126.1,
+      "moisture_pct": 5.8,
+      "pct_compaction_d1557": 98.2,
+      "pct_compaction_reported_d698": 106.3,
+      "overstatement_pp": 8.1,
+      "density_margin_pcf": 4.12,
+      "moisture_dev_pp": -3.4,
+      "density_criterion": "PASS",
+      "moisture_criterion": "FAIL",
+      "overall": "FAIL",
+      "reported_disposition": "PASS",
+      "saturation_pct": 47.7,
+      "zav_pcf": 144.7,
+      "wet_density_pcf": 133.4,
+      "lab_curve_rd_at_w": 123.8,
+      "rd_minus_lab_curve": 2.3,
+      "water_to_window_lb_per_cy": 81.7,
+      "water_to_window_gal_per_cy": 9.8,
+      "dry_of_window_by_pp": 2.4
+    }
+  ],
+  "summary": {
+    "n_tests": 4,
+    "n_pass_both": 2,
+    "n_fail_both_criteria_overall": 2,
+    "n_fail_moisture": 2,
+    "n_fail_density": 0,
+    "failing_ids": [
+      "FD-14",
+      "FD-17"
+    ],
+    "passing_ids": [
+      "FD-15",
+      "FD-16"
+    ],
+    "range_pct_compaction_d1557": [
+      95.7,
+      98.2
+    ],
+    "range_reported_pct": [
+      103.6,
+      106.3
+    ],
+    "min_density_margin_pcf": 0.92,
+    "worst_moisture_dev_pp": -3.4,
+    "tests_supplied_per_lift": 4,
+    "area_per_test_sf": 2850.0,
+    "frequency_satisfied": true,
+    "overstatement_range_pp": [
+      7.9,
+      8.1
+    ],
+    "moisture_failures_all_dry_side": true,
+    "worst_pass_moisture_dev_pp": 1.2,
+    "max_saturation_dry_fails_pct": 48.1,
+    "min_saturation_pass_pct": 74.2,
+    "report_lag_hours": 24,
+    "report_within_24h": true
+  },
+  "basis_error": {
+    "d698_mdd_pcf": 118.6,
+    "d698_omc_pct": 12.1,
+    "d698_source": "Wexford Ridge Borrow \u2014 Phase 1 source (off-site borrow)",
+    "d698_uscs": "CL-ML \u2014 silty clay of low plasticity",
+    "d698_pct200": 68.0,
+    "d698_pi": 11.0,
+    "required_density_if_d698_used_pcf": 112.67,
+    "d698_basis_as_pct_of_d1557_max": 87.7,
+    "understatement_of_threshold_pcf": 9.31,
+    "inflation_of_reported_pct_compaction_pp": 8.3,
+    "reported_overstatement_pp": 7.9,
+    "d1557_gradation_conforms_2_1_B": true,
+    "d698_material_conforms_2_1_B": false
+  },
+  "curve": {
+    "fit_coefficients": [
+      93.655124,
+      7.640026,
+      -0.422433
+    ],
+    "fit_peak_w_pct": 9.04,
+    "fit_peak_rd_pcf": 128.2,
+    "reported_mdd_pcf": 128.4,
+    "reported_omc_pct": 9.2,
+    "gs": 2.68
+  },
+  "record": {
+    "pad_area_sf": 11400.0,
+    "pad_area_text": "11,400 sf (Block A slab-on-grade footprint, grids B-G / 1-5)",
+    "lifts": 6,
+    "total_thickness_ft": 3.6,
+    "nominal_loose_in": 8,
+    "nominal_compacted_in": 7.2,
+    "lift_over_max": false,
+    "passes_smooth_drum": [
+      6,
+      6,
+      6,
+      6,
+      7,
+      6
+    ],
+    "test_strip_passes": 6,
+    "passes_conform_to_strip": true,
+    "borrow_source": "Stockpile north of Block C - approved for reuse per RFI 079",
+    "proofroll": "Topsoil and existing uncontrolled fill stripped to El. 745.0; subgrade proof-rolled 06/18/2026 with loaded tandem-axle dump truck in the presence of Vantree Materials Testing; written acceptance issued by Thelbridge Project Management Services, memo TPM-26-063 dated 06/18/2026",
+    "test_strip": "Executed 06/19/2026 at the north end of the pad, witnessed by Vantree Materials Testing and Thelbridge Project Management Services; established 6 coverage passes of the CS56B smooth-drum with pneumatic follow-pass at 8 in loose lift thickness for production placement",
+    "lifts_documented_in_this_report": 1,
+    "lifts_total": 6,
+    "tests_total_record": 19,
+    "tests_in_hand": 4,
+    "tests_not_in_hand": 15,
+    "lift_dates": [
+      [
+        1,
+        "06/22/2026",
+        745.6
+      ],
+      [
+        2,
+        "06/23/2026",
+        746.2
+      ],
+      [
+        3,
+        "06/25/2026",
+        746.8
+      ],
+      [
+        4,
+        "06/26/2026",
+        747.4
+      ],
+      [
+        5,
+        "06/30/2026",
+        748
+      ],
+      [
+        6,
+        "07/08/2026",
+        748.6
+      ]
+    ],
+    "lift6_date": "07/08/2026",
+    "fill_volume_cf": 41040.0,
+    "fill_volume_cy": 1520.0,
+    "lift6_volume_cy": 253.0,
+    "haul_units": 136,
+    "haul_unit_cy": 14,
+    "haul_loose_cy": 1904,
+    "lift5_rework_sf": 1500,
+    "lift5_rework_lift": 5,
+    "lift_top_els": [
+      745.6,
+      746.2,
+      746.8,
+      747.4,
+      748,
+      748.6
+    ]
+  },
+  "fdr": {
+    "gauge": "Troxler Model 3440, s/n 34-047162",
+    "count_time_s": 60.0,
+    "cal_date": "02/06/2026",
+    "probe_in": 6.0,
+    "std_density": 2478,
+    "std_moist": 738,
+    "date_tested": "07/08/2026",
+    "date_issued": "07/09/2026",
+    "technician": "J. Rennick",
+    "ref_method": "ASTM D698 Method A (standard Proctor)",
+    "ref_mdd_pcf": 118.6,
+    "ref_omc_pct": 12.1
+  },
+  "spec": {
+    "freq_sf_per_test": 5000.0,
+    "min_tests_per_lift": 3.0,
+    "max_loose_lift_in": 12.0,
+    "report_hours": 24.0,
+    "min_pct_compaction": 95.0,
+    "moist_lo_pct": -1.0,
+    "moist_hi_pct": 2.0,
+    "moist_lo": 1.0,
+    "moist_hi": 2.0
+  },
+  "sources": {
+    "spec": "Spec_312000_Earth_Moving_Rev3.pdf (6 pp.)",
+    "proctor_d1557": "Proctor_D1557_PackageA_Structural_Fill.pdf (VMT-25-0918-P04, 4 pp.)",
+    "proctor_d698": "Proctor_D698_Phase1_Borrow.pdf (VMT-2024-0403-P1B, 3 pp.)",
+    "fdr": "Field_Density_Report_SF-26-0708.pdf (2 pp.)",
+    "log": "Fill_Placement_Records_BlockA_SlabOnGrade.xlsx (RB-FPR-BA-2026)",
+    "geotech": "Geotechnical_Investigation_Report_PkgA_Rev2.pdf, \u00a79.5 (p.19)"
+  }
+}

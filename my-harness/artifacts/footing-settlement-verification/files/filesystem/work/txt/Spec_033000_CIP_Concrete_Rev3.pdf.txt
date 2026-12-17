@@ -1,0 +1,362 @@
+
+===== PAGE 1 =====
+03 30 00
+Cast-in-Place Concrete
+Page 1
+Birchwood Village Expansion — Package A  |  Calloway Braddock Structural Engineers, LLC
+Rev.3 — 03/06/2026
+SECTION 03 30 00
+CAST-IN-PLACE CONCRETE
+Project: Birchwood Village Expansion — Package A
+Owner: Thornbury State University
+Structural Engineer of Record: Calloway Braddock Structural Engineers, LLC
+812 East Broad Street, Columbus, OH 43205
+Issue: Rev.3 — 03/06/2026
+Prepared by: Calloway Braddock Structural Engineers, LLC
+Sealed by: Gregory Nash, PE — OH PE #E-63421
+PART 1 — GENERAL
+1.1 SUMMARY
+A. Scope of Work
+1. Furnish all labor, equipment, materials, formwork accessories, admixtures, curing materials,
+testing services, and incidentals required to design, batch, deliver, place, consolidate, finish,
+cure, protect, and repair cast-in-place concrete for the Project, complete and in accordance
+with the Contract Documents.
+B. Section Includes
+1. Structural cast-in-place concrete for foundations, pile caps, basement mats, walls, columns,
+suspended slabs, podium slab, and slabs-on-grade.
+2. Concrete mix design, sampling, testing, and acceptance evaluation.
+3. Concrete curing, protection, and finishing.
+4. Construction, contraction, expansion, and isolation joints.
+5. Embedments, sleeves, and cast-in items furnished under other Sections.
+C. Related Sections
+1. Section 03 20 00 — Concrete Reinforcing.
+2. Section 03 15 00 — Concrete Accessories.
+3. Section 07 13 26 — Below-Grade Waterproofing (positive-side membranes at wall-to-mat joints).
+4. Section 31 20 00 — Earth Moving (subgrade preparation for slabs-on-grade and structural fill
+acceptance).
+1.2 REFERENCE STANDARDS
+A. American Concrete Institute (ACI)
+1. ACI 318-19 — Building Code Requirements for Structural Concrete and Commentary.
+2. ACI 301 — Specifications for Structural Concrete.
+3. ACI 305R — Guide to Hot Weather Concreting.
+4. ACI 306R — Guide to Cold Weather Concreting.
+5. ACI 308R — Guide to External Curing of Concrete.
+6. ACI 309R — Guide for Consolidation of Concrete.
+
+===== PAGE 2 =====
+03 30 00
+Cast-in-Place Concrete
+Page 2
+Birchwood Village Expansion — Package A  |  Calloway Braddock Structural Engineers, LLC
+Rev.3 — 03/06/2026
+B. ASTM International
+1. ASTM C31/C31M — Standard Practice for Making and Curing Concrete Test Specimens in the
+Field.
+2. ASTM C39/C39M — Standard Test Method for Compressive Strength of Cylindrical Concrete
+Specimens.
+3. ASTM C143/C143M — Standard Test Method for Slump of Hydraulic-Cement Concrete.
+4. ASTM C173/C173M — Standard Test Method for Air Content of Freshly Mixed Concrete by the
+Volumetric Method.
+5. ASTM C231/C231M — Standard Test Method for Air Content of Freshly Mixed Concrete by the
+Pressure Method.
+6. ASTM C33/C33M — Standard Specification for Concrete Aggregates.
+7. ASTM C94/C94M — Standard Specification for Ready-Mixed Concrete.
+8. ASTM C150/C150M — Standard Specification for Portland Cement.
+9. ASTM C260/C260M — Standard Specification for Air-Entraining Admixtures for Concrete.
+10. ASTM C494/C494M — Standard Specification for Chemical Admixtures for Concrete.
+11. ASTM C989/C989M — Standard Specification for Slag Cement for Use in Concrete and
+Mortars.
+12. ASTM C1064/C1064M — Standard Test Method for Temperature of Freshly Mixed
+Hydraulic-Cement Concrete.
+C. Ohio Building Code (adopting IBC 2021), Chapter 19 — Concrete.
+1.3 DEFINITIONS
+A. Cementitious Materials: Portland cement, slag cement, fly ash, and pozzolans meeting the
+referenced ASTM standards; total mass basis of the water-cementitious materials ratio (w/cm).
+B. Strength Test: As defined in Article 3.7 of this Section.
+C. Exposure Classes: As defined in ACI 318-19, Chapter 19, Table 19.3.1.1.
+D. Owner's Representative: Thelbridge Project Management Services (Thelbridge), acting for the
+Owner. Thelbridge issues written verifications and acceptance dispositions.
+E. Laboratory: Vantree Materials Testing, LLC, the independent construction materials testing
+laboratory retained by the Owner.
+1.4 QUALITY ASSURANCE
+A. Work shall conform to ACI 301 and to ACI 318-19 unless more restrictive requirements are stated in
+this Section, in which case the more restrictive requirement governs.
+B. Ready-mixed concrete producer shall be certified under the National Ready Mixed Concrete
+Association (NRMCA) Certification of Ready Mixed Concrete Production Facilities or an approved
+equivalent, and shall have batched concrete of comparable class and complexity within the
+preceding twenty-four (24) months.
+C. Field testing technicians shall be currently certified as ACI Concrete Field Testing Technician —
+Grade I. Laboratory personnel performing compressive strength testing shall hold ACI Concrete
+Strength Testing Technician certification.
+
+===== PAGE 3 =====
+03 30 00
+Cast-in-Place Concrete
+Page 3
+Birchwood Village Expansion — Package A  |  Calloway Braddock Structural Engineers, LLC
+Rev.3 — 03/06/2026
+D. The Laboratory shall be accredited to ASTM C1077 and shall be independent of the Contractor and
+of the ready-mixed concrete producer.
+1.5 SUBMITTALS
+A. Product Data — furnish for review at least twenty-one (21) calendar days before first placement:
+1. Portland cement: Mill certifications identifying producer, plant, cement type, and
+chemical/physical properties per ASTM C150.
+2. Slag cement: Mill certifications identifying producer, grade (100 or 120) per ASTM C989, and
+chemical/physical properties.
+3. Aggregates: Source, gradation, deleterious substances, and potential alkali–silica reactivity data
+per ASTM C33.
+4. Admixtures: Manufacturer, type, dosage range, chloride content, and ASTM C260/C494
+certifications.
+5. Water: Source; if non-potable, ASTM C1602 qualification data.
+B. Mix Designs
+1. For each concrete mix proposed for the Work, submit a signed and sealed mix design that
+includes:
+a. Mix identification number.
+b. Structural application, exposure class assignment per ACI 318-19 Table 19.3.1.1, and
+specified compressive strength f'c.
+c. Cementitious materials constituents and proportions, including slag replacement
+percentage.
+d. Aggregate sources, gradations, and proportions (SSD basis).
+e. Water-cementitious materials ratio (w/cm), design water content, air content, target slump,
+and design unit weight.
+f. Admixture types and dosages.
+g. Trial mixture strength data or field test records per ACI 318-19 §26.4.3, demonstrating that
+the required average compressive strength (f'cr) exceeds f'c by the required margin.
+h. Durability compliance statement identifying each ACI 318-19 exposure limit satisfied.
+2. Mix designs shall be reviewed by the Structural Engineer of Record. No concrete shall be
+batched for the Work until the applicable mix design carries a reviewed-and-accepted
+disposition on the transmittal record.
+C. Placement Plan
+1. Submit at least fourteen (14) calendar days before each major placement (mat, wall, or slab
+greater than 25 cubic yards): pour boundary, placement sequence, methods of conveyance,
+consolidation equipment, construction and cold-joint locations, curing methods, hot-weather /
+cold-weather protection provisions, and contingency provisions in the event of ready-mix
+delay or equipment failure.
+D. Quality Control Records
+1. Batch tickets per ASTM C94 shall accompany each load of concrete delivered to the Site and
+shall be presented to the Laboratory technician on arrival.
+
+===== PAGE 4 =====
+03 30 00
+Cast-in-Place Concrete
+Page 4
+Birchwood Village Expansion — Package A  |  Calloway Braddock Structural Engineers, LLC
+Rev.3 — 03/06/2026
+2. Field test reports (slump, air content, temperature, unit weight, and cylinder molding record) shall
+be issued by the Laboratory within three (3) working days of sampling.
+3. Compressive strength test reports shall be issued by the Laboratory within three (3) working
+days of the twenty-eight-day break.
+E. Non-Conformance Reports (NCRs)
+1. Any material, test result, or executed work that does not comply with this Section shall be
+reported to the Owner's Representative in writing within one (1) working day of discovery, with
+the proposed disposition (accept-as-is, repair, or replace) developed by the Contractor and
+reviewed by the Structural Engineer of Record.
+1.6 DELIVERY, STORAGE, AND HANDLING
+A. Deliver ready-mixed concrete to the point of placement within ninety (90) minutes of the time of first
+cement–water contact recorded on the batch ticket, and before 300 revolutions of the mixer drum,
+whichever occurs first. In hot weather (ambient greater than 85 °F), reduce the delivery time to sixty
+(60) minutes unless an extended-time water-reducing admixture is documented on the batch ticket.
+B. Storage of cementitious materials at the batch plant shall protect against moisture intrusion and
+cross-contamination between cement types and between silos.
+1.7 ENVIRONMENTAL CONDITIONS
+A. Hot Weather: Concreting when ambient temperature exceeds 85 °F or is forecast to exceed 90 °F
+within twenty-four (24) hours of placement shall follow ACI 305R. Fresh concrete temperature at
+discharge shall not exceed 90 °F.
+B. Cold Weather: Concreting when ambient temperature is at or below 40 °F, or is forecast to fall below
+40 °F within twenty-four (24) hours of placement, shall follow ACI 306R. Fresh concrete
+temperature at discharge shall be maintained between 55 °F and 70 °F, and the concrete surface
+shall be maintained above 50 °F for a minimum of seven (7) days after placement.
+PART 2 — PRODUCTS
+2.1 CONCRETE MATERIALS
+A. Portland Cement
+1. Conform to ASTM C150 Type I/II, low-alkali, produced from a single source for the duration of
+the Work.
+B. Slag Cement
+1. Conform to ASTM C989 Grade 100 or Grade 120, from a single source for the duration of the
+Work.
+C. Aggregates
+1. Conform to ASTM C33.
+2. Coarse aggregate: crushed limestone or dolomite, Size No. 57 or Size No. 67, three-quarter inch
+(3/4 in) nominal maximum size.
+3. Fine aggregate: natural siliceous sand meeting ASTM C33 gradation limits.
+4. Aggregates shall be non-reactive per ASTM C1260 / C1567, or mitigated by supplementary
+cementitious materials at the demonstrated replacement level.
+
+===== PAGE 5 =====
+03 30 00
+Cast-in-Place Concrete
+Page 5
+Birchwood Village Expansion — Package A  |  Calloway Braddock Structural Engineers, LLC
+Rev.3 — 03/06/2026
+D. Water
+1. Potable water conforming to ASTM C1602. Water containing chlorides in excess of 500 ppm is
+prohibited.
+E. Air-Entraining Admixture: ASTM C260.
+F. Chemical Admixtures
+1. Water-reducing, retarding, and high-range water-reducing admixtures shall conform to ASTM
+C494.
+2. Calcium chloride and chloride-containing admixtures are prohibited.
+G. Curing Materials
+1. Water for curing shall meet ASTM C1602.
+2. Liquid membrane-forming curing compounds shall conform to ASTM C309, Type 1-D or Type 2,
+Class B; compatibility with subsequent floor finishes shall be verified.
+3. Absorptive covers shall conform to ASTM C171.
+2.2 CONCRETE MIXES
+A. Mix Design 03-CD-A — Structural Concrete (Project standard structural concrete)
+1. Specified compressive strength (f'c): 5,000 psi at 28 days.
+2. Maximum water-cementitious materials ratio (w/cm): 0.40.
+3. Cementitious materials: Portland cement Type I/II with 20% slag cement replacement by mass
+of total cementitious materials.
+4. Coarse aggregate: three-quarter inch (3/4 in) nominal maximum size, ASTM C33 Size No. 57 or
+No. 67.
+5. Air content at point of placement: 6 ± 1.5 percent (verified by ASTM C231 or ASTM C173).
+6. Target slump at point of placement: 5 ± 1 in (verified by ASTM C143). If a high-range
+water-reducing admixture is used, slump may be extended in accordance with the reviewed
+mix design, but the w/cm ceiling shall not be exceeded.
+7. Fresh concrete temperature at discharge: 55 °F minimum, 90 °F maximum.
+8. Exposure classes (ACI 318-19 Table 19.3.1.1):
+a. Earth-contact elements and elements exposed to weather (foundations, pile caps,
+basement mat, exterior basement walls below finished grade, exterior slabs, exterior
+columns and beams below the podium): F2 / S0 / W1 / C2.
+b. Interior elements not exposed to weather or earth (interior columns, suspended slabs
+above grade, interior walls above the mat, podium topping in enclosed areas): F0 / S0 /
+W0 / C1.
+9. Application: Mix 03-CD-A shall be used for all structural concrete in the Work, including
+foundations, pile caps, basement mat, basement walls, columns, shear walls, suspended
+slabs, podium slab, and interior slabs, unless a substitute mix design is specifically identified
+on the Structural Drawings.
+B. Required Average Compressive Strength
+1. The required average compressive strength (f'cr) used in mix proportioning shall be determined
+per ACI 318-19 §26.4.3, based on trial mixtures or the standard deviation of the producer's
+field test record for concrete of comparable class produced within the preceding twenty-four
+
+===== PAGE 6 =====
+03 30 00
+Cast-in-Place Concrete
+Page 6
+Birchwood Village Expansion — Package A  |  Calloway Braddock Structural Engineers, LLC
+Rev.3 — 03/06/2026
+(24) months.
+C. Substitution of Mix Designs
+1. No substitution or field adjustment of Mix 03-CD-A shall be made without the prior written review
+of the Structural Engineer of Record. Water shall not be added at the Site except within the
+batch-ticket water withheld, and only if the resulting slump and w/cm remain within the
+reviewed mix design.
+2.3 PROPORTIONING FOR DURABILITY
+A. Mix 03-CD-A satisfies the following ACI 318-19 Chapter 19 durability limits applicable to the
+earth-contact and exterior exposure combination F2 / S0 / W1 / C2:
+1. F2 (freezing-and-thawing, moderate exposure): entrained-air content within the range
+specified in Article 2.2.A.5; maximum w/cm 0.45 (limited to 0.40 by this Section); use of
+durable, sound aggregate free of D-cracking history.
+2. S0 (no sulfate exposure): no cement type restriction beyond Type I/II; verification of sulfate
+exposure category through Owner's geotechnical data.
+3. W1 (in contact with water, low permeability required): maximum w/cm 0.50 (limited to 0.40
+by this Section).
+4. C2 (concrete exposed to chlorides from de-icing chemicals, salt, salt water, brackish
+water, seawater, or spray from these sources, and requiring corrosion protection of
+reinforcement): maximum w/cm 0.40; maximum water-soluble chloride ion content in
+hardened concrete of 0.15 percent by mass of cement (ACI 318-19 Table 19.3.2.1).
+B. Where an element is subject to more than one exposure class, the more restrictive limit shall govern.
+PART 3 — EXECUTION
+3.1 EXAMINATION
+A. Before placement, verify that formwork, reinforcement, embedments, joints, and subgrade conditions
+comply with the Contract Documents. Verify that all hold points established by the Owner's
+Representative have been released in writing.
+3.2 PREPARATION
+A. Clean forms, reinforcement, and embedments of debris, ice, standing water, and hardened concrete
+or mortar. Wet absorptive subgrades in advance of placement to prevent moisture loss from the
+fresh concrete.
+3.3 PLACEMENT
+A. Deposit concrete continuously in horizontal layers not exceeding 18 in in depth. Consolidate each
+layer by internal vibration, avoiding segregation and cold joints. Do not deposit concrete that has
+partially set, that has been re-tempered with water beyond the batch ticket, or that has exceeded
+the 90-minute delivery limit.
+B. Coordinate the placement plan to maintain continuous concrete supply. If a delay causes the
+elapsed time between successive layers to exceed the initial set of the underlying layer, a cold joint
+has formed; treat as a construction joint or repair as directed by the Structural Engineer of Record.
+
+===== PAGE 7 =====
+03 30 00
+Cast-in-Place Concrete
+Page 7
+Birchwood Village Expansion — Package A  |  Calloway Braddock Structural Engineers, LLC
+Rev.3 — 03/06/2026
+3.4 CONSTRUCTION JOINTS
+A. Locate construction joints only at positions shown on the Structural Drawings or as reviewed by the
+Structural Engineer of Record. Roughen the surface of horizontal construction joints to a full
+amplitude of approximately 1/4 in; clean laitance and remove standing water before placing fresh
+concrete against the joint.
+3.5 CURING AND PROTECTION
+A. Cure all structural concrete for a minimum of seven (7) days, or until the concrete has attained 70
+percent of f'c as demonstrated by field-cured cylinders or maturity data, whichever occurs first.
+Curing methods shall follow ACI 308R.
+B. Protect fresh concrete from mechanical injury, premature drying, rapid temperature change,
+precipitation, and freezing for the duration of the curing period.
+3.6 FIELD QUALITY CONTROL — SAMPLING AND TESTING
+A. The Laboratory shall perform sampling and testing on behalf of the Owner. The Contractor shall
+provide safe access, shelter for cylinder storage on the Site, and reasonable notice of anticipated
+placement schedules.
+B. Sampling of fresh concrete shall be in accordance with ASTM C172.
+C. Field tests to be performed on each sample:
+1. Slump — ASTM C143.
+2. Air content — ASTM C231 (pressure method) for normal-weight concrete; ASTM C173
+(volumetric method) where lightweight aggregate is present or as directed.
+3. Temperature — ASTM C1064.
+4. Compressive strength cylinders — molded per ASTM C31 and tested per ASTM C39.
+D. Cylinder molding and initial curing per ASTM C31; transport to the Laboratory between 24 and 48
+hours after molding.
+3.7 STRENGTH TEST EVALUATION AND ACCEPTANCE
+A. Strength Acceptance Criteria (verbatim from ACI 318-19 §26.12.3.1, adopted by this Section):
+Concrete strength is acceptable if (a) every average of any three consecutive strength
+tests equals or exceeds f'c, AND (b) no individual strength test result falls below f'c by
+more than 500 psi (i.e., not below 4,500 psi for the Project structural concrete). A strength
+test is the average of at least two 6-in-by-12-in cylinders (or three 4-in-by-8-in cylinders) of
+the same sample tested at 28 days. Seven-day results are informational only.
+B. Application
+1. Both criterion (a) and criterion (b) shall be evaluated for every strength test. Failure of either
+criterion constitutes non-conforming concrete under this Section.
+2. The three-consecutive-strength-tests average of criterion (a) shall be evaluated as a moving
+average, computed on each new strength test in the order in which the samples were taken
+from the Work.
+3. An individual cylinder break is not a strength test; a strength test is the average defined above.
+An individual cylinder that departs materially from its companion(s) of the same sample shall
+be investigated by the Laboratory in accordance with ASTM C39, but shall not be treated in
+
+===== PAGE 8 =====
+03 30 00
+Cast-in-Place Concrete
+Page 8
+Birchwood Village Expansion — Package A  |  Calloway Braddock Structural Engineers, LLC
+Rev.3 — 03/06/2026
+isolation as a failing test.
+4. Seven-day and other early-age break results are informational only and shall not be used, alone
+or in combination, to reject concrete under this Article.
+C. Disposition of Non-Conforming Strength
+1. If either criterion is not satisfied, the Structural Engineer of Record and the Owner's
+Representative shall be notified within one (1) working day. Further evaluation may include
+investigation of test records, in-place testing per ACI 318-19 §26.12.4 (core testing per ASTM
+C42), or load testing per ACI 318-19 Chapter 27, as directed by the Structural Engineer of
+Record.
+3.8 SAMPLING FREQUENCY
+A. One strength test per day's placement, per 150 cubic yards, and per 5,000 sq ft of slab area,
+the concrete supplied to the Work for each mix design.
+B. In addition to the frequency in Article 3.8.A, one strength test shall be taken from any placement of
+Mix 03-CD-A that:
+1. Represents a change in cement or aggregate source;
+2. Is the first placement following a mix-design revision; or
+3. Is directed by the Owner's Representative on the basis of field observations (fresh concrete
+non-conformance, delivery interruption, or environmental exception).
+C. Each strength test shall consist of the number of cylinders required by Article 3.7 above.
+3.9 FINISHING
+A. Formed surfaces exposed to view: smooth-form finish; patch tie holes and voids with a matching
+cementitious repair mortar reviewed by the Structural Engineer of Record for the exposure class.
+B. Slabs: screed, bull-float, and finish as scheduled on the Architectural Drawings. Do not sprinkle
+water on the surface during finishing.
+3.10 DEFECT REPAIR
+A. Repair of honeycomb, spalls, cold joints, and other defects shall be executed under a written repair
+procedure reviewed by the Structural Engineer of Record. Structural repairs shall not be executed
+before the Owner's Representative has issued a written disposition.
+END OF SECTION 03 30 00
+Issued Rev.3 — 03/06/2026 by Calloway Braddock Structural Engineers, LLC, Structural Engineer of Record
+for the Birchwood Village Expansion Package A. This Rev.3 issuance supersedes Rev.2 (07/18/2025) and
+Rev.1 (05/16/2025) in full. Sealed and signed by Gregory Nash, PE, OH PE #E-63421.

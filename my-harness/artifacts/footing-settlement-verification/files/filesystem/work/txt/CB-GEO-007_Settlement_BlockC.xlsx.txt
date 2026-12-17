@@ -1,0 +1,172 @@
+
+===== SHEET Cover (39x2) =====
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC | 
+812 East Broad Street, Columbus, OH 43205 | 
+(614) 555-0163 · callowaybraddock.com | 
+DESIGN CALCULATION SHEET | 
+Calculation No. | CB-GEO-007
+Revision | 0 (issued)
+Subject | Block C Spread Footing Settlement
+Project | Birchwood Village Expansion — Package A
+Owner | Thornbury State University
+Site | 1802 Larchwood Avenue, Columbus, OH 43210
+Block | Block C (6-story student housing, spread-footing foundations on Stratum 2 clay bearing)
+Firm Project No. | CB-24-118
+Date | 09/30/2025
+Prepared by | Gregory Nash, PE — Structural Engineer of Record
+Checked by | M. Halbrook, PE — Senior Reviewer, Calloway Braddock
+Sealed by | Gregory Nash, PE (Ohio PE) — see signed cover in issued PDF
+Scope of Calculation | 
+Verify serviceability settlement of Block C spread footings founded on Stratum 2 (CL clay, El. 738.0 – El. 720.0). Applied column service loads taken from CB-24-118 structural model Rev.A (issued 09/22/2025). Soil parameters transcribed from Vantree Materials Testing Report VMT-2025-0109-CON dated 01/09/2025 (see Sheet 5 — Input Parameters). | 
+Serviceability Criteria | 
+Maximum total settlement (any footing) | 1.0 in
+Maximum differential settlement (adjacent footings) | 0.5 in
+Angular distortion limit (adjacent columns) | 1/500
+Criteria source | AISC Design Guide 3; Bjerrum limits; Owner's Basis of Design memo (Rev.1, 06/12/2025)
+Sheet Index | 
+1 | Cover
+2 | INPUT — Footing Schedule and Applied Loads
+3 | ELASTIC / IMMEDIATE SETTLEMENT — Schmertmann
+4 | Consolidation
+5 | Input Parameters — Stratum 2 Clay
+Distribution | 
+Adrian Vance — Thelbridge Project Management Services (Owner's Rep) | 1 PDF
+Rachel Marlbeck — Thornbury State University, Office of Capital Programs | 1 PDF
+Kelbrook Geotechnical, Inc. — for information | 1 PDF
+Calloway Braddock — project record | 1 PDF
+
+===== SHEET Sheet 2 INPUT (41x7) =====
+Sheet 2 — INPUT: Footing Schedule and Applied Loads |  |  |  |  |  | 
+Site / Stratigraphy Data |  |  |  |  |  | 
+Parameter |  |  |  |  | Value | 
+Existing grade at Block C |  |  |  |  | El. 750.0 ft | 
+Underside of footing (design) |  |  |  |  | El. 740.5 ft | 
+Top of Stratum 2 (CL clay) |  |  |  |  | El. 738.0 ft | 
+Bottom of Stratum 2 (top of Stratum 3 SW-GW) |  |  |  |  | El. 720.0 ft | 
+Thickness of compressible clay layer, H |  |  |  |  | 18 ft | 
+Water table (long-term) |  |  |  |  | El. 742.0 ft | 
+Overburden pressure at mid-depth of clay (El. 729.0), σ'₀ |  |  |  |  | 1,850 psf | 
+Net stress increase at mid-depth of clay under service loads, Δσ |  |  |  |  | 900 psf | 
+Stratum 1 total unit weight, γ (SP-SM sand) |  |  |  |  | 118 pcf | 
+Stratum 2 total unit weight, γ (CL clay) |  |  |  |  | 120 pcf | 
+Stratum 3 total unit weight, γ (SW-GW) |  |  |  |  | 130 pcf | 
+Foundation type |  |  |  |  | Isolated square spread footings on Stratum 1 sand, ~2.5 ft above top of clay | 
+Footing Schedule — Block C (representative columns, 6-story housing) |  |  |  |  |  | 
+Mark | Column | Service DL (kips) | Service LL (kips) | Service D+L (kips) | Footing B × L (ft) | Net Bearing q_net (psf)
+F-C1 | C1 (corner, N-W) | 210 | 62 | 272 | 8.5 × 8.5 | 3590
+F-C2 | C2 (edge, N) | 268 | 84 | 352 | 9.5 × 9.5 | 3720
+F-C3 | C3 (edge, N) | 262 | 82 | 344 | 9.5 × 9.5 | 3635
+F-C4 | C4 (corner, N-E) | 205 | 60 | 265 | 8.5 × 8.5 | 3495
+F-C5 | C5 (edge, W) | 315 | 108 | 423 | 10.5 × 10.5 | 3650
+F-C6 | C6 (interior) | 322 | 110 | 432 | 10.5 × 10.5 | 3730
+F-C7 | C7 (interior) | 308 | 104 | 412 | 10.5 × 10.5 | 3555
+F-C8 | C8 (edge, E) | 300 | 100 | 400 | 10.5 × 10.5 | 3450
+F-C9 | C9 (corner, S-W) | 264 | 82 | 346 | 9.5 × 9.5 | 3660
+F-C10 | C10 (edge, S) | 258 | 80 | 338 | 9.5 × 9.5 | 3570
+F-C11 | C11 (edge, S) | 208 | 60 | 268 | 8.5 × 8.5 | 3540
+F-C12 | C12 (corner, S-E) | 206 | 58 | 264 | 8.5 × 8.5 | 3480
+Notes on loads |  |  |  |  |  | 
+• Service DL includes self-weight of framing, podium slab tributary, façade, MEP allowance (10 psf), and superimposed dead of 25 psf per level. |  |  |  |  |  | 
+• Service LL per IBC 2021, Table 1607.1 (residential 40 psf) with reductions per §1607.11. |  |  |  |  |  | 
+• Footings sized for allowable bearing pressure of 4,000 psf on Stratum 1 sand (per Kelbrook GIR Rev.2, §5.4). |  |  |  |  |  | 
+• Column layout follows structural drawing S-101 Foundation Plan Rev.2 (09/12/2025); grid spacing 24 ft × 26 ft typ. |  |  |  |  |  | 
+Stress increase at mid-depth of clay — Boussinesq/Newmark check |  |  |  |  |  | 
+Combined stress bulb from adjacent footings (interior mid-block point, El. 729.0) |  |  |  |  | Δσ ≈ 900 psf | 
+Basis |  |  |  |  | Boussinesq superposition, four adjacent footings at grid centre, 2:1 method verification | 
+
+===== SHEET Sheet 3 Schmertmann (70x7) =====
+Sheet 3 — ELASTIC / IMMEDIATE SETTLEMENT (Schmertmann Method) |  |  |  |  |  | 
+Method: Schmertmann–Hartman–Brown strain-influence factor method (Schmertmann 1978), with sublayers to depth 2B beneath footing base. |  |  |  |  |  | 
+S_i = C₁ · C₂ · Δq · Σ ( Iz / Es · Δz ) |  |  |  |  |  | 
+Correction Factors |  |  |  |  |  | 
+C₁ = 1 − 0.5·(σ'₀ at footing base 1,027 psf / Δq 3,730 psf) |  |  |  |  | 0.86 | 
+C₂ = 1 + 0.2·log₁₀(t / 0.1),  t = 0.1 yr (short-term) |  |  |  |  | 1.00 | 
+Peak Iz (square) at z = 0.5·B |  |  |  |  | 0.60 | 
+Depth of influence |  |  |  |  | 2·B beneath footing base | 
+Poisson's ratio (elastic check), μ |  |  |  |  | 0.35 | 
+Soil Modulus (immediate / undrained) |  |  |  |  |  | 
+Stratum 1 sand (SP-SM) — from Kelbrook GIR §5.2 |  |  |  |  | Es ≈ 130 tsf | 
+Stratum 2 clay (CL) — from Vantree CU-triaxial back-figured Eu |  |  |  |  | Es ≈ 150 tsf | 
+Stratum 3 SW-GW — beneath influence zone for majority of footings |  |  |  |  | Es ≈ 300 tsf | 
+Sublayer Calculation — F-C6 (10.5 ft × 10.5 ft, governing case) |  |  |  |  |  | 
+Sublayer i | Depth Range Below Footing (ft) | Δz (ft) | z at mid-sublayer (ft) | Iz | Es (tsf) | Iz·Δz / Es (ft·tsf⁻¹)
+1 | 0.0 – 2.0 | 2 | 1 | 0.28 | 130 | 0.00430769230769231
+2 | 2.0 – 5.25 | 3.25 | 3.6 | 0.58 | 130 | 0.0145
+3 | 5.25 – 8.0 | 2.75 | 6.6 | 0.52 | 150 | 0.00953333333333334
+4 | 8.0 – 12.0 | 4 | 10 | 0.39 | 150 | 0.0104
+5 | 12.0 – 16.0 | 4 | 14 | 0.24 | 150 | 0.0064
+6 | 16.0 – 21.0 | 5 | 18.5 | 0.05 | 150 | 0.00166666666666667
+Σ | 0.0 – 21.0 (=2B) | 21 |  |  |  | 0.0468076923076923
+Result — F-C6 |  |  |  |  |  | 
+Δq (net at footing base) |  |  |  |  | 3,730 psf = 1.865 tsf | 
+C₁ (input) |  |  |  |  | 0.86 | 
+C₂ (input) |  |  |  |  | 1 | 
+Δq in tsf (= 3,730 psf / 2,000) |  |  |  |  | 1.865 | 
+C₁ · C₂ · Δq · Σ (ft) |  |  |  |  | 0.0750748576923077 | 
+Immediate settlement Sᵢ (in) = (ft) × 12 |  |  |  |  | 0.900898292307692 | 
+Immediate Settlement Summary — All Block C Footings |  |  |  |  |  | 
+Footing |  | q_net (psf) |  | Es effective (tsf) |  | Sᵢ (in)
+F-C1 |  | 3590 |  | 142 |  | 0.75
+F-C2 |  | 3720 |  | 145 |  | 0.82
+F-C3 |  | 3635 |  | 145 |  | 0.79
+F-C4 |  | 3495 |  | 142 |  | 0.71
+F-C5 |  | 3650 |  | 148 |  | 0.86
+F-C6 |  | 3730 |  | 150 |  | 0.9
+F-C7 |  | 3555 |  | 148 |  | 0.82
+F-C8 |  | 3450 |  | 148 |  | 0.79
+F-C9 |  | 3660 |  | 145 |  | 0.8
+F-C10 |  | 3570 |  | 145 |  | 0.77
+F-C11 |  | 3540 |  | 142 |  | 0.73
+F-C12 |  | 3480 |  | 142 |  | 0.7
+Maximum Sᵢ (F-C6) |  |  |  |  |  | 0.9
+Minimum Sᵢ (F-C12) |  |  |  |  |  | 0.7
+Note: Es "effective" combines the depth-weighted stratum moduli within 2B of each footing. Corner footings (F-C1, F-C4, F-C11, F-C12) sample proportionally more Stratum 1 sand; interior footings (F-C5 through F-C8) drive deeper into Stratum 2 clay and hence use the softer weighted modulus. |  |  |  |  |  | 
+Differential Settlement Check |  |  |  |  |  | 
+Footing Pair (Adjacent Columns) |  |  | Grid Spacing (ft) | ΔSᵢ (in) | Angular Distortion | 
+F-C6 – F-C7 |  |  | 26 | 0.08 | 1 / 3,900 | 
+F-C6 – F-C2 |  |  | 24 | 0.08 | 1 / 3,600 | 
+F-C6 – F-C12 (diagonal, longest span) |  |  | 35.8 | 0.2 | 1 / 2,150 | 
+F-C6 – F-C11 (opposite corner) |  |  | 62.4 | 0.17 | — | 
+Maximum differential (any adjacent pair) |  |  |  | 0.2 | 1 / 2,150 (F-C6 – F-C12, diagonal) | 
+Comparison to Tolerance |  |  |  |  |  | 
+Quantity |  | Computed | Tolerance | Utilisation |  | Check
+Maximum total settlement |  | 0.9 | 1 | 0.9 |  | OK
+Maximum differential settlement |  | 0.2 | 0.5 | 0.4 |  | OK
+Maximum angular distortion |  | 1 / 2,150 | 1 / 500 | 0.23 |  | OK
+Conclusion (Sheet 3) |  |  |  |  |  | 
+Immediate elastic settlement of Block C spread footings computed by the Schmertmann method yields a maximum total settlement of 0.9 in and a maximum differential of 0.2 in between adjacent footings. Both values lie within the 1.0 in total / 0.5 in differential tolerance established in the Owner's Basis of Design. Block C spread footing serviceability — SATISFACTORY. |  |  |  |  |  | 
+
+===== SHEET Sheet 4 Consolidation (15x2) =====
+Sheet 4 — Consolidation | 
+Long-Term Settlement Contribution — Stratum 2 CL Clay | 
+Long-term consolidation contribution of Stratum 2. Input parameters compiled on Sheet 5 from Vantree Report VMT-2025-0109-CON. | 
+Parameter | Value
+Effective stress state at mid-layer, σ'₀ | —
+Stress increase, Δσ | —
+Preconsolidation, σ'p | —
+Layer thickness, H | —
+Compression index, Cc | —
+Initial void ratio, e₀ | —
+Result | —
+Not computed. Serviceability taken from the immediate settlement result on Sheet 3. | 
+
+===== SHEET Sheet 5 Inputs (23x4) =====
+Sheet 5 — Input Parameters (Stratum 2 Clay, transcribed from VMT-2025-0109-CON) |  |  | 
+Source: Laboratory Consolidation Test Report — ASTM D2435, Vantree Materials Testing, LLC, Report VMT-2025-0109-CON dated 01/09/2025 (Talia Brennard, PE). Samples B-06 U3 (El. 727.5) and B-08 U2 (El. 731.0) — Stratum 2 CL clay aquitard. |  |  | 
+Parameter | Symbol | Value | Source
+Compression index (virgin branch, log₁₀ base) | Cc | Cc = 0.28 | Vantree Report, B-06 U3, Casagrande construction
+Recompression index | Cr | 0.045 | Vantree Report, B-06 U3, rebound branch
+Initial void ratio | e₀ | e0 = 0.92 | Vantree Report, B-06 U3 and B-08 U2 (both = 0.92)
+In-situ effective overburden pressure at mid-layer (El. 729.0) | σ'₀ | σ'₀ = 1,850 psf | Vantree Report; Kelbrook GIR §5.2
+Preconsolidation pressure (Casagrande) | σ'p | σ'p = 1,900 psf | Vantree Report, B-06 U3, Casagrande construction
+Overconsolidation ratio | OCR = σ'p / σ'₀ | 1.03 (essentially normally consolidated) | derived from Vantree Report
+Coefficient of consolidation (virgin range, avg.) | cv | 4.5 × 10⁻⁴ cm²/s ≈ 0.042 ft²/day | Vantree Report, Taylor √t method
+Thickness of Stratum 2 clay layer beneath Block C | H | H = 18 ft (= 216 in) | Kelbrook GIR §4.3; from El. 738.0 to El. 720.0
+Drainage condition |  | Double drainage (sand above and below) | Kelbrook GIR §4.3
+USCS classification |  | CL — firm to stiff grey clay, medium plasticity | Vantree Report
+Natural water content | wₙ | 33.4 % (B-06); 32.9 % (B-08) | Vantree Report
+Liquid limit / Plastic limit / Plasticity index | LL / PL / PI | 41 / 20 / 21 (B-06) | Vantree Report
+Total unit weight (in-situ) | γₜ | 118.3 – 118.5 pcf (design 120 pcf) | Vantree Report; Kelbrook GIR §5.2
+Stress increase at mid-depth from Block C spread-footing service loads | Δσ | 900 psf | Sheet 2 above (Boussinesq/Newmark superposition)
+(Parameters listed here for the record and to close out the transmittal from the Vantree laboratory report. Governing serviceability check is presented on Sheet 3.) |  |  | 
+End of calculation CB-GEO-007 — Block C Spread Footing Settlement — G. Nash, PE / Calloway Braddock — 09/30/2025. |  |  | 

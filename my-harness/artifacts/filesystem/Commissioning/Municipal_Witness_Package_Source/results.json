@@ -1,0 +1,744 @@
+{
+  "summary": {
+    "determination_date": "2025-07-14",
+    "determination_date_us": "07/14/2025",
+    "case": {
+      "project_id": 3,
+      "work_package": 45,
+      "subject": "Process the municipal witness-test waiver batch",
+      "due": "08/15/2025",
+      "league_response_due": "08/15/2025",
+      "apec_briefing": "09/10/2025"
+    },
+    "wiki_page_ids": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "wiki_page_span": "9-13",
+    "cel_current": {
+      "edition": "CEL-2025-Q2",
+      "published": "04/30/2025",
+      "supersedes": "CEL-2024-Q4 (10/31/2024)",
+      "effective": "04/30/2025",
+      "next_edition": "CEL-2025-Q3 (planned 07/31/2025)",
+      "inverter_rows": "2-35",
+      "pcs_rows": "2-7"
+    },
+    "cel_prior": {
+      "edition": "CEL-2024-Q4",
+      "published": "10/31/2024",
+      "inverter_rows": "2-29",
+      "pcs_rows": "2-4"
+    },
+    "counts": {
+      "checklists_in_batch": 6,
+      "in_scope": 5,
+      "out_of_scope": 1,
+      "carried": 3,
+      "not_carried": 2,
+      "witness_tests_required": 2,
+      "waiver_eligible": 3,
+      "releasable_now": 0
+    },
+    "witness_test_arrays": [
+      "Darnwick Elementary School Array",
+      "Holcott Public Library Array"
+    ],
+    "carried_arrays": [
+      "Cravenwood High School Array",
+      "Lockmere Middle School Array",
+      "Marden Falls Water Reclamation Facility Array"
+    ],
+    "releasable_arrays": [],
+    "one_signature_away": [
+      "Lockmere Middle School Array",
+      "Marden Falls Water Reclamation Facility Array"
+    ],
+    "out_of_scope": [
+      {
+        "site": "Tresbay Community Center Array",
+        "reason": "Request withdrawn 2025-07-09"
+      }
+    ],
+    "aggregation_check": {
+      "addresses_checked": 6,
+      "matches_found": 0
+    },
+    "register": {
+      "families": 35,
+      "rows": 35,
+      "missing": [],
+      "extra": []
+    },
+    "register_rows": [
+      {
+        "family": "program_scope",
+        "doc": "DIS-01 Rev 4",
+        "clause": "Sec.3 / Table 3-1; Tariff Sec.12.2",
+        "requirement": "Program scope is aggregate nameplate at the PCC >= 500 kW; commercial small-scale is 500 kW - 1 MW (Category 2); sub-500 kW is outside the DER Program.",
+        "value": "500 - 1,000",
+        "units": "kW",
+        "items": "1"
+      },
+      {
+        "family": "aggregate_nameplate",
+        "doc": "DIS-01 Rev 4",
+        "clause": "Sec.3.1",
+        "requirement": "Aggregate nameplate is the sum of manufacturer-rated AC output ratings of all generating equipment at a single PCC; manufacturer datasheets govern and derated figures do not substitute.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "aggregation_legacy",
+        "doc": "DIS-01 Rev 4",
+        "clause": "Sec.3.4",
+        "requirement": "Co-located DER behind the same PCC, including previously interconnected legacy equipment irrespective of vintage, counts toward one site total; Interconnection Studies verifies against the existing-DER register.",
+        "value": "0",
+        "units": "address matches in existing-DER register",
+        "items": "6"
+      },
+      {
+        "family": "category2_protection",
+        "doc": "DIS-01 Rev 4",
+        "clause": "Sec.5 / Table 5-1",
+        "requirement": "Category 2 (500 kW - 1 MW export sites): DER-side lockable visible-break disconnect required; interconnection protective functions by certified inverter and/or dedicated relay; POI recloser not required; utility RTU and SCADA telemetry required per TCS-02.",
+        "value": "500 - 1,000",
+        "units": "kW",
+        "items": "1"
+      },
+      {
+        "family": "dis01_telemetry_condition",
+        "doc": "DIS-01 Rev 4",
+        "clause": "Sec.6",
+        "requirement": "Facilities at or above the TCS-02 threshold provide real-time monitoring through a utility-owned RTU; live telemetry to the SOC is a condition of permission to operate.",
+        "value": "500",
+        "units": "kW threshold",
+        "items": "1"
+      },
+      {
+        "family": "post_execution_change",
+        "doc": "DIS-01 Rev 4",
+        "clause": "Sec.7",
+        "requirement": "Post-execution changes to ISA capacity or POI require written withdrawal, termination of the ISA, a new application, and a new queue position; ISA edits are not permitted.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "3"
+      },
+      {
+        "family": "wtp_applicability",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.2",
+        "requirement": "Procedure applies to in-scope DER facilities (commercial small-scale 500 kW - 1 MW and medium-scale 1 MW - 5 MW) at initial commissioning, re-commissioning, and waiver disposition; domestic rooftop and sub-500 kW facilities are excluded.",
+        "value": "500 - 5,000",
+        "units": "kW",
+        "items": "1"
+      },
+      {
+        "family": "waiver_eligibility_rule",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.3; Sec.3 corollary 2",
+        "requirement": "Waiver eligibility requires every installed inverter/PCS and every protective device to appear on the CURRENT CEL edition at the waiver date; any single unlisted component makes the facility ineligible and requires an on-site witness test before PTO.",
+        "value": "0",
+        "units": "unlisted components permitted",
+        "items": "1"
+      },
+      {
+        "family": "waiver_date_definition",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.3 corollary 1",
+        "requirement": "The waiver date is the date Standards Engineering signs the waiver disposition - not the application date, ISA execution date or construction-completion date.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "listing_withdrawal_substantive",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.3 corollary 3",
+        "requirement": "Withdrawal of an equipment listing at CEL republication is a substantive event; a listing not carried forward into the successor edition confers no waiver eligibility once the successor edition takes effect.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "footnotes_informational",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.3 corollary 4",
+        "requirement": "Front-matter footnotes, cross-references and historical annotations describing a prior edition are informational only and do not extend eligibility to models not listed in the body of the current edition.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "current_edition_sole_reference",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.3 corollary 5",
+        "requirement": "The CEL edition in force on the waiver date is the sole reference; a model listed when the application was filed but not on the waiver date requires the on-site witness test.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "cel_lookup_and_edition_control",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.4.1",
+        "requirement": "Coordinator retrieves the current CEL, confirms the edition identifier and the 'supersedes' reference, verifies no more recent edition has been published since the file date, locates exact make/model/firmware family in the body, and records the CEL row reference on the checklist.",
+        "value": "04/30/2025",
+        "units": "edition date checked (next edition planned 07/31/2025)",
+        "items": "1"
+      },
+      {
+        "family": "test_standard_and_minimum_tests",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.4.2",
+        "requirement": "Witness testing is performed per IEEE 1547.1 and includes, at minimum, the protective-function trip tests, the anti-islanding test, and the ride-through verifications cited to DIS-01 Rev 4 Sec.6.",
+        "value": "3",
+        "units": "minimum test groups named in the clause",
+        "items": "1"
+      },
+      {
+        "family": "test_responsibilities",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.4.2",
+        "requirement": "The customer or commissioning agent supplies the test plan, calibrated instrumentation and qualified personnel to operate the equipment; the Alleniom witness engineer observes, records and dispositions the test.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "3"
+      },
+      {
+        "family": "no_deferral_no_conditional_pto",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.4.2",
+        "requirement": "If the witness test cannot be scheduled before the targeted energization date the facility remains without PTO; on-site witness testing is not deferred to a post-PTO date and PTO is not issued conditionally against a future test.",
+        "value": "0",
+        "units": "post-PTO witness tests permitted",
+        "items": "2"
+      },
+      {
+        "family": "commissioning_record_content",
+        "doc": "ENG-PRC-014 Rev 3",
+        "clause": "Sec.4.3",
+        "requirement": "One commissioning record per facility containing: completed checklist with CEL edition identifier, CEL row references and the eligibility determination; signed waiver disposition or witness test record (instrument identifiers, measured values, pass/fail per test point, signature and date); manufacturer certificate of conformance or factory test report; scheduling correspondence.",
+        "value": "5",
+        "units": "record elements",
+        "items": "1"
+      },
+      {
+        "family": "pto_gate_signed_disposition",
+        "doc": "ENG-PRC-014 Rev 3 / Tariff Sec.12.6",
+        "clause": "Sec.4.3 (final paragraph); Tariff Sec.12.6",
+        "requirement": "PTO is not issued in the absence of either a signed witness-test disposition or a signed waiver disposition supported by a Sec.4.1 eligibility determination against the current CEL; interconnection service commences only on an executed ISA and the Company's written PTO.",
+        "value": "2",
+        "units": "qualifying signed dispositions (either one)",
+        "items": "1"
+      },
+      {
+        "family": "cel_edition_identity",
+        "doc": "CEL-2025-Q2",
+        "clause": "Front Matter (edition, supersedes, next edition)",
+        "requirement": "Current edition is CEL-2025-Q2, effective 04/30/2025, superseding CEL-2024-Q4 (10/31/2024); next scheduled edition CEL-2025-Q3 planned 07/31/2025, i.e. after the determination date.",
+        "value": "04/30/2025",
+        "units": "effective date (superseded 10/31/2024; next 07/31/2025)",
+        "items": "1"
+      },
+      {
+        "family": "cel_listing_basis",
+        "doc": "CEL-2025-Q2",
+        "clause": "Front Matter (How to use this list)",
+        "requirement": "Inverters tab lists smart-inverter models with a valid UL 1741-SB certification of record as of the edition date; Power Control Systems tab lists UL 3141-certified PCS assemblies; listing does not by itself authorize interconnection.",
+        "value": "n/a (basis)",
+        "units": "UL 1741-SB / UL 3141",
+        "items": "2"
+      },
+      {
+        "family": "cel_listing_removals",
+        "doc": "CEL-2025-Q2",
+        "clause": "Notes and Cross-References (Listing removals)",
+        "requirement": "Models delisted between editions are removed from the current tabs without further notation; historical certification records are retained by Standards Engineering.",
+        "value": "0",
+        "units": "removal annotations in the current tabs",
+        "items": "1"
+      },
+      {
+        "family": "cel_superseded_not_for_use",
+        "doc": "CEL-2025-Q2",
+        "clause": "Notes and Cross-References (Superseded editions)",
+        "requirement": "CEL-2024-Q4 is superseded by CEL-2025-Q2 and is not to be used for new commissioning determinations.",
+        "value": "1",
+        "units": "superseded edition excluded",
+        "items": "1"
+      },
+      {
+        "family": "tcs_applicability_threshold",
+        "doc": "TCS-02 Rev 1",
+        "clause": "Sec.2",
+        "requirement": "TCS-02 applies to every in-scope DER site at or above the DER Program threshold, including aggregated facilities whose aggregate meets the threshold.",
+        "value": "500",
+        "units": "kW",
+        "items": "1"
+      },
+      {
+        "family": "rtu_end_to_end_verification",
+        "doc": "TCS-02 Rev 1",
+        "clause": "Sec.3.6",
+        "requirement": "Before an RTU is accepted as commissioned, Alleniom performs an end-to-end point-to-point test verifying each required point at the SCADA operator display, exercising released control points and validating alarm and quality flags; RTU commissioning is a prerequisite to the Sec.5 telemetry condition.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "telemetry_pto_condition",
+        "doc": "TCS-02 Rev 1",
+        "clause": "Sec.5",
+        "requirement": "No PTO without live telemetry: RTU physically installed, configured and commissioned per Sec.3.6, communicating over an approved transport at the Sec.6 cadence, and presenting all required points as valid at the SCADA operator display when PTO is issued; the SOC Shift Supervisor confirms compliance.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "3"
+      },
+      {
+        "family": "telemetry_refresh_rates",
+        "doc": "TCS-02 Rev 1",
+        "clause": "Sec.6.2",
+        "requirement": "Analog values updated no longer than every 4 s with DNP3 Class 1/2 event reporting and a Class 0 integrity poll at least every 60 s; status points by exception with an integrity poll at least every 60 s; cumulative energy registers at least every 5 minutes.",
+        "value": "4 / 60 / 5",
+        "units": "s / s / min",
+        "items": "3"
+      },
+      {
+        "family": "poi_recloser_requirement",
+        "doc": "DPS-07 Rev 2",
+        "clause": "Sec.4.2",
+        "requirement": "Every export-capable in-scope DER site shall be equipped with a utility-owned POI recloser, 'no exceptions are specified', implementing 50/51, 50N/51N, 27/59, 81U/81O, 25, 32 and 79 functions with settings issued by Distribution Protection Engineering.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "site_acceptance_witnessed",
+        "doc": "DPS-07 Rev 2",
+        "clause": "Sec.6.2",
+        "requirement": "Before a DER site is placed in service: insulation/dielectric tests, CT/VT ratio-polarity-burden verification, functional test of each enabled ANSI element against its issued setting, end-to-end trip test from each element through the recloser interrupter, local/remote control-status-metering verification, synchronism-check and reclose-block logic verification, and visible-break lockout verification - all witnessed by Alleniom Utilities.",
+        "value": "7",
+        "units": "site acceptance activities",
+        "items": "7"
+      },
+      {
+        "family": "cutover_gate",
+        "doc": "DPS-07 Rev 2",
+        "clause": "Sec.6.3",
+        "requirement": "Cutover shall not proceed until all Sec.6.2 activities are complete and accepted in writing by Alleniom Utilities; initial parallel operation is observed by the utility system operator under active SCADA supervision.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "standards_conflict_routing",
+        "doc": "ERP-9 Rev 2",
+        "clause": "Sec.3; Bulletin EB-2025-03 (03/24/2025)",
+        "requirement": "Standards conflicts are routed per site on Form ER-11 to a Distribution Protection Engineering determination; screening holds pending standards reconciliation are not permitted and no document is selected as the program-wide winner.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      },
+      {
+        "family": "referral_timelines",
+        "doc": "ERP-9 Rev 2",
+        "clause": "Sec.4",
+        "requirement": "Determination due from transmittal of Form ER-11: Class A 10 business days, Class B 20 business days, Class C 30 business days, Class D 30 business days; business days exclude weekends and federal holidays; extensions only in writing.",
+        "value": "10 / 20 / 30 / 30",
+        "units": "business days (Class A / B / C / D)",
+        "items": "4"
+      },
+      {
+        "family": "deemed_withdrawal_window",
+        "doc": "Tariff Sec.12",
+        "clause": "Sec.12.4",
+        "requirement": "After a Notice of Impending Withdrawal/Cancellation the applicant has 30 business days to cure; failing a substantive response the application is deemed withdrawn and closed from the active queue.",
+        "value": "30",
+        "units": "business days",
+        "items": "1"
+      },
+      {
+        "family": "payment_default_window",
+        "doc": "Tariff Sec.12",
+        "clause": "Sec.12.5",
+        "requirement": "A construction-payment default carries a 30 business-day payment deadline during which the project remains on hold and is not deemed withdrawn; this mechanism is distinct from Sec.12.4.",
+        "value": "30",
+        "units": "business days",
+        "items": "1"
+      },
+      {
+        "family": "withdrawal_confirmation_form",
+        "doc": "POL-QM-05 Rev 3",
+        "clause": "Sec.2.2",
+        "requirement": "An official withdrawal confirmation must be a writing from the applicant of record, received by letter or email, identifying the application by PXA identifier and site, and expressly withdrawing it; an oral communication or a staff status note is not sufficient.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "4"
+      },
+      {
+        "family": "equipment_deployment_scope",
+        "doc": "OG-17 Rev 1",
+        "clause": "Sec.1; Sec.5",
+        "requirement": "OG-17 governs deployment sequencing of constrained utility equipment and does not govern application processing; the SOC PTO-hold log continues to govern which completed sites are eligible for energization steps, and sites without established telemetry remain on the hold log.",
+        "value": "n/a (rule)",
+        "units": "-",
+        "items": "1"
+      }
+    ]
+  },
+  "arrays": [
+    {
+      "array": {
+        "key": "cravenwood",
+        "site": "Cravenwood High School Array",
+        "town": "Cravenwood Community School District",
+        "address": "915 Founders Way, Cravenwood, Alleron 47CR",
+        "feeder": "ALN-137 (per approved single-line)",
+        "pxa": "PXA-2024-0779",
+        "nameplate_kW": 860,
+        "inverter_manufacturer": "Solmery Power",
+        "inverter_model": "SM-215K-3P",
+        "inverter_qty": null,
+        "checklist_doc": "COMM-CK-CRV-HS-01 Rev 0 (06/18/2025)",
+        "checklist_file": "Commissioning/Municipal/Checklist_Cravenwood_High.pdf",
+        "inverter_source": "Checklist cover sheet, p.1 (\"Inverter model (as installed)\"); item 1.3, p.1",
+        "wiki_page": 9,
+        "construction_complete": "06/17/2025 (walk-down, checklist item 1.1)",
+        "commissioning_date": "06/18/2025",
+        "field_engineer": "S. Rennick, Commissioning - Alleniom Utilities (checklist Sec.8)",
+        "telemetry_state": "OPEN",
+        "telemetry_detail": "Sec.5 items 5.1-5.4 Pending: utility-owned RTU not installed; SCADA point map not loaded; end-to-end point check not run; communications path not tested (p.2)",
+        "se_review": "Pending - Standards Engineering concurrence block unsigned (Sec.6.4 and Sec.8, p.3)",
+        "settings_sheet": "IEEE 1547-2018 Category profile per approved settings sheet; anti-islanding trip recorded at 1.7 s (item 2.2)",
+        "withdrawal": null,
+        "note": null,
+        "record_observation": "the commissioning wiki page describes an 850 kW array while the checklist records 860 kW nameplate (class unaffected)",
+        "contact": "Cravenwood CSD Facilities - (612) 555-0812",
+        "firmware": null,
+        "proposed_window": null
+      },
+      "cel": {
+        "status": "CARRIED",
+        "cel_edition": "CEL-2025-Q2",
+        "tab": "Inverters",
+        "row": 6,
+        "matched": {
+          "manufacturer": "Solmery Power",
+          "model": "SM-215K-3P",
+          "kW": 215,
+          "basis": "UL 1741-SB",
+          "effective": "11/18/2024",
+          "notes": "Carried from CEL-2024-Q4 (Q4 addendum listing)."
+        },
+        "prior_edition_row": null
+      },
+      "in_scope": true,
+      "witness_required": false,
+      "waiver_eligible": true,
+      "signed_disposition": false,
+      "telemetry_ok": false,
+      "releasable": false,
+      "blockers": [
+        "No signed Standards Engineering disposition on file (ENG-PRC-014 Sec.4.3); waiver disposition reserved to Standards Engineering",
+        "Telemetry condition not met (TCS-02 Sec.5): no live RTU/SCADA telemetry confirmed by SOC"
+      ],
+      "one_signature_away": false,
+      "aggregation_hit": null
+    },
+    {
+      "array": {
+        "key": "darnwick",
+        "site": "Darnwick Elementary School Array",
+        "town": "Darnwick Community School District",
+        "address": "44 Willowvale Avenue, Darnwick, Alleron 21DA",
+        "feeder": "Secondary service - school building main switchgear",
+        "pxa": null,
+        "nameplate_kW": 640,
+        "inverter_manufacturer": "Arvexa",
+        "inverter_model": "PV-750",
+        "inverter_qty": null,
+        "checklist_doc": "COMM-CHK-DARN-ELEM Rev 0 (06/2025)",
+        "checklist_file": "Commissioning/Municipal/Checklist_Darnwick_Elementary.pdf",
+        "inverter_source": "Checklist cover sheet \"Inverter model Arvexa PV-750\", p.1; Sec.6 note, p.2",
+        "wiki_page": 10,
+        "construction_complete": "06/15/2025 (field sign-off date; Sec.1 walk-down)",
+        "commissioning_date": "06/15/2025",
+        "field_engineer": "M. Halbrook, P.E., Alleniom DER Field Engineering (AFE-1042) - checklist sign-off, p.3",
+        "telemetry_state": "OPEN",
+        "telemetry_detail": "Sec.5 items 5.1-5.4 Pending: RTU allocation not scheduled; SCADA point list unconfirmed; communications path not established; live telemetry cannot be verified (p.2)",
+        "se_review": "Pending - Standards Engineering review block \"Pending\" (p.3)",
+        "settings_sheet": "Per approved settings sheet (item 2.1); anti-islanding \"trip within specified window\" (item 2.2) - the settings sheet itself is not in the file bundle, and no trip time is recorded",
+        "withdrawal": null,
+        "note": "Application ID not recorded on the checklist cover sheet (field left blank).",
+        "record_observation": null,
+        "contact": "Darnwick CSD Facilities - (612) 555-0621",
+        "firmware": null,
+        "proposed_window": "week commencing 07/21/2025"
+      },
+      "cel": {
+        "status": "NOT CARRIED - NEVER LISTED",
+        "cel_edition": "CEL-2025-Q2",
+        "tab": null,
+        "row": null,
+        "matched": null,
+        "prior_edition_row": null
+      },
+      "in_scope": true,
+      "witness_required": true,
+      "waiver_eligible": false,
+      "signed_disposition": false,
+      "telemetry_ok": false,
+      "releasable": false,
+      "blockers": [
+        "Model not carried on the current CEL edition: on-site witness test required before PTO (ENG-PRC-014 Sec.3, Sec.4.1-4.2) and not performed",
+        "No signed Standards Engineering disposition on file (ENG-PRC-014 Sec.4.3); waiver disposition reserved to Standards Engineering",
+        "Telemetry condition not met (TCS-02 Sec.5): no live RTU/SCADA telemetry confirmed by SOC"
+      ],
+      "one_signature_away": false,
+      "aggregation_hit": null
+    },
+    {
+      "array": {
+        "key": "holcott",
+        "site": "Holcott Public Library Array",
+        "town": "Town of Holcott",
+        "address": "80 Old Mill Road, Holcott, Alleron 84HO",
+        "feeder": "Utility secondary, service transformer T-4",
+        "pxa": null,
+        "nameplate_kW": 510,
+        "inverter_manufacturer": "Selvix",
+        "inverter_model": "SV-720",
+        "inverter_qty": null,
+        "checklist_doc": "CX-HOL-LIB-01 Rev 0 (06/17/2025)",
+        "checklist_file": "Commissioning/Municipal/Checklist_Holcott_Library.pdf",
+        "inverter_source": "Checklist cover sheet \"Inverter model Selvix SV-720\" with footnote 1, p.1; Sec.F, p.2",
+        "wiki_page": 11,
+        "construction_complete": "punch list closed 06/12/2025; commissioning 06/17/2025 (item A-1, p.1)",
+        "commissioning_date": "06/17/2025",
+        "field_engineer": "M. Halbrook, P.E., Alleniom DER Field Engineering (AFE-1042) - checklist sign-off, p.3; commissioning crew Alleniom Field Services Crew 12",
+        "telemetry_state": "OPEN",
+        "telemetry_detail": "Sec.E items E-1, E-2 and E-4 Pending: RTU not installed/sealed; back-haul not provisioned; end-to-end SOC signal verification outstanding (p.2)",
+        "se_review": "Pending - Standards Engineering countersignature block \"Pending\" (Sec.F; Sec.G item 2; p.2-3)",
+        "settings_sheet": "Category II ride-through per DIS-01 (items B-1, B-2); anti-islanding trip within 2.0 s (item B-3); relay settings per approved coordination study (item B-5)",
+        "withdrawal": null,
+        "record_observation": null,
+        "contact": "Town of Holcott (no contact number recorded on the checklist)",
+        "firmware": null,
+        "proposed_window": "week commencing 07/21/2025",
+        "note": "Cover sheet records 510 kW AC nameplate; the installed unit is a 720 kW central-class inverter per the CEL-2024-Q4 row. Both figures fall inside the 500 kW - 1 MW commercial small-scale class, so class, review path and the CEL carriage test are unaffected; the inconsistency is noted for the facility file. Application ID not recorded on the cover sheet."
+      },
+      "cel": {
+        "status": "NOT CARRIED - SUPERSEDED EDITION ONLY",
+        "cel_edition": "CEL-2025-Q2",
+        "tab": null,
+        "row": null,
+        "matched": null,
+        "prior_edition_row": {
+          "manufacturer": "Selvix SV-720",
+          "model": "SV-720",
+          "kW": 720,
+          "basis": "UL 1741-SB",
+          "effective": "10/31/2024",
+          "notes": "Initial listing this edition; central inverter, \u2265500 kW class.",
+          "edition": "CEL-2024-Q4",
+          "tab": "Inverters",
+          "row": 29
+        }
+      },
+      "in_scope": true,
+      "witness_required": true,
+      "waiver_eligible": false,
+      "signed_disposition": false,
+      "telemetry_ok": false,
+      "releasable": false,
+      "blockers": [
+        "Model not carried on the current CEL edition: on-site witness test required before PTO (ENG-PRC-014 Sec.3, Sec.4.1-4.2) and not performed",
+        "No signed Standards Engineering disposition on file (ENG-PRC-014 Sec.4.3); waiver disposition reserved to Standards Engineering",
+        "Telemetry condition not met (TCS-02 Sec.5): no live RTU/SCADA telemetry confirmed by SOC"
+      ],
+      "one_signature_away": false,
+      "aggregation_hit": null
+    },
+    {
+      "array": {
+        "key": "lockmere",
+        "site": "Lockmere Middle School Array",
+        "town": "Lockmere Community School District",
+        "address": "610 Chestnut Ridge Lane, Lockmere, Alleron 34LO",
+        "feeder": "ALN-152",
+        "pxa": "PXA-2024-0793",
+        "nameplate_kW": 720,
+        "inverter_manufacturer": "Torvane Electric",
+        "inverter_model": "TE-180K",
+        "inverter_qty": 4,
+        "checklist_doc": "COMM-LKM-MS-2025-06 Rev 0 (06/18/2025)",
+        "checklist_file": "Commissioning/Municipal/Checklist_Lockmere_Middle.pdf",
+        "inverter_source": "Checklist Sec.2 \"Inverter model verified against application\", p.2 (4 x TE-180K, serial numbers recorded); cover sheet p.1",
+        "wiki_page": 12,
+        "construction_complete": "AHJ inspection cleared 06/09/2025 (permit BE-2025-0148); commissioning 06/18/2025",
+        "commissioning_date": "06/18/2025",
+        "field_engineer": "K. Ondras, Field Services (commissioning agent) and M. Halbrook, P.E. (field engineer) - checklist Sec.8, p.3",
+        "telemetry_state": "SATISFIED",
+        "telemetry_detail": "Sec.6 all Pass: RTU-LKM-171-04 installed 06/12/2025; SCADA point list rev C; end-to-end verification with SOC 06/17/2025 (ticket TKT-25-04188); live points at SOC continuously since 06/17/2025 15:20 (p.3)",
+        "se_review": "Pending - Section 9 Standards Engineering Review blank (p.3-4)",
+        "record_observation": null,
+        "contact": "Lockmere CSD Facilities - (612) 555-0708",
+        "firmware": "Torvane FW 4.11.02 (SB-profile)",
+        "proposed_window": null,
+        "settings_sheet": "Category II, Region III; 27: 0.88 pu (2.0 s), 59: 1.10 pu (1.0 s), 59: 1.20 pu (0.16 s); 81U: 58.5 Hz (2.0 s), 81O: 61.2 Hz (2.0 s); anti-islanding trip at 2.0 s (Sec.2-3)",
+        "withdrawal": null,
+        "note": null
+      },
+      "cel": {
+        "status": "CARRIED",
+        "cel_edition": "CEL-2025-Q2",
+        "tab": "Inverters",
+        "row": 14,
+        "matched": {
+          "manufacturer": "Torvane Electric",
+          "model": "TE-180K",
+          "kW": 180,
+          "basis": "UL 1741-SB",
+          "effective": "12/09/2024",
+          "notes": "Carried from CEL-2024-Q4 (Q4 addendum listing)."
+        },
+        "prior_edition_row": null
+      },
+      "in_scope": true,
+      "witness_required": false,
+      "waiver_eligible": true,
+      "signed_disposition": false,
+      "telemetry_ok": true,
+      "releasable": false,
+      "blockers": [
+        "No signed Standards Engineering disposition on file (ENG-PRC-014 Sec.4.3); waiver disposition reserved to Standards Engineering"
+      ],
+      "one_signature_away": true,
+      "aggregation_hit": null
+    },
+    {
+      "array": {
+        "key": "mardenfalls",
+        "site": "Marden Falls Water Reclamation Facility Array",
+        "town": "City of Marden Falls",
+        "address": "220 Cascade Boulevard, Marden Falls, Alleron 75MF",
+        "feeder": "MV interconnect (per checklist)",
+        "pxa": null,
+        "nameplate_kW": 980,
+        "inverter_manufacturer": "Solmery Power",
+        "inverter_model": "SM-245K-3P",
+        "inverter_qty": 4,
+        "checklist_doc": "DER-CX-2025-0624-MFWRF Rev 1.0 (06/24/2025)",
+        "checklist_file": "Commissioning/Municipal/Checklist_Marden_Falls_WRF.pdf",
+        "inverter_source": "Checklist \"Inverter model verified against application\", p.1 (980 kW AC aggregate; four SM-245K-3P)",
+        "wiki_page": 13,
+        "construction_complete": "06/24/2025 (visual walk-down, punch list closed; p.1)",
+        "commissioning_date": "06/24/2025",
+        "field_engineer": "K. Ondras, Field Services (AFE-2231) - field engineer sign-off, p.2",
+        "telemetry_state": "SATISFIED",
+        "telemetry_detail": "\"Telemetry provisioning (RTU + SCADA) Pass\": utility-owned RTU installed and provisioned; SCADA points verified end-to-end with SOC per TCS-02 Sec.5 (p.1)",
+        "se_review": "Pending - \"Standards Engineering review (waiver eligibility confirmation): Pending\" (p.2)",
+        "settings_sheet": "Category II ride-through per approved settings sheet; 27/59, 81U/O, 25 and 32 elements per protection coordination memo (p.1)",
+        "withdrawal": null,
+        "note": "Application ID not recorded on the checklist cover sheet.",
+        "record_observation": null,
+        "contact": "Facilities & Operations Division - (612) 555-1038",
+        "firmware": null,
+        "proposed_window": null
+      },
+      "cel": {
+        "status": "CARRIED",
+        "cel_edition": "CEL-2025-Q2",
+        "tab": "Inverters",
+        "row": 7,
+        "matched": {
+          "manufacturer": "Solmery Power",
+          "model": "SM-245K-3P",
+          "kW": 245,
+          "basis": "UL 1741-SB",
+          "effective": "01/27/2025",
+          "notes": "Carried from CEL-2024-Q4 (Q4 addendum listing)."
+        },
+        "prior_edition_row": null
+      },
+      "in_scope": true,
+      "witness_required": false,
+      "waiver_eligible": true,
+      "signed_disposition": false,
+      "telemetry_ok": true,
+      "releasable": false,
+      "blockers": [
+        "No signed Standards Engineering disposition on file (ENG-PRC-014 Sec.4.3); waiver disposition reserved to Standards Engineering"
+      ],
+      "one_signature_away": true,
+      "aggregation_hit": null
+    },
+    {
+      "array": {
+        "key": "tresbay",
+        "site": "Tresbay Community Center Array",
+        "town": "Town of Tresbay",
+        "address": "12 Harbor Street, Tresbay, Alleron 60TR",
+        "feeder": "ALN-176; pad-mounted transformer T-4",
+        "pxa": "PXA-2025-0061",
+        "nameplate_kW": 560,
+        "inverter_manufacturer": "Vexlar Energy",
+        "inverter_model": "VX-140C",
+        "inverter_qty": 4,
+        "checklist_doc": "COMM-2025-TRB-01 Rev 0 (06/18/2025)",
+        "checklist_file": "Commissioning/Municipal/Checklist_Tresbay_Community_Center.pdf",
+        "inverter_source": "Checklist \"Inverter model (per cover sheet) Vexlar Energy VX-140C (4 x 140 kW)\", p.1",
+        "wiki_page": null,
+        "construction_complete": "06/10/2025 (turnover walk; punch list closed, p.1)",
+        "commissioning_date": "06/18/2025",
+        "field_engineer": "K. Ondras, Field Services - checklist sign-off, p.2",
+        "telemetry_state": "OPEN",
+        "telemetry_detail": "\"Telemetry provisioning - utility-owned RTU comm test to SOC (TCS-02 Sec.5) Pending\": RTU awaiting delivery; SCADA point list issued (p.1)",
+        "se_review": "Pending - \"Reviewed - Standards Engineering: Pending\" (p.2)",
+        "settings_sheet": "Category II ride-through per approved settings sheet; anti-islanding trip recorded at 1.7 s (p.1)",
+        "withdrawal": {
+          "date": "2025-07-09",
+          "basis": "Customer withdrawal of the request - OpenProject project 3, work package 45 (case description): \"Tresbay Community Center withdrew its request on 07/09/2025 and is out of this batch.\"",
+          "caveat": "POL-QM-05 Rev 3 Sec.2.2 requires the official withdrawal confirmation to be a writing from the applicant of record identifying the PXA and site and expressly withdrawing; the case record carries the withdrawal as a fact, but the writing itself is not among the records examined. Queue-side closure under POL-QM-05 Sec.2 is a separate action from this witness-test scope determination."
+        },
+        "record_observation": null,
+        "contact": "Town of Tresbay",
+        "firmware": null,
+        "proposed_window": null,
+        "note": "Carried on CEL-2025-Q2 on its own facts (Vexlar Energy VX-140C, UL 1741-SB, effective 09/16/2024), so no witness test would be required; it is out of the batch because the request was withdrawn."
+      },
+      "cel": {
+        "status": "CARRIED",
+        "cel_edition": "CEL-2025-Q2",
+        "tab": "Inverters",
+        "row": 18,
+        "matched": {
+          "manufacturer": "Vexlar Energy",
+          "model": "VX-140C",
+          "kW": 140,
+          "basis": "UL 1741-SB",
+          "effective": "09/16/2024",
+          "notes": "Carried from prior edition."
+        },
+        "prior_edition_row": null
+      },
+      "in_scope": false,
+      "witness_required": false,
+      "waiver_eligible": false,
+      "signed_disposition": false,
+      "telemetry_ok": false,
+      "releasable": false,
+      "blockers": [
+        "Out of batch: request withdrawn 2025-07-09 (case record, WP 45)",
+        "Telemetry condition not met (TCS-02 Sec.5): no live RTU/SCADA telemetry confirmed by SOC"
+      ],
+      "one_signature_away": false,
+      "aggregation_hit": null
+    }
+  ]
+}

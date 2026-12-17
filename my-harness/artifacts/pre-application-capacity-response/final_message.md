@@ -1,0 +1,14 @@
+Acceptance protocol run against what is on disk, with the two initial failures found and fixed.
+
+**1) COST — not applicable, positively verified.** This task carries no installed-cost cap and no cost schedule (it is a tariff/standards capacity determination, not a structural design). Checks 1a/1b confirm the deliverable contains no cost, member-force, reaction or line-load quantity, and no cost cap exists in the task statement — so there is nothing to recompute or redesign.
+
+**2) AGREEMENT — re-ran and regenerated.** `work/calc_engine.py` re-ran clean with all 8 internal sanity checks passing; the document was rebuilt from `work/results.json` into a scratch path and every line of the on-disk deliverable is reproduced by that engine-built document (check 2e). Every reported quantity was then matched against the engine output: 3.0 MW published, 2.2 MW post-publication (1.20 + 1.00), **0.8 MW available (800 kW)**, 2.2 MW / 2,200 kW shortfall, 1.8 MW interim (1.0 MW stale), 26.67 %, 3.75×, 425 days, 4 refresh cycles, 3.99 MW total queued, 3.9 MW-DC — plus all four queue entries' capacities and dates. A closed-set check (2i) confirms every "MW" figure in the document is engine- or clause-derived; no un-regenerable value appears.
+- *Fixes made:* two acceptance-harness defects (a value/token comparison bug on "4 quarterly refresh cycles", and a stale correspondence mirror left behind because the harness had been overwriting the deliverable). `build_docx.py` now accepts an explicit output path so regeneration never touches the filed document, and the store copy plus mirror were re-synced.
+
+**3) DELIVERABLES — re-opened and confirmed.** `/filesystem/ALN-108_PreApplication_Response.docx` exists at the exact requested path, is a valid .docx (PK/OPC container), re-opens with python-docx with all 10 tables intact, and the copy filed in the Program Office's correspondence folder of the document store (`/DER_Program/Correspondence/2025-07-14_ALN-108_PreApplication_Response.docx`, 49,276 bytes) was downloaded back and is byte-identical (sha256 23cb3f33…) to the deliverable. The local mirror matches. Case tracking re-checked: WP #44 **Closed / 100 %**, determination recorded in description and comments; follow-ups #47–#50 open, assigned, dated, and related to #44.
+
+**Final state — 37 acceptance checks, 0 failed.**
+
+Deliverable: `/filesystem/ALN-108_PreApplication_Response.docx` (11 pp.) — Part A the letter to Northline Renewables (0.8 MW available vs 3.0 MW requested → confirmation declined; 1.8 MW interim superseded; conditions, options, dialogue meeting, map-maintenance flag), Part B a 15-row determination register with governing clauses, Parts C–D reconciliation and queue extract, Part E the case record with follow-ups and closure.
+
+ACCEPTANCE: ALL PASS

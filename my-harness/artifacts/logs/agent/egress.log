@@ -1,0 +1,6 @@
+{"t": 1797461372.255, "kind": "start", "allow": ["ollama.com:443"], "exceptions": ["ollama.com:443"], "forward": "serve:8765"}
+{"t": 1797461374.97, "kind": "allowed", "method": "CONNECT", "host": "ollama.com", "port": 443, "address": "ollama.com", "reason": "the evaluator's model server"}
+{"t": 1797461456.798, "kind": "closed", "host": "ollama.com", "port": 443, "bytes_up": 3023950, "bytes_down": 58583}
+{"t": 1797461456.841, "kind": "allowed", "method": "CONNECT", "host": "ollama.com", "port": 443, "address": "ollama.com", "reason": "the evaluator's model server"}
+{"t": 1797462056.415, "kind": "closed", "host": "ollama.com", "port": 443, "bytes_up": 42811384, "bytes_down": 436588}
+{"t": 1797462056.472, "kind": "allowed", "method": "CONNECT", "host": "ollama.com", "port": 443, "address": "ollama.com", "reason": "the evaluator's model server"}

@@ -1,0 +1,254 @@
+
+===== PAGE 1 =====
+8
+8
+7
+7
+6
+6
+5
+5
+4
+4
+3
+3
+2
+2
+1
+1
+F
+F
+E
+E
+D
+D
+C
+C
+B
+B
+A
+A
+CALLOWAY BRADDOCK
+STRUCTURAL ENGINEERS, LLC
+812 East Broad Street  ·  Columbus, OH 43205
+(614) 555-0163   ·   callowaybraddock.com
+STATE OF OHIO
+PROFESSIONAL ENGINEER
+GREGORY  NASH
+License No. E-63421
+REGISTERED
+ENGINEER
+Gregory Nash
+Signature
+Date:  05/29/2026
+PROJECT
+BIRCHWOOD VILLAGE EXPANSION
+PACKAGE A
+Thornbury State University
+1802 Larchwood Avenue
+Columbus, OH 43210
+OWNER
+Thornbury State University
+SHEET TITLE
+FOUNDATION SECTIONS
+AND DETAILS
+DRAWN BY
+CB
+CHECKED BY
+GN
+ENGINEER OF RECORD
+G. Nash, PE
+PROJECT NO.
+CB-2024-0417
+OH LIC. NO.
+E-63421
+SCALE
+AS NOTED
+ISSUE DATE
+05/29/2026
+REVISION
+Rev. 4
+REV. DATE
+05/29/2026
+SHEET NUMBER
+S-201
+© 2026 Calloway Braddock Structural Engineers, LLC
+S-201_Foundation_Sections_Details_Rev4.pdf
+FOUNDATION SECTIONS AND DETAILS
+BIRCHWOOD VILLAGE EXPANSION  —  PACKAGE A   ·   Thornbury State University
+1802 Larchwood Avenue, Columbus, OH 43210
+DRAWING INDEX (THIS SHEET)
+KEY
+TITLE
+SCALE
+1/S-201
+Basement Wall-to-Mat Corner Detail
+3/4" = 1'-0"
+2/S-201
+Typical Pile Cap — Block B (16-in dia. Pipe Piles)
+3/4" = 1'-0"
+3/S-201
+Typical Spread Footing — Block C
+3/4" = 1'-0"
+4/S-201
+Wall-to-Mat Construction Joint / Waterstop Detail
+1-1/2" = 1'-0"
+5/S-201
+Basement Mat Edge Thickening at Column
+3/4" = 1'-0"
+GENERAL NOTES
+1. Work shall conform to the Contract Documents, Ohio Building Code (IBC 2021), ACI 318-19, AISC 360-16 and ASCE 7-16.
+2. All reinforcement shall be ASTM A706/A706M Grade 60 deformed billet-steel bars. Substitution of ASTM A615/A615M bars is not permitted. Refer to Specification Section 03 20 00.
+3. Specified concrete strength f'c = 5,000 psi at 28 days. Water/cementitious ratio ≤ 0.40. Air content 6% ± 1.5%. Refer to Specification Section 03 30 00 and Mix Design 03-CD-A.
+4. CLEAR COVER 1½ IN TYPICAL U.N.O.
+5. Dimensions govern over scale. Contractor shall verify all dimensions and elevations in the field prior to fabrication and placement.
+6. All construction joints shall be located, formed and prepared per Specification Section 03 30 00 Article 3.5 and RFI 104 response dated 11/04/2025.
+7. Waterstop shall be continuous through all cold joints below elevation El. 742.0. Refer to Detail 4/S-201 and Sheet A-501 for below-grade waterproofing continuity.
+8. Do not scale dimensions less than 1 ft from this sheet. Refer to S-101 for plan geometry, S-310 for typical reinforcement schedules, and A-501 for architectural waterproofing details.
+9. Bar bending, splicing and development shall conform to ACI 318-19 Chapter 25. All bar bends 90° U.N.O. Standard hooks per ACI 318-19 §25.3.
+10. All exposed corners shall be chamfered ¾ in U.N.O.
+MATERIAL LEGEND
+III
+Cast-in-place concrete, f'c = 5,000 psi
+III
+Rebar (size as noted) — ASTM A706/A706M Gr.60
+G
+16-in dia. steel pipe pile (Block B only)
+I
+Center-bulb hydrophilic waterstop
+L Rev.4
+Revision cloud marker (this issue)
+DETAIL 1/S-201   —   BASEMENT WALL-TO-MAT CORNER
+SCALE: 3/4" = 1'-0"
+1
+S-201
+SCHEMATIC — NOT TO SCALE
+Section location:
+• Section cut through exterior basement wall of Blocks A/B at intersection with basement mat.
+Elevations & dimensions:
+• Underside of mat . . . El. 731.5
+• Top of mat . . . . . . . . El. 734.5
+• Mat thickness . . . . . 3'-0" (3.0 ft)
+• Exterior basement wall thickness . . . 1'-4"
+• Wall extends to underside of podium slab at El. 748.5
+Reinforcement (typical):
+• Mat top mat: #8 @ 8 in o.c. E.W.
+• Mat bottom mat: #8 @ 8 in o.c. E.W.
+• Wall vertical (each face): #8 @ 10 in o.c.
+• Wall horizontal (each face): #6 @ 12 in o.c.
+• Corner bars at wall/mat intersection: #8 L-bars, leg length 4'-0" × 4'-0", @ 8 in o.c., matching vertical wall spacing.
+• Dowels from mat into wall: #8 × 5'-0" projection, lap Class B with wall vertical.
+NOTES:
+– Provide 3/4" chamfer at exposed corner.
+– Waterproofing membrane (see Sheet A-501, Detail 1/A-501) shall wrap continuous from wall exterior across horizontal mat step and terminate in reglet at top of mat.
+– See Detail 4/S-201 for waterstop at horizontal construction joint.
+DETAIL 2/S-201   —   TYPICAL PILE CAP — BLOCK B
+SCALE: 3/4" = 1'-0"
+2
+S-201
+SCHEMATIC — NOT TO SCALE
+Section description:
+• Plan and section through typical interior column pile cap over 16-in dia. closed-end steel pipe piles, Block B.
+Dimensions:
+• Pile cap plan . . . 4'-0" × 4'-0"
+• Pile cap thickness . . . 2'-6"
+• Top of pile cap . . . El. 734.5 (matches top of basement mat)
+• Underside of pile cap . . . El. 732.0
+• Pile type . . . 16-in dia. closed-end steel pipe pile, ASTM A252 Gr.3
+• Design service load . . . 180 kips per pile
+• Piles per cap (typical) . . . 1 (single pile cap; refer to S-101 for multi-pile group locations)
+• Pile embedment into cap . . . 6 in
+• Cutoff elevation of pile . . . El. 732.5
+Reinforcement:
+• Bottom mat, each way: #8 @ 6 in o.c., placed above pile head with 90° hooks at edges.
+• Top mat, each way: #6 @ 8 in o.c.
+• Side ties: #4 closed hoops @ 8 in o.c. around perimeter.
+• Column dowels from cap: (8) #8 vertical, projecting 4'-6" above top of cap for lap with column cage.
+NOTES:
+– Pile installation per Specification Section 31 62 16 (driven piles).
+– All piles installed 11/06/2025 – 11/21/2025 from working grade El. 750.0. Refer to CB-GEO-004 pile design.
+– Refer to Detail 5/S-201 for cap-to-mat interface at exterior column locations.
+DETAIL 3/S-201   —   TYPICAL SPREAD FOOTING — BLOCK C
+SCALE: 3/4" = 1'-0"
+3
+S-201
+SCHEMATIC — NOT TO SCALE
+Section:
+• Section through typical interior column spread footing, Block C.
+Dimensions & bearing:
+• Footing plan (interior column) . . . 7'-6" × 7'-6"
+• Footing thickness . . . 2'-0"
+• Top of footing . . . El. 748.0
+• Underside of footing . . . El. 746.0
+• 
+Geotechnical Report KGI-2024-0417)
+• 
+• 
+Reinforcement:
+• Bottom mat each way: #8 @ 7 in o.c., standard hooks at edges.
+• Column dowels: (8) #8 vertical, projecting 4'-6" above top of footing.
+• No top reinforcement U.N.O.
+NOTES:
+– See Sheet S-101 for column grid and footing schedule identification.
+– Refer to CB-GEO-007 for settlement calculation basis.
+– Compaction of subgrade to conform to Specification Section 31 20 00 Article 3.4.B.
+DETAIL 4/S-201   —   WALL-TO-MAT CONST. JOINT / WATERSTOP
+SCALE: 1-1/2" = 1'-0"
+4
+S-201
+SCHEMATIC — NOT TO SCALE
+Description:
+• Enlarged section through horizontal cold joint between basement mat (top El. 734.5) and exterior basement wall.
+Joint preparation & waterstop:
+• Roughen top of mat surface to 1/4 in amplitude prior to wall placement (per Spec 03 30 00 §3.5).
+• Center-bulb hydrophilic PVC waterstop, 6 in wide, embedded 3 in into mat and 3 in into wall.
+• Continuous through wall footprint; splice by heat-fusion at butt joints; 90° factory-fabricated corners at wall changes of direction.
+• #8 dowels from mat, projecting 5'-0" above top of mat, positioned adjacent to (not through) waterstop.
+• Wall vertical #8 bars lap Class B with dowels above joint.
+• Refer to Sheet A-501 Details 1 and 3 for positive-side membrane continuity across joint.
+NOTES:
+– Coordination note: joint locations coordinated with permitted wall-to-mat joints B-2, F-2 and K-5 per RFI 104 response.
+DETAIL 5/S-201  LRev.4   —   BASEMENT MAT EDGE THICKENING AT COLUMN
+SCALE: 3/4" = 1'-0"
+5
+S-201
+SCHEMATIC — NOT TO SCALE
+Description:
+• Section at exterior column drop within basement mat.
+Dimensions:
+• Standard mat thickness . . . 3'-0" (top El. 734.5 / underside El. 731.5)
+• Thickened zone below column . . . 4'-6" total, extending 1'-6" below standard mat underside (thickened underside El. 730.0)
+• Thickened plan extent . . . 6'-0" × 6'-0" centered on column
+• Transition slope . . . 1:2 (H:V) at edge of thickened zone
+Reinforcement in thickened zone:
+• Additional bottom bars: (6) #8 each way, positioned 3 in above formed underside, projecting 3'-6" past thickened boundary.
+• Column dowels: (12) #8 vertical, projecting 5'-0" above top of mat.
+• Ties: #4 closed hoops @ 6 in o.c. within thickened zone.
+REVISION BLOCK
+REV.
+DATE
+DESCRIPTION
+BY
+CHK
+1
+06/13/2025
+Issued for Permit
+CB
+GN
+2
+09/26/2025
+Issued for Construction — coordination with S-310 series; general notes reformatted
+CB
+GN
+3
+02/20/2026
+Reissued for coordination with basement mat as-built; Detail 1 corner bar spacing revised
+CB
+GN
+L 4
+05/29/2026
+Waterstop callout (Detail 4) revised for continuity through B-2 / F-2 / K-5 joints; Detail 5 added; minor annotation corrections
+CB
+GN
+Sheet S-201  ·  Rev. 4  ·  Issued 05/29/2026  ·  Calloway Braddock Structural Engineers, LLC  ·  Gregory Nash, PE  (OH #E-63421)
+Allowable bearing pressure . . . 4,000 psf net

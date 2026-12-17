@@ -1,0 +1,127 @@
+
+===== SHEET Cover (31x2) =====
+CB-GEO-004 — Block B Driven Pile Design — Capacity | 
+Calloway Braddock Structural Engineers, LLC — Sheet 1 of 4 | 
+Project & Calculation Identification | 
+Field | Value
+Project | Birchwood Village Expansion — Package A
+Owner | Thornbury State University
+Structural Engineer of Record | Calloway Braddock Structural Engineers, LLC
+Office | 812 East Broad Street, Columbus, OH 43205
+Calculation Number | CB-GEO-004
+Subject | Block B Driven Pile Design — Capacity
+Element | Block B foundation piles — closed-end pipe piles, 16-in diameter, 62 ft long, tipped in dense sand and gravel below El. 720.0
+Reference Drawings | S-201 Typical Foundation Details; S-101 Foundation Plan (Rev.4)
+Reference Reports | Geotechnical Investigation Report, Kelbrook Geotechnical KGI-2024-0417 Rev.2, 02/14/2025 (stratigraphy §6, unit weights §6, groundwater §7)
+Code Basis | AASHTO / FHWA static pile analysis practice; ASCE 7-16; Ohio Building Code (IBC 2021)
+Prepared By | M. Alderson, EIT
+Checked By | G. Nash, PE (OH PE #E-63421)
+Date | 08/22/2025
+Revision | 0 — Issued for Verification
+Sheet | 1 of 4
+Description of Work | 
+Static capacity determination for the Block B driven pile group. Piles are closed-end pipe piles, 16-in nominal outside diameter, 62 ft long, driven from the working grade at El. 750.0 to tip elevations between El. 686 and El. 690 within the dense sand-and-gravel aquifer (SW-GW) below El. 720.0. Capacity computed as the sum of end bearing on the pile tip and shaft resistance developed along the embedded length. Allowable capacity established by dividing the ultimate capacity by a factor of safety of 2.0 and compared against the design service load of 180 kips per pile stated on S-102. | 
+Professional Engineer Seal | 
+Sealed by Gregory Nash, PE — Ohio Professional Engineer License #E-63421 | 
+Seal impression and signature affixed on 08/22/2025 in ink on original hard copy — Calloway Braddock file 2025-BW-PA-GEO-004 | 
+Sign-Off | 
+Prepared | 08/22/2025 — M. Alderson, EIT
+Checked / Sealed | 08/22/2025 — Gregory Nash, PE, Calloway Braddock Structural Engineers, LLC
+
+===== SHEET INPUT (34x5) =====
+Sheet 2 — INPUT |  |  |  | 
+2.1  Pile Geometry and Configuration |  |  |  | 
+Parameter | Symbol | Value | Units | Notes
+Pile type | — | Closed-end pipe pile | — | Steel pipe, closed-end plate at tip
+Nominal outside diameter | D | 16-in | in | Circumference πD = 4.19 ft
+Perimeter | p | 4.19 | ft | For shaft resistance summation
+Cross-sectional tip area | Atip | 1.396 | ft² | π · D² / 4
+Pile length (driven) | L | 62 ft | ft | Working grade to tip
+Working grade at time of driving | El_wg | 750 | ft | Grade to be re-established after fill placement to design grade (fill placement planned 10/2025–11/2025)
+Tip elevation (design range) | El_tip | El. 686 to El. 690 | ft | Driven to firm set in SW-GW
+Total pile count, Block B | N | 48 | piles | Grid per S-101, Block B footprint
+2.2  Design Loads |  |  |  | 
+Parameter | Symbol | Value | Units | Notes
+Design service load per pile | Q_service | 180 kips | kips | Axial compression, per S-101 Foundation Plan Rev.4 pile-load schedule
+2.3  Stratigraphy (per KGI-2024-0417 Rev.2, Report §6) |  |  |  | 
+Stratum | Classification | Elevation Range (ft) | Total Unit Weight (pcf) | Notes
+1 — Upper sand | SP-SM medium-dense sand | El. 750.0 (working grade) down to El. 738.0 | 118 | Includes engineered fill placed to bring Block B to design grade
+2 — Compressible clay aquitard | CL, normally-consolidated, medium plasticity | El. 738.0 down to El. 720.0 (18 ft thick) | 120 | Low permeability; aquitard between upper phreatic surface and confined aquifer
+3 — Dense sand and gravel aquifer | SW-GW | El. 720.0 down to explored depth | 130 | Confined by overlying clay; pile bearing stratum
+2.4  Groundwater (per KGI-2024-0417 Rev.2, Report §7) |  |  |  | 
+Parameter | Symbol | Value | Units | Notes
+Design water table (upper sand) | GWT | El. 742.0 | ft | Shallow phreatic surface
+Confined piezometric head (SW-GW) | h_c | El. 738.0 | ft | Deep aquifer beneath clay
+2.5  Method |  |  |  | 
+End bearing in dense granular tip stratum computed using the Nq method (Meyerhof) with N-values calibrated to SPT refusal in the SW-GW. Shaft resistance summed as unit-side-friction × pile perimeter × interval length along the embedded pile shaft. |  |  |  | 
+Notes |  |  |  | 
+• Working grade at time of pile driving is El. 750.0; the 60 to 64 ft embedment span from El. 750.0 down to the tip elevation range El. 686–690 is available as skin contact along the pile shaft. |  |  |  | 
+• Unit weights carried from KGI-2024-0417 Rev.2 §6 and cross-checked against index/consolidation test summary. |  |  |  | 
+
+===== SHEET CAPACITY CALCULATION (46x5) =====
+Sheet 3 — CAPACITY CALCULATION |  |  |  | 
+3.1  End Bearing on Pile Tip — Nq Method |  |  |  | 
+Component | Symbol | Value | Units | Notes
+Tip elevation range | El_tip | El. 686 to El. 690 | ft | Within SW-GW dense sand and gravel
+Effective overburden at tip | σ'v,tip | 4366 | psf | σ'v at tip, computed with total γ above El. 742.0 and buoyant γ below (γ_w = 62.4 pcf): 8 ft×118 + 4 ft×55.6 + 18 ft×57.6 + (30 to 34) ft×67.6 = 4,231 to 4,502 psf; 4,366 psf used at mid-range tip (32 ft below El. 720.0)
+Bearing capacity factor (Meyerhof) | Nq | 68 | — | Dense sand and gravel, φ ≈ 38°
+Unit end bearing | q_b | 186 | ksf | q_b = min(σ'v,tip · Nq , q_l). σ'v,tip · Nq = 4,366 × 68 = 297 ksf; Meyerhof limiting unit end bearing q_l = 186 ksf for dense sand and gravel governs
+Tip area | Atip | 1.396 | ft² | π · D² / 4
+End bearing capacity | Qb | 260 kips | kips | Qb = q_b · Atip = 186 ksf × 1.396 ft² = 260 kips
+3.2  Shaft Resistance — Dense Sand and Gravel (El. 720.0 to Tip) |  |  |  | 
+Component | Symbol | Value | Units | Notes
+Interval | — | El. 720.0 to El. 686–690 | ft | ≈ 32 ft embedded in SW-GW
+K · tan δ (β-value) | β | 0.31 | — | Dense SW-GW, driven displacement pile, K · tan δ
+Average effective vertical stress in interval | σ'v,avg | 3260 | psf | Mid-depth of SW-GW embedment (El. ≈ 703 to 705): 944 + 222 + 1,037 + 15 ft×67.6 ≈ 3,260 psf
+Unit shaft resistance | f_s | 1.01 | ksf | f_s = β · σ'v,avg = 0.31 × 3,260 = 1,010 psf
+Shaft area in interval | A_s | 134 | ft² | p · Δz = 4.19 ft × 32 ft
+Shaft resistance in SW-GW | Qs,lower | 135 kips | kips | Qs,lower = f_s · A_s = 1.01 ksf × 134 ft² = 135 kips
+3.3  Shaft Resistance — Through Fill and Upper Clay (Working Grade El. 750.0 to El. 720.0) |  |  |  | 
+Component | Symbol | Value | Units | Notes
+Sub-interval A — Fill / upper sand | — | El. 750.0 to El. 738.0 | ft | 12 ft of engineered fill and SP-SM
+β-value, sub-interval A | βA | 0.3 | — | Loose-to-medium granular sand, K · tan δ
+σ'v,avg, sub-interval A | — | 660 | psf | Mid-depth of interval
+f_s, sub-interval A | — | 0.2 | ksf | β · σ'v,avg
+Shaft area, sub-interval A | — | 50 ft² | ft² | 4.19 ft × 12 ft
+Contribution, sub-interval A | Qs,A | 10 | kips | Qs,A = f_s · A_s = 0.2 ksf × 50 ft² = 10 kips
+Sub-interval B — CL clay | — | El. 738.0 to El. 720.0 | ft | 18 ft of normally-consolidated CL
+α-value (α-method), sub-interval B | α | 0.55 | — | Undrained side adhesion coefficient, CL
+Average undrained shear strength | s_u,avg | 1820 | psf | Mid-depth of CL layer, from KGI-2024-0417 Rev.2 consolidated-undrained series
+f_s, sub-interval B | — | 1 | ksf | f_s = α · s_u,avg = 0.55 × 1,820 = 1,000 psf
+Shaft area, sub-interval B | — | 75 ft² | ft² | 4.19 ft × 18 ft
+Contribution, sub-interval B | Qs,B | 75 | kips | Qs,B = f_s · A_s = 1.00 ksf × 75 ft² = 75 kips
+Total upper shaft contribution | Qs,upper | 85 | kips | Qs,A + Qs,B, carried into summation
+3.4  Ultimate Static Capacity — Summation |  |  |  | 
+Component | Symbol | Value | Units | Notes
+End bearing | Qb | 260 | kips | From §3.1
+Shaft, dense sand and gravel (below El. 720.0) | Qs,lower | 135 | kips | From §3.2
+Shaft, through fill and upper clay (El. 750.0 to El. 720.0) | Qs,upper | 85 | kips | From §3.3
+Ultimate axial capacity | Qult | 480 | kips | Qult = Qb + Qs,lower + Qs,upper
+Notes |  |  |  | 
+• Effective stresses computed above the design water table using total unit weights and below the water table using buoyant unit weights (γ_w = 62.4 pcf). |  |  |  | 
+• Primary consolidation of the CL aquitard under the planned net surcharge is anticipated to begin after fill placement (planned 10/2025) and is expected to continue well beyond the pile driving window; the α-method side adhesion above adopts the current undrained shear strength profile at mid-clay depth. |  |  |  | 
+
+===== SHEET SUMMARY (28x3) =====
+Sheet 4 — SUMMARY |  | 
+4.1  Capacity Summation |  | 
+Quantity | Expression | Value
+End bearing, Qb | from §3.1 | 260
+Shaft, dense sand and gravel, Qs,lower | from §3.2 | 135
+Shaft, through fill and upper clay, Qs,upper | from §3.3 | 85
+Ultimate axial capacity, Qult | Qb + Qs,lower + Qs,upper = 260 + 135 + 85 | 480
+4.2  Allowable Capacity |  | 
+Quantity | Expression | Value
+Factor of Safety | FS 2.0 | 2
+Allowable axial capacity per pile | Qall = Qult / FS = 480 / 2.0 | 240
+4.3  Demand vs Capacity |  | 
+Quantity | Expression | Value
+Design service load per pile | Q_service, per S-101 Foundation Plan Rev.4 | 180
+Allowable capacity per pile | Qall, from §4.2 | 240
+Utilization | Q_service / Qall = 180 / 240 | 0.75
+Result | Utilization ≤ 1.0 | ADEQUATE
+4.4  Summary Statement |  | 
+The Block B foundation piles — 48 closed-end pipe piles, 16-in diameter, 62 ft long, driven from working grade El. 750.0 to tip elevations between El. 686 and El. 690 in the dense sand-and-gravel stratum below El. 720.0 — develop an ultimate axial capacity of 480 kips per pile. Applying FS 2.0, the allowable axial capacity is 240 kips per pile against a design service load of 180 kips per pile (utilization 0.75). Result: ADEQUATE. |  | 
+Sign-Off |  | 
+Prepared by | M. Alderson, EIT — 08/22/2025 | 
+Checked by | Gregory Nash, PE (OH PE #E-63421) — Calloway Braddock Structural Engineers, LLC — 08/22/2025 | 
+Calc No. | CB-GEO-004 — Sheet 4 of 4 | 

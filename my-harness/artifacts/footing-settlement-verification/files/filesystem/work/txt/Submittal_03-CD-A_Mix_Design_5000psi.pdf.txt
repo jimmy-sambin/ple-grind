@@ -1,0 +1,598 @@
+
+===== PAGE 1 =====
+Submittal 03-CD-A — Concrete Mix Design (5,000 psi)
+Birchwood Village — Package A
+Rowan Bay Constructors, Inc. — Submittal 03-CD-A — Rev. 6
+Page 1
+SUBMITTAL TRANSMITTAL
+Rowan Bay Constructors, Inc.  ·  4400 Alum Creek Drive, Columbus, OH 43207
+Project:
+Birchwood Village — Package A
+Owner:
+Thornbury State University
+Site:
+1802 Larchwood Avenue, Columbus, OH 43210
+Submittal No.:
+03-CD-A
+Specification Section:
+03 30 00 — Cast-in-Place Concrete
+Article Reference:
+2.2 Concrete Mix Designs
+Description:
+Concrete Mix Design — Structural Mix, f'c = 5,000 psi at 28 days
+Revision:
+0 (Initial)
+Transmittal Routing
+Submitted by (Contractor)
+Rowan Bay Constructors, Inc.
+Contractor address
+4400 Alum Creek Drive, Columbus, OH 43207
+Prepared by
+Marcus Whitfield, Superintendent
+Date submitted
+04/15/2026
+Submitted to (EOR)
+Calloway Braddock Structural Engineers, LLC
+EOR address
+812 East Broad Street, Columbus, OH 43205
+Reviewer
+Gregory Nash, PE — Structural Engineer of Record
+Copy
+Thelbridge Project Management Services (Owner's Representative), 500
+South High Street, Suite 720, Columbus, OH 43215; Attn: Karen Tarbray
+(Materials/QA)
+Producer
+Haldenbrook Ready-Mix, LLC — 2775 Groveport Road, Columbus, OH
+43207
+Contents of Submittal
+1. Submittal transmittal cover (this sheet).
+2. Producer Mix Design Certificate — Haldenbrook Ready-Mix, LLC, Mix ID 03-CD-A.
+3. Historical trial-batch strength data (28-day cylinder history).
+4. Aggregate gradation data sheet (coarse and fine).
+5. Admixture data sheets (air-entraining, water-reducing / mid-range).
+6. Exposure class assignment table per ACI 318-19 Table 19.3.1.1.
+Contractor Certification
+The undersigned certifies that the submitted mix design has been reviewed and coordinated with the Contract
+Documents, that field and shop dimensions, quantities, catalog numbers, and similar data have been verified, and
+that the submittal conforms to the requirements of Specification Section 03 30 00 except as noted.
+Signed: Marcus Whitfield, Superintendent — Rowan Bay Constructors, Inc.
+Date: 04/15/2026
+
+===== PAGE 2 =====
+Submittal 03-CD-A — Concrete Mix Design (5,000 psi)
+Birchwood Village — Package A
+Rowan Bay Constructors, Inc. — Submittal 03-CD-A — Rev. 6
+Page 2
+Reviewer's Action Stamp
+CALLOWAY BRADDOCK STRUCTURAL ENGINEERS, LLC
+812 East Broad Street, Columbus, OH 43205
+REVIEW ACTION — check one:
+[ X ] REVIEWED — NO EXCEPTION TAKEN
+[   ] REVIEWED — MAKE CORRECTIONS NOTED
+[   ] REVISE AND RESUBMIT
+[   ] REJECTED
+[   ] FOR INFORMATION ONLY
+PROFESSIONAL SEAL
+GREGORY  NASH
+STATE OF OHIO
+PROFESSIONAL ENGINEER
+E-63421
+( signature )
+Review is only for conformance with the design concept of the Project and general compliance with the Contract Documents.
+The Contractor remains responsible for confirming and correlating all quantities and dimensions, selecting fabrication
+processes and construction means, techniques, sequences, and procedures, and for coordinating the Work with that of all
+other trades.
+By:
+Gregory Nash, PE
+Title:
+Structural Engineer of Record
+Date:
+04/22/2026
+Reviewer Notes:
+• Overdesign per ACI 301 §4.2.3.3 demonstrated by producer's historical record (see Section 3 below).
+• Exposure class assignment concurred: F2/S0/W1/C2 governs perimeter/earth-contact placements;
+F0/S0/W0/C1 permitted for interior placements protected from moisture and freezing.
+• Aggregate source and admixture types acceptable. No substitutions permitted without resubmittal.
+• Field acceptance testing shall follow Spec 03 30 00 Article 3.7 (ACI 318-19 §26.12.3.1). Testing frequency: one
+test per day's placement, per 150 cy, and per 5,000 sq ft of slab.
+
+===== PAGE 3 =====
+Submittal 03-CD-A — Concrete Mix Design (5,000 psi)
+Birchwood Village — Package A
+Rowan Bay Constructors, Inc. — Submittal 03-CD-A — Rev. 6
+Page 3
+2. PRODUCER MIX DESIGN CERTIFICATE
+Haldenbrook Ready-Mix, LLC
+2775 Groveport Road, Columbus, OH 43207
+(614) 555-0261  ·  haldenbrookreadymix.com
+Mix Design Certificate
+Mix Identification No.:
+03-CD-A
+Prepared for:
+Rowan Bay Constructors, Inc. — Birchwood Village Package A
+Date of issue:
+04/10/2026
+Plant of record:
+Haldenbrook South Columbus Plant, Groveport Road
+Design authority:
+Elias P. Draymond, Quality Control Manager, Haldenbrook Ready-Mix, LLC
+(ACI Concrete Quality Technical Manager, Cert. No. 01185423)
+Property
+Specified value
+Specified compressive strength, f'c (28 days)
+5,000 psi
+Maximum water-to-cementitious ratio (w/cm)
+0.40
+Cementitious material
+Type I/II portland cement with 20% slag cement
+replacement (Grade 100 or Grade 120)
+Nominal maximum coarse aggregate size
+3/4 in (No. 57 stone)
+Air content
+6 ± 1.5% by volume
+Target slump at point of placement
+5 ± 1 in (mid-range water-reducer permitted)
+Unit weight (design)
+145 pcf (nominal, normal weight)
+2.2 Constituent Proportions (per cubic yard, SSD basis)
+Constituent
+Source / Class
+Weight (lb/cy)
+Volume (cf/cy)
+Portland cement
+ASTM C150 Type I/II — Lonebrook Cement
+Co.
+470
+2.39
+Slag cement (GGBFS, Grade
+100)
+ASTM C989 — Lonebrook Cement Co.
+118
+0.67
+Total cementitious
+588
+3.06
+Coarse aggregate
+ASTM C33 No. 57, crushed limestone —
+Marysville Quarry
+1,838
+10.83
+Fine aggregate
+ASTM C33 natural sand — Big Darby Bar
+1,275
+7.72
+Water (batch, net)
+Municipal, Columbus DPU
+235
+3.77
+Air (entrained)
+—
+—
+1.62 (6.0%)
+Air-entraining admixture
+ASTM C260 — Chembrook AEA-90
+5.9 fl oz
+—
+Water-reducer (mid-range)
+ASTM C494 Type A/F — Chembrook MR-330
+41.2 fl oz
+—
+TOTAL
+≈ 3,936
+27.00
+Computed w/cm = 235 / 588 = 0.40 (meets specified maximum)
+2.1 Design Requirements (from Spec 03 30 00)
+
+===== PAGE 4 =====
+Submittal 03-CD-A — Concrete Mix Design (5,000 psi)
+Birchwood Village — Package A
+Rowan Bay Constructors, Inc. — Submittal 03-CD-A — Rev. 6
+Page 4
+Slag replacement = 118 / 588 = 20.1% by mass (meets "20% slag" replacement)
+Air content, design = 6.0% (within 6 ± 1.5%)
+2.3 Fresh Property Targets
+Property
+Target
+Method
+Slump
+5 ± 1 in
+ASTM C143
+Air
+6 ± 1.5%
+ASTM C231 (pressure)
+Concrete temperature (delivery)
+50–90 °F
+ASTM C1064
+Unit weight
+143–147 pcf
+ASTM C138
+Producer's signed statement: The materials, proportions, and admixtures identified above are those to be used in
+production of concrete Mix 03-CD-A for the referenced Project. No substitution shall be made without written
+resubmittal.
+Signed: Elias P. Draymond — QC Manager, Haldenbrook Ready-Mix, LLC — 04/10/2026
+3. HISTORICAL TRIAL-BATCH DATA (ACI 301 §4.2.3.3)
+Producer historical record for the same mix proportions produced at the Haldenbrook South Columbus Plant, 28-day
+standard-cured cylinders per ASTM C31/C39, prior twelve-month window (04/2025–03/2026).
+3.1 Statistical Summary
+Parameter
+Value
+Number of consecutive strength tests, n
+34
+Test period
+04/07/2025 through 03/28/2026
+Average 28-day strength
+5,412 psi
+Range of 28-day averages
+5,300 – 5,500 psi (interquartile)
+Sample standard deviation, s
+380 psi
+Coefficient of variation
+7.0%
+Modification factor for n = 34 (ACI 301 Table 4.2.3.3a)
+1.00
+Modified sample standard deviation, s_modified
+380 psi
+3.2 Required Average Strength (f'cr) — ACI 318-19 §26.4.3.1
+For f'c > 5,000 psi is not applicable; for f'c ≤ 5,000 psi, the greater of:
+• f'cr = f'c + 1.34·s = 5,000 + 1.34·(380) = 5,509 psi
+• f'cr = f'c + 2.33·s − 500 = 5,000 + 2.33·(380) − 500 = 5,385 psi
+Required f'cr = 5,509 psi.
+Producer's historical average = 5,412 psi. Producer commits to targeting the mix to produce an average not less
+than 5,509 psi through cement/slag ratio adjustment within the proportions listed in Section 2.2 (cementitious total
+held constant; w/cm held at 0.40 maximum). Overdesign satisfied.
+3.3 Selected Historical Batch Log (Excerpt)
+
+===== PAGE 5 =====
+Submittal 03-CD-A — Concrete Mix Design (5,000 psi)
+Birchwood Village — Package A
+Rowan Bay Constructors, Inc. — Submittal 03-CD-A — Rev. 6
+Page 5
+Batch date
+Ticket
+Plant
+Slump
+(in)
+Air (%)
+7-day (psi)
+28-day avg
+(psi)
+04/07/2025
+220041
+South Columbus
+5.25
+6.2
+3,610
+5,340
+05/16/2025
+222187
+South Columbus
+4.75
+5.8
+3,720
+5,410
+06/22/2025
+224406
+South Columbus
+5.00
+6.4
+3,660
+5,380
+07/28/2025
+226815
+South Columbus
+5.50
+6.0
+3,810
+5,500
+09/03/2025
+229402
+South Columbus
+5.00
+6.5
+3,590
+5,310
+10/11/2025
+231998
+South Columbus
+5.25
+6.1
+3,780
+5,470
+11/17/2025
+234620
+South Columbus
+4.75
+5.9
+3,700
+5,390
+12/09/2025
+236284
+South Columbus
+5.00
+6.3
+3,650
+5,360
+01/22/2026
+239110
+South Columbus
+5.25
+6.0
+3,730
+5,420
+02/26/2026
+241865
+South Columbus
+5.50
+6.2
+3,770
+5,450
+03/28/2026
+244077
+South Columbus
+5.00
+6.4
+3,690
+5,400
+(Full 34-test record on file at plant; monthly rolling averages available on request.)
+Producer's certification of historical record: Elias P. Draymond, QC Manager, 04/10/2026.
+4. AGGREGATE DATA
+4.1 Coarse Aggregate — ASTM C33 No. 57, Crushed Limestone
+Source: Marysville Quarry, Union County, OH
+Producer: Ohio Aggregates Corp. — Marysville Operation
+Ledge: Columbus Limestone, upper bench
+Property
+Result
+Method
+Requirement
+Bulk specific gravity (SSD)
+2.68
+ASTM C127
+Report
+Absorption
+0.5%
+ASTM C127
+≤ 2.0%
+Dry-rodded unit weight
+98.6 pcf
+ASTM C29
+Report
+L.A. abrasion loss
+26%
+ASTM C131
+≤ 40%
+Soundness (5 cycles, MgSO4)
+4.1%
+ASTM C88
+≤ 12%
+Deleterious substances
+0.6%
+ASTM C33
+≤ 5%
+Sieve Analysis — No. 57
+Sieve
+% Passing (result)
+ASTM C33 No. 57 limit
+1½ in
+100
+100
+1 in
+96
+95–100
+½ in
+44
+25–60
+No. 4
+4
+0–10
+No. 8
+1
+0–5
+
+===== PAGE 6 =====
+Submittal 03-CD-A — Concrete Mix Design (5,000 psi)
+Birchwood Village — Package A
+Rowan Bay Constructors, Inc. — Submittal 03-CD-A — Rev. 6
+Page 6
+Nominal maximum size 3/4 in (governing size per Spec) — meets ¾ in coarse aggregate requirement.
+4.2 Fine Aggregate — ASTM C33 Natural Sand
+Source: Big Darby Bar, Madison County, OH
+Producer: Ohio Aggregates Corp. — Big Darby Operation
+Property
+Result
+Method
+Requirement
+Bulk specific gravity (SSD)
+2.63
+ASTM C128
+Report
+Absorption
+1.2%
+ASTM C128
+≤ 3.0%
+Fineness modulus
+2.71
+ASTM C136
+2.3 – 3.1
+Material finer than No. 200
+1.2%
+ASTM C117
+≤ 3.0%
+Organic impurities
+Plate 1
+ASTM C40
+≤ Plate 3
+Sieve Analysis — Fine Aggregate
+Sieve
+% Passing (result)
+ASTM C33 limit
+3/8 in
+100
+100
+No. 4
+98
+95–100
+No. 8
+86
+80–100
+No. 16
+68
+50–85
+No. 30
+42
+25–60
+No. 50
+15
+5–30
+No. 100
+3
+0–10
+5. ADMIXTURE DATA SHEETS
+5.1 Air-Entraining Admixture
+• Product: Chembrook AEA-90
+• Manufacturer: Chembrook Chemicals, Inc.
+• Type / Standard: ASTM C260, vinsol-resin based, ready-to-use liquid
+• Recommended dosage: 0.5 – 3.0 fl oz per 100 lb cementitious
+• Mix 03-CD-A dosage: 1.0 fl oz / 100 lb cwt = 5.9 fl oz / cy (plant may adjust ±25% to hold 6.0% air)
+• Compatibility: Confirmed compatible with Chembrook MR-330 in trial batching 04/07/2025
+Manufacturer data sheet (rev. 03/2024) attached — freeze-thaw performance per ASTM C666 shows durability factor
+96% at 300 cycles when incorporated in mix meeting w/cm ≤ 0.40 and air content 6 ± 1.5% (F2 exposure).
+5.2 Water-Reducing Admixture (Mid-Range)
+• Product: Chembrook MR-330
+• Manufacturer: Chembrook Chemicals, Inc.
+• Type / Standard: ASTM C494 Type A and Type F (dual classification), polycarboxylate-based
+• Recommended dosage: 3 – 10 fl oz per 100 lb cementitious
+• Mix 03-CD-A dosage: 7.0 fl oz / 100 lb cwt = 41.2 fl oz / cy
+
+===== PAGE 7 =====
+Submittal 03-CD-A — Concrete Mix Design (5,000 psi)
+Birchwood Village — Package A
+Rowan Bay Constructors, Inc. — Submittal 03-CD-A — Rev. 6
+Page 7
+• Function: Water reduction 8–12%; produces 5 ± 1 in slump at w/cm 0.40 without exceeding batch water
+• No calcium chloride, no added chloride ions: ≤ 0.05% Cl- by mass of admixture (mill certificate attached)
+Manufacturer data sheet (rev. 09/2024) attached.
+5.3 Chloride Ion Content (Design Check)
+Constituent
+Contribution (lb Cl- / cy)
+Cement (Type I/II, 470 lb @ 0.006% Cl-)
+0.028
+Slag cement (118 lb @ 0.004% Cl-)
+0.005
+Fine aggregate (1,275 lb @ 0.002% Cl-)
+0.026
+Coarse aggregate (1,838 lb @ 0.002% Cl-)
+0.037
+Mix water (235 lb @ 30 ppm)
+0.007
+Admixtures
+negligible
+Total water-soluble Cl-
+≈ 0.103 lb/cy
+Percent by mass of cementitious = 0.103 / 588 = 0.018%.
+ACI 318-19 Table 19.3.2.1 limit for exposure class C2 (reinforced, non-prestressed) = 0.15%. Complies.
+6. EXPOSURE CLASS ASSIGNMENT
+Per ACI 318-19 Table 19.3.1.1 as applied to the Package A structural concrete governed by this mix.
+6.1 Exposure Categories and Placements
+Category
+Definition
+Class
+assigned
+Placements covered
+F — Freezing and
+thawing
+Members in earth contact / exterior
+exposure subject to freeze-thaw
+cycles in a moist condition
+F2
+Exterior basement walls,
+retaining walls, mat pours
+exposed to weather during
+construction, foundation walls,
+exterior grade beams
+S — Sulfate
+Water-soluble sulfate (SO4) in soil
+≤ 0.10% and in water ≤ 150 ppm
+(per Kelbrook Report KGI-2024-0417)
+S0
+All placements
+W — In contact with
+water
+Concrete in contact with water,
+permeability not required
+W1
+Foundation walls, exterior slabs
+on grade in contact with soil
+moisture
+C — Corrosion of
+reinforcement
+Members exposed to moisture and
+an external source of chlorides is
+not present, but corrosion
+protection is warranted for
+earth/weather contact
+C2
+Exterior basement walls,
+retaining walls, foundation mat,
+exterior grade beams
+Governing exposure combination for earth-contact / exterior placements: F2 / S0 / W1 / C2.
+6.2 Interior Placements
+
+===== PAGE 8 =====
+Submittal 03-CD-A — Concrete Mix Design (5,000 psi)
+Birchwood Village — Package A
+Rowan Bay Constructors, Inc. — Submittal 03-CD-A — Rev. 6
+Page 8
+Category
+Class assigned
+Freezing and thawing (F)
+F0
+Sulfate (S)
+S0
+In contact with water (W)
+W0
+Corrosion protection (C)
+C1
+Governing exposure combination for interior, dry, protected placements: F0 / S0 / W0 / C1.
+6.3 Mix Compliance with Assigned Exposure Requirements
+Requirement
+ACI 318-19 threshold (F2/S0/W1/C2)
+Mix 03-CD-A
+Max w/cm
+0.45 (F2), 0.50 (W1), 0.40 (C2 governs)
+0.40 
+Min f'c
+4,500 psi (F2), 4,000 psi (W1), 5,000 psi
+(C2 governs)
+5,000 psi 
+Air content, ¾ in aggregate, F2
+exposure (Table 19.3.3.1)
+6.0% ± 1.5%
+6 ± 1.5% 
+Cementitious materials (Table
+26.4.2.2)
+Portland with SCM permitted; slag ≤ 50%
+(Table 26.4.2.2(b)) for F2
+Type I/II + 20% slag 
+Max water-soluble Cl- by mass of
+cementitious
+0.15% (C2)
+0.017% 
+Cementitious materials air-entraining
+requirement for F2
+Required
+AEA present 
+Mix 03-CD-A is submitted for use in both the interior (F0/S0/W0/C1) and the earth-contact/exterior (F2/S0/W1/C2)
+placements shown on the Drawings and is designed to the more restrictive envelope.
+6.4 Field Acceptance Sampling and Testing (Reference)
+• Sampling: ASTM C172. One strength test = average of at least two 6×12 in cylinders (or three 4×8 in cylinders)
+tested at 28 days from the same sample. Early-age (7-day) breaks are informational only.
+• Frequency: one strength test per day's placement of Mix 03-CD-A, per 150 cy, and per 5,000 sq ft (Spec 03
+30 00 Article 3.7).
+• Acceptance: ACI 318-19 §26.12.3.1 — every arithmetic average of any three consecutive strength tests ≥ f'c
+(5,000 psi); AND no individual strength test falls below f'c by more than 500 psi (i.e., ≥ 4,500 psi).
+• Fresh property acceptance: slump 5 ± 1 in; air 6 ± 1.5%; temperature 50–90 °F.
+End of Submittal 03-CD-A
+Producer: Haldenbrook Ready-Mix, LLC — Elias P. Draymond, QC Manager — 04/10/2026
+Contractor: Rowan Bay Constructors, Inc. — Marcus Whitfield, Superintendent — 04/15/2026
+Reviewer (EOR): Calloway Braddock Structural Engineers, LLC — Gregory Nash, PE — REVIEWED — NO
+EXCEPTION TAKEN — 04/22/2026 — OH PE #E-63421

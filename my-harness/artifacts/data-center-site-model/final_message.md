@@ -1,0 +1,1 @@
+I'll start by inventorying the workspace and reading the key files.

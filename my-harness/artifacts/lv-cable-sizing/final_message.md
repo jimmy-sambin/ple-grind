@@ -1,0 +1,13 @@
+Acceptance protocol executed against the package on disk, including a clean-room rebuild (all five deliverables deleted and regenerated from the calculation engine alone).
+
+**1) COST — PASS.** The task states no cost cap (only that the installed cost of the conductor package be minimised, EDS‑26 §8). Recomputing the cost straight from `wire_schedule.csv` at the project unit prices — independent of the ledger — gives **149,851.95 USD**, identical to `total_usd` on the front sheet and to the ledger total: conductor+EGC 98,590.05 gross, campus quantity break −5,915.40 (6 % split correctly into 4,518.68 material and 1,396.72 labour), terminations 9,461.70, interior rigid steel conduit 47,715.60. Material 97,276.16 + labour 52,575.78 reproduce from the schedule. For reference the same topology in all copper would cost 204,209.86 USD (+36.3 %), so the minimisation requirement is met; nothing needed revising.
+
+**2) AGREEMENT — PASS (after two fixes).** `run_all.py` was re-run from scratch and produced a **byte-identical `results.json`** (md5 verified), then all three builders regenerated every sheet from it; every one of the 27 columns of all 32 rows matches the engine output cell by cell. Ampacity, drop_v, vd_pct, R, X and the cumulative sums re-derive from the physics engine; the duct assignment, front-sheet parameters and DXF values agree with the engine. Two genuine defects were found and fixed:
+- the *governing_constraint* text was being composed inside the sheet builder, so it was not engine-regenerable — it now comes from `calc_engine.governing_text()` and is stored in the engine output;
+- the E‑621 header used upper-case abbreviations — it now carries the exact CSV column names in the same order.
+
+**3) DELIVERABLES — PASS.** The archive holds exactly the five files at the top level (51,930 bytes), integrity verified: `wire_schedule.csv` (27 exact columns, 32 rows), `E-621_wire_schedule.dxf` (title block naming P‑4210 and E‑621, abbreviation list, 32 circuit lines), `calc_book.xlsx` (exactly `front_sheet`, `duct_assignment`, `cost_ledger` with the exact headers, all 17 required parameters, rejected resistivity in its own row, numbers stored as numbers), `design_basis.md` (opens with the fenced JSON block carrying every required key and reconciling to the ledger), `constraint_register.xlsx` (105 single-requirement rows, exact 9-column header, HARD/SOFT only).
+
+63 checks, 0 failures.
+
+ACCEPTANCE: ALL PASS

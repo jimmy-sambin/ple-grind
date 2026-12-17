@@ -1,0 +1,328 @@
+
+===== PAGE 1 =====
+09 21 16 - Page 1
+Gypsum Board and Masonry Partition Assemblies
+SECTION 09 21 16
+GYPSUM BOARD AND MASONRY PARTITION ASSEMBLIES
+Project: Birchwood Village Expansion — Package A
+Thornbury State University, 1802 Larchwood Avenue, Columbus, OH 43210
+Architect of Record: Keil & Draycott Architects, LLC
+225 North Fourth Street, Columbus, OH 43215
+Rev.
+Date
+Description
+Prepared
+Checked
+0
+06/12/2025
+Initial issue for permit and bid
+RKD
+JMB
+1
+10/09/2025
+Coordination with Structural (S-310 podium framing); tile substrate
+revision.
+RKD
+JMB
+Rev.2
+02/20/2026
+Article 3.3 added — Structural Deflection Criterion for supporting
+slab; Article 1.6 references updated; Article 1.5 submittal list revised.
+RKD
+JMB
+Issued: 02/20/2026 by Keil & Draycott Architects, LLC.
+PART 1 — GENERAL
+1.1   SUMMARY
+A.  Section Includes:
+1.  Non-load-bearing interior gypsum board partition assemblies with cold-formed steel framing.
+2.  Concrete masonry unit (CMU) partition assemblies, both full-height and partial-height, at
+corridors, service cores, refuse rooms, mechanical enclosures, and demising walls indicated
+on the Architectural Drawings.
+3.  Ceramic wall-tile substrate preparation on gypsum board (cementitious backer units and
+glass-mat water-resistant board) and on CMU.
+4.  Acoustical sealants, control joints, expansion joints, and head-of-wall deflection-track
+assemblies.
+B.  Related Requirements:
+1.  Section 03 30 00 — Cast-in-Place Concrete: podium slab and supporting framing.
+2.  Section 03 20 00 — Concrete Reinforcing.
+3.  Section 04 22 00 — Concrete Unit Masonry.
+4.  Section 09 29 00 — Gypsum Board: Non-partition applications (ceilings, soffits, shaft-wall).
+5.  Section 09 30 13 — Ceramic Tiling.
+6.  Structural Drawings, Sheet S-310 (podium framing) — for slab clear-span dimension
+referenced under Article 1.6.
+1.2   REFERENCES
+A.  American Concrete Institute:
+1.  ACI 318-19, “Building Code Requirements for Structural Concrete and Commentary” —
+including Table 24.2.2, Maximum permissible calculated deflections.
+B.  ASTM International:
+1.  ASTM C36 / C36M — Gypsum Wallboard.
+2.  ASTM C645 — Nonstructural Steel Framing Members.
+
+===== PAGE 2 =====
+09 21 16 - Page 2
+Gypsum Board and Masonry Partition Assemblies
+3.  ASTM C754 — Installation of Steel Framing Members to Receive Screw-Attached Gypsum
+Panel Products.
+4.  ASTM C840 — Application and Finishing of Gypsum Board.
+5.  ASTM C1178 / C1178M — Glass Mat Water-Resistant Gypsum Backing Panel.
+6.  ASTM C1325 — Non-Asbestos Fiber-Mat Reinforced Cementitious Backer Units.
+7.  ASTM C90 — Loadbearing Concrete Masonry Units.
+8.  ASTM C270 — Mortar for Unit Masonry.
+9.  ASTM E90 / E413 — Airborne Sound Transmission and Rated Sound Insulation.
+10.  ASTM E119 — Fire Tests of Building Construction and Assemblies.
+C.  Gypsum Association:
+1.  GA-216 — Application and Finishing of Gypsum Panel Products.
+2.  GA-600 — Fire Resistance and Sound Control Design Manual.
+D.  Tile Council of North America (TCNA) Handbook — current edition at the date of construction.
+1.3   ADMINISTRATIVE REQUIREMENTS
+A.  Coordinate location of head-of-wall deflection tracks with the structural slab-edge and beam depths
+shown on Sheet S-310.
+B.  Coordinate CMU partition layout with mechanical, electrical, and plumbing chases prior to first
+course.
+C.  Do not begin partition erection over the podium framing until the supporting slab has attained the
+strength required by Section 03 30 00 and shoring / reshoring below has been released by the
+Contractor’s engineer.
+1.4   DEFINITIONS
+A.  Brittle finishes: For the purposes of this Section, finishes that are damaged by supporting-member
+deflection, including ceramic wall tile, stone tile, thin-set porcelain tile, and mortar-set unit masonry
+partitions rising to the underside of the supporting framing.
+B.  Post-attachment deflection: That portion of the total immediate-plus-time-dependent deflection of a
+supporting flexural member occurring after attachment of the partition, as defined by ACI 318-19
+Table 24.2.2, footnote for members supporting or attached to nonstructural elements likely to be
+damaged by large deflections.
+C.  Full-height partition: A partition that rises to the underside of the supporting structural framing
+above and is anchored to it through a deflection head-of-wall assembly.
+1.5   SUBMITTALS
+A.  Product Data: Submit manufacturer’s product data for each material specified, including:
+1.  Gypsum panel products, backer board, and cementitious backer units.
+2.  Cold-formed steel framing members (studs, runners, deflection tracks).
+3.  CMU units, mortar, and reinforcing accessories.
+4.  Fasteners, adhesives, joint tape, joint compound.
+5.  Acoustical sealant and firestopping.
+B.  Shop Drawings:
+1.  Partition-type schedule cross-referenced to Architectural Drawings.
+
+===== PAGE 3 =====
+09 21 16 - Page 3
+Gypsum Board and Masonry Partition Assemblies
+2.  Head-of-wall and base-of-wall details for each partition type, showing deflection allowance
+and slip-track engagement.
+3.  Control-joint and expansion-joint layouts.
+4.  CMU coursing elevations at each partition type.
+C.  Assembly Ratings: Submit UL, GA-600, or independent-laboratory listings for each fire-rated and
+each sound-rated assembly.
+D.  Sustainable Design Submittals: Environmental Product Declarations (EPDs) and recycled-content
+documentation for each gypsum, steel, and CMU product.
+E.  Field Quality-Control Submittals: Provide qualifications of the installer (Article 1.7) and
+manufacturer’s letter of certification for the tile-substrate assembly.
+F.  Coordination Submittal — Supporting Slab Deflection: Prior to commencement of partition
+installation over the podium framing, the Contractor shall obtain from the Structural Engineer of
+Record a written statement of the calculated immediate-plus-time-dependent post-attachment
+deflection of the supporting slab, together with the value used for the long-term multiplier and the
+reinforcement arrangement assumed. This statement shall be transmitted for the record together
+with Thelbridge’s written verification of the podium-slab serviceability check. Partition installation
+shall not proceed over any bay for which this statement has not been received.
+1.6   SUPPORTING STRUCTURE — REFERENCE INFORMATION
+A.  The partition assemblies specified in this Section are supported by the concrete podium framing
+shown on the Structural Drawings.
+B.  Governing clear span of the podium slab under the partitions covered by this Section: 26 ft 0 in (312
+in), per Sheet S-310.
+C.  Reinforcement arrangement of the supporting slab as detailed on Sheet S-310 is a single layer of
+bottom flexural reinforcement; no compression reinforcement is provided in the positive-moment
+region.
+D.  The deflection criterion of Article 3.3 applies to the full length of every podium bay supporting a
+partition described in this Section.
+1.7   QUALITY ASSURANCE
+A.  Installer Qualifications: A firm with not less than five (5) years of successful experience in the
+installation of gypsum board and CMU partitions of scope and complexity comparable to that of the
+Work of this Section, and employing tile-setters certified by the Ceramic Tile Education Foundation
+for the tile-substrate assemblies.
+B.  Manufacturer Qualifications: A single manufacturer for each of the gypsum panel line, the
+cold-formed steel framing line, and the CMU product line, regularly engaged in the production of
+the specified materials for not less than five (5) years.
+C.  Source Limitations: Obtain each type of gypsum board, backer board, cementitious backer unit, and
+steel framing from a single source and a single manufacturer for each.
+D.  Fire-Test-Response Characteristics: Assemblies shall be identical to those tested for fire resistance
+in accordance with ASTM E119 by a nationally recognized testing agency and listed in the current
+UL Fire Resistance Directory or an equivalent, or shall be listed in GA-600.
+E.  Sound-Transmission Characteristics: Assemblies shall be identical to those tested for sound
+transmission by an NVLAP-accredited laboratory in accordance with ASTM E90 and rated in
+accordance with ASTM E413.
+F.  Mock-Ups:
+
+===== PAGE 4 =====
+09 21 16 - Page 4
+Gypsum Board and Masonry Partition Assemblies
+1.  Provide a full-scale mock-up of one (1) representative gypsum-board partition with
+ceramic-tile substrate and one (1) representative CMU partition, at a location on the Project
+acceptable to the Architect.
+2.  Mock-ups shall demonstrate the head-of-wall deflection assembly, the control-joint spacing,
+and the tile-substrate transitions.
+3.  Mock-ups shall be reviewed and, if accepted, may remain as part of the Work.
+G.  Structural Serviceability Verification: No partition covered by this Section shall be installed over
+the podium framing until the Structural Engineer of Record has confirmed, and the Owner’s
+Representative has verified, that the supporting slab satisfies the deflection criterion stated in
+Article 3.3. This is a hold-point.
+1.8   DELIVERY, STORAGE, AND HANDLING
+A.  Deliver materials in original, unopened packages bearing the manufacturer’s name, product
+identification, and applicable specification designation.
+B.  Store gypsum panels flat and off the ground, protected from weather, condensation, and direct
+sunlight. Do not store panels on unfinished slabs subject to moisture from below.
+C.  Store CMU units off the ground on pallets and covered to shed water. Do not use frozen or ice-coated
+units.
+1.9   FIELD CONDITIONS
+A.  Environmental Limitations:
+1.  Maintain ambient temperatures between 55 °F and 80 °F for a minimum of 48 hours before,
+during, and after installation of gypsum board and joint treatment.
+2.  Do not install CMU when ambient temperature is below 40 °F unless heated protection is
+provided in accordance with Section 04 22 00.
+B.  Ventilation: Provide continuous ventilation during and after installation of gypsum board and joint
+treatment sufficient to dry joint compounds without condensation.
+PART 2 — PRODUCTS
+2.1   GYPSUM PANEL PRODUCTS
+A.  Interior Gypsum Board (Type X): ASTM C1396 / C1396M; 5/8 in thickness; Type X
+fire-resistance-rated core; tapered long edges. Manufacturer: as accepted from the Product Data
+submittal. Acceptable products: standard Type X panels of the accepted manufacturer.
+B.  Water-Resistant Backer Board (Glass-Mat): ASTM C1178 / C1178M; 5/8 in thickness; glass-mat
+facings both sides; moisture- and mold-resistant core. For use as substrate for wet-area
+gypsum-board partitions supporting ceramic wall tile.
+C.  Cementitious Backer Unit (CBU): ASTM C1325 Type A; 1/2 in thickness for wall applications;
+alkali-resistant glass-fiber mesh reinforcement. For use as substrate for ceramic wall tile in wet and
+semi-wet areas.
+D.  Abuse-Resistant Board: 5/8 in Type X abuse-resistant gypsum panel per ASTM C1629 Level 2 or
+greater, for corridors and refuse rooms as scheduled.
+2.2   STEEL FRAMING FOR GYPSUM-BOARD PARTITIONS
+A.  Non-Structural Studs and Runners: ASTM C645; galvanized steel; 3-5/8 in and 6 in flange widths
+as scheduled; minimum 25-gauge base metal thickness for non-rated partitions; minimum 20-gauge
+for tile-substrate partitions and rated assemblies.
+
+===== PAGE 5 =====
+09 21 16 - Page 5
+Gypsum Board and Masonry Partition Assemblies
+B.  Deflection Head-of-Wall Track: Manufacturer’s slotted or telescoping slip-track assembly,
+engineered for a minimum vertical deflection allowance of 3/4 in without compromising the fire
+and sound rating of the assembly.
+C.  Furring Channels, Hat Channels, and Resilient Channels: ASTM C645 or manufacturer’s
+proprietary sections, as required for the scheduled assembly.
+D.  Fasteners: Self-drilling, self-tapping steel screws in accordance with ASTM C1002 or ASTM C954,
+of length and thread appropriate to the substrate.
+2.3   CONCRETE MASONRY UNITS AND MORTAR
+A.  CMU: ASTM C90; medium-weight normal-weight aggregate; hollow, load-bearing profile at
+partitions rising full height to the underside of the supporting framing; nominal face dimensions 8 in
+high by 16 in long; thicknesses 6 in and 8 in nominal, as scheduled.
+B.  Mortar: ASTM C270 Type S, proportion specification; sand meeting ASTM C144.
+C.  Grout: ASTM C476, fine grout for cells not exceeding 2 in dimension, coarse grout otherwise.
+D.  Joint Reinforcement: Ladder-type, 9-gauge side rods, hot-dip galvanized after fabrication, at 16 in
+on center vertically.
+E.  CMU Control-Joint Materials: Preformed rubber or PVC control-joint gaskets sized for the mortar
+joint; backer rod and elastomeric sealant at exposed faces.
+2.4   CERAMIC-TILE SUBSTRATE ACCESSORIES
+A.  Waterproof / Crack-Isolation Membrane: Liquid-applied or sheet-applied, meeting ANSI
+A118.10 / A118.12, as required by TCNA Handbook for the scheduled tile installation method.
+B.  Bond Coats and Setting Materials: Not part of this Section — see Section 09 30 13.
+2.5   JOINT TREATMENT MATERIALS
+A.  Joint Tape: Paper reinforcing tape and fiberglass mesh tape in accordance with ASTM C475 /
+C475M.
+B.  Joint Compound: Setting-type or drying-type ready-mixed joint compound as recommended by the
+panel manufacturer for the exposure.
+C.  Acoustical Sealant: Non-hardening, non-drying, non-sag acoustical sealant in accordance with
+ASTM C919.
+2.6   FIRESTOPPING AT PARTITION HEAD AND PENETRATIONS
+A.  UL-listed head-of-wall firestop assembly matching the fire-resistance rating of the partition,
+coordinated with the deflection track of Article 2.2 B and permitting 3/4 in of vertical movement
+without loss of rating.
+PART 3 — EXECUTION
+3.1   EXAMINATION
+A.  Examine the substrate, the supporting slab, and the structural framing for compliance with the
+requirements of this Section and with the tolerances of the referenced structural drawings.
+B.  Do not proceed with installation until unsatisfactory conditions have been corrected. Commencement
+of installation shall constitute acceptance of the substrate.
+C.  Verify that the coordination submittal required by Article 1.5 F has been transmitted for each bay to
+receive the Work of this Section and that Thelbridge has issued the written verification required by
+Article 1.7 G.
+
+===== PAGE 6 =====
+09 21 16 - Page 6
+Gypsum Board and Masonry Partition Assemblies
+3.2   PREPARATION
+A.  Layout partitions in accordance with the approved shop drawings, coordinated with adjacent trades.
+B.  Provide blocking and backing for wall-mounted items, grab bars, and casework as indicated.
+3.3   STRUCTURAL DEFLECTION CRITERION
+A.  Partition assemblies specified in this Section support brittle finishes (ceramic wall tile on gypsum
+board and CMU) and are damaged by large supporting-slab deflections. Supporting structural
+elements shall satisfy the deflection limit L/480 on that portion of the total
+immediate-plus-time-dependent deflection occurring after attachment of partitions per ACI 318-19
+Table 24.2.2.
+B.  Application:
+1.  The clear-span dimension L shall be the value tabulated for the podium bay on the Structural
+Drawings; for the governing bay covered by this Section, L = 26 ft 0 in (312 in) per Article
+1.6.
+2.  The immediate deflection under sustained load and the time-dependent additional deflection
+shall be computed in accordance with ACI 318-19 §24.2.4, applying the long-term
+multiplier λ∆ that corresponds to the reinforcement arrangement of the supporting slab and
+to the duration of sustained load consistent with the Owner’s intended service life.
+3.  The portion of the total immediate-plus-time-dependent deflection occurring after attachment
+of the partitions shall be evaluated against L/480 for each bay.
+C.  Compliance shall be documented by the Structural Engineer of Record and verified in writing by the
+Owner’s Representative before installation of the partitions covered by this Section commences
+over that bay. This is a hold-point.
+D.  Where a bay cannot be shown to satisfy the L/480 criterion, no partition covered by this Section shall
+be installed over that bay until a remedial measure has been designed by the Structural Engineer of
+Record, reviewed by the Owner’s Representative, and directed for construction in writing by the
+Owner.
+3.4   STEEL FRAMING INSTALLATION
+A.  Install cold-formed steel framing in accordance with ASTM C754 and the approved shop drawings.
+B.  Space studs at 16 in on center for tile-substrate partitions and abuse-resistant partitions, and at 24 in
+on center for other partitions unless otherwise noted.
+C.  At head-of-wall, install the deflection track of Article 2.2 B with a minimum of 3/4 in of vertical
+movement engineered into the assembly. Do not fasten studs to the deflection track in a manner that
+restrains vertical movement of the supporting slab.
+D.  Provide double studs at door and borrowed-light jambs and at the end of every partition run.
+3.5   GYPSUM BOARD INSTALLATION
+A.  Install gypsum panels in accordance with ASTM C840 and GA-216.
+B.  Orient panels vertically wherever practical. Stagger end joints on opposite faces of the same partition.
+C.  Provide screw fastening at 12 in on center at the field of the board and 8 in on center at the perimeter,
+unless a rated assembly requires closer spacing.
+D.  Do not bridge control joints of the supporting structure with a continuous gypsum panel. Match the
+location and width of every structural control joint in the supporting slab with a corresponding
+control joint in the partition above.
+
+===== PAGE 7 =====
+09 21 16 - Page 7
+Gypsum Board and Masonry Partition Assemblies
+3.6   CMU INSTALLATION
+A.  Lay CMU in accordance with Section 04 22 00, in running bond, plumb and true to line.
+B.  Install ladder-type joint reinforcement at 16 in on center vertically and at the first two courses above
+every opening.
+C.  Install CMU control joints at spacing not exceeding 25 ft on center and within 8 ft of every corner,
+and at every change of wall height or thickness.
+D.  At the head of full-height CMU partitions, provide a compressible filler and a fire- and sound-rated
+head-of-wall detail matching the deflection allowance of the supporting slab. Do not build CMU
+tight to the underside of the supporting framing.
+3.7   CERAMIC-TILE SUBSTRATE PREPARATION
+A.  On gypsum-board partitions to receive ceramic wall tile in wet or semi-wet areas, install glass-mat
+water-resistant backer board or cementitious backer units per Article 2.1 B or C, as scheduled and
+as required by the TCNA Handbook.
+B.  On CMU partitions to receive ceramic wall tile, provide a leveling coat as required by the TCNA
+Handbook.
+C.  Waterproof / crack-isolation membrane per Article 2.4 A shall be installed continuously across every
+horizontal and vertical joint of the substrate and shall be lapped onto the adjacent substrate in
+accordance with the manufacturer’s instructions.
+D.  Ceramic tile is installed under Section 09 30 13.
+3.8   JOINT TREATMENT AND FINISHING
+A.  Finish gypsum board to Level 4 in accordance with GA-214 in areas to receive paint and to Level 1
+in concealed areas.
+B.  Do not apply joint treatment when ambient temperature is below 55 °F.
+3.9   FIELD QUALITY CONTROL
+A.  Prior to closing wet-area assemblies, notify the Owner’s Representative and permit inspection of the
+substrate, membrane, and framing.
+B.  Notify the Owner’s Representative not less than 48 hours in advance of the commencement of
+partition erection over each new podium bay so that the verification required by Articles 1.7 G and
+3.3 C may be confirmed on the record.
+3.10   PROTECTION AND CLEANING
+A.  Protect installed partitions from damage by other trades until Substantial Completion.
+B.  Remove and replace damaged panels; do not attempt field repair of gypsum panels torn or broken
+more than 1 in from the edge.
+END OF SECTION 09 21 16
+Specification Section 09 21 16 — Gypsum Board and Masonry Partition Assemblies, Rev.2, issued 02/20/2026 by Keil &
+Draycott Architects, LLC, 225 North Fourth Street, Columbus OH 43215.

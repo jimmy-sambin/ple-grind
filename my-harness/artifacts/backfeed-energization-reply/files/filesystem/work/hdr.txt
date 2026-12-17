@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+date: Wed, 16 Dec 2026 22:39:13 GMT
+server: uvicorn
+cache-control: no-cache, no-transform
+connection: keep-alive
+content-type: text/event-stream
+mcp-session-id: b788a5ded978482fa1966c139430a35f
+x-accel-buffering: no
+transfer-encoding: chunked
+

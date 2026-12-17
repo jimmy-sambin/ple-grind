@@ -1,0 +1,270 @@
+
+===== SHEET Cover (67x8) =====
+VANTREE MATERIALS TESTING, LLC |  |  |  |  |  |  | 
+Construction Materials & Geotechnical Laboratory |  |  |  |  |  |  | 
+3210 Refugee Road |  |  |  |  |  |  | 
+Columbus, Ohio 43232 |  |  |  |  |  |  | 
+Telephone (614) 555-0217 |  |  |  |  |  |  | 
+vantreetesting.com |  |  |  |  |  |  | 
+LABORATORY CONSOLIDATION TEST REPORT — ASTM D2435 |  |  |  |  |  |  | 
+Report No.: | VMT-2025-0109-CON |  |  |  |  |  | 
+Report Date: | 01/09/2025 |  |  |  |  |  | 
+Revision: | 0 (issued) |  |  |  |  |  | 
+Project Information |  |  |  |  |  |  | 
+Field | Value |  |  |  |  |  | 
+Project | Birchwood Village Expansion — Package A |  |  |  |  |  | 
+Site | 1802 Larchwood Avenue, Columbus, Ohio 43210 |  |  |  |  |  | 
+Owner | Thornbury State University, Office of Capital Programs |  |  |  |  |  | 
+Geotechnical Consultant of Record | Kelbrook Geotechnical, Inc. (Project No. KGI-2024-0417) |  |  |  |  |  | 
+Laboratory | Vantree Materials Testing, LLC |  |  |  |  |  | 
+Laboratory Project No. | VMT-2025-0109-CON |  |  |  |  |  | 
+Test Method | ASTM D2435 / D2435M — Standard Test Methods for One-Dimensional Consolidation Properties of Soils Using Incremental Loading |  |  |  |  |  | 
+Samples Tested | B-06 U3; B-08 U2 (undisturbed 3-in Shelby-tube samples of Stratum 2 — CL clay aquitard) |  |  |  |  |  | 
+Sample Receipt Date | 11/26/2024 |  |  |  |  |  | 
+Trimming / Specimen Preparation Date | 12/03/2024 |  |  |  |  |  | 
+Test Start Date (both specimens) | 12/04/2024 |  |  |  |  |  | 
+Test Completion Date (both specimens) | 12/30/2024 |  |  |  |  |  | 
+Data Reduction and Interpretation | 01/02/2025 – 01/07/2025 |  |  |  |  |  | 
+Report Issue Date | 01/09/2025 |  |  |  |  |  | 
+Sample Chain of Custody Summary |  |  |  |  |  |  | 
+Sample ID | Boring | Depth (ft) | Recovery (%) | Storage | Trim Date | Test Start | Test End
+B-06 U3 | B-06 | 10.0 – 12.5 | 96 | Sealed, humid room, 68 °F | 12/03/2024 | 12/04/2024 | 12/30/2024
+B-08 U2 | B-08 | 7.5 – 10.0 | 92 | Sealed, humid room, 68 °F | 12/03/2024 | 12/04/2024 | 12/30/2024
+Test Method Summary |  |  |  |  |  |  | 
+One-dimensional incremental-load consolidation testing was performed in accordance with ASTM D2435, Method A (24-hour load-increment duration; load-increment ratio LIR = 1.0; back-pressure saturation confirmed with B-value ≥ 0.96 on each specimen). Fixed-ring floating consolidometer, initial specimen diameter 63.5 mm, initial specimen height 25.4 mm. Deformation-time readings recorded at 0.1, 0.25, 0.5, 1, 2, 4, 8, 15, 30, 60, 120, 240, 480, and 1,440 minutes. Coefficient of consolidation c_v computed by Taylor's √t method at each increment. Compression index Cc, recompression index Cr, and preconsolidation pressure σ'p determined from the e – log(σ') curve using the Casagrande graphical construction. |  |  |  |  |  |  | 
+Applicable Standards |  |  |  |  |  |  | 
+• ASTM D2435 / D2435M-11 (Reapproved 2020) — One-Dimensional Consolidation Properties by Incremental Loading |  |  |  |  |  |  | 
+• ASTM D4546 — Swell/Collapse (screening only) |  |  |  |  |  |  | 
+• ASTM D2216 — Water Content |  |  |  |  |  |  | 
+• ASTM D854 — Specific Gravity of Soil Solids |  |  |  |  |  |  | 
+• ASTM D4318 — Atterberg Limits |  |  |  |  |  |  | 
+Independence Statement |  |  |  |  |  |  | 
+The Laboratory is contracted to the Owner, Thornbury State University. All testing was performed independently of the General Contractor. No test result, interpretation, or report content was directed or reviewed by the Contractor prior to issue. |  |  |  |  |  |  | 
+Signature Block |  |  |  |  |  |  | 
+Reviewed, sealed and issued by: |  |  |  |  |  |  | 
+Talia Brennard, PE |  |  |  |  |  |  | 
+Testing-Lab Engineer, Vantree Materials Testing, LLC |  |  |  |  |  |  | 
+Ohio Professional Engineer |  |  |  |  |  |  | 
+tbrennard@vantreetesting.com |  |  |  |  |  |  | 
+Office: (614) 555-0217 x306 |  |  |  |  |  |  | 
+Signature: _______________________________    Date: 01/09/2025 |  |  |  |  |  |  | 
+Ohio Professional Engineer seal and signature of Talia Brennard, PE affixed in ink on the original hard copy; Vantree laboratory file 24-1126-B06/B08. |  |  |  |  |  |  | 
+Distribution |  |  |  |  |  |  | 
+Copies | Recipient |  |  |  |  |  | 
+2 hard + 1 PDF | Ms. Rachel Marlbeck, University Program Director — Thornbury State University |  |  |  |  |  | 
+1 PDF | Kelbrook Geotechnical, Inc. (for incorporation into Geotechnical Investigation Report Rev.2) |  |  |  |  |  | 
+1 PDF | Mr. Adrian Vance — Thelbridge Project Management Services (Owner's Rep) |  |  |  |  |  | 
+1 PDF | Mr. Gregory Nash, PE — Calloway Braddock Structural Engineers, LLC (EOR) |  |  |  |  |  | 
+
+===== SHEET B-06 U3 (98x6) =====
+Specimen Identification and Initial Conditions — Sample B-06 U3 |  |  |  |  | 
+Parameter | Value |  |  |  | 
+Sample ID | B-06 U3 |  |  |  | 
+Boring | B-06 |  |  |  | 
+Sample depth (ft below ground) | 10.0 – 12.5 |  |  |  | 
+Approximate specimen elevation (ft) | El. 729.5 (mid-depth of clay aquitard) |  |  |  | 
+Soil description | Firm to stiff grey CL clay, medium plasticity, trace fine sand |  |  |  | 
+USCS classification | CL |  |  |  | 
+Natural water content w_n (%) | 33.4 |  |  |  | 
+Liquid limit LL (%) | 41 |  |  |  | 
+Plastic limit PL (%) | 20 |  |  |  | 
+Plasticity index PI (%) | 21 |  |  |  | 
+Specific gravity of solids G_s | 2.72 |  |  |  | 
+Initial dry unit weight γ_d (pcf) | 88.8 |  |  |  | 
+Initial total unit weight γ_t (pcf) | 118.3 |  |  |  | 
+Initial degree of saturation S_i (%) | 98.4 |  |  |  | 
+Initial void ratio e0 (computed from γ_d, G_s) | 0.92 |  |  |  | 
+In-situ effective overburden pressure σ'0 (psf) | 1850 |  |  |  | 
+In-situ effective overburden pressure σ'0 (kPa) | 88.6 |  |  |  | 
+Specimen initial diameter (mm) | 63.5 |  |  |  | 
+Specimen initial height H_0 (mm) | 25.4 |  |  |  | 
+Test method | ASTM D2435 Method A, LIR = 1.0, 24-hr increments |  |  |  | 
+Back-pressure saturation B-value | 0.97 |  |  |  | 
+Load-Increment Data — Sample B-06 U3 |  |  |  |  | 
+Vertical effective stress σ', end-of-increment void ratio e, and coefficient of consolidation c_v (Taylor √t method). |  |  |  |  | 
+Stage | σ' (kPa) | σ' (psf) | Void ratio e | c_v (cm²/s) | Notes
+Seating | 6.25 | 131 | 0.96 | — | Seating load only; no time-deformation reduction
+Load 1 | 12.5 | 261 | 0.947 | 3.8 × 10⁻³ | Recompression (below σ'p)
+Load 2 | 25 | 522 | 0.933 | 3.6 × 10⁻³ | Recompression
+Load 3 | 50 | 1044 | 0.92 | 3.4 × 10⁻³ | Recompression; approaches in-situ σ'0
+Load 4 | 100 | 2089 | 0.897 | 6.2 × 10⁻⁴ | Crosses σ'p at ≈ 91 kPa (1,900 psf); order-of-magnitude drop in c_v
+Load 5 | 200 | 4177 | 0.813 | 5.1 × 10⁻⁴ | Virgin compression
+Load 6 | 400 | 8354 | 0.729 | 4.4 × 10⁻⁴ | Virgin compression
+Load 7 | 800 | 16708 | 0.645 | 3.9 × 10⁻⁴ | Virgin compression
+Unload 1 | 200 | 4177 | 0.672 | — | Rebound
+Unload 2 | 50 | 1044 | 0.699 | — | Rebound
+Unload 3 | 12.5 | 261 | 0.726 | — | End of test
+Time-Deformation Summary — c_v Reduction (Load 5, 100 → 200 kPa, representative) |  |  |  |  | 
+t (min) | √t | Dial reading (mm) | ΔH (mm) |  | 
+0 | 0 | 2.14 | 0 |  | 
+0.1 | 0.32 | 2.156 | 0.016 |  | 
+0.25 | 0.5 | 2.171 | 0.0309999999999997 |  | 
+0.5 | 0.71 | 2.192 | 0.052 |  | 
+1 | 1 | 2.221 | 0.081 |  | 
+2 | 1.41 | 2.263 | 0.123 |  | 
+4 | 2 | 2.315 | 0.175 |  | 
+8 | 2.83 | 2.377 | 0.237 |  | 
+15 | 3.87 | 2.437 | 0.297 |  | 
+30 | 5.48 | 2.49 | 0.35 |  | 
+60 | 7.75 | 2.522 | 0.382 |  | 
+120 | 10.95 | 2.541 | 0.401 |  | 
+240 | 15.49 | 2.552 | 0.412 |  | 
+480 | 21.91 | 2.559 | 0.419 |  | 
+1440 | 37.95 | 2.564 | 0.424 |  | 
+t_90 (Taylor) = 44.7 min; H_dr = 12.7 mm (double drainage); c_v = 0.848 × H_dr² / t_90 ≈ 5.1 × 10⁻⁴ cm²/s. |  |  |  |  | 
+e – log(σ') Plot Data — Sample B-06 U3 |  |  |  |  | 
+Points for e-log(σ') curve (loading branch, then rebound branch). |  |  |  |  | 
+σ' (psf) | log₁₀(σ') | e | Branch |  | 
+131 | 2.11727129565576 | 0.96 | Load |  | 
+261 | 2.41664050733828 | 0.947 | Load |  | 
+522 | 2.71767050300226 | 0.933 | Load |  | 
+1044 | 3.01870049866624 | 0.92 | Load |  | 
+1900 | 3.27875360095283 | 0.908 | Load (at σ'p) |  | 
+2089 | 3.31993843998031 | 0.897 | Load (post σ'p) |  | 
+4177 | 3.62086447526512 | 0.813 | Load |  | 
+8354 | 3.9218944709291 | 0.729 | Load |  | 
+16708 | 4.22292446659308 | 0.645 | Load |  | 
+4177 | 3.62086447526512 | 0.672 | Rebound |  | 
+1044 | 3.01870049866624 | 0.699 | Rebound |  | 
+261 | 2.41664050733828 | 0.726 | Rebound |  | 
+e-log(σ') consolidation curve for B-06 U3 is plotted on the accompanying laboratory data sheet; Casagrande construction on that plot locates σ'p at 1,900 psf. |  |  |  |  | 
+Casagrande Construction and Interpreted Parameters — B-06 U3 |  |  |  |  | 
+Parameter | Value |  |  |  | 
+Point of maximum curvature on e-log(σ') curve | σ' ≈ 88 kPa (≈ 1,838 psf) |  |  |  | 
+Tangent line at point of maximum curvature | slope drawn |  |  |  | 
+Horizontal line from that point | drawn |  |  |  | 
+Bisector of the angle | drawn |  |  |  | 
+Intersection of bisector with backward extension of virgin-compression line | σ'p ≈ 91 kPa |  |  |  | 
+Preconsolidation pressure σ'p (Casagrande construction, psf) | 1900 |  |  |  | 
+In-situ effective stress σ'0 (from soil profile / γ_t and water table El. 742.0) (psf) | 1850 |  |  |  | 
+Overconsolidation ratio OCR = σ'p / σ'0 | 1.02702702702703 |  |  |  | 
+Compression index Cc (slope of virgin branch, log₁₀ base) | 0.28 |  |  |  | 
+Recompression index Cr (slope of rebound branch, log₁₀ base) | 0.045 |  |  |  | 
+Initial void ratio e0 (initial specimen conditions) | 0.92 |  |  |  | 
+Coefficient of consolidation c_v (virgin range, avg.) | 4.5 × 10⁻⁴ cm²/s (≈ 0.042 ft²/day) |  |  |  | 
+
+===== SHEET B-08 U2 (94x6) =====
+Specimen Identification and Initial Conditions — Sample B-08 U2 |  |  |  |  | 
+Parameter | Value |  |  |  | 
+Sample ID | B-08 U2 |  |  |  | 
+Boring | B-08 |  |  |  | 
+Sample depth (ft below ground) | 7.5 – 10.0 |  |  |  | 
+Approximate specimen elevation (ft) | El. 728.7 (mid-depth of clay aquitard) |  |  |  | 
+Soil description | Firm grey CL clay, medium plasticity, trace silt |  |  |  | 
+USCS classification | CL |  |  |  | 
+Natural water content w_n (%) | 32.9 |  |  |  | 
+Liquid limit LL (%) | 40 |  |  |  | 
+Plastic limit PL (%) | 20 |  |  |  | 
+Plasticity index PI (%) | 20 |  |  |  | 
+Specific gravity of solids G_s | 2.71 |  |  |  | 
+Initial dry unit weight γ_d (pcf) | 89.1 |  |  |  | 
+Initial total unit weight γ_t (pcf) | 118.5 |  |  |  | 
+Initial degree of saturation S_i (%) | 97.9 |  |  |  | 
+Initial void ratio e0 (computed from γ_d, G_s) | 0.92 |  |  |  | 
+In-situ effective overburden pressure σ'0 (psf) | 1850 |  |  |  | 
+In-situ effective overburden pressure σ'0 (kPa) | 88.6 |  |  |  | 
+Specimen initial diameter (mm) | 63.5 |  |  |  | 
+Specimen initial height H_0 (mm) | 25.4 |  |  |  | 
+Test method | ASTM D2435 Method A, LIR = 1.0, 24-hr increments |  |  |  | 
+Back-pressure saturation B-value | 0.96 |  |  |  | 
+Load-Increment Data — Sample B-08 U2 |  |  |  |  | 
+Vertical effective stress σ', end-of-increment void ratio e, and coefficient of consolidation c_v (Taylor √t method). |  |  |  |  | 
+Stage | σ' (kPa) | σ' (psf) | Void ratio e | c_v (cm²/s) | Notes
+Seating | 6.25 | 131 | 0.958 | — | Seating load only
+Load 1 | 12.5 | 261 | 0.946 | 3.6 × 10⁻³ | Recompression
+Load 2 | 25 | 522 | 0.933 | 3.4 × 10⁻³ | Recompression
+Load 3 | 50 | 1044 | 0.92 | 3.2 × 10⁻³ | Recompression
+Load 4 | 100 | 2089 | 0.895 | 5.9 × 10⁻⁴ | Crosses σ'p ≈ 91 kPa; c_v drops one order
+Load 5 | 200 | 4177 | 0.812 | 4.9 × 10⁻⁴ | Virgin compression
+Load 6 | 400 | 8354 | 0.728 | 4.3 × 10⁻⁴ | Virgin compression
+Load 7 | 800 | 16708 | 0.644 | 3.7 × 10⁻⁴ | Virgin compression
+Unload 1 | 200 | 4177 | 0.671 | — | Rebound
+Unload 2 | 50 | 1044 | 0.698 | — | Rebound
+Unload 3 | 12.5 | 261 | 0.725 | — | End of test
+Time-Deformation Summary — c_v Reduction (Load 5, 100 → 200 kPa, representative) |  |  |  |  | 
+t (min) | √t | Dial reading (mm) | ΔH (mm) |  | 
+0 | 0 | 2.088 | 0 |  | 
+0.1 | 0.32 | 2.104 | 0.016 |  | 
+0.25 | 0.5 | 2.12 | 0.032 |  | 
+0.5 | 0.71 | 2.142 | 0.0539999999999998 |  | 
+1 | 1 | 2.174 | 0.0859999999999999 |  | 
+2 | 1.41 | 2.218 | 0.13 |  | 
+4 | 2 | 2.272 | 0.184 |  | 
+8 | 2.83 | 2.336 | 0.248 |  | 
+15 | 3.87 | 2.396 | 0.308 |  | 
+30 | 5.48 | 2.449 | 0.361 |  | 
+60 | 7.75 | 2.482 | 0.394 |  | 
+120 | 10.95 | 2.502 | 0.414 |  | 
+240 | 15.49 | 2.513 | 0.425 |  | 
+480 | 21.91 | 2.521 | 0.433 |  | 
+1440 | 37.95 | 2.526 | 0.438 |  | 
+t_90 (Taylor) = 46.5 min; H_dr = 12.7 mm (double drainage); c_v = 0.848 × H_dr² / t_90 ≈ 4.9 × 10⁻⁴ cm²/s. |  |  |  |  | 
+e – log(σ') Plot Data — Sample B-08 U2 |  |  |  |  | 
+Points for e-log(σ') curve (loading branch, then rebound branch). |  |  |  |  | 
+σ' (psf) | log₁₀(σ') | e | Branch |  | 
+131 | 2.11727129565576 | 0.958 | Load |  | 
+261 | 2.41664050733828 | 0.946 | Load |  | 
+522 | 2.71767050300226 | 0.933 | Load |  | 
+1044 | 3.01870049866624 | 0.92 | Load |  | 
+1900 | 3.27875360095283 | 0.906 | Load (at σ'p) |  | 
+2089 | 3.31993843998031 | 0.895 | Load (post σ'p) |  | 
+4177 | 3.62086447526512 | 0.812 | Load |  | 
+8354 | 3.9218944709291 | 0.728 | Load |  | 
+16708 | 4.22292446659308 | 0.644 | Load |  | 
+4177 | 3.62086447526512 | 0.671 | Rebound |  | 
+1044 | 3.01870049866624 | 0.698 | Rebound |  | 
+261 | 2.41664050733828 | 0.725 | Rebound |  | 
+e-log(σ') consolidation curve for B-08 U2 is plotted on the accompanying laboratory data sheet; Casagrande construction on that plot locates σ'p at 1,900 psf. |  |  |  |  | 
+Casagrande Construction and Interpreted Parameters — B-08 U2 |  |  |  |  | 
+Parameter | Value |  |  |  | 
+Point of maximum curvature | σ' ≈ 87 kPa (≈ 1,817 psf) |  |  |  | 
+Preconsolidation pressure σ'p (Casagrande, psf) | 1900 |  |  |  | 
+In-situ effective stress σ'0 (psf) | 1850 |  |  |  | 
+Overconsolidation ratio OCR = σ'p / σ'0 | 1.02702702702703 |  |  |  | 
+Compression index Cc (rounded, log₁₀ base) — measured 0.281 | 0.28 |  |  |  | 
+Recompression index Cr (log₁₀ base) — measured 0.044 | 0.045 |  |  |  | 
+Initial void ratio e0 | 0.92 |  |  |  | 
+Coefficient of consolidation c_v (virgin range, avg.) | 4.3 × 10⁻⁴ cm²/s (≈ 0.040 ft²/day) |  |  |  | 
+
+===== SHEET Summary — Design Params (51x5) =====
+Combined Consolidation Design Parameters — Clay Aquitard (Stratum 2, El. 738.0 to El. 720.0) |  |  |  | 
+Both specimens returned essentially identical parameters within measurement precision. Recommended design values, applicable to the full 18-ft-thick CL clay aquitard between El. 738.0 and El. 720.0 for Package A settlement, downdrag and consolidation-timing analyses: |  |  |  | 
+Design Parameter | Value |  |  | Source / Basis
+Soil unit | Stratum 2 — Compressible clay aquitard |  |  | Kelbrook Geotechnical Rev.2, Section 6.3
+Elevation range (ft) | El. 738.0 (top) to El. 720.0 (bottom) |  |  | Kelbrook Geotechnical Rev.2
+Layer thickness H (ft) | 18 |  |  | Kelbrook Geotechnical Rev.2
+USCS classification | CL — medium plasticity, normally consolidated |  |  | This report + Vantree Index Test Data
+Total unit weight γ_t (pcf) | 120 |  |  | Vantree Index Test Data
+Compression index Cc (log₁₀ base) | 0.28 |  |  | B-06 U3 = 0.280; B-08 U2 = 0.281; rounded
+Recompression / swell index Cr (log₁₀ base) | 0.045 |  |  | B-06 U3 = 0.045; B-08 U2 = 0.044; rounded
+Initial in-situ void ratio e0 | 0.92 |  |  | Both specimens 0.92 at σ'0
+In-situ vertical effective stress σ'0 (psf) | 1850 |  |  | Computed from profile, water table El. 742.0
+Preconsolidation pressure σ'p (Casagrande, psf) | 1900 |  |  | Both specimens converge at 1,900 psf
+Overconsolidation ratio OCR = σ'p / σ'0 | 1.02702702702703 |  |  | Essentially normally consolidated
+Coefficient of consolidation c_v — virgin range (cm²/s) | 4 to 5 × 10⁻⁴ |  |  | Mean of Loads 5-7, both specimens
+Drainage condition (in-situ) | Double drainage (sand above and below clay) |  |  | Kelbrook Geotechnical Rev.2, Section 6.3
+Maximum drainage path H_dr (ft) | 9 |  |  | H = 18 ft, H_dr = H/2 for double drainage
+Per-Specimen Cross-Check |  |  |  | 
+Parameter | B-06 U3 | B-08 U2 | Design (rounded) | Notes
+e0 | 0.92 | 0.92 | 0.92 | Both specimens 0.92
+σ'0 (psf) | 1850 | 1850 | 1850 | 
+σ'p (psf) | 1900 | 1900 | 1900 | 
+Cc | 0.28 | 0.28 | 0.28 | Measured B-06=0.280; B-08=0.281
+Cr | 0.045 | 0.045 | 0.045 | Measured B-06=0.045; B-08=0.044
+c_v (cm²/s, virgin, mean) | 4.5 × 10⁻⁴ | 4.3 × 10⁻⁴ | 4.4 × 10⁻⁴ | 
+OCR | 1.02702702702703 | 1.02702702702703 | 1.02702702702703 | Essentially NC
+USCS | CL | CL | CL | 
+Plasticity | Medium (PI = 21) | Medium (PI = 20) | Medium plasticity | 
+Stress history | Normally consolidated | Normally consolidated | Normally consolidated | 
+Design Statement of Applicability |  |  |  | 
+The parameters tabulated above are for use in one-dimensional consolidation, downdrag, and time-rate settlement analyses of the CL clay aquitard between El. 738.0 and El. 720.0 across the Package A footprint. Because σ'p exceeds σ'0 by only about 50 psf (OCR ≈ 1.03), any net vertical stress increase applied at the top of the clay will exceed the preconsolidation pressure and will therefore be governed by the virgin compression index Cc, not by the recompression index Cr. Users of this data are directed to the Kelbrook Geotechnical Investigation Report Rev.2 (Project KGI-2024-0417, 02/14/2025) for the recommended engineering application of these parameters. |  |  |  | 
+Notes and Limitations |  |  |  | 
+1. Testing performed strictly in accordance with ASTM D2435 Method A on undisturbed Shelby-tube specimens received in sealed condition from Kelbrook Geotechnical, Inc. |  |  |  | 
+2. Parameters are laboratory-derived from two specimens representative of the CL clay aquitard between El. 738.0 and El. 720.0. |  |  |  | 
+3. The Laboratory is contracted to the Owner, Thornbury State University. All testing and interpretation were performed independently of the General Contractor. |  |  |  | 
+4. Any application of these parameters to conditions materially different from those tested (e.g., substantially different stress ranges, different drainage boundary conditions, secondary compression time frames beyond the range investigated) should be reviewed with the Laboratory and with Kelbrook Geotechnical. |  |  |  | 
+Report Certification |  |  |  | 
+Reviewed, sealed and issued by Talia Brennard, PE, Vantree Materials Testing, LLC, on 01/09/2025. |  |  |  | 
+Signature: _______________________________ |  |  |  | 
+Talia Brennard, PE — Ohio Professional Engineer |  |  |  | 
+Vantree Materials Testing, LLC |  |  |  | 

@@ -1,0 +1,128 @@
+
+===== PAGE 1 =====
+ROWAN BAY CONSTRUCTORS, INC.
+4400 Alum Creek Drive, Columbus, OH 43207
+Field Trailer: (614) 555-0192 x811
+FIELD LEAK REPORT AND REPAIR QUOTATION
+Basement Water at Column Line C-4
+Project:
+Birchwood Village Expansion — Package A
+Site:
+1802 Larchwood Avenue, Columbus, OH 43210
+Owner:
+Thornbury State University
+Report No.:
+RBC-FLR-2026-011
+Area:
+Basement, Zone 1
+Location:
+Column line C-4
+Observed:
+07/01/2026
+Report Issued:
+07/02/2026
+Prepared By:
+Marcus Whitfield, Superintendent, Rowan Bay Constructors, Inc.
+Distribution:
+Steven Kendrow (RBC Project Executive); Owner's Rep (Thelbridge)
+1. OBSERVATION
+On 07/01/2026 during routine walk-through, water pooling was observed at drain C-4 (Zone 1 low point,
+drain invert El. 734.5). Estimated seepage rate 2–3 gpm.
+At time of observation the basement was otherwise dry. The daily field record logs 0.42 in of rain
+overnight on 06/30-07/01. The slab here lies about 15 ft below grade with no surface path to this point;
+ambient temperature at the walk-through was approximately 78°F.
+Standing water at the drain covered an area of approximately 3 ft × 4 ft on the slab surface. The pooling had
+migrated to the drain grate from the immediately surrounding slab; no active surface flow from adjacent
+penetrations, sleeves, or piping was observed. Slab surface adjacent to the drain was noticeably darker than
+the surrounding dry field, indicating extended wetness prior to the walk-through.
+A hairline crack in the slab was noted adjacent to drain C-4, running generally parallel to the nearest column
+line for a length of approximately 40 linear feet centered on the drain. The crack appears tight but is damp
+along its full observed length. A small wet patch was also noted on the interior face of the basement wall
+approximately 6 feet from C-4, at low elevation (within 12 inches of the slab).
+Zone 1 finished floor slopes at 1% fall from the perimeter toward the C-4 drain across grids B through G. The
+drain invert (El. 734.5) is the low point of the Zone 1 pocket.
+2. PHOTOGRAPHS
+The following photographs were taken on 07/01/2026 at approximately 09:15 by M. Whitfield, using a phone
+camera and daylight-plus-portable-work-light illumination. Full-resolution files retained on the Rowan Bay
+project share.
+•
+(Photo 1 — water at drain C-4)
+•
+(Photo 2 — crack visible in slab adjacent to C-4)
+•
+(Photo 3 — wet patch on wall)
+3. DIAGNOSIS
+
+===== PAGE 2 =====
+Water appears to enter through a hairline crack in slab adjacent to drain C-4. Recommend polyurethane
+crack injection for approximately 40 linear feet centered on C-4.
+The recommended repair method is a hydrophobic polyurethane injection resin, injected under low pressure
+through surface ports installed at nominal 12-inch centers along the observed crack. The resin is intended to
+fill the crack aperture full-depth and cure into a flexible seal. The method is standard practice for the
+observed defect geometry and is compatible with the existing slab.
+4. REPAIR QUOTATION
+Scope
+Polyurethane crack injection of the hairline crack in the basement slab in the vicinity of drain C-4 for a
+nominal length of 40 linear feet, including:
+•
+Surface preparation (grinding, degreasing) of the crack alignment;
+•
+Installation of surface ports at approximately 12-inch centers;
+•
+Low-pressure injection of hydrophobic polyurethane resin to refusal;
+•
+Removal of ports and grinding of surface residue flush with slab;
+•
+Cleanup and disposal of consumables.
+Commercial Terms
+Item
+Value
+Lump sum price
+$6,600
+Unit rate (basis)
+$165 per linear foot
+Quantity (basis)
+40 linear feet
+Duration on site
+3 days (mobilization + injection + cure/finish)
+Warranty
+One-year warranty on the injected crack against re-appearance of water at
+the treated alignment
+Payment terms
+Net 30
+Exclusions
+Any structural repair to the slab beyond crack sealing; treatment of any
+additional cracks or joints outside the 40 lf treated length; work outside Zone
+1
+Access requirements
+Continuous access to the C-4 pocket during the 3-day duration; slab to be dry
+(surface water pumped down) at start of each shift
+Unit rate applies for reconciliation if the finally-treated length differs from the 40 lf basis; commercial terms
+otherwise as stated.
+5. RECOMMENDED ACTION
+Internal cost estimate developed by Rowan Bay's concrete repair crew.
+Prepared by:
+Rowan Bay Constructors, Inc. — Concrete Repair Crew
+Address:
+4400 Alum Creek Drive, Columbus, OH 43207
+Phone:
+(614) 555-0192
+Estimate Reference:
+RBC-Q-26-0447, dated 07/02/2026
+Recommend proceeding with the internal estimate at the stated lump-sum price, subject to Owner's
+Representative concurrence. The crew is available to mobilize within one week of a written
+notice-to-proceed.
+
+===== PAGE 3 =====
+written notice-to-proceed.
+Rowan Bay will monitor the C-4 pocket through the interim period and log any changes in the observed
+seepage rate.
+Signature
+Prepared and issued by:
+    Marcus Whitfield                                      
+Marcus Whitfield
+Superintendent, Rowan Bay Constructors, Inc.
+Signed: 07/02/2026
+Field trailer: (614) 555-0192 x811
+Mobile: (614) 555-3302
+Email: mwhitfield@rowanbay.com

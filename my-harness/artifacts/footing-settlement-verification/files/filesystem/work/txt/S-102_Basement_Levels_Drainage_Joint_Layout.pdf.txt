@@ -1,0 +1,196 @@
+
+===== PAGE 1 =====
+CALLOWAY BRADDOCK
+STRUCTURAL ENGINEERS, LLC
+812 East Broad Street  •  Columbus, OH 43205
+(614) 555-0163
+GREGORY  NASH
+PROFESSIONAL
+ENGINEER
+E-63421
+STATE OF OHIO
+PROJECT
+BIRCHWOOD VILLAGE EXPANSION
+Package A
+Thornbury State University
+1802 Larchwood Avenue, Columbus, OH  43210
+OWNER
+Thornbury State University
+PRINCIPAL-IN-CHARGE / ENGINEER OF RECORD
+Gregory Nash, PE  —  OH PE #E-63421
+SHEET TITLE
+BASEMENT FLOOR LEVELS,
+DRAINAGE ZONES AND
+WALL-TO-MAT JOINT LAYOUT
+DRAWN BY
+S. Erdrig
+CHECKED BY
+G. Nash, PE
+PROJECT NO. / SCALE
+CB-2024-0417   |   1/8" = 1'-0"
+DATE
+12 / 12 / 2025
+REVISION
+Rev. 2
+SHEET NO.
+S-102
+REVISIONS
+REV
+DATE
+DESCRIPTION
+BY
+CHK
+0
+08/14/2025
+Issued for coordination.
+GN
+—
+1
+10/24/2025
+Grid renamed B–L (skipping I); Zone 1 / Zone 2 boundary revised; drain C-4 invert established.
+GN
+—
+2
+12/12/2025
+Wall-to-mat construction joints B-2, F-2, K-5 added per RFI 104 response 11/04/2025. Zone 2 drain K-6
+invert El. 734.7 added; perimeter finished floor elevations tabulated (Zone 1 El. 735.1, Zone 2 El.
+735.2). Section marks 1–5 to A-501 added.
+GN
+—
+GENERAL NOTES
+2. Basement mat top is a uniform El. 734.5 across both zones. The finished floor slopes are formed by a bonded topping
+placed above the mat; topping thickness varies from 0.0 ft at each drain to 0.5–0.6 ft at the perimeter, as tabulated.
+3. Drain rim elevation shall be set flush with the surrounding topping surface. Drain invert elevations are as shown.
+4. Wall-to-mat construction joint locations shown are the only joints permitted in the exterior basement wall / mat interface.
+Refer to RFI 104 response dated 11/04/2025 for the basis.
+5. Waterproofing at each joint per the corresponding detail on A-501 and the Waterproofing Details sheet current revision.
+wall-to-mat construction joint.
+7. Do not scale drawing. Verify all dimensions in the field before commencing work.
+8. Report any discrepancies between this sheet and S-101, S-201, A-501 or the Waterproofing Details sheet to the Structural
+Engineer of Record in writing before proceeding.
+SECTION & DETAIL CALL-OUTS  (to Sheet A-501)
+1/A-501 Typical wall-to-mat construction joint (positive-side bentonite composite w/ hydrophilic waterstop). Cut at CJ B-2 and CJ K-5.
+2/A-501 Typical perimeter wall-to-mat interface (no permitted joint). Cut at grid 8 between B–G and H–L.
+3/A-501 Wall-to-mat joint per Phase 1 standard detail WP-06 (two coats bituminous damp-proofing w/ non-swelling PVC waterstop).
+Cut at CJ F-2.
+4/A-501 Zone 1 / Zone 2 finished-floor boundary step, El. 735.1 to El. 735.2.
+5/A-501 Drain pocket detail at C-4 (invert El. 734.5) and at K-6 (invert El. 734.7).
+BASEMENT PLAN
+Blocks A and B  —  mat top El. 734.5
+SCALE:  1/8" = 1'-0"    (Reproducible to 24 × 36)
+1
+B
+B
+C
+C
+D
+D
+E
+E
+F
+F
+G
+G
+H
+H
+J
+J
+K
+K
+L
+1
+2
+3
+3
+4
+4
+5
+5
+6
+6
+7
+7
+8
+ZONE BOUNDARY  —  F.F. STEP  El. 735.1 → 735.2  (SEE 4/A-501)
+ZONE 1
+ZONE 2
+Grids B–G   |   1% fall to Drain C-4
+Grids H–L   |   1% fall to Drain K-6
+DRAIN C-4
+Inv. El. 734.5
+See 5/A-501
+DRAIN K-6
+Inv. El. 734.7
+See 5/A-501
+CJ B-2
+See 1/A-501
+CJ F-2
+See 3/A-501
+CJ K-5
+See 1/A-501
+2
+A-501
+2
+A-501
+F.F. El. 735.1
+F.F. El. 735.1
+F.F. El. 735.2
+F.F. El. 735.2
+MAT TOP EL. 734.5  (typ. both zones)
+N
+LEGEND
+Zone boundary  (finished-floor step 0.1 ft)
+Wall-to-mat construction joint (RFI 104 response — 3 permitted)
+Low-point floor drain
+Slope arrow (direction of 1% fall)
+n
+A-501
+Section mark  (detail no. / sheet)
+ELEVATION SUMMARY
+Item
+Zone 1
+Zone 2
+Grid extents
+B – G
+H – L
+Fall
+1%
+1%
+Low-point drain
+C-4
+K-6
+Drain invert
+El. 734.5
+El. 734.7
+Perimeter finished floor
+El. 735.1
+El. 735.2
+Mat top elevation
+El. 734.5
+El. 734.5
+WALL-TO-MAT CONSTRUCTION JOINT SCHEDULE  (per RFI 104 response, 11/04/2025)
+TAG
+GRID
+ZONE
+MAT TOP EL.
+DETAIL
+CJ B-2
+B-2
+Zone 1
+El. 734.5
+1/A-501
+CJ F-2
+F-2
+Zone 1
+El. 734.5
+3/A-501
+CJ K-5
+K-5
+Zone 2
+El. 734.5
+1/A-501
+No other wall-to-mat joints are permitted. Any additional joint requires new RFI to SEOR.
+Waterstop/membrane per referenced A-501 detail; joint prep per Spec 03 30 00; WP per 07 17 00.
+Sheet S-102  |  Rev.2  |  12/12/2025  |  Calloway Braddock Structural Engineers, LLC  |  Project CB-2024-0417
+1. All elevations are U.S. Survey Feet referenced to project datum.
+6. Coordinate mechanical and plumbing penetrations with the M&P trades; no penetrations permitted within 12" of a

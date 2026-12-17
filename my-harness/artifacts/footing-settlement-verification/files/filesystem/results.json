@@ -1,0 +1,1220 @@
+{
+  "inputs": {
+    "grade_blkC": {
+      "value": 750.0,
+      "units": "ft",
+      "source": "GIR Rev.2 Sec.6.3 / CB-GEO-007 Sheet 2; B-09 log 749.9"
+    },
+    "clay_top": {
+      "value": 738.0,
+      "units": "ft",
+      "source": "GIR Rev.2 Sec.4.3 / Sec.6.3; B-09 log (contact El.738.0)"
+    },
+    "clay_base": {
+      "value": 720.0,
+      "units": "ft",
+      "source": "GIR Rev.2 Sec.4.3; B-09 log (base of clay El.720.0)"
+    },
+    "clay_H": {
+      "value": 18.0,
+      "units": "ft",
+      "source": "GIR Rev.2 Sec.4.3 / Sec.8.1; CB-GEO-007 Sheet 5"
+    },
+    "water_table": {
+      "value": 742.0,
+      "units": "ft",
+      "source": "GIR Rev.2 Sec.7 (design water table El.742.0)"
+    },
+    "mid_layer_el": {
+      "value": 729.0,
+      "units": "ft",
+      "source": "GIR Rev.2 Table 5-1 / Sec.8.1 (sigma'0 at El.729)"
+    },
+    "footing_base_calc": {
+      "value": 740.5,
+      "units": "ft",
+      "source": "CB-GEO-007 Sheet 2 (underside of footing, design)"
+    },
+    "footing_base_dwg": {
+      "value": 746.0,
+      "units": "ft",
+      "source": "S-201 Detail 3/S-201 Rev.4 05/29/2026 (underside of footing)"
+    },
+    "gamma_sand": {
+      "value": 118.0,
+      "units": "pcf",
+      "source": "Geotech Index Test Data SUMMARY (upper sand SP-SM)"
+    },
+    "gamma_clay": {
+      "value": 120.0,
+      "units": "pcf",
+      "source": "Geotech Index Test Data SUMMARY (CL clay aquitard)"
+    },
+    "gamma_w": {
+      "value": 62.4,
+      "units": "pcf",
+      "source": "fresh water"
+    },
+    "Cc": {
+      "value": 0.28,
+      "units": "-",
+      "source": "VMT-2025-0109-CON B-06 U3; GIR Rev.2 Table 5-1"
+    },
+    "Cr": {
+      "value": 0.045,
+      "units": "-",
+      "source": "VMT-2025-0109-CON B-06 U3 (rebound branch)"
+    },
+    "e0": {
+      "value": 0.92,
+      "units": "-",
+      "source": "VMT-2025-0109-CON B-06 U3 / B-08 U2"
+    },
+    "sigma_p0": {
+      "value": 1900.0,
+      "units": "psf",
+      "source": "VMT-2025-0109-CON B-06 U3 (Casagrande)"
+    },
+    "sigma_v0": {
+      "value": 1850.0,
+      "units": "psf",
+      "source": "VMT-2025-0109-CON; GIR Rev.2 Table 5-1 / Sec.8.1"
+    },
+    "cv": {
+      "value": 0.042,
+      "units": "ft2/day",
+      "source": "VMT-2025-0109-CON (Taylor sqrt-t, virgin range); CB-GEO-007 Sheet 5"
+    },
+    "drainage": {
+      "value": 2,
+      "units": "-",
+      "source": "GIR Rev.2 Sec.4.3 / CB-GEO-007 Sheet 5 (double drainage)"
+    },
+    "dsigma_eor": {
+      "value": 900.0,
+      "units": "psf",
+      "source": "CB-GEO-007 Sheet 2 (Boussinesq/Newmark, 4 adjacent footings)"
+    },
+    "Si_eor_max": {
+      "value": 0.9,
+      "units": "in",
+      "source": "CB-GEO-007 Sheet 3 (Schmertmann, F-C6)"
+    },
+    "tol_total": {
+      "value": 1.0,
+      "units": "in",
+      "source": "Spec 31 20 00 Rev.3 Art.3.6.A"
+    },
+    "tol_diff": {
+      "value": 0.5,
+      "units": "in",
+      "source": "Spec 31 20 00 Rev.3 Art.3.6.A (over 30 ft)"
+    },
+    "tol_diff_over": {
+      "value": 30.0,
+      "units": "ft",
+      "source": "Spec 31 20 00 Rev.3 Art.3.6.A"
+    },
+    "tol_distortion": {
+      "value": 0.002,
+      "units": "-",
+      "source": "CB-GEO-007 Cover (serviceability criteria)"
+    },
+    "grid_x": {
+      "value": 24.0,
+      "units": "ft",
+      "source": "CB-GEO-007 Sheet 2 note (grid spacing 24 x 26 ft typ.)"
+    },
+    "grid_y": {
+      "value": 26.0,
+      "units": "ft",
+      "source": "CB-GEO-007 Sheet 2 note (grid spacing 24 x 26 ft typ.)"
+    }
+  },
+  "footings": [
+    {
+      "mark": "F-C1",
+      "column": "C1",
+      "position": "corner NW",
+      "DL_kip": 210,
+      "LL_kip": 62,
+      "D_plus_L_kip": 272,
+      "B_ft": 8.5,
+      "q_net_psf": 3590,
+      "mp": "MP-1"
+    },
+    {
+      "mark": "F-C2",
+      "column": "C2",
+      "position": "edge N",
+      "DL_kip": 268,
+      "LL_kip": 84,
+      "D_plus_L_kip": 352,
+      "B_ft": 9.5,
+      "q_net_psf": 3720,
+      "mp": "MP-2"
+    },
+    {
+      "mark": "F-C3",
+      "column": "C3",
+      "position": "edge N",
+      "DL_kip": 262,
+      "LL_kip": 82,
+      "D_plus_L_kip": 344,
+      "B_ft": 9.5,
+      "q_net_psf": 3635,
+      "mp": "MP-3"
+    },
+    {
+      "mark": "F-C4",
+      "column": "C4",
+      "position": "corner NE",
+      "DL_kip": 205,
+      "LL_kip": 60,
+      "D_plus_L_kip": 265,
+      "B_ft": 8.5,
+      "q_net_psf": 3495,
+      "mp": "MP-4"
+    },
+    {
+      "mark": "F-C5",
+      "column": "C5",
+      "position": "edge W",
+      "DL_kip": 315,
+      "LL_kip": 108,
+      "D_plus_L_kip": 423,
+      "B_ft": 10.5,
+      "q_net_psf": 3650,
+      "mp": "MP-5"
+    },
+    {
+      "mark": "F-C6",
+      "column": "C6",
+      "position": "interior",
+      "DL_kip": 322,
+      "LL_kip": 110,
+      "D_plus_L_kip": 432,
+      "B_ft": 10.5,
+      "q_net_psf": 3730,
+      "mp": "MP-6"
+    },
+    {
+      "mark": "F-C7",
+      "column": "C7",
+      "position": "interior",
+      "DL_kip": 308,
+      "LL_kip": 104,
+      "D_plus_L_kip": 412,
+      "B_ft": 10.5,
+      "q_net_psf": 3555,
+      "mp": "MP-7"
+    },
+    {
+      "mark": "F-C8",
+      "column": "C8",
+      "position": "edge E",
+      "DL_kip": 300,
+      "LL_kip": 100,
+      "D_plus_L_kip": 400,
+      "B_ft": 10.5,
+      "q_net_psf": 3450,
+      "mp": "MP-8"
+    },
+    {
+      "mark": "F-C9",
+      "column": "C9",
+      "position": "corner SW",
+      "DL_kip": 264,
+      "LL_kip": 82,
+      "D_plus_L_kip": 346,
+      "B_ft": 9.5,
+      "q_net_psf": 3660,
+      "mp": "MP-9"
+    },
+    {
+      "mark": "F-C10",
+      "column": "C10",
+      "position": "edge S",
+      "DL_kip": 258,
+      "LL_kip": 80,
+      "D_plus_L_kip": 338,
+      "B_ft": 9.5,
+      "q_net_psf": 3570,
+      "mp": "MP-10"
+    },
+    {
+      "mark": "F-C11",
+      "column": "C11",
+      "position": "edge S",
+      "DL_kip": 208,
+      "LL_kip": 60,
+      "D_plus_L_kip": 268,
+      "B_ft": 8.5,
+      "q_net_psf": 3540,
+      "mp": "MP-11"
+    },
+    {
+      "mark": "F-C12",
+      "column": "C12",
+      "position": "corner SE",
+      "DL_kip": 206,
+      "LL_kip": 58,
+      "D_plus_L_kip": 264,
+      "B_ft": 8.5,
+      "q_net_psf": 3480,
+      "mp": "MP-12"
+    }
+  ],
+  "A_governing": {
+    "sigma_v0": 1850.0,
+    "sigma_p0": 1900.0,
+    "Cc": 0.28,
+    "e0": 0.92,
+    "H_ft": 18.0,
+    "q_psf": 900.0,
+    "OCR": 1.027027027027027,
+    "Sc_ft_gir": 0.45192253424652823,
+    "Sc_in_gir": 5.4230704109583385,
+    "Sc_ft_twostage": 0.42640622128521677,
+    "Sc_in_twostage": 5.116874655422601,
+    "Si_in": 0.9,
+    "S_total_in": 6.323070410958339,
+    "utilisation_total": 6.323070410958339,
+    "utilisation_consol_only": 5.4230704109583385,
+    "q_allow_with_Si": 13.57266505682625,
+    "q_allow_consol_only": 140.2964123030307
+  },
+  "B_sigma_v0_check": {
+    "above_wt": 944.0,
+    "sand_sub": 222.4,
+    "clay_sub": 518.4,
+    "total": 1684.8000000000002,
+    "sigma_v0_recomputed": 1684.8000000000002,
+    "delta_vs_input": -165.19999999999982,
+    "Sc_in_at_recomputed_sigma": 4.47499940128945
+  },
+  "C_sensitivity": [
+    {
+      "q_psf": 100,
+      "Sc_in": 0.7201808132243813,
+      "ratio_to_tol": 0.7201808132243813
+    },
+    {
+      "q_psf": 300,
+      "Sc_in": 2.055902042646632,
+      "ratio_to_tol": 2.055902042646632
+    },
+    {
+      "q_psf": 500,
+      "Sc_in": 3.272728216864757,
+      "ratio_to_tol": 3.272728216864757
+    },
+    {
+      "q_psf": 600,
+      "Sc_in": 3.842822212787839,
+      "ratio_to_tol": 3.842822212787839
+    },
+    {
+      "q_psf": 700,
+      "Sc_in": 4.390106238974653,
+      "ratio_to_tol": 4.390106238974653
+    },
+    {
+      "q_psf": 800,
+      "Sc_in": 4.916335584314513,
+      "ratio_to_tol": 4.916335584314513
+    },
+    {
+      "q_psf": 900,
+      "Sc_in": 5.4230704109583385,
+      "ratio_to_tol": 5.4230704109583385
+    },
+    {
+      "q_psf": 1000,
+      "Sc_in": 5.911703645573138,
+      "ratio_to_tol": 5.911703645573138
+    },
+    {
+      "q_psf": 1200,
+      "Sc_in": 6.83953549472882,
+      "ratio_to_tol": 6.83953549472882
+    }
+  ],
+  "C_gir_table_8_1": {
+    "100": 0.7,
+    "300": 2.1,
+    "600": 3.8,
+    "1000": 5.9,
+    "1200": 6.8
+  },
+  "D_boussinesq": {
+    "calc_basis": {
+      "footing_base_el": 740.5,
+      "source": "CB-GEO-007 Sheet 2 (El.740.5)",
+      "z_ft": 11.5,
+      "dsigma_mean_psf": 970.4067489067887,
+      "dsigma_max_psf": 1190.6140176216604,
+      "dsigma_min_psf": 777.1954574680232,
+      "per_footing": [
+        {
+          "mark": "F-C1",
+          "mp": "MP-1",
+          "B_ft": 8.5,
+          "q_net_psf": 3590,
+          "dsigma_psf": 806.8365906211128,
+          "Sc_in": 4.951583136398849
+        },
+        {
+          "mark": "F-C2",
+          "mp": "MP-2",
+          "B_ft": 9.5,
+          "q_net_psf": 3720,
+          "dsigma_psf": 1006.369357527597,
+          "Sc_in": 5.942243065927161
+        },
+        {
+          "mark": "F-C3",
+          "mp": "MP-3",
+          "B_ft": 9.5,
+          "q_net_psf": 3635,
+          "dsigma_psf": 983.9685849818243,
+          "Sc_in": 5.8345340541947825
+        },
+        {
+          "mark": "F-C4",
+          "mp": "MP-4",
+          "B_ft": 8.5,
+          "q_net_psf": 3495,
+          "dsigma_psf": 784.9165455718307,
+          "Sc_in": 4.838246789223194
+        },
+        {
+          "mark": "F-C5",
+          "mp": "MP-5",
+          "B_ft": 10.5,
+          "q_net_psf": 3650,
+          "dsigma_psf": 1135.4361585378135,
+          "Sc_in": 6.546835894114865
+        },
+        {
+          "mark": "F-C6",
+          "mp": "MP-6",
+          "B_ft": 10.5,
+          "q_net_psf": 3730,
+          "dsigma_psf": 1190.6140176216604,
+          "Sc_in": 6.7973712950502385
+        },
+        {
+          "mark": "F-C7",
+          "mp": "MP-7",
+          "B_ft": 10.5,
+          "q_net_psf": 3555,
+          "dsigma_psf": 1135.555133837153,
+          "Sc_in": 6.5473810682322195
+        },
+        {
+          "mark": "F-C8",
+          "mp": "MP-8",
+          "B_ft": 10.5,
+          "q_net_psf": 3450,
+          "dsigma_psf": 1070.8045033535175,
+          "Sc_in": 6.247418976001379
+        },
+        {
+          "mark": "F-C9",
+          "mp": "MP-9",
+          "B_ft": 9.5,
+          "q_net_psf": 3660,
+          "dsigma_psf": 970.8908521029258,
+          "Sc_in": 5.771258452551276
+        },
+        {
+          "mark": "F-C10",
+          "mp": "MP-10",
+          "B_ft": 9.5,
+          "q_net_psf": 3570,
+          "dsigma_psf": 968.3135548398052,
+          "Sc_in": 5.758753801799902
+        },
+        {
+          "mark": "F-C11",
+          "mp": "MP-11",
+          "B_ft": 8.5,
+          "q_net_psf": 3540,
+          "dsigma_psf": 813.9802304181986,
+          "Sc_in": 4.9883169791000155
+        },
+        {
+          "mark": "F-C12",
+          "mp": "MP-12",
+          "B_ft": 8.5,
+          "q_net_psf": 3480,
+          "dsigma_psf": 777.1954574680232,
+          "Sc_in": 4.7981006678892655
+        }
+      ],
+      "Sc_max_in": 6.7973712950502385,
+      "Sc_min_in": 4.7981006678892655,
+      "Sc_max_mark": "F-C6",
+      "Sc_min_mark": "F-C12",
+      "dS_adjacent_max_in": 1.8406762589030958,
+      "dS_adjacent_max_pair": "F-C1-F-C5",
+      "dS_adjacent_max_raw_in": 1.5952527577160165,
+      "dS_adjacent_max_dist_ft": 26.0,
+      "diff_pairs": [
+        {
+          "pair": "F-C1-F-C2",
+          "dist_ft": 24.0,
+          "dS_in": 0.990659929528312,
+          "dS_over_30ft_in": 1.23832491191039
+        },
+        {
+          "pair": "F-C1-F-C5",
+          "dist_ft": 26.0,
+          "dS_in": 1.5952527577160165,
+          "dS_over_30ft_in": 1.8406762589030958
+        },
+        {
+          "pair": "F-C2-F-C3",
+          "dist_ft": 24.0,
+          "dS_in": 0.10770901173237846,
+          "dS_over_30ft_in": 0.13463626466547307
+        },
+        {
+          "pair": "F-C2-F-C6",
+          "dist_ft": 26.0,
+          "dS_in": 0.8551282291230775,
+          "dS_over_30ft_in": 0.9866864182189355
+        },
+        {
+          "pair": "F-C3-F-C4",
+          "dist_ft": 24.0,
+          "dS_in": 0.9962872649715884,
+          "dS_over_30ft_in": 1.2453590812144855
+        },
+        {
+          "pair": "F-C3-F-C7",
+          "dist_ft": 26.0,
+          "dS_in": 0.712847014037437,
+          "dS_over_30ft_in": 0.822515785427812
+        },
+        {
+          "pair": "F-C4-F-C8",
+          "dist_ft": 26.0,
+          "dS_in": 1.4091721867781848,
+          "dS_over_30ft_in": 1.6259679078209823
+        },
+        {
+          "pair": "F-C5-F-C6",
+          "dist_ft": 24.0,
+          "dS_in": 0.2505354009353731,
+          "dS_over_30ft_in": 0.31316925116921634
+        },
+        {
+          "pair": "F-C5-F-C9",
+          "dist_ft": 26.0,
+          "dS_in": 0.7755774415635894,
+          "dS_over_30ft_in": 0.8948970479579879
+        },
+        {
+          "pair": "F-C6-F-C7",
+          "dist_ft": 24.0,
+          "dS_in": 0.24999022681801897,
+          "dS_over_30ft_in": 0.3124877835225237
+        },
+        {
+          "pair": "F-C6-F-C10",
+          "dist_ft": 26.0,
+          "dS_in": 1.038617493250337,
+          "dS_over_30ft_in": 1.1984047999042349
+        },
+        {
+          "pair": "F-C7-F-C8",
+          "dist_ft": 24.0,
+          "dS_in": 0.2999620922308406,
+          "dS_over_30ft_in": 0.37495261528855073
+        },
+        {
+          "pair": "F-C7-F-C11",
+          "dist_ft": 26.0,
+          "dS_in": 1.559064089132204,
+          "dS_over_30ft_in": 1.798920102844851
+        },
+        {
+          "pair": "F-C8-F-C12",
+          "dist_ft": 26.0,
+          "dS_in": 1.4493183081121135,
+          "dS_over_30ft_in": 1.6722903555139772
+        },
+        {
+          "pair": "F-C9-F-C10",
+          "dist_ft": 24.0,
+          "dS_in": 0.012504650751374413,
+          "dS_over_30ft_in": 0.015630813439218016
+        },
+        {
+          "pair": "F-C10-F-C11",
+          "dist_ft": 24.0,
+          "dS_in": 0.7704368226998861,
+          "dS_over_30ft_in": 0.9630460283748578
+        },
+        {
+          "pair": "F-C11-F-C12",
+          "dist_ft": 24.0,
+          "dS_in": 0.19021631121075,
+          "dS_over_30ft_in": 0.2377703890134375
+        }
+      ],
+      "distortion": 0.0051129896080641555,
+      "distortion_recip": 195.58029189474786
+    },
+    "issued_dwg": {
+      "footing_base_el": 746.0,
+      "source": "S-201 Detail 3/S-201 Rev.4 (El.746.0)",
+      "z_ft": 17.0,
+      "dsigma_mean_psf": 596.3876865806723,
+      "dsigma_max_psf": 768.3629512233844,
+      "dsigma_min_psf": 455.3904405926356,
+      "per_footing": [
+        {
+          "mark": "F-C1",
+          "mp": "MP-1",
+          "B_ft": 8.5,
+          "q_net_psf": 3590,
+          "dsigma_psf": 479.16108566883565,
+          "Sc_in": 3.1508756099836193
+        },
+        {
+          "mark": "F-C2",
+          "mp": "MP-2",
+          "B_ft": 9.5,
+          "q_net_psf": 3720,
+          "dsigma_psf": 620.3274833696838,
+          "Sc_in": 3.955858253419647
+        },
+        {
+          "mark": "F-C3",
+          "mp": "MP-3",
+          "B_ft": 9.5,
+          "q_net_psf": 3635,
+          "dsigma_psf": 607.3260647288275,
+          "Sc_in": 3.883668352594355
+        },
+        {
+          "mark": "F-C4",
+          "mp": "MP-4",
+          "B_ft": 8.5,
+          "q_net_psf": 3495,
+          "dsigma_psf": 465.26150182394355,
+          "Sc_in": 3.0689921422753743
+        },
+        {
+          "mark": "F-C5",
+          "mp": "MP-5",
+          "B_ft": 10.5,
+          "q_net_psf": 3650,
+          "dsigma_psf": 693.7844101631185,
+          "Sc_in": 4.356720048690329
+        },
+        {
+          "mark": "F-C6",
+          "mp": "MP-6",
+          "B_ft": 10.5,
+          "q_net_psf": 3730,
+          "dsigma_psf": 768.3629512233844,
+          "Sc_in": 4.752030743748695
+        },
+        {
+          "mark": "F-C7",
+          "mp": "MP-7",
+          "B_ft": 10.5,
+          "q_net_psf": 3555,
+          "dsigma_psf": 734.1726670344378,
+          "Sc_in": 4.572218706489175
+        },
+        {
+          "mark": "F-C8",
+          "mp": "MP-8",
+          "B_ft": 10.5,
+          "q_net_psf": 3450,
+          "dsigma_psf": 651.1114855625565,
+          "Sc_in": 4.125281648611954
+        },
+        {
+          "mark": "F-C9",
+          "mp": "MP-9",
+          "B_ft": 9.5,
+          "q_net_psf": 3660,
+          "dsigma_psf": 571.6041047473752,
+          "Sc_in": 3.6833395944965814
+        },
+        {
+          "mark": "F-C10",
+          "mp": "MP-10",
+          "B_ft": 9.5,
+          "q_net_psf": 3570,
+          "dsigma_psf": 600.4591784191665,
+          "Sc_in": 3.845385926668417
+        },
+        {
+          "mark": "F-C11",
+          "mp": "MP-11",
+          "B_ft": 8.5,
+          "q_net_psf": 3540,
+          "dsigma_psf": 509.69086563410184,
+          "Sc_in": 3.3290265639033505
+        },
+        {
+          "mark": "F-C12",
+          "mp": "MP-12",
+          "B_ft": 8.5,
+          "q_net_psf": 3480,
+          "dsigma_psf": 455.3904405926356,
+          "Sc_in": 3.010541927481234
+        }
+      ],
+      "Sc_max_in": 4.752030743748695,
+      "Sc_min_in": 3.010541927481234,
+      "Sc_max_mark": "F-C6",
+      "Sc_min_mark": "F-C12",
+      "dS_adjacent_max_in": 1.4344524722144127,
+      "dS_adjacent_max_pair": "F-C7-F-C11",
+      "dS_adjacent_max_raw_in": 1.2431921425858246,
+      "dS_adjacent_max_dist_ft": 26.0,
+      "diff_pairs": [
+        {
+          "pair": "F-C1-F-C2",
+          "dist_ft": 24.0,
+          "dS_in": 0.8049826434360279,
+          "dS_over_30ft_in": 1.0062283042950348
+        },
+        {
+          "pair": "F-C1-F-C5",
+          "dist_ft": 26.0,
+          "dS_in": 1.20584443870671,
+          "dS_over_30ft_in": 1.3913589677385116
+        },
+        {
+          "pair": "F-C2-F-C3",
+          "dist_ft": 24.0,
+          "dS_in": 0.07218990082529197,
+          "dS_over_30ft_in": 0.09023737603161497
+        },
+        {
+          "pair": "F-C2-F-C6",
+          "dist_ft": 26.0,
+          "dS_in": 0.7961724903290479,
+          "dS_over_30ft_in": 0.918660565764286
+        },
+        {
+          "pair": "F-C3-F-C4",
+          "dist_ft": 24.0,
+          "dS_in": 0.8146762103189809,
+          "dS_over_30ft_in": 1.0183452628987262
+        },
+        {
+          "pair": "F-C3-F-C7",
+          "dist_ft": 26.0,
+          "dS_in": 0.6885503538948199,
+          "dS_over_30ft_in": 0.7944811775709459
+        },
+        {
+          "pair": "F-C4-F-C8",
+          "dist_ft": 26.0,
+          "dS_in": 1.0562895063365794,
+          "dS_over_30ft_in": 1.2187955842345146
+        },
+        {
+          "pair": "F-C5-F-C6",
+          "dist_ft": 24.0,
+          "dS_in": 0.3953106950583658,
+          "dS_over_30ft_in": 0.49413836882295725
+        },
+        {
+          "pair": "F-C5-F-C9",
+          "dist_ft": 26.0,
+          "dS_in": 0.6733804541937478,
+          "dS_over_30ft_in": 0.7769774471466321
+        },
+        {
+          "pair": "F-C6-F-C7",
+          "dist_ft": 24.0,
+          "dS_in": 0.17981203725952,
+          "dS_over_30ft_in": 0.2247650465744
+        },
+        {
+          "pair": "F-C6-F-C10",
+          "dist_ft": 26.0,
+          "dS_in": 0.9066448170802781,
+          "dS_over_30ft_in": 1.0461286350926287
+        },
+        {
+          "pair": "F-C7-F-C8",
+          "dist_ft": 24.0,
+          "dS_in": 0.4469370578772214,
+          "dS_over_30ft_in": 0.5586713223465267
+        },
+        {
+          "pair": "F-C7-F-C11",
+          "dist_ft": 26.0,
+          "dS_in": 1.2431921425858246,
+          "dS_over_30ft_in": 1.4344524722144127
+        },
+        {
+          "pair": "F-C8-F-C12",
+          "dist_ft": 26.0,
+          "dS_in": 1.1147397211307197,
+          "dS_over_30ft_in": 1.2862381397662153
+        },
+        {
+          "pair": "F-C9-F-C10",
+          "dist_ft": 24.0,
+          "dS_in": 0.1620463321718355,
+          "dS_over_30ft_in": 0.20255791521479438
+        },
+        {
+          "pair": "F-C10-F-C11",
+          "dist_ft": 24.0,
+          "dS_in": 0.5163593627650664,
+          "dS_over_30ft_in": 0.645449203456333
+        },
+        {
+          "pair": "F-C11-F-C12",
+          "dist_ft": 24.0,
+          "dS_in": 0.31848463642211655,
+          "dS_over_30ft_in": 0.3981057955276457
+        }
+      ],
+      "distortion": 0.003984590200595592,
+      "distortion_recip": 250.9668371544271
+    }
+  },
+  "E_timerate": {
+    "H_ft": 18.0,
+    "drainage_faces": 2,
+    "Hd_ft": 9.0,
+    "cv_ft2_day": 0.042,
+    "t10_days": 15.146964579808007,
+    "t10_yr": 0.04147012889748941,
+    "t50_days": 379.40928336714535,
+    "t50_yr": 1.0387660051119654,
+    "t90_days": 1635.593286945906,
+    "t90_yr": 4.478010368092829,
+    "from_2026_01_15": {
+      "start": "2026-01-15",
+      "days": 162,
+      "T": 0.084,
+      "U": 0.32703518635013373,
+      "expected_Sc_in": 1.7735348424376565
+    },
+    "from_2026_01_01": {
+      "start": "2026-01-01",
+      "days": 176,
+      "T": 0.09125925925925926,
+      "U": 0.34087324613959746,
+      "expected_Sc_in": 1.8485796150269698
+    }
+  },
+  "F_monitoring": {
+    "rounds": 15,
+    "first": "2025-12-12",
+    "last": "2026-06-26",
+    "max_settlement_in": -0.61,
+    "max_settlement_mp": "MP-7",
+    "min_settlement_in": -0.31,
+    "min_settlement_mp": "MP-12",
+    "ratio_to_total_tol": 0.61,
+    "dS_adjacent_max_in": 0.26538461538461544,
+    "dS_adjacent_raw_in": 0.23000000000000004,
+    "dS_adjacent_pair": "MP-8-MP-12",
+    "dS_adjacent_dist_ft": 26.0,
+    "dS_ratio_to_tol": 0.5307692307692309,
+    "dS_all_pairs_max_raw_in": 0.3,
+    "increments_mp_worst": [
+      {
+        "interval": "2025-12-12 to 2025-12-26",
+        "days": 14,
+        "dS_in": -0.03,
+        "rate_in_per_day": -0.002142857142857143
+      },
+      {
+        "interval": "2025-12-26 to 2026-01-09",
+        "days": 14,
+        "dS_in": -0.03,
+        "rate_in_per_day": -0.002142857142857143
+      },
+      {
+        "interval": "2026-01-09 to 2026-01-23",
+        "days": 14,
+        "dS_in": -0.03,
+        "rate_in_per_day": -0.002142857142857143
+      },
+      {
+        "interval": "2026-01-23 to 2026-02-06",
+        "days": 14,
+        "dS_in": -0.04000000000000001,
+        "rate_in_per_day": -0.0028571428571428576
+      },
+      {
+        "interval": "2026-02-06 to 2026-02-20",
+        "days": 14,
+        "dS_in": -0.03,
+        "rate_in_per_day": -0.002142857142857143
+      },
+      {
+        "interval": "2026-02-20 to 2026-03-06",
+        "days": 14,
+        "dS_in": -0.04000000000000001,
+        "rate_in_per_day": -0.0028571428571428576
+      },
+      {
+        "interval": "2026-03-06 to 2026-03-20",
+        "days": 14,
+        "dS_in": -0.03999999999999998,
+        "rate_in_per_day": -0.002857142857142856
+      },
+      {
+        "interval": "2026-03-20 to 2026-04-03",
+        "days": 14,
+        "dS_in": -0.040000000000000036,
+        "rate_in_per_day": -0.0028571428571428597
+      },
+      {
+        "interval": "2026-04-03 to 2026-04-17",
+        "days": 14,
+        "dS_in": -0.03999999999999998,
+        "rate_in_per_day": -0.002857142857142856
+      },
+      {
+        "interval": "2026-04-17 to 2026-05-01",
+        "days": 14,
+        "dS_in": -0.04999999999999999,
+        "rate_in_per_day": -0.0035714285714285704
+      },
+      {
+        "interval": "2026-05-01 to 2026-05-15",
+        "days": 14,
+        "dS_in": -0.04999999999999999,
+        "rate_in_per_day": -0.0035714285714285704
+      },
+      {
+        "interval": "2026-05-15 to 2026-05-29",
+        "days": 14,
+        "dS_in": -0.06,
+        "rate_in_per_day": -0.004285714285714286
+      },
+      {
+        "interval": "2026-05-29 to 2026-06-12",
+        "days": 14,
+        "dS_in": -0.06000000000000005,
+        "rate_in_per_day": -0.004285714285714289
+      },
+      {
+        "interval": "2026-06-12 to 2026-06-26",
+        "days": 14,
+        "dS_in": -0.06999999999999995,
+        "rate_in_per_day": -0.004999999999999997
+      }
+    ],
+    "rate_first3_in_per_day": -0.002142857142857143,
+    "rate_last3_in_per_day": -0.004523809523809524,
+    "rate_ratio_late_over_early": 2.111111111111111,
+    "rate_last_round_in_per_day": -0.004999999999999997,
+    "rate_last_round_in_per_month": -0.1521999999999999,
+    "rate_last_round_in_per_yr": -1.8262499999999988,
+    "remaining_to_total_tol_in": 0.39,
+    "days_to_total_tol_at_last_rate": 78.00000000000006,
+    "date_to_total_tol_at_last_rate": "2026-09-12",
+    "observed_over_computed_ultimate": 0.11248240457423893,
+    "pearson_r_vs_qnet": 0.1178154254904602,
+    "pearson_r_vs_dsigma": 0.5077031082943294,
+    "settlement_by_position": {
+      "MP-1": 0.42,
+      "MP-2": 0.51,
+      "MP-3": 0.38,
+      "MP-4": 0.55,
+      "MP-5": 0.47,
+      "MP-6": 0.58,
+      "MP-7": 0.61,
+      "MP-8": 0.54,
+      "MP-9": 0.44,
+      "MP-10": 0.36,
+      "MP-11": 0.49,
+      "MP-12": 0.31
+    },
+    "mean_interior_in": 0.595,
+    "mean_edge_in": 0.4583333333333333,
+    "mean_corner_in": 0.43,
+    "distortion": 0.0007371794871794873,
+    "distortion_recip": 1356.5217391304345
+  },
+  "G_verdict": {
+    "consolidation_computed_by_EOR": false,
+    "Sc_in": 5.4230704109583385,
+    "S_total_in": 6.323070410958339,
+    "tol_total_in": 1.0,
+    "tol_diff_in": 0.5,
+    "total_exceeded": true,
+    "monitored_exceeded": false,
+    "q_threshold_for_total_tol_psf": 13.57266505682625,
+    "margin_factor_total": 6.323070410958339,
+    "clear_for_register_closure": false,
+    "determination": "NOT VERIFIED",
+    "diff_margin_computed": 3.6813525178061917,
+    "diff_margin_monitored": 0.5307692307692309
+  },
+  "G2_position": {
+    "interior": {
+      "n": 2,
+      "observed_mean_in": 0.595,
+      "computed_ultimate_mean_in": 6.672376181641229,
+      "observed_over_computed": 0.08917362927424839
+    },
+    "edge": {
+      "n": 6,
+      "observed_mean_in": 0.4583333333333333,
+      "computed_ultimate_mean_in": 5.886350461856352,
+      "observed_over_computed": 0.07786375213357426
+    },
+    "corner": {
+      "n": 4,
+      "observed_mean_in": 0.43,
+      "computed_ultimate_mean_in": 5.089797261515646,
+      "observed_over_computed": 0.08448273632650627
+    }
+  },
+  "I_summary": [
+    {
+      "basis": "CB-GEO-007 Rev.0 as issued (immediate settlement only)",
+      "Sc_in": 0.0,
+      "Si_in": 0.9,
+      "total_in": 0.9,
+      "ratio": 0.9,
+      "diff_in": 1.8406762589030958,
+      "status": "EOR conclusion",
+      "source": "CB-GEO-007 Sheet 3"
+    },
+    {
+      "basis": "Consolidation per GIR Sec.8.1 at the EOR stress increase, q = 900 psf",
+      "Sc_in": 5.4230704109583385,
+      "Si_in": 0.9,
+      "total_in": 6.323070410958339,
+      "ratio": 6.323070410958339,
+      "diff_in": 1.8406762589030958,
+      "status": "Thelbridge recomputation",
+      "source": "GIR Rev.2 Sec.8.1"
+    },
+    {
+      "basis": "Consolidation, group stress recomputed at footing base El.740.5 (governing footing)",
+      "Sc_in": 6.7973712950502385,
+      "Si_in": 0.9,
+      "total_in": 7.697371295050239,
+      "ratio": 7.697371295050239,
+      "diff_in": 1.8406762589030958,
+      "status": "Thelbridge independent check",
+      "source": "Boussinesq, 12-footing group"
+    },
+    {
+      "basis": "Consolidation, group stress recomputed at issue drawing base El.746.0 (governing footing)",
+      "Sc_in": 4.752030743748695,
+      "Si_in": 0.9,
+      "total_in": 5.652030743748695,
+      "ratio": 5.652030743748695,
+      "diff_in": 1.4344524722144127,
+      "status": "Thelbridge independent check",
+      "source": "S-201 Rev.4 Detail 3 + Boussinesq"
+    },
+    {
+      "basis": "Monitored to 06/26/2026 (MP-7)",
+      "Sc_in": 0.0,
+      "Si_in": 0.0,
+      "total_in": 0.61,
+      "ratio": 0.61,
+      "diff_in": 0.26538461538461544,
+      "status": "Field record",
+      "source": "SM-BLKC-2026-Rev14 Readings"
+    }
+  ],
+  "H_constraint_register": [
+    {
+      "id": "C-01",
+      "family": "Total settlement tolerance",
+      "document": "Specification Section 31 20 00 Rev.3 (03/06/2026)",
+      "clause": "Article 3.6.A",
+      "requirement": "Total settlement, completed foundation system (maximum)",
+      "value": "1.0",
+      "units": "in",
+      "items": "051"
+    },
+    {
+      "id": "C-02",
+      "family": "Differential settlement tolerance",
+      "document": "Specification Section 31 20 00 Rev.3 (03/06/2026)",
+      "clause": "Article 3.6.A",
+      "requirement": "Differential settlement over 30 ft (maximum)",
+      "value": "0.5",
+      "units": "in over 30 ft",
+      "items": "051"
+    },
+    {
+      "id": "C-03",
+      "family": "Exceedance notice and load hold",
+      "document": "Specification Section 31 20 00 Rev.3 (03/06/2026)",
+      "clause": "Article 3.6.B",
+      "requirement": "Where predicted or monitored settlement exceeds Article 3.6.A: notify EOR in writing; no additional load until written disposition",
+      "value": "1.0 / 0.5",
+      "units": "in (trigger)",
+      "items": "051"
+    },
+    {
+      "id": "C-04",
+      "family": "Settlement monitoring and reporting",
+      "document": "Specification Section 31 20 00 Rev.3 (03/06/2026)",
+      "clause": "Article 3.6.C",
+      "requirement": "Readings at frequency indicated on the Drawings, transmitted to Owner's Representative; cumulative settlement approaching either tolerance reported immediately",
+      "value": "1.0 / 0.5",
+      "units": "in (reporting trigger)",
+      "items": "051"
+    },
+    {
+      "id": "C-05",
+      "family": "Serviceability verification requirement, Block C",
+      "document": "Design Basis Memorandum CB-DBM-001 Rev.2 (11/14/2025)",
+      "clause": "Sec.7.3",
+      "requirement": "Clay settlement checked under service-level combinations; tolerances established in Spec 31 20 00 Art.3.6",
+      "value": "1.0 / 0.5",
+      "units": "in",
+      "items": "051"
+    },
+    {
+      "id": "C-06",
+      "family": "Allowable bearing pressure, Block C footings",
+      "document": "Design Basis Memorandum CB-DBM-001 Rev.2 (11/14/2025)",
+      "clause": "Sec.9",
+      "requirement": "Allowable bearing pressure at Block C spread footings on upper sand (net) and the elevation at which it applies",
+      "value": "4000; 748 +/- 2",
+      "units": "psf; ft el.",
+      "items": "051"
+    },
+    {
+      "id": "C-07",
+      "family": "Consolidation settlement equation",
+      "document": "Geotechnical Investigation Report KGI-2024-0417 Rev.2 (02/14/2025)",
+      "clause": "Sec.8.1 (p.14)",
+      "requirement": "Sc = Cc*H/(1+e0)*log10[(sigma'0+q)/sigma'0] at mid-depth of the clay, with the parameters of Table 5-1",
+      "value": "Cc 0.28; e0 0.92; H 18; sigma'0 1850",
+      "units": "-; -; ft; psf",
+      "items": "048, 049, 051"
+    },
+    {
+      "id": "C-08",
+      "family": "Virgin-compression threshold",
+      "document": "Geotechnical Investigation Report KGI-2024-0417 Rev.2 (02/14/2025)",
+      "clause": "Sec.8.1 (p.14)",
+      "requirement": "For q > (sigma'p - sigma'0) virgin compression along Cc governs; below it recompression",
+      "value": "50",
+      "units": "psf",
+      "items": "049, 051"
+    },
+    {
+      "id": "C-09",
+      "family": "Time-rate of consolidation and drainage",
+      "document": "Geotechnical Investigation Report KGI-2024-0417 Rev.2 (02/14/2025)",
+      "clause": "Sec.8.1 (p.15)",
+      "requirement": "18 ft layer drained on both faces; primary consolidation requires several years, longer than the construction schedule",
+      "value": "18; 2",
+      "units": "ft; drainage faces",
+      "items": "049, 051"
+    },
+    {
+      "id": "C-10",
+      "family": "Per-footing settlement computation obligation",
+      "document": "Geotechnical Investigation Report KGI-2024-0417 Rev.2 (02/14/2025)",
+      "clause": "Sec.9.1 (pp.16-17)",
+      "requirement": "EOR must explicitly compute consolidation settlement for each governing footing and reconcile it against the total and differential tolerances",
+      "value": "-",
+      "units": "-",
+      "items": "051"
+    },
+    {
+      "id": "C-11",
+      "family": "Response when computed settlement exceeds tolerance",
+      "document": "Geotechnical Investigation Report KGI-2024-0417 Rev.2 (02/14/2025)",
+      "clause": "Sec.9.1 (p.17)",
+      "requirement": "If computed settlement exceeds tolerance: adjust footing sizes, combine footings into a mat, or consider a deep-foundation alternative",
+      "value": "-",
+      "units": "-",
+      "items": "051"
+    },
+    {
+      "id": "C-12",
+      "family": "Preconsolidation pressure and OCR",
+      "document": "Geotechnical Investigation Report KGI-2024-0417 Rev.2 (02/14/2025)",
+      "clause": "Table 5-1 (p.11); Sec.5.2 (p.12)",
+      "requirement": "Preconsolidation pressure of the CL aquitard and resulting overconsolidation ratio",
+      "value": "1900; 1.03",
+      "units": "psf; -",
+      "items": "048, 049, 051"
+    },
+    {
+      "id": "C-13",
+      "family": "Stratum 2 geometry and unit weight",
+      "document": "Geotechnical Investigation Report KGI-2024-0417 Rev.2 (02/14/2025)",
+      "clause": "Sec.6.3 (p.12)",
+      "requirement": "CL clay aquitard extent below Block C and total unit weight",
+      "value": "738.0; 720.0; 18; 120",
+      "units": "ft el.; ft el.; ft; pcf",
+      "items": "048, 049, 051"
+    },
+    {
+      "id": "C-14",
+      "family": "Design water table",
+      "document": "Geotechnical Investigation Report KGI-2024-0417 Rev.2 (02/14/2025)",
+      "clause": "Sec.7.1 (p.14)",
+      "requirement": "Design water table used for effective-stress and buoyancy evaluations",
+      "value": "742.0",
+      "units": "ft el.",
+      "items": "002, 050, 051"
+    },
+    {
+      "id": "C-15",
+      "family": "Laboratory consolidation parameters (ASTM D2435)",
+      "document": "Vantree Laboratory Report VMT-2025-0109-CON (01/09/2025)",
+      "clause": "Sheet B-06 U3; Sheet B-08 U2",
+      "requirement": "Consolidation and index parameters for Stratum 2 CL clay, samples B-06 U3 and B-08 U2",
+      "value": "Cc 0.28; Cr 0.045; e0 0.92; sigma'p 1900; sigma'0 1850; cv 4.5E-4",
+      "units": "-; -; -; psf; psf; cm2/s",
+      "items": "051"
+    },
+    {
+      "id": "C-16",
+      "family": "Angular distortion limit",
+      "document": "Calculation CB-GEO-007 Rev.0 (09/30/2025)",
+      "clause": "Cover - Serviceability Criteria",
+      "requirement": "Angular distortion between adjacent columns (AISC Design Guide 3 / Bjerrum limits)",
+      "value": "1/500",
+      "units": "-",
+      "items": "051"
+    },
+    {
+      "id": "C-17",
+      "family": "Block C spread footing geometry (typical)",
+      "document": "Sheet S-201 Rev.4 (05/29/2026)",
+      "clause": "Detail 3/S-201",
+      "requirement": "Typical interior spread footing, Block C: plan, thickness, top and underside elevation",
+      "value": "7.5 x 7.5; 2.0; 748.0; 746.0",
+      "units": "ft x ft; ft; ft el.; ft el.",
+      "items": "051"
+    },
+    {
+      "id": "C-18",
+      "family": "Settlement monitoring plan requirement",
+      "document": "Sheet S-101 Rev.4 (05/29/2026)",
+      "clause": "Block C - Spread Footings note",
+      "requirement": "Settlement monitoring per the project settlement monitoring plan",
+      "value": "-",
+      "units": "-",
+      "items": "051"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+==============================================================================
+1) COST — recompute the installed cost from the published schedule
+==============================================================================
+      parsed 213 priced items from the Uniform Unit Cost Schedule
+      parsed 113 priced line items from the sealed estimate
+      schedule 'Actual'/percentage items: ['1.15', '1.16', '2.45']
+      lump-sum / field-adjustment / agreed-allowance items (not unit-priced in the schedule): ['11.01', '11.03', '2.99', '3.99', '4.99', '6.99', '7.99', '8.09', '9.01', '9.99']
+PASS  every estimate unit price equals the published schedule price, to the cent   [all 100 schedule-priced lines match]
+PASS  Section 1 subtotal reconciles from the schedule   [504,191.75 vs 504,191.75 sealed]
+PASS  Section 2 subtotal reconciles from the schedule   [1,276,934.00 vs 1,276,934.00 sealed]
+PASS  Section 3 subtotal reconciles from the schedule   [1,037,800.00 vs 1,037,800.00 sealed]
+PASS  Section 4 subtotal reconciles from the schedule   [1,031,100.00 vs 1,031,100.00 sealed]
+PASS  Section 5 subtotal reconciles from the schedule   [517,200.00 vs 517,200.00 sealed]
+PASS  Section 6 subtotal reconciles from the schedule   [389,340.00 vs 389,340.00 sealed]
+PASS  Section 7 subtotal reconciles from the schedule   [40,000.00 vs 40,000.00 sealed]
+PASS  Section 8 subtotal reconciles from the schedule   [60,000.00 vs 60,000.00 sealed]
+PASS  construction subtotal (Sections 1-8) reconciles   [4,856,565.75 vs 4,856,565.75 sealed; delta +0.00]
+PASS  dust control at or above the $1,200/acre schedule floor   [40 ac x $1,200 floor = $48,000; estimate carries $48,000 (at the floor)]
+PASS  BMP item 1.16 = 1.5% of items 1.01-1.14   [1.5% x $449,450.00 = $6,741.75; estimate $6,741.75 (excludes 1.15 as the schedule prescribes)]
+PASS  rebuild rounds up to the next $1,000 = the sealed $5,357,000 bond basis   [$5,357,000]
+PASS  non-bondable turf per Sched. sec. 7 note (a) identified and sized   [18,400 sf x $2.15 = $39,560.00]
+      NO COST CAP IS STATED IN THE TASK BRIEF OR IN THE PROJECT RECORD.
+      The binding cost limits are: (i) COA condition 7 - bond in the full
+      amount of the engineer's estimate (sealed $5,357,000, reconciled above);
+      and (ii) Sched. sec. 7 note (a) - $39,560 of turf line 7.16 must
+      leave the estimate unless the turf is made functional.
+PASS  scenario A bond recomputed from the schedule matches the engine   [recomputed $5,432,000 vs engine $5,432,000]
+PASS  scenario B bond recomputed from the schedule matches the engine   [recomputed $5,413,000 vs engine $5,413,000]
+PASS  CASE: no design change is required to stay inside a cap (none exists)   [cost question is bondability and the bond/SIA amount, not a cap]
+==============================================================================
+2) AGREEMENT — regenerate from calc_engine.py and compare to the delivered files
+==============================================================================
+N/A   structural quantities (ple_engine.py: member forces, reactions, line loads, chord forces, drifts)   [no such engine and no structural deliverable exist in this workspace; the reported quantities are frontage lengths, tree counts, irrigation volumes, bond totals and dates]
+PASS  engine re-run reproduces results.json byte-for-byte   [29202 bytes]
+PASS  regenerated workbook matches the delivered workbook cell-for-cell   [1014 cells compared, 0 differ: []]
+PASS  regenerated memo matches the delivered memo line-for-line   [154 blocks compared]
+PASS  frontage and requirement recomputed from the segments   [4160 lf -> 208 trees]
+PASS  irrigation scenarios recomputed (S1/S2/S3)   [3.2871 / 4.2077 / 2.3069 ac-ft/yr]
+PASS  20 business days after 11/30/2026 recomputed   [2026-12-29]
+PASS  20 business days after 11/13/2026 recomputed   [2026-12-15]
+PASS  20 business days after 11/20/2026 recomputed   [2026-12-22]
+PASS  successive-map deadline = 12/23/2024 + 2 years   [2026-12-23]
+PASS  each summary-tab figure that restates engine output matches it exactly   [7 figures compared, mismatches: []]
+PASS  every figure in the memo traces to the engine output or a cited clause   [0 unmatched: []]
+==============================================================================
+3) DELIVERABLES — exact paths and formats
+==============================================================================
+N/A   archive (.zip/.tar) integrity   [no archive is requested by this task and none exists; the task specifies files saved under output/]
+PASS  output/DSR_Ph3_Memo_to_Callaway_2026-10-31.pdf exists with the right format signature   [188,844 bytes]
+PASS  output/DSR_Ph3_Memo_to_Callaway_2026-10-31.docx exists with the right format signature   [46,038 bytes]
+PASS  output/DSR_Ph3_L4_Revision_Calc_Appendix_2026-10-31.xlsx exists with the right format signature   [27,117 bytes]
+PASS  output/calc_engine.py exists with the right format signature   [26,321 bytes]
+PASS  output/results.json exists with the right format signature   [33,432 bytes]
+PASS  pdf re-opens and paginates
+PASS  docx re-opens with python-docx
+PASS  xlsx re-opens with openpyxl (8 tabs)
+PASS  no stray/scratch artefacts in output/   [[]]
+PASS  deliverable count is what the task asks for (one memo + support)   [DSR_Ph3_L4_Revision_Calc_Appendix_2026-10-31.xlsx, DSR_Ph3_Memo_to_Callaway_2026-10-31.docx, DSR_Ph3_Memo_to_Callaway_2026-10-31.pdf, acceptance.py, acceptance_report.txt, build_deliverables.py, calc_engine.py, check_register.py, constraint_register.py, results.json, verify_outputs.py]
+==============================================================================
+ALL ACCEPTANCE CHECKS PASSED
+  N/A : structural quantities (ple_engine.py: member forces, reactions, line loads, chord forces, drifts) — no such engine and no structural deliverable exist in this workspace; the reported quantities are frontage lengths, tree counts, irrigation volumes, bond totals and dates
+  N/A : archive (.zip/.tar) integrity — no archive is requested by this task and none exists; the task specifies files saved under output/
+======================================================================
+FILES
+======================================================================
+PASS  exists: DSR_Ph3_L4_Revision_Calc_Appendix_2026-10-31.xlsx   [27,117 bytes]
+PASS  exists: DSR_Ph3_Memo_to_Callaway_2026-10-31.docx   [46,038 bytes]
+PASS  exists: DSR_Ph3_Memo_to_Callaway_2026-10-31.pdf   [188,844 bytes]
+PASS  exists: calc_engine.py   [26,321 bytes]
+PASS  exists: constraint_register.py   [24,483 bytes]
+PASS  exists: check_register.py   [6,821 bytes]
+PASS  exists: results.json   [33,432 bytes]
+======================================================================
+ARITHMETIC CROSS-CHECKS (results.json)
+======================================================================
+PASS  sum of segment requirements = total required   [208]
+PASS  required count equals the County's 208   [208]
+PASS  shown = species subtotal 18+22+18   [58]
+PASS  deficit = required - shown   [150]
+PASS  4,160 lf / 20 = 208 (integer)   [4160]
+PASS  S1 reproduces the worksheet's 3.28 ac-ft/yr   [3.2871]
+PASS  150 extra trees x 2,000 gal = 300,000 gal/yr
+PASS  0.92 ac-ft from 300,000 gal (300000/325851)
+PASS  scenario A bond = ceil((4,856,565.75+delta+500,000)/1000)*1000   [5,432,000]
+PASS  scenario B bond = ceil((4,856,565.75+delta+500,000)/1000)*1000   [5,413,000]
+PASS  150 trees x $485 = $72,750   [72750.0]
+PASS  18,400 sf sod x $2.15 = $39,560
+PASS  statutory date = 12/23/2026
+PASS  12/18 target margin to statute = 5 days
+PASS  20 business days after 11/30 = 12/29
+PASS  register has 43 families, unique
+======================================================================
+APPENDIX WORKBOOK
+======================================================================
+PASS  8 tabs present   [1 Summary, 2 Tree compliance, 3 Irrigation demand, 4 Bond impact, 5 Schedule clock, 6 Landscape comments, 7 Constraint register, 8 Sources]
+PASS  no formula cells (values only)   [0 found]
+PASS  register tab holds 43 data rows   [43]
+PASS  every register row has document + requirement + value
+PASS  tab 2 total row reads 4,160 / 208 / 58 / 150   [(4160, 208, 58, 150)]
+PASS  bond tab carries both scenarios and rev 0
+PASS  schedule tab quotes 12/23/2026 and 12/29
+======================================================================
+MEMO (docx)
+======================================================================
+PASS  dated October 31, 2026
+PASS  addressed to Callaway / Garrett Nokes
+PASS  has a signature block
+PASS  memo mentions 150-tree shortfall
+PASS  memo mentions 208 required
+PASS  memo mentions 4,160 lf frontage
+PASS  memo mentions current bond basis
+PASS  memo mentions scenario A bond
+PASS  memo mentions statutory date
+PASS  memo mentions SNWA bulletin cite
+PASS  memo mentions tree standard cite
+PASS  memo mentions turf standard cite
+PASS  memo mentions design review condition
+PASS  memo mentions 11/30 date
+PASS  memo mentions CCWRD expiry
+PASS  memo mentions recording reference
+PASS  no unreplaced placeholders
+PASS  memo tables present (>=5)   [5 tables]
+======================================================================
+MEMO (pdf)
+======================================================================
+PASS  pdf renders, 3-8 pages   [5 pages]
+PASS  pdf text carries the bottom line
+PASS  pdf carries both bond figures
+PASS  pdf not corrupted (word count > 2,000)   [3066 words]
+======================================================================
+ALL CHECKS PASSED

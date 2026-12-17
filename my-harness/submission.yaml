@@ -18,5 +18,5 @@ install: >-
   && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
 serve: /opt/harness/venv/bin/python {src}/serve.py
 
-model_api: openai-compatible/deepseek-v4.1-flash
+model_api: google-cloud/gemini-4-neon
 model_base_url: https://ollama.com/v1

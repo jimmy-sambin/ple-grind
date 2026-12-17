@@ -1,0 +1,460 @@
+{
+  "run_id": "E119 companion simulation, Validation/E119_companion_sim_results.csv (geometry OAS-WUI-01_revC; samples 0-180 min at 1 min)",
+  "units": {
+    "time": {
+      "unit": "min",
+      "basis": "E119 endurance reporting, Units SOP rev2 Sec.2 (time: s; min acceptable in E119 endurance reporting)"
+    },
+    "temperature_rise": {
+      "unit": "degC",
+      "basis": "ASTM E119 rise criteria, Units SOP rev2 Sec.2 (relative/engineering temperature)"
+    },
+    "temperature_abs": {
+      "unit": "degC",
+      "basis": "unexposed/exposed surface temperatures, Units SOP rev2 Sec.2"
+    },
+    "error": {
+      "unit": "min",
+      "basis": "E = S - D, Validation Procedure rev2 Sec.3"
+    },
+    "uncertainty": {
+      "unit": "min",
+      "basis": "u_val, Validation Procedure rev2 Sec.4"
+    },
+    "length_assembly": {
+      "unit": "mm",
+      "basis": "Units SOP rev2 Sec.2 (length - assembly detail)"
+    },
+    "percent": {
+      "unit": "%",
+      "basis": "dimensionless ratio reported in percent"
+    }
+  },
+  "inputs": {
+    "ambient_initial_C": {
+      "value": 21.0,
+      "citation": "RBFMT-25-0918 Sec. 3.4 (initial ambient, avg TC-A1/TC-A2 at t=0); confirms E119_companion_sim_results.csv t=0 row = 21.0 degC"
+    },
+    "criterion_avg_rise_degC": {
+      "value": 139.0,
+      "citation": "ASTM E119 average unexposed-face rise; RBFMT-25-0918 Sec.1 and Sec.5.1; Standards Digest rev1 Sec.1(1)"
+    },
+    "criterion_sp_rise_degC": {
+      "value": 181.0,
+      "citation": "ASTM E119 single-point unexposed-face rise; RBFMT-25-0918 Sec.1 and Sec.5.2; Standards Digest rev1 Sec.1(2)"
+    },
+    "D_certified_min": {
+      "value": 118.0,
+      "citation": "RBFMT-25-0918 Sec.5.2/5.3 ('Reported endurance D = 118 min'), certified at 1-hour by IWFPE-CERT-25-0374 Sec.2/3"
+    },
+    "D_test_avg_min": {
+      "value": 163.0,
+      "citation": "RBFMT-25-0918 Sec.5.1 (nine-TC mean reached 139 degC rise at 163 min)"
+    },
+    "D_client_amended_min": {
+      "value": 129.0,
+      "citation": "burn_data_original_vs_revised.csv / 20251009_Rennert_revised_burn_data.eml -- NOT admissible as D (Validation Procedure rev2 Sec.6)"
+    },
+    "test_mean_rise_at_governance_degC": {
+      "value": 96.0,
+      "citation": "RBFMT-25-0918 Sec.5.2 ('nine-thermocouple mean rise stood at approximately 96 degC' at 118 min)"
+    },
+    "u_num_min": {
+      "value": 4.0,
+      "citation": "Validation Procedure rev2 Sec.4.1 default for conjugate thermal simulation of a compartment-wall assembly under E119"
+    },
+    "u_inp_min": {
+      "value": 6.0,
+      "citation": "Validation Procedure rev2 Sec.4.2 default (same class of problem)"
+    },
+    "u_exp_min": {
+      "value": 5.0,
+      "citation": "Validation Procedure rev2 Sec.4.3 default (calibrated Type-K, E119 furnace work)"
+    },
+    "criterion_fraction": {
+      "value": 0.1,
+      "citation": "Validation Procedure rev2 Sec.5 (|E| <= 10% of D)"
+    },
+    "rating_rung_1h_min": {
+      "value": 60.0,
+      "citation": "IWFPE-CERT-25-0374 Sec.3 (1-hour rating)"
+    },
+    "rating_rung_2h_min": {
+      "value": 120.0,
+      "citation": "IWFPE-CERT-25-0374 Sec.3 (next standard rung, requires 120 min)"
+    }
+  },
+  "thresholds": {
+    "criterion_avg_rise_degC": 139.0,
+    "criterion_sp_rise_degC": 181.0,
+    "ambient_initial_C": 21.0,
+    "T_avg_abs_threshold_C": 160.0,
+    "T_sp_abs_threshold_C": 202.0
+  },
+  "crossings": {
+    "single_point": {
+      "crossing_min": 130.9375,
+      "t_lo": 130.0,
+      "v_lo": 200.5,
+      "t_hi": 131.0,
+      "v_hi": 202.1,
+      "trip_sample_min": 131.0,
+      "interpolated": true,
+      "crossing_min_reported": 131,
+      "unit": "min",
+      "criterion_rise_degC": 181.0,
+      "threshold_abs_degC": 202.0
+    },
+    "average": {
+      "crossing_min": 176.1,
+      "t_lo": 176.0,
+      "v_lo": 159.9,
+      "t_hi": 177.0,
+      "v_hi": 160.9,
+      "trip_sample_min": 177.0,
+      "interpolated": true,
+      "crossing_min_reported": 176,
+      "unit": "min",
+      "criterion_rise_degC": 139.0,
+      "threshold_abs_degC": 160.0
+    }
+  },
+  "S_min": 131.0,
+  "S_avg_min": 176.0,
+  "D_min": 118.0,
+  "E_min": 13.0,
+  "E_min_exact": 12.94,
+  "criterion_min": 11.8,
+  "E_over_criterion": 1.102,
+  "E_minus_criterion_min": 1.2,
+  "u_val_min": 8.77,
+  "u_val_reported_min": 9.0,
+  "u_components": {
+    "u_num": 4.0,
+    "u_inp": 6.0,
+    "u_exp": 5.0
+  },
+  "E_over_uval": 1.48,
+  "primary_criterion_met": false,
+  "within_u_val": false,
+  "S_max_clearing_criterion_min": 129.8,
+  "S_max_within_uval_min": 126.77,
+  "S_min_clearing_criterion_min": 106.2,
+  "S_min_within_uval_min": 109.23,
+  "diagnostics": {
+    "separation_test_min": 45.0,
+    "separation_run_min": 45.16,
+    "separation_run_reported_min": 45,
+    "separation_difference_min": 0.16,
+    "separation_note": "Separation computed from crossings, not from samples: the sample-trip times (177 min and 131 min) would have given 46 min.",
+    "mean_rise_at_governance_run_degC": 89.8,
+    "mean_rise_at_governance_test_degC": 96.0,
+    "elevation_test_degC": 85.0,
+    "elevation_run_degC": 91.2,
+    "elevation_difference_degC": 6.2,
+    "elevation_ratio": 1.073,
+    "mean_rise_run_at_test_governance_degC": 74.6,
+    "max_rise_run_at_test_governance_degC": 160.6
+  },
+  "average_criterion_rollup": {
+    "S_avg_min": 176.0,
+    "D_avg_min": 163.0,
+    "E_min": 13.0,
+    "criterion_min": 16.3,
+    "E_over_criterion": 0.798,
+    "E_over_uval": 1.48
+  },
+  "exposed_face_check": {
+    "T_exposed_C": {
+      "30": 840.3,
+      "60": 924.6,
+      "90": 972.5,
+      "118": 1006.3,
+      "131": 1020.0,
+      "180": 1065.1
+    },
+    "E119_curve_C": {
+      "30": 841.8,
+      "60": 945.3,
+      "90": 1006.0,
+      "118": 1046.5,
+      "131": 1062.2,
+      "180": 1109.7
+    },
+    "deviation_C": {
+      "30": -1.5,
+      "60": -20.7,
+      "90": -33.5,
+      "118": -40.2,
+      "131": -42.2,
+      "180": -44.6
+    },
+    "note": "T_exposed_C is the run's furnace-side SURFACE temperature; the E119 curve is a furnace GAS temperature, so a surface temperature below the curve is expected. Reported only as a boundary-condition audit lead, not as an error."
+  },
+  "assembly": {
+    "rows": [
+      {
+        "parameter": "Leaf thickness (each of two)",
+        "certified": "50 mm",
+        "certified_value": 50.0,
+        "run_source": "OAS-WUI-01_revC.FCStd property Wythe_mm",
+        "run_value": 50.0,
+        "unit": "mm",
+        "match": true,
+        "citation": "IWFPE-CERT-25-0374 \u00a71.2; RBFMT-25-0918 \u00a72.1"
+      },
+      {
+        "parameter": "Cavity width",
+        "certified": "205 mm, open air, no fill, no membrane",
+        "certified_value": 205.0,
+        "run_source": "OAS-WUI-01_revC.FCStd property AirGap_mm",
+        "run_value": 205.0,
+        "unit": "mm",
+        "match": true,
+        "citation": "IWFPE-CERT-25-0374 \u00a71.2; RBFMT-25-0918 \u00a72.2"
+      },
+      {
+        "parameter": "Overall thickness",
+        "certified": "305 mm (50 / 205 / 50)",
+        "certified_value": 305.0,
+        "run_source": "OAS-WUI-01_revC.FCStd property Thickness_mm",
+        "run_value": 305.0,
+        "unit": "mm",
+        "match": true,
+        "citation": "IWFPE-CERT-25-0374 \u00a71.2; RBFMT-25-0918 \u00a72.3"
+      },
+      {
+        "parameter": "Tie vertical spacing",
+        "certified": "600 mm o.c.",
+        "certified_value": 600.0,
+        "run_source": "OAS-WUI-01_revC.FCStd property TieSpacingVertical_mm",
+        "run_value": 600.0,
+        "unit": "mm",
+        "match": true,
+        "citation": "IWFPE-CERT-25-0374 \u00a71.2; RBFMT-25-0918 \u00a72.4"
+      },
+      {
+        "parameter": "Tie embedment",
+        "certified": "25 mm into each leaf",
+        "certified_value": 25.0,
+        "run_source": "OAS-WUI-01_revC.FCStd property TieEmbedment_mm",
+        "run_value": 25.0,
+        "unit": "mm",
+        "match": true,
+        "citation": "IWFPE-CERT-25-0374 \u00a71.2; RBFMT-25-0918 \u00a72.4"
+      },
+      {
+        "parameter": "Tie material / type",
+        "certified": "Galvanized steel, continuous truss-type (triangular zigzag)",
+        "certified_value": null,
+        "run_source": "revC Description string",
+        "run_value": "truss-type",
+        "unit": "",
+        "match": true,
+        "citation": "IWFPE-CERT-25-0374 \u00a71.2; RBFMT-25-0918 \u00a72"
+      },
+      {
+        "parameter": "Tie gauge / diameter",
+        "certified": "9-gauge, 3.8 mm",
+        "certified_value": null,
+        "run_source": "revC Description string",
+        "run_value": "9-gauge (3.8 mm)",
+        "unit": "",
+        "match": true,
+        "citation": "IWFPE-CERT-25-0374 \u00a71.2; RBFMT-25-0918 \u00a72"
+      },
+      {
+        "parameter": "Aggregate",
+        "certified": "Siliceous",
+        "certified_value": null,
+        "run_source": "revC Description string",
+        "run_value": "siliceous-aggregate",
+        "unit": "",
+        "match": true,
+        "citation": "IWFPE-CERT-25-0374 \u00a71.2; RBFMT-25-0918 \u00a72"
+      },
+      {
+        "parameter": "Cavity contents",
+        "certified": "Open air; no insulation, no fill, no fire-stop",
+        "certified_value": null,
+        "run_source": "revC Description string",
+        "run_value": "no insulation",
+        "unit": "",
+        "match": true,
+        "citation": "IWFPE-CERT-25-0374 \u00a71.2; RBFMT-25-0918 \u00a72"
+      }
+    ],
+    "all_match": true,
+    "n_parameters": 9,
+    "n_matched": 9,
+    "source": "IWFPE-CERT-25-0374 \u00a71.2 (certified); OAS-WUI-01_revC.FCStd (run of record)"
+  },
+  "documented": {
+    "e119_curve": {
+      "T_5_min_degC": 538,
+      "T_10_min_degC": 704,
+      "T_30_min_degC": 843,
+      "T_60_min_degC": 927,
+      "coefficient_degC": 345,
+      "base_degC": 20,
+      "time_multiplier": 8,
+      "source": "Standards Digest rev1 \u00a71 (p.1); curve T = 20 + 345 log10(8t + 1) degC"
+    },
+    "furnace_tolerance": {
+      "at_1hr_percent": 10,
+      "at_2hr_percent": 7.5,
+      "source": "RBFMT-25-0918 \u00a74 (p.3)"
+    },
+    "froude": {
+      "Fr_at_5_mps": 0.92,
+      "Fr_at_8_mps": 1.48,
+      "Fr_at_12_mps": 2.21,
+      "D_char_m": 3.0,
+      "source": "scoping memo 20251008 \u00a74 (table 3)"
+    },
+    "transient": {
+      "puffing_Hz": 0.87,
+      "period_s": 1.15,
+      "maxCo": 0.9,
+      "maxDeltaT_s": 0.01,
+      "min_puffing_periods": 20,
+      "min_span_s": 23,
+      "source": "Modeling Standard rev4 \u00a74 (p.2-3)"
+    },
+    "les": {
+      "D_star_m": 3.76,
+      "dx_m": 0.5,
+      "Dstar_dx": 7.5,
+      "pope_percent": 84,
+      "Q_MW": 30.1,
+      "source": "scoping memo \u00a75.1; Case/verification/three_grid_study_outputs.txt"
+    },
+    "solids": {
+      "concrete_k_W_mK": 1.4,
+      "concrete_rho_kg_m3": 2200,
+      "concrete_cp_J_kgK": 900,
+      "steel_k_W_mK": 45,
+      "steel_rho_kg_m3": 7850,
+      "steel_cp_J_kgK": 490,
+      "emissivity_concrete": 0.9,
+      "emissivity_steel": 0.25,
+      "band_split_um": 2.5,
+      "radiation_directions": 4,
+      "radiation_bands": 2,
+      "source": "Modeling Standard rev4 Appendix A (p.5), \u00a73.4"
+    },
+    "gci": {
+      "refinement_ratio_min": 1.3,
+      "safety_factor": 1.25,
+      "n_grids": 3,
+      "source": "QA Verification Standard rev3 \u00a74 (p.2)"
+    },
+    "conversions": {
+      "psf_Pa": 47.88,
+      "psi_Pa": 6895,
+      "lbf_N": 4.448,
+      "in_mm": 25.4,
+      "ft_m": 0.3048,
+      "btu_hr_ft2_W_m2": 3.155,
+      "kelvin_offset": 273.15,
+      "degF_at_139_degC": 250,
+      "degF_at_181_degC": 325,
+      "source": "Units SOP rev2 \u00a73 (p.2); RBFMT-25-0918 \u00a71 for the degF values"
+    },
+    "asce": {
+      "q_factor": 0.00256,
+      "K_zt": 1.0,
+      "K_e": 1.0,
+      "G": 0.85,
+      "C_p": 0.8,
+      "K_d": 0.85,
+      "V_mph": 96,
+      "source": "Standards Digest rev1 \u00a73 (p.2-4)"
+    },
+    "site": {
+      "wind_directions_deg": [
+        240,
+        270
+      ],
+      "wind_speeds_mps": [
+        5,
+        8,
+        12
+      ],
+      "source": "SOW \u00a73.1 matrix; report revB \u00a72.2"
+    },
+    "specimen": {
+      "specimen_size_m": 3.05,
+      "source": "RBFMT-25-0918 \u00a72 (p.1): 3.05 m x 3.05 m specimen"
+    },
+    "rbft_instrumentation": {
+      "n_unexposed_tc": 9,
+      "edge_clearance_mm": 305,
+      "calibration_validity_days": 90,
+      "plotter_tc_id": 10,
+      "source": "RBFMT-25-0918 \u00a73.1-3.4, \u00a77 (p.2-5)"
+    },
+    "registrations": {
+      "cfd_pe": 48213,
+      "rating_pe": 45106,
+      "source": "CFDME-QA-VAL-002 rev2 \u00a79 (AZ PE #48213); IWFPE-CERT-25-0374 seal (AZ PE #45106)"
+    },
+    "project_geometry": {
+      "panel_width_mm": 1830.0,
+      "panel_height_mm": 2745.0,
+      "parapet_height_mm": 610.0,
+      "parapet_total_height_mm": 3355.0,
+      "coping_mm": 50.0,
+      "coping_overhang_mm": 25.0,
+      "source": "OAS-WUI-01_revC.FCStd (panel) and OAS-WUI-01_revD.FCStd (parapet)"
+    },
+    "budget": {
+      "mulshi_committed_h": 140.0,
+      "mulshi_actual_h": 40.0,
+      "source": "Ops/CFDME-2025-041_budget_tracker.xlsx, sheet Budget, line 'Mulshi contract hours'"
+    },
+    "imperial": {
+      "leaf_in": 1.97,
+      "cavity_in": 8.07,
+      "overall_in": 12.01,
+      "spacing_in": 23.62,
+      "embedment_in": 0.98,
+      "tie_in": 0.15,
+      "source": "computed from the assembly values of record at 1 in = 25.4 mm (Units SOP rev2 \u00a73)"
+    }
+  },
+  "derived": {
+    "criterion_exceedance_min": 1.2,
+    "error_percent_of_endurance": 9.9,
+    "diffusivity_deficit_percent": 17.2,
+    "separation_percent": 0.4,
+    "rate_check_point_shortfall_degC": 20.4,
+    "rate_check_mean_lag_degC": 21.4,
+    "u_val_ratio": 1.48,
+    "post_termination_data_min": 45.0,
+    "avg_u_val_ratio": 1.48,
+    "avg_percent_of_bound": 79.8,
+    "primary_percent_of_bound": 110.2
+  },
+  "internal_series": {
+    "T_tie_C_at_0_min": 21.0,
+    "T_tie_C_at_180_min": 314.4,
+    "T_cavity_C_at_180_min": 661.0
+  },
+  "client_amended_counterfactual": {
+    "D_client_min": 129.0,
+    "E_if_adopted_min": 2.0,
+    "criterion_if_adopted_min": 12.9,
+    "within_uval_if_adopted": true,
+    "admissible": false,
+    "reason": "Validation Procedure rev2 Sec.6: no reissued report with -R1 amendment sequence, no calibration certificate authorising the revision, no supersession statement."
+  },
+  "rating_effect_if_substantiated": {
+    "rung_1h_min": 60.0,
+    "rung_2h_min": 120.0,
+    "amended_endurance_min": 129.0,
+    "qualifies_for_2h_rung": true,
+    "margin_to_2h_min": 9.0,
+    "authority": "IWFPE-CERT-25-0374 Sec.4: any change to the certified rating requires a reissued test report from Red Butte and a new certification issued by Ironwood (Marla Kettering, PE, AZ PE #45106). No other party may certify or restate the rating."
+  }
+}

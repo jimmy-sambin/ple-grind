@@ -1,0 +1,205 @@
+{
+  "source_values": {
+    "Q_kW": 30120.0,
+    "Q_MW": 30.1,
+    "front_segment_m": 3.0,
+    "byram_kW_per_m": 10040.0,
+    "flame_length_m": 5.4,
+    "heskestad_m": 11.5,
+    "study_cells_fine": 11196000,
+    "production_cells": 11214862,
+    "tie_d_mm": 3.8,
+    "tie_spacing_mm": 600.0,
+    "wall_mm": 305.0
+  },
+  "units": "SI: Q W; rho kg/m3; cp J/(kg K); T K; g m/s2; length m; index dimensionless",
+  "Q_dot_MW": 30.1,
+  "reference_ambient": {
+    "rho": 1.204,
+    "cp": 1005.0,
+    "T": 293.15,
+    "g": 9.81
+  },
+  "D_star_m": 3.7423104978632997,
+  "D_star_recorded_m": 3.76,
+  "D_star_recompute_delta_pct": 0.47268932246000706,
+  "D_star_memo_group": 27.09252886234447,
+  "reference_pressure": {
+    "p_Pa": 101325.0,
+    "p_kPa": 101.325
+  },
+  "site_vs_reference": {
+    "dT_min_K": 15.0,
+    "dT_max_K": 22.0
+  },
+  "index_at_region_dx": {
+    "35C_consistent": 29.937307248939064,
+    "35C_T_only": 29.34680967175609,
+    "42C_consistent": 29.937307248939057,
+    "42C_T_only": 29.084315002617707,
+    "700m": 30.875801783350806,
+    "750m": 31.048647476570547
+  },
+  "reported_index": {
+    "dx_m": 0.5,
+    "index": 7.52,
+    "index_recomputed": 7.4846209957265994,
+    "note": "background cell size; value carried in report rev B App. C and memo \u00a75.1"
+  },
+  "study_grids": {
+    "coarse": {
+      "dx_bg": 1.0,
+      "cells": 1410240,
+      "Vmin": 0.01541,
+      "zone_cells": 156800,
+      "dx_zone": 0.25,
+      "Vmin_edge": 0.2488480333779584,
+      "zone_volume": 2450.0,
+      "index_bg": 3.76,
+      "index_zone": 15.04,
+      "index_zone_recomputed": 14.969241991453199,
+      "verdict_bg": "BELOW BAND (under-resolved)",
+      "verdict_zone": "ABOVE BAND (over-resolved vs ceiling)"
+    },
+    "medium": {
+      "dx_bg": 0.7,
+      "cells": 4023680,
+      "Vmin": 0.00528,
+      "zone_cells": 458080,
+      "dx_zone": 0.175,
+      "Vmin_edge": 0.17413175382347226,
+      "zone_volume": 2455.0224999999996,
+      "index_bg": 5.371428571428572,
+      "index_zone": 21.485714285714288,
+      "index_zone_recomputed": 21.384631416361714,
+      "verdict_bg": "IN BAND",
+      "verdict_zone": "ABOVE BAND (over-resolved vs ceiling)"
+    },
+    "fine": {
+      "dx_bg": 0.5,
+      "cells": 11196000,
+      "Vmin": 0.001936,
+      "zone_cells": 1256640,
+      "dx_zone": 0.125,
+      "Vmin_edge": 0.12463359368739506,
+      "zone_volume": 2454.375,
+      "index_bg": 7.52,
+      "index_zone": 30.08,
+      "index_zone_recomputed": 29.938483982906398,
+      "verdict_bg": "IN BAND",
+      "verdict_zone": "ABOVE BAND (over-resolved vs ceiling)"
+    }
+  },
+  "production_mesh": {
+    "Vmax": 64.0,
+    "cells": 11214862,
+    "dx_L0": 3.9999999999999996,
+    "dx_plumeBox": 0.24999999999999997,
+    "dx_nearSource": 0.12499999999999999,
+    "index_plumeBox": 15.040000000000001,
+    "index_nearSource": 30.080000000000002,
+    "verdict_plumeBox": "ABOVE BAND (over-resolved vs ceiling)",
+    "verdict_nearSource": "ABOVE BAND (over-resolved vs ceiling)"
+  },
+  "band": {
+    "lo": 5.0,
+    "hi": 10.0,
+    "dx_max_allowed": 0.752,
+    "dx_min_allowed": 0.376
+  },
+  "overshoot_factor": 3.008,
+  "site_temperature": {
+    "35C_consistent": {
+      "T_C": 35.0,
+      "T_K": 308.15,
+      "rho": 1.1455047361519344,
+      "rhoT": 352.98728444521856,
+      "D_star": 3.742163406117383,
+      "index_at_region_dx": 29.937307248939064,
+      "delta_T_vs_reference_K": 15.0
+    },
+    "35C_T_only": {
+      "T_C": 35.0,
+      "T_K": 308.15,
+      "rho": 1.204,
+      "rhoT": 371.01259999999996,
+      "D_star": 3.6683512089695114,
+      "index_at_region_dx": 29.34680967175609,
+      "delta_T_vs_reference_K": 15.0
+    },
+    "42C_consistent": {
+      "T_C": 42.0,
+      "T_K": 315.15,
+      "rho": 1.1200611913222867,
+      "rhoT": 352.9872844452186,
+      "D_star": 3.742163406117382,
+      "index_at_region_dx": 29.937307248939057,
+      "delta_T_vs_reference_K": 22.0
+    },
+    "42C_T_only": {
+      "T_C": 42.0,
+      "T_K": 315.15,
+      "rho": 1.204,
+      "rhoT": 379.44059999999996,
+      "D_star": 3.6355393753272134,
+      "index_at_region_dx": 29.084315002617707,
+      "delta_T_vs_reference_K": 22.0
+    }
+  },
+  "elevation_sensitivity": {
+    "700m": {
+      "z_m": 700.0,
+      "p_pa": 93800.0,
+      "T_K": 315.15,
+      "rho": 1.0368787539701996,
+      "D_star": 3.8594752229188507,
+      "index_at_region_dx": 30.875801783350806
+    },
+    "750m": {
+      "z_m": 750.0,
+      "p_pa": 92500.0,
+      "T_K": 315.15,
+      "rho": 1.0225083661219987,
+      "D_star": 3.8810809345713184,
+      "index_at_region_dx": 31.048647476570547
+    }
+  },
+  "dwa_freestream_check": {
+    "rho": 0.4,
+    "T": 223.0,
+    "D_star": 6.48754570231828,
+    "index_at_0p125": 51.90036561854624
+  },
+  "pope": {
+    "fraction": 0.84,
+    "required": 0.8,
+    "margin_points": 3.9999999999999925,
+    "margin_relative": 4.999999999999982,
+    "met": true
+  },
+  "probe": {
+    "factor": 0.75,
+    "offset_m": 2.8067328733974746,
+    "z_m": 2.9067328733974747,
+    "feature_band_m": 3.0,
+    "inside_feature_band": true
+  },
+  "puffing": {
+    "f_hz": 0.87,
+    "period_s": 1.1494252873563218,
+    "sample_time_s": 40.0,
+    "transient_end_s": 8.0,
+    "cycles_required_std": 10,
+    "cycles_required_ms": 20,
+    "period_corr_s": 1.1547005383792517,
+    "min_sim_time_s": 22.988505747126435,
+    "window_s": 32.0,
+    "cycles_in_window": 27.840000000000003,
+    "samples_per_period_at_0.01s": 114.94252873563218
+  },
+  "froude": {
+    "5 m/s": 0.9216687726822184,
+    "8 m/s": 1.4746700362915492,
+    "12 m/s": 2.212005054437324
+  }
+}
