@@ -179,24 +179,6 @@ def tool(name, description, **params):
   }
 
 
-TOOLS = [
-    RUN_ANALYSIS_TOOL,
-    tool(
-        "bash",
-        "Run a bash command (120 s limit) and return its exit code and output.",
-        command="string",
-    ),
-    tool("read_file", "Read a text file.", path="string"),
-    tool(
-        "write_file",
-        "Create or overwrite a file; parent folders are created.",
-        path="string",
-        content="string",
-    ),
-]
-# Appended only when the task provides MCP servers (mail, calendar, docs). One
-# generic HTTP tool keeps the harness model-agnostic; url must sit under one of
-# the task's declared server URLs or taskbridge raises a TaskError.
 # Outil harness-side: le moteur exact s'execute dans LE VENV DU HARNESS
 # (numpy y est installe), pas dans le conteneur de tache (nu, Python 3.11 sans
 # numpy). L'agent extrait les parametres des documents et recupere les resultats.
@@ -215,6 +197,24 @@ RUN_ANALYSIS_TOOL = tool(
     tiedowns="string",
 )
 
+TOOLS = [
+    RUN_ANALYSIS_TOOL,
+    tool(
+        "bash",
+        "Run a bash command (120 s limit) and return its exit code and output.",
+        command="string",
+    ),
+    tool("read_file", "Read a text file.", path="string"),
+    tool(
+        "write_file",
+        "Create or overwrite a file; parent folders are created.",
+        path="string",
+        content="string",
+    ),
+]
+# Appended only when the task provides MCP servers (mail, calendar, docs). One
+# generic HTTP tool keeps the harness model-agnostic; url must sit under one of
+# the task's declared server URLs or taskbridge raises a TaskError.
 MCP_TOOL = tool(
     "mcp_request",
     "Call a task MCP server (mail, calendar, documents, ...). The url must be "
