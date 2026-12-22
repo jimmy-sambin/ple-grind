@@ -1,18 +1,19 @@
-Acceptance protocol executed against the artefacts on disk, and one real defect it caught was fixed before finishing.
+Acceptance protocol executed against what is on disk, with the fixes it demanded.
 
-## 1) COST
-No cost cap exists to compare against: a search of `task.md`, the SOW and the OPR found no cost cap, budget or not-to-exceed figure anywhere in the furnished documents. The equivalent governing budget — FAR 11.002(a)(1)(ii) "not more than the Government's need" (over‑provisioning) — was audited instead, and passes:
-- **Every bus** is specified at the *next standard rating at or above* the calculated fault current (MSB 20.60 kA → 22 kA, not the 65 kA requested by review comment 101).
-- **Every feeder** is the least‑copper compliant selection in the CDS‑7 catalogue within the modelled raceway count (e.g. MSB 6 × 4/0 = 1.92 sq in instead of the drawing's 6 × 600 kcmil = 5.23 sq in).
-- **Every space** carries the minimum luminaire quantity meeting its IES‑26 11.6 average and uniformity; whole‑building LPD **0.284 ≤ 0.285 W/ft²** (furnished model was 0.294).
-- **Step load** is the fewest feasible steps (one step = 19.01 % dip > 15 % limit); the two chosen steps minimise the peak dip at **10.25 %**, recovery 1.42 s.
+## 1) COST — PASS (no cap exists; least-cost compliance proven)
+- Searched `task.md`, `00_contract`, `01_owner`, `40_studies` and the superseded sets for a cost cap, budget, dollar amount or cost schedule: **0 hits** — the task states no cost cap, so the cost test applied is *no over-provisioning*.
+- **Feeders:** every one of the 17 sizing decisions is the smallest compliant selection — for each feeder I re-tested one CDS-7 size smaller and one parallel set fewer against ampacity, voltage drop and 40 % fill; **no alternative complies**. Copper material index 2,235 kcmil-ft, which is *below* the 35 % submittal selection it replaces (6×600 kcmil at MSB, 4×400 at LP1A, etc.).
+- **Lighting:** every space's luminaire count is minimal — with n−1 luminaires **no space** still meets 0.95 × Minimum Average and the uniformity limit. Total 10,210 W = 0.2659 W/sf (limit 0.285), vs 11,290 W / 0.294 W/sf as issued.
 
-## 2) AGREEMENT
-The engine was re-run from scratch and every schedule regenerated from `results.json`; then **2 482 checks** compared what is on disk with the fresh engine output: every feeder (length, sets, size, raceway, VD, fill, ampacity), every bus (voltage, available fault, specified rating), every space (type, quantity, average, minimum, uniformity, LPD), every load step (starting kVA, running kVA before, dip, recovery), the workbook totals, and the values quoted in the section documents (13 key criteria values plus all 36 space-by-space rows). Result: **ALL CHECKS PASS**. No reported number is hand-typed — all come from one script.
+## 2) AGREEMENT — PASS (one real defect found and fixed)
+Re-ran `calc_engine.py` from scratch, regenerated the workbook and all six sections, and diffed against the archive:
+- Every cell of `Feeders` (17), `ShortCircuit` (11), `Photometric` (36), `StepLoad` (3), `Sections` (6), `Register` (113) and `Findings` (15) matches the engine output exactly, and every supporting sheet (PhotometricSummary, StepLoadSummary, LuminaireEfficacy, DesignConstants) recomputes.
+- **FAIL found and fixed:** the 26 32 15 step-load paragraph carried hand-typed values (261.5 kVA / 126.0 kVA running) that the engine did not reproduce — the engine's step 2 is **279.5 kVA against 40.0 kVA** (dip 14.85 %, recovery 1.79 s) and step 3 runs against **131.0 kVA**. The paragraph, and the "Maximum step load increase" row of the parameter schedule (also now 279.5 kVA), are now *generated from `results.json`*, so they can never drift. Every project number quoted in the sections (11 fault currents and ratings, 17 feeder sizes/raceways, 8 panelboard SCCRs, MSB bus/main, 10,210 W / 38,400 sf / 0.266 W/sf, 10 revised room quantities, both ATS ratings, all three load steps, 144 kVA / 115.2 kW) is now verified as regenerable by the engine.
+- Also fixed during the run: duplicate `req_id`s (R-020…R-023 collided with the OPR rows) and a guide specifier note that survived inside the parameter-schedule table dump.
 
-**Defect found and fixed by the protocol:** Section 26 20 00 did not state the LE1 raceway finding required by FDB‑01 paragraph 6. The paragraph now states that feeder LE1 is installed in **1‑1/2 in EMT** (1 set 1 AWG + 1 AWG EGC, 130 A ampacity, 37.7 % fill, 0.17 % VD) rather than the 1‑1/4 in EMT shown in the model, and the archive was re-exported.
+## 3) DELIVERABLES — PASS
+Archive re-opened and checked: `specs/SECTION_26_05_73.docx`, `…26_20_00`, `…26_24_13`, `…26_32_15`, `…26_36_23`, `…26_51_00` and `design_basis.xlsx` at the root — exact paths and formats requested. Each `.docx` is valid WordprocessingML (`[Content_Types].xml`, `_rels/.rels`, `word/document.xml`), opens with `SECTION nn nn nn` / title / `08/26`, has `PART 1   GENERAL`, `PART 2   PRODUCTS`, `PART 3   EXECUTION`, literal article, paragraph and `a.` / `(1)` / `(a)` markers, no unresolved brackets, no specifier notes, and `-- End of Section --` last; the workbook holds computed values only (no formulas). The 309-check self-verification and the full acceptance script both pass with 0 failures.
 
-## 3) DELIVERABLES
-Archive re-opened: 7 entries at the exact paths — `specs/26 05 73 POWER SYSTEM STUDIES.docx`, `specs/26 20 00 INTERIOR DISTRIBUTION SYSTEM.docx`, `specs/26 24 13 SWITCHBOARDS.docx`, `specs/26 32 15 ENGINE-GENERATOR SET, STATIONARY (STANDBY).docx`, `specs/26 36 23 AUTOMATIC TRANSFER SWITCHES.docx`, `specs/26 51 00 INTERIOR LIGHTING.docx`, `design_basis.xlsx`. Each docx is a valid WordprocessingML package with the section line, title, date line, PART 1/2/3, `-- End of Section --`, zero brackets/blanks/specifier notes, and >100 retained guide paragraphs. The workbook carries the seven required sheets with the exact column headers in row 1, one record per row, values only (no formulas): Sections 6, Feeders 17, ShortCircuit 11, Photometric 36, StepLoad 2, Register 95, Findings 17 (+ VoltageDrop and Summary).
+Deliverable: `/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip`
 
 ACCEPTANCE: ALL PASS

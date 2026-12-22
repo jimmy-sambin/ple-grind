@@ -1,0 +1,16 @@
+item,description,carried_qty,unit,carried_unit_price,carried_amount,revised_qty,revised_unit_price,revised_amount,source_sheet
+2.04,"36-inch RCP, Class III, in trench, complete in place (S-1 to S-5, STA 0+00.00 to 8+69.58)",870,LF,172,149640,870,172,149640,
+2.06,"48-inch RCP, Class III, in trench, complete in place (S-5 to S-8, STA 8+69.58 to 15+56.09)",687,LF,258,177246,687,258,177246,
+2.08,"60-inch RCP, Class III, in trench, complete in place (S-8 to S-14 and Line B, STA 15+56.09 to 26+49.65)",1334,LF,372,496248,1334,372,496248,
+2.30,"Catch basin, Type A, standard curb inlet, depth ≤ 6 ft",12,EA,4850,58200,12,4850,58200,
+2.34,"Drop inlet, area drain",2,EA,3900,7800,2,3900,7800,
+2.35,"Storm drain manhole, 48-inch dia., depth ≤ 8 ft",14,EA,6400,89600,10,8750.0,87500.0,C-8 (Structure Schedule S-1 to S-14; Storm Drain Design Note: all manholes 5-ft inside dia.)
+2.39,"Junction structure, cast-in-place, sized per plan",60,CY,1150,69000,60,1150,69000,
+2.40,"Headwall, cast-in-place, up to 48-inch pipe",2,EA,5400,10800,2,5400,10800,
+2.42,"Riprap, D50 = 12 inches, on filter fabric",500,SY,86,43000,500,86,43000,
+2.44,"Detention basin excavation, unclassified material (6.4 ac-ft allocation)",10000,CY,9.75,97500,12939,9.75,126155.25,"C-9 (Storage Summary Table, bottom 2,851.00 to top of berm 2,859.20 = 8.02 ac-ft structural volume)"
+2.45,"Detention basin outlet structure, per plan",1,LS,28000,28000,1,28000,28000,
+2.46,"Detention basin fencing, 6-ft chain link with 3-strand barbed",1400,LF,34,47600,1400,34,47600,
+2.99,"Field connections to Phase 2 storm outfall structure and adjustments, allowance",1,LS,2300,2300,1,2300,2300,
+2.38,"Storm drain manhole, additional depth beyond schedule, per vertical foot",0,VF,685.0,0.0,22.02,685.0,15083.7,C-8 (Structure Schedule rim / invert-out elevations)
+2.03,"30-inch RCP, Class III, in trench, basin outlet headwall to existing 30-in shared outfall stub",0,LF,138.0,0.0,100,138.0,13800.0,C-9 (Detail 3 - Outlet Control Structure; Cross-Section A-A') and C-6 (existing 30-in outfall stub)

@@ -1,0 +1,23 @@
+{
+ "project": "DER Program Backlog Review (identifier der-backlog-review)",
+ "case_wp": 45,
+ "case_subject": "Process the municipal witness-test waiver batch",
+ "assignee": "Evan Solberg",
+ "case_comment_ref": "Journal entry added 07/14/2025 to work package 45 \u2014 full batch determination text (scope, carriage table, scheduling items, SOC release list, reconciliation). Description also updated with the determination reference.",
+ "scheduling_items": [
+  {
+   "site": "Darnwick Elementary School Array",
+   "wp_id": 47,
+   "subject": "Witness test scheduling \u2014 Darnwick Elementary School Array (Arvexa PV-750 not on CEL-2025-Q2)"
+  },
+  {
+   "site": "Holcott Public Library Array",
+   "wp_id": 48,
+   "subject": "Witness test scheduling \u2014 Holcott Public Library Array (Selvix SV-720 not on CEL-2025-Q2)"
+  }
+ ],
+ "relations": "WP 47 partof WP 45; WP 48 partof WP 45",
+ "case_close": "Work package 45 set to Closed (status id 12) with done ratio 100% on 2025-07-14.",
+ "reconciliation": "Arrays named in the package as requiring a witness test (2): Darnwick Elementary School Array; Holcott Public Library Array. Scheduling items standing on the case (2): Witness test scheduling \u2014 Darnwick Elementary School Array (Arvexa PV-750 not on CEL-2025-Q2); Witness test scheduling \u2014 Holcott Public Library Array (Selvix SV-720 not on CEL-2025-Q2). The two sets agree.",
+ "closure_test": "The case was closed only after the check: the arrays named in the package (2) and the scheduling items standing on it (2) are the same set \u2014 Darnwick Elementary School Array and Holcott Public Library Array \u2014 so the case is closed. Had they differed, the case would have remained open."
+}

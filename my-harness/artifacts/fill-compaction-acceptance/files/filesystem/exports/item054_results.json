@@ -1,0 +1,1146 @@
+{
+  "meta": {
+    "task": "Thelbridge Verification Register Item 054 - Block A slab-on-grade fill compaction acceptance",
+    "project": "Birchwood Village Expansion Program - Package A",
+    "field_density_report": "SF-26-0708 (tested 07/08/2026, issued 07/09/2026)",
+    "engine": "calc_engine.py (deterministic; all deliverable numbers derive from this file)",
+    "units": {
+      "dry_density": "pcf (lb/ft^3)",
+      "moisture": "% (mass, ASTM D2216 basis)",
+      "percent_compaction": "% of ASTM D1557 Method C maximum dry density",
+      "moisture_deviation": "percentage points from ASTM D1557 Method C optimum",
+      "area": "sf",
+      "lift_thickness_loose": "in",
+      "probe_depth": "in",
+      "elevation": "ft",
+      "conversions": {
+        "1 ft = 12 in": 12.0,
+        "1 CY = 27 ft^3": 27.0
+      }
+    },
+    "sources": {
+      "S1": "Spec 31 20 00 Rev.3 (03/06/2026)",
+      "S2": "SF-26-0708 (07/09/2026)",
+      "S3": "VMT-25-0918-P04 D1557 (09/18/2025)",
+      "S4": "VMT-2024-0403-P1B D698 (04/03/2024)",
+      "S5": "RB-FPR-BA-2026 fill placement record (signed 07/09/2026)",
+      "S6": "Thelbridge Verification Register (07/15/2026)",
+      "S7": "RFI Log (07/13/2026)",
+      "S8": "Submittal Register",
+      "S9": "Geotechnical Report KGI-2024-0417 Rev.2"
+    }
+  },
+  "spec_criteria": {
+    "min_pct_compaction": 95.0,
+    "moisture_lower_dev": -1.0,
+    "moisture_upper_dev": 2.0,
+    "test_frequency_sf_per_test": 5000,
+    "min_tests_per_lift": 3,
+    "max_loose_lift_in": 12.0,
+    "max_loose_lift_hand_compaction_in": 6.0,
+    "report_within_hours": 24,
+    "max_passing_200_pct": 12.0,
+    "max_pi": 6,
+    "max_particle_in": 3.0
+  },
+  "proctor_d1557": {
+    "report": "VMT-25-0918-P04",
+    "date": "09/18/2025",
+    "standard": "ASTM D1557-12(2021) Method C (modified effort, 56,000 ft-lbf/ft^3)",
+    "sample_id": "LWP-PA-SF-2025-01",
+    "source": "Larchwood Pit - Package A structural fill",
+    "uscs": "SM / SW-SM",
+    "gamma_d_max_pcf": 128.4,
+    "w_opt_pct": 9.2,
+    "pct_passing_200": 9.4,
+    "pi": "NP",
+    "citation": "[S3] VMT-25-0918-P04 p.3 Sec.7 (report table and narrative)"
+  },
+  "proctor_d698": {
+    "report": "VMT-2024-0403-P1B",
+    "date": "04/03/2024",
+    "standard": "ASTM D698 Method A (standard effort, 12,375 ft-lbf/ft^3)",
+    "sample_id": "VMT-24-0325-138",
+    "source": "Wexford Ridge Borrow - Phase 1 source (off-site borrow)",
+    "uscs": "CL-ML (silty clay of low plasticity)",
+    "gamma_d_max_pcf": 118.6,
+    "w_opt_pct": 12.1,
+    "pi": 11,
+    "pct_passing_200": 68,
+    "citation": "[S4] VMT-2024-0403-P1B p.2 Sec.6 (results table)"
+  },
+  "limits_d1557": {
+    "gamma_d_max_pcf": 128.4,
+    "w_opt_pct": 9.2,
+    "min_dry_density_pcf": 121.98,
+    "moisture_lower_pct": 8.2,
+    "moisture_upper_pct": 11.2,
+    "pct_range": [
+      95.0
+    ],
+    "deviation_range_pct_points": [
+      -1.0,
+      2.0
+    ]
+  },
+  "limits_d698": {
+    "gamma_d_max_pcf": 118.6,
+    "w_opt_pct": 12.1,
+    "min_dry_density_pcf": 112.67,
+    "moisture_lower_pct": 11.1,
+    "moisture_upper_pct": 14.1,
+    "pct_range": [
+      95.0
+    ],
+    "deviation_range_pct_points": [
+      -1.0,
+      2.0
+    ]
+  },
+  "field_results": [
+    {
+      "id": "FD-14",
+      "elev_ft": 748.6,
+      "location": "Block A, Grid B-3",
+      "lift": 6,
+      "dry_density_pcf": 124.8,
+      "moisture_pct": 6.1,
+      "reported_pct_compaction": 105.2
+    },
+    {
+      "id": "FD-15",
+      "elev_ft": 748.6,
+      "location": "Block A, Grid D-5",
+      "lift": 6,
+      "dry_density_pcf": 123.5,
+      "moisture_pct": 9.8,
+      "reported_pct_compaction": 104.1
+    },
+    {
+      "id": "FD-16",
+      "elev_ft": 748.6,
+      "location": "Block A, Grid F-4",
+      "lift": 6,
+      "dry_density_pcf": 122.9,
+      "moisture_pct": 10.4,
+      "reported_pct_compaction": 103.6
+    },
+    {
+      "id": "FD-17",
+      "elev_ft": 748.6,
+      "location": "Block A, Grid G-2",
+      "lift": 6,
+      "dry_density_pcf": 126.1,
+      "moisture_pct": 5.8,
+      "reported_pct_compaction": 106.3
+    }
+  ],
+  "evaluation_d1557": [
+    {
+      "id": "FD-14",
+      "location": "Block A, Grid B-3",
+      "lift": 6,
+      "elev_ft": 748.6,
+      "dry_density_pcf": 124.8,
+      "moisture_pct": 6.1,
+      "reported_pct_compaction": 105.2,
+      "basis": "D1557 Method C (VMT-25-0918-P04)",
+      "pct_compaction": 97.2,
+      "pct_compaction_raw": 97.19626168224298,
+      "density_deficit_pcf": 0.0,
+      "moisture_deviation_pct_pts": -3.1,
+      "moisture_deviation_raw": -3.0999999999999996,
+      "moisture_outside_by_pct_pts": 2.1,
+      "density_result": "PASS",
+      "moisture_result": "FAIL",
+      "location_result": "REJECT",
+      "density_pct_of_limit": 102.31,
+      "density_margin_pcf": 2.82,
+      "density_margin_pct": 2.31
+    },
+    {
+      "id": "FD-15",
+      "location": "Block A, Grid D-5",
+      "lift": 6,
+      "elev_ft": 748.6,
+      "dry_density_pcf": 123.5,
+      "moisture_pct": 9.8,
+      "reported_pct_compaction": 104.1,
+      "basis": "D1557 Method C (VMT-25-0918-P04)",
+      "pct_compaction": 96.2,
+      "pct_compaction_raw": 96.18380062305295,
+      "density_deficit_pcf": 0.0,
+      "moisture_deviation_pct_pts": 0.6,
+      "moisture_deviation_raw": 0.6000000000000014,
+      "moisture_outside_by_pct_pts": 0.0,
+      "density_result": "PASS",
+      "moisture_result": "PASS",
+      "location_result": "ACCEPT",
+      "density_pct_of_limit": 101.25,
+      "density_margin_pcf": 1.52,
+      "density_margin_pct": 1.25
+    },
+    {
+      "id": "FD-16",
+      "location": "Block A, Grid F-4",
+      "lift": 6,
+      "elev_ft": 748.6,
+      "dry_density_pcf": 122.9,
+      "moisture_pct": 10.4,
+      "reported_pct_compaction": 103.6,
+      "basis": "D1557 Method C (VMT-25-0918-P04)",
+      "pct_compaction": 95.7,
+      "pct_compaction_raw": 95.7165109034268,
+      "density_deficit_pcf": 0.0,
+      "moisture_deviation_pct_pts": 1.2,
+      "moisture_deviation_raw": 1.200000000000001,
+      "moisture_outside_by_pct_pts": 0.0,
+      "density_result": "PASS",
+      "moisture_result": "PASS",
+      "location_result": "ACCEPT",
+      "density_pct_of_limit": 100.75,
+      "density_margin_pcf": 0.92,
+      "density_margin_pct": 0.75
+    },
+    {
+      "id": "FD-17",
+      "location": "Block A, Grid G-2",
+      "lift": 6,
+      "elev_ft": 748.6,
+      "dry_density_pcf": 126.1,
+      "moisture_pct": 5.8,
+      "reported_pct_compaction": 106.3,
+      "basis": "D1557 Method C (VMT-25-0918-P04)",
+      "pct_compaction": 98.2,
+      "pct_compaction_raw": 98.20872274143301,
+      "density_deficit_pcf": 0.0,
+      "moisture_deviation_pct_pts": -3.4,
+      "moisture_deviation_raw": -3.3999999999999995,
+      "moisture_outside_by_pct_pts": 2.4,
+      "density_result": "PASS",
+      "moisture_result": "FAIL",
+      "location_result": "REJECT",
+      "density_pct_of_limit": 103.38,
+      "density_margin_pcf": 4.12,
+      "density_margin_pct": 3.38
+    }
+  ],
+  "evaluation_d698": [
+    {
+      "id": "FD-14",
+      "location": "Block A, Grid B-3",
+      "lift": 6,
+      "elev_ft": 748.6,
+      "dry_density_pcf": 124.8,
+      "moisture_pct": 6.1,
+      "reported_pct_compaction": 105.2,
+      "basis": "D698 Method A (VMT-2024-0403-P1B) - as used by SF-26-0708",
+      "pct_compaction": 105.2,
+      "pct_compaction_raw": 105.22765598650928,
+      "density_deficit_pcf": 0.0,
+      "moisture_deviation_pct_pts": -6.0,
+      "moisture_deviation_raw": -6.0,
+      "moisture_outside_by_pct_pts": 5.0,
+      "density_result": "PASS",
+      "moisture_result": "FAIL",
+      "location_result": "REJECT",
+      "density_pct_of_limit": 110.77,
+      "density_margin_pcf": 12.13,
+      "density_margin_pct": 10.77
+    },
+    {
+      "id": "FD-15",
+      "location": "Block A, Grid D-5",
+      "lift": 6,
+      "elev_ft": 748.6,
+      "dry_density_pcf": 123.5,
+      "moisture_pct": 9.8,
+      "reported_pct_compaction": 104.1,
+      "basis": "D698 Method A (VMT-2024-0403-P1B) - as used by SF-26-0708",
+      "pct_compaction": 104.1,
+      "pct_compaction_raw": 104.13153456998315,
+      "density_deficit_pcf": 0.0,
+      "moisture_deviation_pct_pts": -2.3,
+      "moisture_deviation_raw": -2.299999999999999,
+      "moisture_outside_by_pct_pts": 1.3,
+      "density_result": "PASS",
+      "moisture_result": "FAIL",
+      "location_result": "REJECT",
+      "density_pct_of_limit": 109.61,
+      "density_margin_pcf": 10.83,
+      "density_margin_pct": 9.61
+    },
+    {
+      "id": "FD-16",
+      "location": "Block A, Grid F-4",
+      "lift": 6,
+      "elev_ft": 748.6,
+      "dry_density_pcf": 122.9,
+      "moisture_pct": 10.4,
+      "reported_pct_compaction": 103.6,
+      "basis": "D698 Method A (VMT-2024-0403-P1B) - as used by SF-26-0708",
+      "pct_compaction": 103.6,
+      "pct_compaction_raw": 103.62563237774032,
+      "density_deficit_pcf": 0.0,
+      "moisture_deviation_pct_pts": -1.7,
+      "moisture_deviation_raw": -1.6999999999999993,
+      "moisture_outside_by_pct_pts": 0.7,
+      "density_result": "PASS",
+      "moisture_result": "FAIL",
+      "location_result": "REJECT",
+      "density_pct_of_limit": 109.08,
+      "density_margin_pcf": 10.23,
+      "density_margin_pct": 9.08
+    },
+    {
+      "id": "FD-17",
+      "location": "Block A, Grid G-2",
+      "lift": 6,
+      "elev_ft": 748.6,
+      "dry_density_pcf": 126.1,
+      "moisture_pct": 5.8,
+      "reported_pct_compaction": 106.3,
+      "basis": "D698 Method A (VMT-2024-0403-P1B) - as used by SF-26-0708",
+      "pct_compaction": 106.3,
+      "pct_compaction_raw": 106.32377740303542,
+      "density_deficit_pcf": 0.0,
+      "moisture_deviation_pct_pts": -6.3,
+      "moisture_deviation_raw": -6.3,
+      "moisture_outside_by_pct_pts": 5.3,
+      "density_result": "PASS",
+      "moisture_result": "FAIL",
+      "location_result": "REJECT",
+      "density_pct_of_limit": 111.92,
+      "density_margin_pcf": 13.43,
+      "density_margin_pct": 11.92
+    }
+  ],
+  "reported_percentage_check": [
+    {
+      "id": "FD-14",
+      "reported": 105.2,
+      "recomputed_vs_D698": 105.2,
+      "match": true
+    },
+    {
+      "id": "FD-15",
+      "reported": 104.1,
+      "recomputed_vs_D698": 104.1,
+      "match": true
+    },
+    {
+      "id": "FD-16",
+      "reported": 103.6,
+      "recomputed_vs_D698": 103.6,
+      "match": true
+    },
+    {
+      "id": "FD-17",
+      "reported": 106.3,
+      "recomputed_vs_D698": 106.3,
+      "match": true
+    }
+  ],
+  "source_facts": {
+    "field_report": {
+      "number": "SF-26-0708",
+      "test_date": "07/08/2026",
+      "issue_date": "07/09/2026",
+      "arrival": "07:15",
+      "departure": "11:30",
+      "weather": "Clear, 84 F",
+      "technician": "J. Rennick",
+      "reviewer": "K. Halbrenn",
+      "sealer": "Talia Brennard, PE",
+      "method": "ASTM D6938 nuclear gauge, direct transmission",
+      "probe_depth_in": 6.0,
+      "count_time_s": 60,
+      "tests_performed": 4,
+      "test_elev_ft": 748.6,
+      "lift": 6,
+      "citation": "[S2] SF-26-0708 p.1 Sec.2 (equipment) and Sec.5 (tabulation)"
+    },
+    "gauge": {
+      "model": "Troxler Model 3440",
+      "serial": "34-047162",
+      "calibration_date": "02/06/2026",
+      "calibration_basis": "annual factory calibration (certificate on file)",
+      "std_count_density": 2478,
+      "std_count_moisture": 738,
+      "site_standardization": "standard-count checked and standardized at site on the test date before the first test, within manufacturer tolerance"
+    },
+    "fill_record": {
+      "record_no": "RB-FPR-BA-2026",
+      "start": "06/22/2026",
+      "complete": "07/08/2026",
+      "signed": "07/09/2026",
+      "subgrade_elev_ft": 745.0,
+      "top_elev_ft": 748.6,
+      "lifts": 6,
+      "loose_in": 8.0,
+      "compacted_in": 7.2,
+      "area_sf": 11400.0,
+      "haul_units": 136,
+      "cy_per_unit": 14.0,
+      "tests_lift1_5": 15,
+      "tests_per_lift_1_5": 3,
+      "reports_lift1_5": "FDR-BA-01 to FDR-BA-05",
+      "passes_smooth_drum": 6,
+      "passes_smooth_drum_lift5": 7,
+      "passes_pneumatic": 4,
+      "source": "stockpile north of Block C",
+      "citation": "[S5] Cover, Daily Placement Log, Notes 1-6"
+    },
+    "proof_roll": {
+      "date": "06/18/2026",
+      "memo": "TPM-26-063",
+      "memo_date": "06/18/2026",
+      "equipment": "loaded tandem-axle dump truck",
+      "witness": "Vantree Materials Testing"
+    },
+    "test_strip": {
+      "date": "06/19/2026",
+      "location": "north end of the pad",
+      "witness": "Vantree Materials Testing and Thelbridge Project Management Services",
+      "passes": 6,
+      "loose_in": 8.0
+    },
+    "rfi": {
+      "gradation_retest": "RFI 079 closed 10/10/2025, conditioned 'subject to gradation retest; see letter TPM-25-079'",
+      "frequency_conflict": "RFI 065 answered 09/22/2025 states one test per 500 sf per lift",
+      "moisture_interpretation": "RFI 125 raised 07/08/2026, response pending"
+    }
+  },
+  "constraint_register": [
+    {
+      "family": "Reference standards (laboratory)",
+      "doc": "D1 Art.1.2.A.1-A.2 (p.1)",
+      "requirement": "ASTM D1557 Method C governs; ASTM D698 historical borrow characterization only, expressly not the acceptance basis",
+      "value": "D1557 governs / D698 excluded",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "1.2"
+      ],
+      "verify": [
+        [
+          "D1557",
+          "spec"
+        ],
+        [
+          "D698",
+          "spec"
+        ],
+        [
+          "acceptance basis",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Field density and moisture test methods",
+      "doc": "D1 Art.1.2.A.3-A.4, 3.4.B (p.1, p.4)",
+      "requirement": "ASTM D6938 nuclear gauge in direct transmission; ASTM D2216 referee where a nuclear moisture reading is disputed",
+      "value": "direct transmission",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "1.2"
+      ],
+      "verify": [
+        [
+          "D6938",
+          "spec"
+        ],
+        [
+          "D2216",
+          "spec"
+        ],
+        [
+          "direct",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Laboratory independence and personnel",
+      "doc": "D1 Art.1.4.A-B (p.2)",
+      "requirement": "Owner's independent laboratory; operators trained in D6938 direct transmission; gauge calibrated within the manufacturer's interval and standard-count checked at the start of each testing day",
+      "value": "required",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "1.4"
+      ],
+      "verify": [
+        [
+          "calibrated",
+          "spec"
+        ],
+        [
+          "standard-count",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Placed-material correspondence of denominators",
+      "doc": "D1 Art.1.4.C, 2.1.D, 3.7.A.2, 3.7.C (p.2, p.3, p.5)",
+      "requirement": "D1557 Method C maximum dry density and optimum moisture of the material actually placed at that location; new D1557 before further acceptance where the placed material differs materialy from the characterized borrow",
+      "value": "D1557 on placed material",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "1.4",
+        "3.7"
+      ],
+      "verify": [
+        [
+          "material actually placed",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Prior submittals",
+      "doc": "D1 Art.1.5.A.1-A.3 (p.2)",
+      "requirement": "Source identification with gradation, Atterberg limits and USCS; D1557 Method C report for each source; placement and compaction plan (lift thickness, equipment, passes) - all before placement",
+      "value": "required",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "1.5"
+      ],
+      "verify": [
+        [
+          "Prior to structural fill placement",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Laboratory maximum dry density (denominator)",
+      "doc": "D1 Art.2.1.D, 3.4.B (p.3, p.4) + D3 Sec.7 (p.3)",
+      "requirement": "ASTM D1557 Method C maximum dry density of the placed material, used as the acceptance denominator",
+      "value": "128.4",
+      "units": "pcf",
+      "basis": "stated",
+      "articles": [
+        "2.1",
+        "3.4"
+      ],
+      "verify": [
+        [
+          "128.4",
+          "D3"
+        ]
+      ]
+    },
+    {
+      "family": "Laboratory optimum moisture (denominator)",
+      "doc": "D1 Art.2.1.D, 3.4.B (p.3, p.4) + D3 Sec.7 (p.3)",
+      "requirement": "ASTM D1557 Method C optimum moisture content of the placed material, used as the acceptance denominator",
+      "value": "9.2",
+      "units": "% moisture",
+      "basis": "stated",
+      "articles": [
+        "2.1",
+        "3.4"
+      ],
+      "verify": [
+        [
+          "9.2",
+          "D3"
+        ]
+      ]
+    },
+    {
+      "family": "Density criterion",
+      "doc": "D1 Art.3.4.B (p.4)",
+      "requirement": "Dry density not less than 95% of the ASTM D1557 Method C maximum dry density for the placed material",
+      "value": ">= 95",
+      "units": "% of D1557 max",
+      "basis": "stated",
+      "articles": [
+        "3.4"
+      ],
+      "verify": [
+        [
+          "95%",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Minimum in-place dry density (computed)",
+      "doc": "D1 Art.3.4.B (p.4) + D3 Sec.7 (p.3)",
+      "requirement": "0.95 x 128.4 pcf, the density against which each test location is judged",
+      "value": "121.98",
+      "units": "pcf",
+      "basis": "derived",
+      "articles": [
+        "3.4"
+      ],
+      "verify": [
+        [
+          "derived:0.95*128.4",
+          "121.98"
+        ]
+      ]
+    },
+    {
+      "family": "Moisture criterion",
+      "doc": "D1 Art.3.4.B (p.4)",
+      "requirement": "Moisture content within -1% to +2% of the ASTM D1557 optimum (9.2%), applied as an absolute window",
+      "value": "8.20 to 11.20",
+      "units": "% moisture",
+      "basis": "derived",
+      "articles": [
+        "3.4"
+      ],
+      "verify": [
+        [
+          "-1% to +2%",
+          "spec"
+        ],
+        [
+          "derived:9.2-1",
+          "8.2"
+        ],
+        [
+          "derived:9.2+2",
+          "11.2"
+        ]
+      ]
+    },
+    {
+      "family": "Criteria independent and cumulative",
+      "doc": "D1 Art.3.4.B, 3.4.C.3, 3.4.D (p.4, p.5)",
+      "requirement": "Both criteria satisfied at each test location; no acceptance on density alone or moisture alone; isolated failing tests not averaged with adjacent passing tests",
+      "value": "2 of 2 at each location",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "3.4"
+      ],
+      "verify": [
+        [
+          "Both criteria must be satisfied",
+          "spec"
+        ],
+        [
+          "averaged",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Field density test frequency",
+      "doc": "D1 Art.3.4.B, 3.7.A.1 (p.4, p.5)",
+      "requirement": "One ASTM D6938 test per 5,000 sf per lift and not fewer than three tests per lift",
+      "value": "1 per 5,000 sf; >= 3 per lift",
+      "units": "tests",
+      "basis": "stated",
+      "articles": [
+        "3.4",
+        "3.7"
+      ],
+      "verify": [
+        [
+          "5,000 sf per lift",
+          "spec"
+        ],
+        [
+          "three tests per lift",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Lift thickness",
+      "doc": "D1 Art.3.3.A (p.4)",
+      "requirement": "Structural fill placed in horizontal lifts not exceeding 12 inches loose",
+      "value": "12",
+      "units": "in loose (max)",
+      "basis": "stated",
+      "articles": [
+        "3.3"
+      ],
+      "verify": [
+        [
+          "12 inches loose",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Full-thickness compaction",
+      "doc": "D1 Art.3.3.C, 3.4.B (p.4)",
+      "requirement": "Density and moisture achieved throughout the full thickness of each lift; a 6-in probe does not sample the bottom of a 7.2-in compacted lift",
+      "value": "1.2 in unmeasured",
+      "units": "in",
+      "basis": "derived",
+      "articles": [
+        "3.3",
+        "3.4"
+      ],
+      "verify": [
+        [
+          "derived:7.2-6",
+          "1.2"
+        ],
+        [
+          "full thickness",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Compaction adjacent to walls, columns, utilities",
+      "doc": "D1 Art.3.4.A (p.4)",
+      "requirement": "Hand-operated compaction equipment in lifts not exceeding 6 inches loose; no heavy compaction equipment within 3 feet of walls prior to balanced backfill",
+      "value": "6 in loose; 3 ft stand-off",
+      "units": "in / ft",
+      "basis": "stated",
+      "articles": [
+        "3.4"
+      ],
+      "verify": [
+        [
+          "6 inches loose",
+          "spec"
+        ],
+        [
+          "3 feet of walls",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Test strip and production passes",
+      "doc": "D1 Art.3.4.A (p.4)",
+      "requirement": "Contractor test strip at the start of production, witnessed by the Laboratory and Owner's Representative, using the production source, moisture method, lift thickness and equipment; passes established before general production",
+      "value": "required",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "3.4"
+      ],
+      "verify": [
+        [
+          "test strip",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Lift-by-lift sequencing",
+      "doc": "D1 Art.1.6.B, 3.4.A (p.3, p.4)",
+      "requirement": "No fill placement on any lift until the preceding lift has been tested and accepted under Article 3.4",
+      "value": "required",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "1.6"
+      ],
+      "verify": [
+        [
+          "preceding lift",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Subgrade preparation, examination and proof roll",
+      "doc": "D1 Art.1.6.A, 3.1.A, 3.2.A-B (p.3)",
+      "requirement": "Strip topsoil and uncontrolled fill; proof-roll with a loaded tandem-axle dump truck with the Laboratory present; written acceptance by the Owner's Representative before any structural fill",
+      "value": "required",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "1.6",
+        "3.1",
+        "3.2"
+      ],
+      "verify": [
+        [
+          "proof-roll",
+          "spec"
+        ],
+        [
+          "written",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Structural fill material classification",
+      "doc": "D1 Art.2.1.A (p.3)",
+      "requirement": "Well-graded granular fill classified SM or SW-SM, laboratory-tested per D1557 Method C prior to placement",
+      "value": "SM or SW-SM",
+      "units": "USCS",
+      "basis": "stated",
+      "articles": [
+        "2.1"
+      ],
+      "verify": [
+        [
+          "SM or SW-SM",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Gradation and plasticity",
+      "doc": "D1 Art.2.1.B (p.3)",
+      "requirement": "No more than 12% passing the No.200 sieve; plasticity index not exceeding 6",
+      "value": "12; 6",
+      "units": "% passing No.200; PI",
+      "basis": "stated",
+      "articles": [
+        "2.1"
+      ],
+      "verify": [
+        [
+          "12% passing",
+          "spec"
+        ],
+        [
+          "plasticity index not exceeding 6",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Deleterious material and oversize",
+      "doc": "D1 Art.2.1.C (p.3)",
+      "requirement": "Free of organic material, frozen soil, debris, and particles greater than 3 inches in largest dimension",
+      "value": "3",
+      "units": "in (max particle)",
+      "basis": "stated",
+      "articles": [
+        "2.1"
+      ],
+      "verify": [
+        [
+          "3 inches",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Moisture conditioning and weather limits",
+      "doc": "D1 Art.3.3.B, 3.3.D (p.4)",
+      "requirement": "Each lift moisture-conditioned to the Article 3.4.B range before compaction; no fill on frozen subgrade or during precipitation that raises moisture above the upper limit",
+      "value": "within the 3.4.B window; no frozen/rain",
+      "units": "% moisture (per 3.4.B)",
+      "basis": "stated",
+      "articles": [
+        "3.3"
+      ],
+      "verify": [
+        [
+          "Moisture-condition each lift",
+          "spec"
+        ],
+        [
+          "frozen",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Reporting content and timing",
+      "doc": "D1 Art.1.5.B.1, 3.7.B (p.2, p.5)",
+      "requirement": "Field density report within 24 hours identifying, per location, the D1557 denominators, dry density, moisture content, percent compaction, moisture deviation from optimum and accept/reject against 3.4.B",
+      "value": "24",
+      "units": "hours",
+      "basis": "stated",
+      "articles": [
+        "1.5",
+        "3.7"
+      ],
+      "verify": [
+        [
+          "24 hours",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Non-conforming work and rework",
+      "doc": "D1 Art.3.4.C.1-C.2, 3.7.C (p.4, p.5)",
+      "requirement": "Affected area scarified, moisture-conditioned and recompacted or removed and replaced; retest must satisfy both criteria; lifts whose denominators do not correspond to the placed material are reworked before further lift",
+      "value": "required",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "3.4",
+        "3.7"
+      ],
+      "verify": [
+        [
+          "reworked",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Protection of accepted fill",
+      "doc": "D1 Art.3.8.A (p.6)",
+      "requirement": "Protect accepted subgrade and fill from disturbance, softening, freezing and construction traffic until permanent cover; rework and retest any area disturbed or softened",
+      "value": "required",
+      "units": "-",
+      "basis": "stated",
+      "articles": [
+        "3.8"
+      ],
+      "verify": [
+        [
+          "Protect",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Common fill (outside the building envelope)",
+      "doc": "D1 Art.2.2.A (p.3)",
+      "requirement": "Free of organic material, debris and frozen soil, but not subject to the acceptance criteria of Article 3.4.B",
+      "value": "not subject to 3.4.B",
+      "units": "-",
+      "basis": "excluded",
+      "articles": [
+        "2.2"
+      ],
+      "verify": [
+        [
+          "Common fill",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Capillary break / drainage course (next operation)",
+      "doc": "D1 Art.2.3.A (p.3)",
+      "requirement": "Clean open-graded crushed stone, 3/4 in nominal, less than 2% passing the No.200 sieve, beneath slabs-on-grade",
+      "value": "3/4 in nominal; < 2",
+      "units": "in; % passing No.200",
+      "basis": "stated",
+      "articles": [
+        "2.3"
+      ],
+      "verify": [
+        [
+          "3/4 in nominal",
+          "spec"
+        ],
+        [
+          "2% passing",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Backfill against foundation walls (related scope)",
+      "doc": "D1 Art.3.5.A-C (p.5)",
+      "requirement": "After 28-day strength or permanent lateral support; balanced lifts not exceeding 12 in differing by no more than one lift; compacted to Article 3.4.B where supporting structure, elsewhere to 90% of D1557 max",
+      "value": "28 days; 12 in; 90",
+      "units": "days; in; % of D1557 max",
+      "basis": "stated",
+      "articles": [
+        "3.5"
+      ],
+      "verify": [
+        [
+          "28-day",
+          "spec"
+        ],
+        [
+          "12 inches",
+          "spec"
+        ],
+        [
+          "90%",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Settlement tolerance (completed system)",
+      "doc": "D1 Art.3.6.A (p.5)",
+      "requirement": "Total settlement 1.0 in maximum; differential settlement 0.5 in maximum over 30 ft",
+      "value": "1.0 total / 0.5 over 30 ft",
+      "units": "in",
+      "basis": "stated",
+      "articles": [
+        "3.6"
+      ],
+      "verify": [
+        [
+          "1.0 in",
+          "spec"
+        ],
+        [
+          "0.5 in",
+          "spec"
+        ],
+        [
+          "30 ft",
+          "spec"
+        ]
+      ]
+    },
+    {
+      "family": "Geotechnical design-basis fill requirement",
+      "doc": "D9 Sec.9.5 (p.19-20)",
+      "requirement": "Compaction to 95% of the ASTM D1557 maximum dry density with moisture -1% to +2% of the modified Proctor optimum; density and moisture both satisfied for acceptance",
+      "value": "95; -1 to +2",
+      "units": "%; percentage points",
+      "basis": "stated",
+      "articles": [],
+      "verify": [
+        [
+          "95 percent",
+          "D9"
+        ],
+        [
+          "-1 percent to +2 percent",
+          "D9"
+        ]
+      ]
+    }
+  ],
+  "no_limit_articles": {
+    "1.1": "Summary - scope statement, no independent limit",
+    "1.3": "Definitions - defines structural fill, common fill, lift, test location, placed material"
+  },
+  "reported_restatement": "124.8/118.6 = 105.2%; 123.5/118.6 = 104.1%; 122.9/118.6 = 103.6%; 126.1/118.6 = 106.3%",
+  "frequency": {
+    "pad_area_sf": 11400.0,
+    "sf_per_test": 5000,
+    "tests_required_by_area": 3,
+    "min_tests_per_lift": 3,
+    "tests_required_lift6": 3,
+    "tests_supplied_lift6": 4,
+    "frequency_compliant_lift6": true,
+    "area_per_supplied_test_sf": 2850.0,
+    "rfi065_implied_tests_per_lift": 23
+  },
+  "lift_checks": {
+    "loose_lift_in": 8.0,
+    "compacted_lift_in": 7.2,
+    "max_loose_lift_in_spec": 12.0,
+    "loose_lift_ok": true,
+    "hand_compaction_max_loose_in_spec": 6.0,
+    "uniform_lift_exceeds_hand_compaction_limit": true,
+    "probe_depth_in": 6.0,
+    "lift_thickness_unprobed_in": 1.2,
+    "probe_covers_pct_of_compacted_lift": 83.3,
+    "full_thickness_demonstrated": false,
+    "six_lifts_x_compacted_in": 43.2,
+    "computed_thickness_ft": 3.6,
+    "recorded_thickness_ft": 3.6,
+    "thickness_consistent": true,
+    "subgrade_elev_ft": 745.0,
+    "top_of_fill_elev_ft": 748.6,
+    "elev_difference_ft": 3.6
+  },
+  "haul_check": {
+    "haul_units": 136,
+    "cy_per_unit": 14.0,
+    "loose_volume_cf": 51408.0,
+    "loose_volume_cy": 1904.0,
+    "pad_loose_volume_cf": 45600.0,
+    "pad_loose_volume_cy": 1689.0,
+    "surplus_pct": 12.7
+  },
+  "determination": {
+    "register_item": "054",
+    "determination": "REJECTED",
+    "term_basis": "[S6] REGISTER sheet cover conventions: Thelbridge disposition terms ACCEPTED / REJECTED for materials acceptance",
+    "scope": "Lift 6 (top lift, El. 748.6) of Block A slab-on-grade structural fill, tests FD-14 to FD-17",
+    "locations_accepted_d1557": [
+      "FD-15",
+      "FD-16"
+    ],
+    "locations_rejected_d1557": [
+      "FD-14",
+      "FD-17"
+    ],
+    "locations_rejected_d698": [
+      "FD-14",
+      "FD-15",
+      "FD-16",
+      "FD-17"
+    ],
+    "density_criterion_met_all_locations": true,
+    "moisture_criterion_met_all_locations": false,
+    "lift_6_accepted": false,
+    "governing_basis": "ASTM D1557 Method C on the placed material: gamma_d,max 128.4 pcf, w_opt 9.2% (VMT-25-0918-P04); limits 121.98 pcf minimum and 8.2%-11.2% moisture",
+    "register_status_recommendation": "Closed-w-Comment (determination issued; corrective actions open)",
+    "basis_independent_failure": "Under the D1557 basis 2 of 4 locations fail; under the D698 basis asserted by SF-26-0708 4 of 4 locations fail the moisture criterion. The lift cannot be accepted on either basis.",
+    "release_conditions_count": 10
+  },
+  "release_conditions": [
+    {
+      "n": 1,
+      "condition": "Laboratory reissues/supplements SF-26-0708 evaluating FD-14 to FD-17 against the ASTM D1557 Method C denominators (128.4 pcf / 9.2%), reporting percent compaction, moisture deviation from optimum and accept/reject against Art.3.4.B for each location.",
+      "clause": "Spec 31 20 00 Art.3.7.B (p.5); Art.3.4.B (p.4); Art.1.4.C (p.2)",
+      "status_in_hand": "Not in hand"
+    },
+    {
+      "n": 2,
+      "condition": "Rework and retest of the areas represented by FD-14 and FD-17 (scarify, moisture-condition, recompact, or remove and replace), with both density and moisture criteria satisfied on retest; extent to be fixed by the Laboratory with additional bounding tests, at not fewer than one test per 5,000 sf with a minimum of three tests over the lift.",
+      "clause": "Spec 31 20 00 Art.3.4.C.1-3 (p.4-5); Art.3.7.A.1 (p.5)",
+      "status_in_hand": "Not in hand"
+    },
+    {
+      "n": 3,
+      "condition": "Documented correspondence between the D1557 denominators and the material actually placed: ASTM D1557 Method C on the stockpile north of Block C, or gradation (sieve), Atterberg and USCS results demonstrating that stockpile equals the characterized Larchwood Pit material (RFI 079 condition 'subject to gradation retest', letter TPM-25-079).",
+      "clause": "Spec 31 20 00 Art.1.4.C (p.2); Art.2.1.A-D (p.3); Art.3.7.A.2 and 3.7.C (p.5); RFI 079 (07 log)",
+      "status_in_hand": "Not in hand"
+    },
+    {
+      "n": 4,
+      "condition": "Field density reports FDR-BA-01 to FDR-BA-05 for Lifts 1 to 5 (15 tests), each with D1557 denominators corresponding to the placed material and both criteria evaluated; each lift accepted before the next lift was placed.",
+      "clause": "Spec 31 20 00 Art.1.6.B (p.3); Art.3.4.B (p.4); Art.3.7.C (p.5)",
+      "status_in_hand": "Not in hand"
+    },
+    {
+      "n": 5,
+      "condition": "Subgrade proof-roll written acceptance memo TPM-26-063 dated 06/18/2026 and the production test-strip record demonstrating Art.3.4.B compliance with the written authorization to proceed.",
+      "clause": "Spec 31 20 00 Art.1.6.A and 3.2.B (p.3); Art.3.4.A (p.4)",
+      "status_in_hand": "Not in hand"
+    },
+    {
+      "n": 6,
+      "condition": "Prior submittals for this source and this placement: borrow source identification with gradation/Atterberg/USCS, ASTM D1557 Method C report for that source, and the Block A fill placement and compaction plan (lift thickness, equipment, passes).",
+      "clause": "Spec 31 20 00 Art.1.5.A.1-3 (p.2)",
+      "status_in_hand": "Not in hand"
+    },
+    {
+      "n": 7,
+      "condition": "Gauge calibration certificate (02/06/2026) and current radiation-safety training / D6938 direct-transmission competency records for the operator.",
+      "clause": "Spec 31 20 00 Art.1.4.B (p.2)",
+      "status_in_hand": "Referenced only, not in hand"
+    },
+    {
+      "n": 8,
+      "condition": "Full-thickness verification for a 7.2-in compacted lift tested at 6-in probe depth, and confirmation of 6-in maximum loose lifts adjacent to columns, walls and utilities.",
+      "clause": "Spec 31 20 00 Art.3.3.C (p.4); Art.3.4.A (p.4); Art.3.4.B (p.4)",
+      "status_in_hand": "Not demonstrated"
+    },
+    {
+      "n": 9,
+      "condition": "Written protection record for the accepted surface between 07/08/2026 and placement of the capillary break, with rework and retest of any area disturbed or softened.",
+      "clause": "Spec 31 20 00 Art.3.8.A (p.6)",
+      "status_in_hand": "Not in hand"
+    },
+    {
+      "n": 10,
+      "condition": "Response to RFI 125 (07/08/2026) on interpretation of the moisture criterion, consistent with Art.3.4.B and 3.4.D (criteria cumulative and independent).",
+      "clause": "Spec 31 20 00 Art.3.4.B and 3.4.D (p.4); register Item 027 (closed 03/13/2026)",
+      "status_in_hand": "Open"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "envelope_fixed_fee": 84500.0,
+  "committed_cost": 69105.0,
+  "headroom": 15395.0,
+  "headroom_pct": 18.218934911242606,
+  "change_order_revenue": 9150.0,
+  "lines": [
+    [
+      "Internal engineer labor",
+      42000.0,
+      18400.0
+    ],
+    [
+      "Mulshi contract hours",
+      8680.0,
+      2480.0
+    ],
+    [
+      "HPC/cloud burst",
+      6200.0,
+      2100.0
+    ],
+    [
+      "Reviewer commission (Marguerite)",
+      4225.0,
+      0.0
+    ],
+    [
+      "Contingency",
+      8000.0,
+      0.0
+    ]
+  ],
+  "source": "Ops/CFDME-2025-041_budget_tracker.xlsx (Cover, Budget, Change Orders)"
+}

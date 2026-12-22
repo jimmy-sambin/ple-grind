@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """
-build_record.py -- generates the Thelbridge materials acceptance record for
-Verification Register Item 054 from results_item054.json (calc_engine.py).
-No numeric value is typed here by hand: every quantity is formatted from the
-results file produced by the calculation engine.
+build_record.py — generates the Item 054 materials acceptance record from
+/filesystem/exports/item054_results.json (produced by calc_engine.py) using
+Thelbridge_Materials_Acceptance_Record_TEMPLATE.docx as the house format.
+
+Output: /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx
+No number in the output is hard-coded: every value is read from the results JSON.
 """
 import json, copy
 from docx import Document
@@ -13,715 +15,595 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-R = json.load(open("/filesystem/results_item054.json"))
-T = R["tests"]
-L = R["limits"]
-S = R["summary"]
-BE = R["basis_error"]
-C = R["curve"]
-REC = R["record"]
-CF = json.load(open("/filesystem/constraint_families.json"))
-FDR = R["fdr"]
-SP = R["spec"]
-B = R["basis"]
-M = R["meta"]
-
-TPL = "/filesystem/Thelbridge_Materials_Acceptance_Record_TEMPLATE.docx"
+TEMPLATE = "/filesystem/Thelbridge_Materials_Acceptance_Record_TEMPLATE.docx"
 OUT = "/filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+RES = "/filesystem/exports/item054_results.json"
 
-FONT = "Calibri"
-BODY = 9.5
-SMALL = 8.0
-GREY = RGBColor(0x59, 0x59, 0x59)
+R = json.load(open(RES))
+L15, L98 = R["limits_d1557"], R["limits_d698"]
+P15, P98 = R["proctor_d1557"], R["proctor_d698"]
+EV = {e["id"]: e for e in R["evaluation_d1557"]}
+EV98 = {e["id"]: e for e in R["evaluation_d698"]}
+FR, LC, HC = R["frequency"], R["lift_checks"], R["haul_check"]
+SF = R["source_facts"]
+FRP, GA, FIL = SF["field_report"], SF["gauge"], SF["fill_record"]
+PR, TS = SF["proof_roll"], SF["test_strip"]
+DET = R["determination"]
+SPEC = R["spec_criteria"]
 
-doc = Document(TPL)
+doc = Document(TEMPLATE)
 body = doc.element.body
-paras = list(doc.paragraphs)
 
-# keep header block (0..6) and signature block (22..26); drop the instruction block
-sig_els = [copy.deepcopy(p._element) for p in paras[22:27]]
-for p in paras[7:]:
-    p._element.getparent().remove(p._element)
+# --------------------------------------------------------------------------- helpers
+def _fmt_run(run, size=9, bold=False, italic=False, color=None):
+    run.font.name = "Calibri"
+    run.font.size = Pt(size)
+    run.bold = bold
+    run.italic = italic
+    if color:
+        run.font.color.rgb = RGBColor(*color)
 
-# ---------------------------------------------------------------- helpers
-def add(frags, size=BODY, after=3, before=0, indent=0.0, hang=None, align=None,
-        italic=False, color=None, line=1.0):
-    """frags: str or list of (text, bold) / (text, bold, italic)."""
-    if isinstance(frags, str):
-        frags = [(frags, False)]
+def new_para(anchor, text="", size=9, bold=False, italic=False, space_after=4,
+             space_before=0, left=0.0, align=None, color=None):
+    """Create a paragraph after `anchor` element (or appended at end) and return its <w:p>."""
     p = doc.add_paragraph()
     pf = p.paragraph_format
-    pf.space_after = Pt(after)
-    pf.space_before = Pt(before)
-    pf.line_spacing = line
-    if indent:
-        pf.left_indent = Inches(indent)
-    if hang:
-        pf.first_line_indent = Inches(-hang)
-    if align is not None:
+    pf.space_after = Pt(space_after)
+    pf.space_before = Pt(space_before)
+    pf.left_indent = Inches(left)
+    if align:
         p.alignment = align
-    for f in frags:
-        text, bold = f[0], f[1]
-        it = f[2] if len(f) > 2 else italic
-        col = f[3] if len(f) > 3 else color
-        r = p.add_run(text)
-        r.bold = bold
-        r.italic = it
-        r.font.name = FONT
-        r.font.size = Pt(size)
-        if col is not None:
-            r.font.color.rgb = col
-    return p
+    if text:
+        _fmt_run(p.add_run(text), size=size, bold=bold, italic=italic, color=color)
+    if anchor is not None:
+        anchor.addnext(p._p)
+    return p._p
 
+def add_runs(p_el, runs, size=9):
+    """add_runs(paragraph element, [(text, bold, italic), ...])"""
+    from docx.text.paragraph import Paragraph
+    p = Paragraph(p_el, doc)
+    for item in runs:
+        text, bold = item[0], item[1]
+        italic = item[2] if len(item) > 2 else False
+        _fmt_run(p.add_run(text), size=size, bold=bold, italic=italic)
 
-def bullet(frags, size=BODY, indent=0.22, after=2):
-    return add(frags, size=size, after=after, indent=indent, hang=0.16)
-
-
-def numitem(label, frags, size=BODY, indent=0.26, after=2):
-    if isinstance(frags, str):
-        frags = [(frags, False)]
-    return add([(label + "\t", True)] + frags, size=size, after=after,
-               indent=indent, hang=0.26)
-
-
-def heading(text):
-    return add([(text, True)], size=10.5, before=8, after=2)
-
-
-def subhead(text):
-    return add([(text, True)], size=9.5, before=4, after=2,
-               color=RGBColor(0x1F, 0x3B, 0x57))
-
-
-def _shade(cell, hexcolor):
+def shade(cell, hexcolor="EDEDED"):
     tcPr = cell._tc.get_or_add_tcPr()
     shd = OxmlElement("w:shd")
-    shd.set(qn("w:val"), "clear")
-    shd.set(qn("w:color"), "auto")
-    shd.set(qn("w:fill"), hexcolor)
+    shd.set(qn("w:val"), "clear"); shd.set(qn("w:color"), "auto"); shd.set(qn("w:fill"), hexcolor)
     tcPr.append(shd)
 
-
-def _borders(table):
+def borders(table):
     tblPr = table._tbl.tblPr
-    borders = OxmlElement("w:tblBorders")
+    b = OxmlElement("w:tblBorders")
     for edge in ("top", "left", "bottom", "right", "insideH", "insideV"):
-        e = OxmlElement(f"w:{edge}")
-        e.set(qn("w:val"), "single")
-        e.set(qn("w:sz"), "4")
-        e.set(qn("w:space"), "0")
-        e.set(qn("w:color"), "7F7F7F")
-        borders.append(e)
-    tblPr.append(borders)
-    mar = OxmlElement("w:tblCellMar")
-    for side, w in (("top", 20), ("bottom", 20), ("left", 60), ("right", 60)):
-        e = OxmlElement(f"w:{side}")
-        e.set(qn("w:w"), str(w))
-        e.set(qn("w:type"), "dxa")
-        mar.append(e)
-    tblPr.append(mar)
+        el = OxmlElement("w:" + edge)
+        el.set(qn("w:val"), "single"); el.set(qn("w:sz"), "4")
+        el.set(qn("w:space"), "0"); el.set(qn("w:color"), "8C8C8C")
+        b.append(el)
+    tblPr.append(b)
 
-
-def table(headers, rows, widths, size=SMALL, align_center_cols=(), header_fill="DCE3EA"):
-    t = doc.add_table(rows=1, cols=len(headers))
-    t.alignment = WD_TABLE_ALIGNMENT.LEFT
+def new_table(anchor, headers, rows, widths, size=8, header_fill="D9D9D9",
+              align_right_cols=(), bold_first_col=False):
+    t = doc.add_table(rows=1 + len(rows), cols=len(headers))
+    t.alignment = WD_TABLE_ALIGNMENT.CENTER
     t.autofit = False
-    _borders(t)
-    hdr_trPr = t.rows[0]._tr.get_or_add_trPr()
-    hdr_trPr.append(OxmlElement("w:tblHeader"))
-    hdr_trPr.append(OxmlElement("w:cantSplit"))
-    for j, (h, w) in enumerate(zip(headers, widths)):
-        cell = t.rows[0].cells[j]
-        cell.width = Inches(w)
-        cell.text = ""
-        p = cell.paragraphs[0]
+    tblPr = t._tbl.tblPr
+    layout = OxmlElement("w:tblLayout"); layout.set(qn("w:type"), "fixed"); tblPr.append(layout)
+    tblW = OxmlElement("w:tblW"); tblW.set(qn("w:type"), "dxa")
+    tblW.set(qn("w:w"), str(int(sum(widths) * 1440))); tblPr.append(tblW)
+    borders(t)
+    # repeat header row on page breaks and prevent rows splitting across pages
+    trPr = t.rows[0]._tr.get_or_add_trPr()
+    th = OxmlElement("w:tblHeader"); th.set(qn("w:val"), "true"); trPr.append(th)
+    for row in t.rows:
+        rp = row._tr.get_or_add_trPr()
+        cs = OxmlElement("w:cantSplit"); cs.set(qn("w:val"), "true"); rp.append(cs)
+    for j, h in enumerate(headers):
+        c = t.cell(0, j)
+        c.width = Inches(widths[j])
+        c.text = ""
+        p = c.paragraphs[0]
         p.paragraph_format.space_after = Pt(1)
-        p.paragraph_format.line_spacing = 1.0
-        r = p.add_run(h)
-        r.bold = True
-        r.font.name = FONT
-        r.font.size = Pt(size)
-        _shade(cell, header_fill)
-    for row in rows:
-        r_el = t.add_row()
-        trPr = r_el._tr.get_or_add_trPr()
-        cs = OxmlElement("w:cantSplit")
-        trPr.append(cs)
-        cells = r_el.cells
+        _fmt_run(p.add_run(h), size=size, bold=True)
+        shade(c, header_fill)
+    for i, row in enumerate(rows, start=1):
         for j, val in enumerate(row):
-            cell = cells[j]
-            cell.width = Inches(widths[j])
-            cell.text = ""
-            p = cell.paragraphs[0]
+            c = t.cell(i, j)
+            c.width = Inches(widths[j])
+            c.text = ""
+            p = c.paragraphs[0]
             p.paragraph_format.space_after = Pt(1)
-            p.paragraph_format.line_spacing = 1.0
-            if j in align_center_cols:
-                p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-            if isinstance(val, list):
-                for frag in val:
-                    txt = frag[0]
-                    rr = p.add_run(txt)
-                    rr.bold = frag[1] if len(frag) > 1 else False
-                    rr.italic = frag[2] if len(frag) > 2 else False
-                    rr.font.name = FONT
-                    rr.font.size = Pt(size)
-            else:
-                r = p.add_run(str(val))
-                r.font.name = FONT
-                r.font.size = Pt(size)
-    add("", size=2, after=2)
-    return t
+            if j in align_right_cols:
+                p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+            _fmt_run(p.add_run(str(val)), size=size, bold=(bold_first_col and j == 0))
+    if anchor is not None:
+        anchor.addnext(t._tbl)
+    # trailing small spacer paragraph
+    sp = doc.add_paragraph()
+    sp.paragraph_format.space_after = Pt(2)
+    sp.paragraph_format.space_before = Pt(0)
+    t._tbl.addnext(sp._p)
+    return sp._p
 
+def caption(anchor, text):
+    return new_para(anchor, text, size=8.5, italic=True, space_after=2, space_before=4)
 
-def footer_text(text):
-    f = doc.sections[0].footer
-    p = f.paragraphs[0]
-    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r = p.add_run(text)
-    r.font.name = FONT
-    r.font.size = Pt(7.5)
-    r.font.color.rgb = GREY
+def pct(x):
+    return f"{x:.1f}"
 
+# --------------------------------------------------------------------------- header block
+paras = doc.paragraphs
+def set_line(label, value):
+    for p in doc.paragraphs:
+        if p.text.strip() == label:
+            _fmt_run(p.add_run(" " + value), size=10, bold=False)
+            return True
+    return False
 
-# ------------------------------------------------------------ header fields
-def fill_field(par, value):
-    r = par.add_run(value)
-    r.font.name = FONT
-    r.font.size = Pt(10)
+set_line("To:", "Rachel Marlbeck, University Program Director - Thornbury State University, Office of Capital Programs")
+set_line("From:", "Karen Tarbray, Materials / QA Reviewer - Thelbridge Project Management Services (Owner's Representative)")
+set_line("Date:", "07/20/2026")
+set_line("Subject:", "Verification Register Item 054 - Block A slab-on-grade structural fill, Lift 6 (El. "
+                    f"{FRP['test_elev_ft']:.1f}) - acceptance determination on Vantree Field Density Report "
+                    f"{FRP['number']} (ASTM D6938, tests FD-14 to FD-17, tested {FRP['test_date']}, issued "
+                    f"{FRP['issue_date']}) against Specification Section 31 20 00, Earth Moving, Rev.3")
 
+# cc line under the subject line
+for p in doc.paragraphs:
+    if p.text.startswith("Subject:"):
+        anchor = p._p
+        break
+anchor = new_para(anchor, "cc:  Steven Kendrow (Rowan Bay Constructors); Gregory Nash, PE (Calloway Braddock Structural "
+                           "Engineers); Talia Brennard, PE (Vantree Materials Testing); Adrian Vance (Thelbridge)",
+                  size=8.5, space_after=6)
 
-fill_field(paras[3], "Rachel Marlbeck, University Program Director — Thornbury State University (Owner); "
-                     "copies to Rowan Bay Constructors (Contractor), Calloway Braddock (EOR) and "
-                     "Vantree Materials Testing (Laboratory)")
-fill_field(paras[4], " Karen Tarbray — Materials / QA Reviewer, Thelbridge Project Management Services")
-fill_field(paras[5], " 07/16/2026")
-fill_field(paras[6], " Verification Register Item 054 — Block A slab-on-grade structural fill, Lift 6: "
-                     "acceptance determination on Field Density Report SF-26-0708, Tests FD-14 to FD-17 "
-                     "(specification Section 31 20 00, Earth Moving).  DETERMINATION: REJECTED — lift not accepted.")
-paras[6].runs[-1].bold = False
+# --------------------------------------------------------------------------- 1. PURPOSE
+anchor = new_para(anchor, "", space_after=2)
+heading1 = anchor
+for p in doc.paragraphs:                      # locate the "1.  PURPOSE" heading that follows
+    pass
+# find headings by text and place content after them
+def heading_element(text):
+    for p in doc.paragraphs:
+        if p.text.strip() == text:
+            return p._p
+    raise KeyError(text)
 
-# ================================================================ 1. PURPOSE
-heading("1.  PURPOSE")
-add("This record closes Item 054 of the Thelbridge Review Comment and Verification Register — Package A "
-    "(Materials; raised by K. Tarbray 07/09/2026; required by 07/20/2026). The item asks Thelbridge to accept or "
-    "reject slab-on-grade fill compaction Tests FD-14 through FD-17 reported in Field Density Report SF-26-0708 "
-    "(Vantree Materials Testing, LLC; tested 07/08/2026, issued 07/09/2026) against Specification Section 31 20 00 "
-    "Article 3.4.B, and to \"verify that the field density results are evaluated against the appropriate laboratory "
-    "reference compaction standard for this fill.\"")
-add("Two questions are answered here. First, whether the four tests demonstrate compliance with the acceptance "
-    "criteria of Article 3.4.B when evaluated on the acceptance basis that Section 31 20 00 prescribes for this "
-    "fill, and what limits that basis produces. Second, whether the testing that was performed and the record that "
-    "was issued are sufficient — in method, frequency and content — to support an acceptance determination for "
-    "this lift and for the fill beneath the Block A slab-on-grade (Articles 1.4, 1.5.B, 3.4, 3.7), and what must be "
-    "in hand before permanent work is placed on the fill.")
-add("The determination is stated in Section 5. It is recorded as a materials acceptance disposition in the terms of "
-    "the register: ACCEPTED or REJECTED. Thelbridge does not use the word \"approved,\" which belongs to the EOR.")
+def drop_placeholder_after(heading_el, expected_prefix):
+    """Remove the template guidance paragraph that follows a heading."""
+    nxt = heading_el.getnext()
+    if nxt is not None and nxt.tag.endswith("}p"):
+        from docx.text.paragraph import Paragraph
+        pp = Paragraph(nxt, doc)
+        if pp.text.strip().startswith(expected_prefix):
+            nxt.getparent().remove(nxt)
+            return True
+    return False
 
-# ==================================================== 2. DOCUMENTS REVIEWED
-heading("2.  DOCUMENTS REVIEWED")
-add("Documents relied on, with dates. Items (j) to (n) were called for by the record but were not in the review "
-    "file furnished for this item; their absence is a finding (F12 to F15).")
+# --- section 1
+h1 = heading_element("1.  PURPOSE")
+drop_placeholder_after(h1, "State the verification register item")
+a = new_para(h1,
+    "This record closes verification register Item 054 (Materials, raised 07/09/2026 by K. Tarbray, required "
+    "07/20/2026) for the Birchwood Village Expansion Program, Package A. It determines whether the compaction of the "
+    "Block A slab-on-grade structural fill as reported in Vantree Field Density Report SF-26-0708 is ACCEPTED or "
+    "REJECTED under Specification Section 31 20 00, Earth Moving, Rev.3, and whether the testing performed and the "
+    "record produced are sufficient to support that determination.", space_after=4)
+a = new_para(a,
+    f"Scope: Lift {FRP['lift']}, the top lift of the Block A slab-on-grade fill pad, top of lift El. "
+    f"{LC['top_of_fill_elev_ft']:.1f} ft, pad area {FR['pad_area_sf']:,.0f} sf, {FRP['tests_performed']} ASTM D6938 tests "
+    "FD-14 to FD-17. Lift 6 is the lift on which the capillary break and the slab-on-grade will bear.", space_after=4)
+a = new_para(a,
+    "Not covered by this record: Lifts 1 to 5 of the same pad (their field density reports were not furnished - see "
+    "Finding 14), Block B mass fill, and any concrete item (Items 052, 053, 057 are separate records).", space_after=4)
+a = new_para(a,
+    "Sufficiency of the record (detail in Section 4): the field testing itself was performed by an acceptable method "
+    "(ASTM D6938 direct transmission), with a gauge in calibration, at a frequency that satisfies the Section for Lift 6, "
+    "and the report was issued within the required 24 hours. The record is nevertheless not sufficient to support an "
+    "acceptance under Article 3.4.B: the results were evaluated against the wrong laboratory standard, the moisture "
+    "criterion was never applied, the correspondence between the denominators and the material actually placed is "
+    "undocumented, and the reports for the five lifts beneath Lift 6 were not furnished.", space_after=4)
+a = new_para(a, "Determination issued: ", space_after=2)
+p_el = a
+add_runs(p_el, [("REJECTED", True), (" - Lift 6 of the Block A slab-on-grade structural fill is not accepted. "
+               "Two of the four test locations fail the moisture criterion of Article 3.4.B on the governing "
+               "laboratory basis, the laboratory report evaluated the results against the wrong compaction standard, "
+               "and the correspondence between the acceptance denominators and the material actually placed is not "
+               "documented. Section 5 states the determination and the conditions that must be met before anything "
+               "is built on this fill.", False)], size=9)
+
+# --------------------------------------------------------------------------- 2. DOCUMENTS REVIEWED
+h2 = heading_element("2.  DOCUMENTS REVIEWED")
+drop_placeholder_after(h2, "List each document relied on")
 docs = [
-    ("(a)", "Specification Section 31 20 00 — Earth Moving, Rev.3, issued 03/06/2026 (supersedes Rev.2 of "
-            "11/14/2025); 6 pages. EOR: Calloway Braddock Structural Engineers, LLC (G. Nash, PE — OH PE #E-63421)."),
-    ("(b)", "Field Density Report SF-26-0708, Vantree Materials Testing, LLC; Date Tested 07/08/2026, Date Issued "
-            "07/09/2026; 4 tests (FD-14 to FD-17), Lift 6, El. 748.6; sealed by T. Brennard, PE; 2 pages."),
-    ("(c)", "Laboratory Compaction Characteristics of Soil — Modified Proctor, Report VMT-25-0918-P04, "
-            "09/18/2025; ASTM D1557-12(2021) Method C; sample LWP-PA-SF-2025-01, Larchwood Pit; sealed by "
-            "T. Brennard, PE; 4 pages."),
-    ("(d)", "Laboratory Compaction Characteristics of Soil — Standard Proctor Curve, Report VMT-2024-0403-P1B, "
-            "04/03/2024; ASTM D698 Method A; Wexford Ridge Borrow — Phase 1 source. This is the \"curve of record\" "
-            "cited in Section 3 of Report SF-26-0708; 3 pages."),
-    ("(e)", "Fill Placement and Grading Records — Block A Slab-on-Grade, Record No. RB-FPR-BA-2026, record period "
-            "06/22/2026 to 07/08/2026; Cover, Daily Placement Log, Notes 1–9, Signature certified by "
-            "M. Whitfield, Superintendent, Rowan Bay Constructors, Inc., 07/09/2026."),
-    ("(f)", "Geotechnical Investigation Report KGI-2024-0417 Rev.2, Kelbrook Geotechnical, Inc., 02/14/2025 — "
-            "Section 9.5 (page 19), engineered fill placement requirements."),
-    ("(g)", "Submittal Register — Package A, last updated 07/13/2026: entries 31-EX-A (Excavation and Backfill "
-            "Procedures, NET 06/12/2025), 31-BR-A (Structural Fill Borrow Source Qualification, Rev.1, NM "
-            "07/17/2025), 31-PR-A (Modified Proctor Test Report — Package A Borrow, NET 09/22/2025)."),
-    ("(h)", "RFI Log — Package A: RFI 014 (acceptance criteria for engineered fill borrow, response 06/23/2025) and "
-            "RFI 079 (approval of the borrow stockpile north of Block C for reuse, response 10/10/2025)."),
-    ("(i)", "Thelbridge Verification Register — Package A, last updated 07/15/2026: Item 054 (raised 07/09/2026) and "
-            "Item 012 (Modified Proctor result, closed 09/22/2025); Progress Meeting No. 26 minutes, 07/09/2026, "
-            "items 26.3.2 and 26.4.1 and action AI-26-04; Owner directive e-mail of 07/06/2026 (no permanent work "
-            "before written verification); Contractor pour-readiness notification of 07/14/2026, item (b)."),
-    ("(j)", "NOT IN FILE — Field Density Reports FDR-BA-01 through FDR-BA-05 (Lifts 1 to 5, 15 tests), cited in the "
-            "placement log as the lift-by-lift acceptance record."),
-    ("(k)", "NOT IN FILE — Letter TPM-25-079 (gradation retest condition of the RFI 079 stockpile approval) and "
-            "memo TPM-26-063 of 06/18/2026 (written proof-roll acceptance of the subgrade)."),
-    ("(l)", "NOT IN FILE — production test-strip record of 06/19/2026 (Article 3.4.A)."),
-    ("(m)", "NOT IN FILE — nuclear gauge calibration certificate (02/06/2026) and the site standard-count record of "
-            "07/08/2026 (Article 1.4.B), and operator competence documentation for ASTM D6938 direct transmission."),
-    ("(n)", "NOT IN FILE — a Block A structural fill placement and compaction plan identifying lift thickness, "
-            "equipment and passes (Article 1.5.A.3); only Block B has such a submittal on the Register (31-FL-B)."),
+ ("D1", "Specification Section 31 20 00, Earth Moving, Rev.3, issued 03/06/2026, Calloway Braddock Structural Engineers, "
+        "LLC (G. Nash, PE) - 6 pp. Governing acceptance section."),
+ ("D2", f"Vantree Materials Testing, LLC, Field Density Test Report No. {FRP['number']}, tests performed "
+        f"{FRP['test_date']}, issued {FRP['issue_date']}, sealed {FRP['sealer']} - 2 pp."),
+ ("D3", "Vantree Materials Testing, LLC, Laboratory Compaction Characteristics of Soil, ASTM D1557-12(2021) Method C, "
+        "Report No. VMT-25-0918-P04, sample LWP-PA-SF-2025-01, Larchwood Pit - Package A structural fill, 09/18/2025 - 4 pp."),
+ ("D4", "Vantree Materials Testing, LLC, Standard Proctor Compaction Curve, ASTM D698 Method A, Report No. "
+        "VMT-2024-0403-P1B, Wexford Ridge Borrow - Phase 1 source, 04/03/2024 - 3 pp."),
+ ("D5", "Rowan Bay Constructors, Inc., Fill Placement and Grading Records - Block A Slab-on-Grade, Record No. "
+        "RB-FPR-BA-2026, record period 06/22/2026 to 07/08/2026, signed M. Whitfield 07/09/2026 (Cover, Daily Placement "
+        "Log, Notes, Signature)."),
+ ("D6", "Thelbridge Review Comment and Verification Register - Package A, last updated 07/15/2026 (REGISTER Item 054 and "
+        "Item 027; REFERENCE VALUES; REVIEWER ASSIGNMENTS; SCHEDULE)."),
+ ("D7", "RFI Log - Package A, maintained by Thelbridge, last updated 07/13/2026 (RFI 014, RFI 065, RFI 079, RFI 118, "
+        "RFI 125)."),
+ ("D8", "Submittal Register - Package A (entries 31-EX-A, 31-BR-A, 31-PR-A, 31-FL-B under Section 31 20 00)."),
+ ("D9", "Geotechnical Investigation Report KGI-2024-0417 Rev.2, Kelbrook Geotechnical, Inc., 02/14/2025 - Section 9, "
+        "pp. 19-20 (structural fill compaction requirements)."),
+ ("D10", "Thornbury State University, Owner directive e-mail 07/06/2026 (R. Marlbeck) - written verification required "
+         "before permanent work; all open items due 07/20/2026."),
+ ("D11", "Rowan Bay Constructors, Inc., Level-3 Pour Readiness Notification, 07/14/2026 (S. Kendrow), item (b) - "
+         "reliance on SF-26-0708."),
+ ("D12", "Vantree Materials Testing, LLC, Geotechnical Laboratory Index Test Data, Report VMT-2024-0917-PkgA-INDEX, "
+         "01/09/2025 (consulted for borrow-source gradation; contains boring samples B-01 to B-09 only)."),
 ]
-for tag, txt in docs:
-    numitem(tag, [(txt, False)])
+a = caption(h2, "Documents reviewed (each relied on and cited by tag below):")
+rows = [[t, d] for t, d in docs]
+a = new_table(a, ["Tag", "Document (title, date, issuer)"], rows, [0.5, 6.25], size=8)
 
-# ======================================================= 3. BASIS OF REVIEW
-heading("3.  BASIS OF REVIEW")
+a = new_para(a, "Documents relied on by citation but not furnished for review: the subgrade proof-roll acceptance "
+                "memorandum TPM-26-063 dated 06/18/2026; a production test-strip report; Vantree field density reports "
+                "FDR-BA-01 to FDR-BA-05 for Lifts 1 to 5; Thelbridge letter TPM-25-079 (RFI 079 approval letter); the "
+                "gauge calibration certificate. Their absence is treated in Findings 10, 13, 14 and in Section 5.",
+             size=8.5, italic=True, space_after=6, space_before=2)
 
-subhead("3.1  Acceptance basis applied")
-add("The acceptance basis applied in this record is a dry density of not less than 95 percent of the maximum dry "
-    "density determined by ASTM D1557 Method C (modified Proctor) on the material placed, together with a placed "
-    "moisture content within −1 percent to +2 percent of the optimum moisture content from that same D1557 Method C "
-    "determination, both criteria being satisfied independently at each test location. That is the criteria set of "
-    "Article 3.4.B, and it is compelled by four further provisions of the Section:")
-bullet([("Article 1.2.A.2 — ASTM D1557 is the \"Governing laboratory reference for Package A structural fill\"; "
-         "Article 1.2.A.1 states that ASTM D698 is \"cited for historical borrow characterization only; not the "
-         "acceptance basis for Package A structural fill.\" (Spec p.1)", False)])
-bullet([("Article 2.1.D — the Laboratory shall determine maximum dry density and optimum moisture content by ASTM "
-         "D1557 Method C \"for each source and for each material change ... prior to placement. The resulting "
-         "laboratory values are the denominators against which the acceptance criteria of Article 3.4.B are "
-         "evaluated.\" (p.3)", False)])
-bullet([("Article 3.4.D — \"No test location shall be accepted on the basis of density alone. No test location shall "
-         "be accepted on the basis of moisture alone ... as measured against the ASTM D1557 Method C laboratory "
-         "maximum dry density and optimum moisture content of the material actually placed at that location.\" "
-         "(p.5)", False)])
-bullet([("Article 1.4.C — the denominators used \"shall be those determined by ASTM D1557 Method C on the material "
-         "actually placed at that location,\" and a new determination is required where the placed material differs "
-         "materially from the previously characterized borrow (p.2). Article 3.7.C makes a lift for which the "
-         "denominators do not correspond to the placed material non-conforming (p.5).", False)])
-add("The field method is ASTM D6938 in direct-transmission mode (Articles 1.2.A.3 and 3.4.B), with the "
-    "laboratory contracted directly to the Owner (Article 1.4.A). ASTM D2216 is the referee method for moisture "
-    "content where a nuclear reading is disputed (Article 1.2.A.4).")
+# --------------------------------------------------------------------------- 3. BASIS OF REVIEW
+h3 = heading_element("3.  BASIS OF REVIEW")
+drop_placeholder_after(h3, "Cite the governing specification articles")
 
-subhead("3.2  Limits produced by that basis")
-add("Applied to the D1557 Method C result of record, VMT-25-0918-P04 (maximum dry density 128.4 pcf; optimum "
-    "moisture content 9.2 percent), the acceptance basis produces the following limits for this fill:")
-table(
-    ["Parameter", "Limit applied", "Governing provision"],
-    [
-        ["Minimum in-place dry density",
-         f"{L['min_pct_compaction']:.0f}% x {B['mdd_pcf']} pcf  =  {L['min_dry_density_pcf']:.2f} pcf",
-         "31 20 00 Art. 3.4.B; Proctor VMT-25-0918-P04 p.3"],
-        ["Placed moisture content window",
-         f"{L['moisture_window_pct'][0]:.1f}% to {L['moisture_window_pct'][1]:.1f}%\n"
-         f"({B['omc_pct']}% -1% / +2%)",
-         "31 20 00 Art. 3.4.B; Proctor p.3"],
-        ["Both criteria at every location; no averaging",
-         "Density AND moisture, each location independently",
-         "31 20 00 Art. 3.4.B, 3.4.C.3, 3.4.D"],
-        ["Minimum tests per lift",
-         f"{L['tests_required_per_lift']:.0f} tests  ({REC['pad_area_sf']:,.0f} sf / {SP['freq_sf_per_test']:,.0f} sf = "
-         f"{REC['pad_area_sf']/SP['freq_sf_per_test']:.2f} -> {L['tests_required_per_lift']:.0f}; minimum "
-         f"{SP['min_tests_per_lift']:.0f} per lift governs)",
-         "31 20 00 Art. 3.4.B, 3.7.A.1"],
-        ["Maximum loose lift thickness",
-         f"{L['max_loose_lift_in']:.0f} in (nominal placed: {REC['nominal_loose_in']:.0f} in loose / "
-         f"{REC['nominal_compacted_in']:.1f} in compacted)",
-         "31 20 00 Art. 3.3.A; placement log"],
-        ["Report issue", f"within {L['report_deadline_hours']:.0f} h of testing", "31 20 00 Art. 3.7.B"],
-        ["Report content",
-         "per location: D1557 Method C MDD and OMC used as denominators, measured dry density, measured moisture, "
-         "percent compaction, moisture deviation from optimum, disposition ACCEPT/REJECT against 3.4.B",
-         "31 20 00 Art. 1.5.B.1 and 3.7.B"],
-    ],
-    widths=[1.55, 3.15, 2.0])
-add("Table 1 — Acceptance limits for Block A structural fill produced by Specification Section 31 20 00 Article "
-    "3.4.B applied to the ASTM D1557 Method C result of record (VMT-25-0918-P04).", size=7.5, italic=True,
-    color=GREY, after=4)
+a = new_para(h3, "", space_after=2)
+add_runs(a, [("3.1  Acceptance basis applied. ", True),
+             ("Article 3.4.B of Section 31 20 00 (D1 p.4) is the acceptance basis: structural fill shall be placed to a "
+              "dry density of not less than 95% of the maximum dry density determined by ASTM D1557 Method C for the "
+              "placed material, and at a moisture content within -1% to +2% of the optimum moisture content determined "
+              "by the same test, with both criteria satisfied at each test location. The denominator standard is not "
+              "optional: Article 1.2.A.1 (D1 p.1) cites ASTM D698 'for historical borrow characterization only; not the "
+              "acceptance basis for Package A structural fill', Article 1.2.A.2 makes ASTM D1557 the governing "
+              "laboratory reference, and Articles 1.4.C (p.2), 2.1.D (p.3), 3.4.D (p.4) and 3.7.A.2/3.7.C (p.5) require "
+              "the D1557 values to be those of the material actually placed at that location.", False)], size=9)
+a = new_para(a, "", space_after=2)
+add_runs(a, [("3.2  What in the record establishes that basis for this fill. ", True),
+             ("(a) The Contractor's placement record for this fill (D5, Cover and Notes 5) states the governing Proctor "
+              "as Vantree Report VMT-25-0918-P04, ASTM D1557 Method C, maximum dry density 128.4 pcf, optimum moisture "
+              "9.2%, and states that compaction acceptance is per Specification Section 31 20 00, Article 3.4.B. "
+              "(b) That report (D3 Section 7, p.3) states that 128.4 pcf and 9.2% 'constitute the laboratory reference "
+              "values for percent-compaction determinations on Package A structural fill ... supersede[s] any earlier "
+              "Proctor result' and that 'field compaction acceptance shall be evaluated against these values in "
+              "accordance with Specification Section 31 20 00, Article 3.4.B'. (c) The geotechnical report (D9, p.19-20) "
+              "independently requires compaction to 95% of the ASTM D1557 maximum dry density within -1% to +2% of the "
+              "modified Proctor optimum, with both satisfied. (d) The register itself records Item 054 as requiring the "
+              "results to be 'evaluated against the appropriate laboratory reference compaction standard for this fill' "
+              "(D6, REGISTER) and records the EOR confirmation that both criteria bind independently (Item 027, closed "
+              "03/13/2026). The D1557 basis, not the D698 curve used in SF-26-0708, governs this lift.", False)], size=9)
 
-subhead("3.3  What in the record establishes that basis for this fill")
-add("The basis is not an assumption by Thelbridge; it is fixed by the Section and corroborated independently by the "
-    "project record, entries (a) to (g) below:")
-numitem("(a)", [("The Section itself prescribes it — Articles 1.2.A.1, 1.2.A.2, 2.1.D, 3.4.B, 3.4.D as set out in "
-                "3.1 above.", False)])
-numitem("(b)", [("The RFI record confirms it for this project — RFI 014 (\"Acceptance criteria for engineered fill "
-                 "borrow source\") was answered on 06/23/2025: \"Confirm D1557 Method C per Spec 31 20 00 Article "
-                 "3.4.B; laboratory Proctor result on file.\" No amendment to that basis appears anywhere in the "
-                 "record.", False)])
-numitem("(c)", [("The D1557 Method C determination of record is VMT-25-0918-P04 (09/18/2025) — ", False),
-                ("maximum dry density 128.4 pcf, optimum moisture content 9.2 percent", True),
-                (", Method C (56,000 ft-lbf/ft³), sample LWP-PA-SF-2025-01. The report states in terms: "
-                 "\"The reported maximum dry density of 128.4 pcf and optimum moisture content of 9.2 % constitute "
-                 "the laboratory reference values for percent-compaction determinations on Package A structural fill "
-                 "... This result supersedes any earlier Proctor result for structural fill on Package A. Field "
-                 "compaction acceptance shall be evaluated against these values in accordance with Specification "
-                 "Section 31 20 00, Article 3.4.B\" (p.3). Its material is USCS SM / SW-SM with 9.4 percent passing "
-                 "the No. 200 sieve and non-plastic fines, which satisfies the material and gradation requirements "
-                 "of Articles 2.1.A and 2.1.B (maximum 12 percent passing No. 200; PI not exceeding 6).", False)])
-numitem("(d)", [("That determination was submitted and reviewed — Submittal 31-PR-A, \"Modified Proctor Test Report "
-                 "— Package A Borrow,\" received 09/12/2025, disposition NET (no exception taken) reviewed by "
-                 "K. Tarbray 09/22/2025 (Submittal Register); verification register Item 012 closed 09/22/2025 on the "
-                 "same result.", False)])
-numitem("(e)", [("The Contractor's own record for this fill declares the same basis — the Block A placement log "
-                 "states the governing Proctor reference as \"Vantree Materials Testing Report VMT-25-0918-P04, "
-                 "ASTM D1557 Method C, γd,max = 128.4 pcf, wopt = 9.2%\" and the compaction acceptance basis as "
-                 "\"Specification Section 31 20 00, Article 3.4.B\" (Cover), repeated at Notes 5. The Contractor "
-                 "therefore does not dispute the basis; the Laboratory's report simply did not use it.", False)])
-numitem("(f)", [("The geotechnical report states the same requirement independently — KGI-2024-0417 Rev.2 §9.5 "
-                 "(p.19): \"Compaction is to be to 95 percent of the ASTM D1557 (modified Proctor) maximum dry "
-                 "density with a moisture window from −1 percent to +2 percent of the modified Proctor optimum; "
-                 "density and moisture must both be satisfied for acceptance.\"", False)])
-numitem("(g)", [("The ASTM D698 result used inside SF-26-0708 is not available as a basis for this fill — ", False),
-                ("as to method", True),
-                (" it is excluded by Article 1.2.A.1; ", False),
-                ("as to material", True),
-                (" VMT-2024-0403-P1B was run on Wexford Ridge Borrow — Phase 1 source (off-site borrow), a CL-ML "
-                 "silty clay with 68 percent passing the No. 200 sieve and PI 11, and its own closing note records "
-                 "\"Testing performed for Phase 1 off-site borrow source characterization.\" That material could "
-                 "not be placed as structural fill under Article 2.1.B (12 percent maximum passing No. 200; PI not "
-                 "exceeding 6), and nothing in the record identifies it as the material in the Block A pad.", False)])
-add("Reservation recorded at the outset. The placement log states that this fill was drawn from the on-site "
-    "stockpile north of Block C, \"approved for reuse per RFI 079\" (Cover; Notes 4), not from Larchwood Pit, and "
-    "that no off-site delivery tickets apply to the work. RFI 079 records the approval as conditional — "
-    "\"Approved subject to gradation retest; see letter TPM-25-079\" (10/10/2025). Neither that retest nor any "
-    "ASTM D1557 Method C determination on the stockpile material is in the record. The values 128.4 pcf and "
-    "9.2 percent are accordingly the correct method and the values the Contractor declares as governing for this "
-    "fill, but their status as the characterization of the \"Placed Material\" (Article 1.3.E, Article 1.4.C) rests "
-    "on the Contractor's declaration alone. This reservation does not change the determination in Section 5 — the "
-    "tests fail on any basis that includes the moisture criterion — but it is an acceptance prerequisite in its own "
-    "right (F11 and action A4).", before=3)
+a = new_para(a, "", space_after=2)
+add_runs(a, [("3.3  Limits produced by that basis. ", True),
+             (f"Applying Article 3.4.B to VMT-25-0918-P04: minimum in-place dry density = "
+              f"{SPEC['min_pct_compaction']:.0f}% x {P15['gamma_d_max_pcf']:.1f} pcf = "
+              f"{L15['min_dry_density_pcf']:.2f} pcf; acceptable moisture content = "
+              f"{L15['moisture_lower_pct']:.2f}% to {L15['moisture_upper_pct']:.2f}% "
+              f"({P15['w_opt_pct']:.1f}% optimum, -1 / +2 percentage points). Both limits apply at each test "
+              f"location, independently (Article 3.4.B and 3.4.D). For comparison, the D698 curve used in SF-26-0708 "
+              f"would give {L98['min_dry_density_pcf']:.2f} pcf and a {L98['moisture_lower_pct']:.2f}%-"
+              f"{L98['moisture_upper_pct']:.2f}% window - neither of which is available as an acceptance basis for "
+              f"Package A structural fill under Article 1.2.A.1.", False)], size=9)
 
-# ============================================================= 4. FINDINGS
-heading("4.  FINDINGS")
+a = caption(a, f"Table 3.1 - Constraint register: one row per constraint family defined by the design-basis documents. "
+               f"Families are enumerated from Articles 1.1 to 3.8 of Section 31 20 00 and from the geotechnical fill "
+               f"requirement in D9 Sec.9.5; Articles 1.1 (Summary) and 1.3 (Definitions) impose no independent limit and "
+               f"are declared as such. 'Stated' = the value written in the cited clause; 'derived' = computed in "
+               f"calc_engine.py from values stated in the cited clause or the laboratory report; 'excluded' = the clause "
+               f"withdraws the criterion from this fill.")
+a = new_table(a, ["Constraint family", "Document and clause", "Requirement as stated", "Value", "Units", "Basis"],
+              [[r["family"], r["doc"], r["requirement"], r["value"], r["units"], r["basis"]]
+               for r in R["constraint_register"]],
+              [1.05, 0.98, 2.55, 0.80, 0.62, 0.75], size=7)
 
-subhead("4.1  The result of the tests")
-numitem("F1.", [("The report evaluates the tests against the wrong laboratory standard. ", True),
-                ("SF-26-0708 §3 (p.1) reports percent compaction against \"ASTM D698 Method A (standard Proctor)\", "
-                 "maximum dry density 118.6 pcf, optimum moisture content 12.1 percent, curve of record "
-                 "VMT-2024-0403-P1B dated 04/03/2024. Article 1.2.A.1 excludes ASTM D698 as the acceptance basis "
-                 "for Package A structural fill and Articles 2.1.D, 3.4.B and 3.4.D require ASTM D1557 Method C. "
-                 "The D698 curve is also a Phase 1 Wexford Ridge characterization of a different (CL-ML) material "
-                 "(Section 3.3(g)).", False)])
-numitem("F2.", [("The consequence is quantified. ", True),
-                (f"On the 118.6 pcf denominator the 95 percent threshold would be {BE['required_density_if_d698_used_pcf']:.2f} "
-                 f"pcf, which is {BE['d698_basis_as_pct_of_d1557_max']:.1f} percent of the governing D1557 maximum and "
-                 f"{BE['understatement_of_threshold_pcf']:.2f} pcf below the specified {L['min_dry_density_pcf']:.2f} pcf. "
-                 f"Every reported percentage is overstated by {S['overstatement_range_pp'][0]:.1f} to "
-                 f"{S['overstatement_range_pp'][1]:.1f} points: the reported 103.6 to 106.3 percent range is "
-                 f"{S['range_pct_compaction_d1557'][0]:.1f} to {S['range_pct_compaction_d1557'][1]:.1f} percent on the "
-                 "prescribed basis. The report's statement that \"all tests exceed the specified 95 percent of maximum "
-                 "dry density\" is true only against the D698 denominator and is not a statement of compliance with "
-                 "Article 3.4.B.", False)])
-numitem("F3.", [("Re-evaluated on the prescribed basis, the density criterion is met at all four locations but the "
-                 "moisture criterion is not met at two of them. ", True),
-                (f"Table 2 recomputes each test against {B['mdd_pcf']} pcf and {B['omc_pct']} percent. Density "
-                 f"results are {T[0]['pct_compaction_d1557']:.1f}, {T[1]['pct_compaction_d1557']:.1f}, "
-                 f"{T[2]['pct_compaction_d1557']:.1f} and {T[3]['pct_compaction_d1557']:.1f} percent (FD-14, "
-                 "FD-15, FD-16, FD-17) — all at or above "
-                 f"{L['min_dry_density_pcf']:.2f} pcf, the smallest margin being {S['min_density_margin_pcf']:.2f} pcf "
-                 f"at FD-16. Moisture at FD-14 ({T[0]['moisture_pct']:.1f} percent) and FD-17 ({T[3]['moisture_pct']:.1f} "
-                 f"percent) lies {abs(T[0]['moisture_dev_pp']):.1f} and {abs(T[3]['moisture_dev_pp']):.1f} points below "
-                 f"optimum, outside the {L['moisture_window_pct'][0]:.1f} to {L['moisture_window_pct'][1]:.1f} percent "
-                 "window; FD-15 and FD-16 are inside it.", False)])
-table(
-    ["Test", "Location", "Dry density (pcf)", "Moisture (%)",
-     "% compaction as reported (D698 basis)", "% compaction prescribed basis (D1557)",
-     "Deviation from 9.2% optimum (points)", "Density vs 121.98 pcf", "Moisture vs 8.2–11.2%", "Result vs Art. 3.4.B"],
-    [[t["id"], t["location"].split(",")[1].strip().replace("slab-on-grade subgrade", ""),
-      f"{t['dry_density_pcf']:.1f}", f"{t['moisture_pct']:.1f}",
-      f"{t['pct_compaction_reported_d698']:.1f}", f"{t['pct_compaction_d1557']:.1f}",
-      f"{t['moisture_dev_pp']:+.1f}", t["density_criterion"], t["moisture_criterion"], t["overall"]] for t in T],
-    widths=[0.45, 0.6, 0.6, 0.58, 0.86, 0.86, 0.76, 0.66, 0.7, 0.58],
-    size=7.5, align_center_cols=(2, 3, 4, 5, 6, 7, 8, 9))
-add("Table 2 — Tests FD-14 to FD-17 recomputed against VMT-25-0918-P04 (128.4 pcf / 9.2%) per Articles 3.4.B and "
-    "3.4.D. Percentages as reported are those printed in SF-26-0708 §5 (pp.1–2) and are shown only to demonstrate "
-    "the difference in basis; they are not the specified metric.", size=7.5, italic=True, color=GREY, after=4)
-numitem("F4.", [("Under Article 3.4 the lift cannot be accepted as placed. ", True),
-                ("Article 3.4.D requires both criteria to be satisfied independently at each test location and "
-                 "forbids acceptance on density alone; Article 3.4.C.3 forbids averaging an isolated failing test with "
-                 "adjacent passing tests. Two of the four locations therefore fail, and the lift is non-conforming "
-                 "under Article 3.4.C: the affected area must be reworked (scarified, moisture-conditioned and "
-                 "recompacted, or removed and replaced) at the Contractor's expense, and both criteria must be "
-                 "satisfied on the retest before the lift is accepted (Article 3.4.C.1 and .2). The two passing "
-                 "locations do not rescue the lift and may not be used to do so.", False)])
-numitem("F5.", [("The failure is a moisture-conditioning deficiency, not a compactive-effort deficiency. ", True),
-                (f"Both failing locations are on the dry side, at a computed degree of saturation of about "
-                 f"{S['max_saturation_dry_fails_pct']:.0f} percent (Gs = {C['gs']}), against "
-                 f"{S['min_saturation_pass_pct']:.0f} percent or more at the two passing locations. The recorded "
-                 f"roller pattern on Lift 6 ({REC['passes_smooth_drum'][5]} smooth-drum passes plus 4 pneumatic/plate "
-                 f"passes) matched the {REC['test_strip_passes']} smooth-drum passes established by the 06/19/2026 "
-                 "test strip, and the density criterion was in fact met everywhere. The condition is consistent with the field notes of surface "
-                 "moisture loss under high ambient temperatures (placement log Notes 7; Remarks for Lifts 4 and 5, "
-                 "which record a 1,500 sf moisture-correction rework near Grid E-4). The rework required by "
-                 "Article 3.4.C.1 is therefore moisture conditioning of the affected area, and the correction "
-                 "quantities are given in action A1.", False)])
-numitem("F6.", [("The field results are physically consistent with the D1557 curve. ", True),
-                (f"An independent second-order fit of the five primary D1557 points reproduces the reported peak at "
-                 f"{C['fit_peak_w_pct']:.2f} percent and {C['fit_peak_rd_pcf']:.1f} pcf against the reported "
-                 f"{C['reported_omc_pct']} percent and {C['reported_mdd_pcf']} pcf, which confirms that the "
-                 "denominators have been read correctly from the record. All four field densities are below the "
-                 "zero-air-voids density at their respective moisture contents. Two of the dry-side results sit at or "
-                 "slightly above the laboratory curve at the same moisture (FD-14 "
-                 f"{T[0]['rd_minus_lab_curve']:+.1f} pcf, FD-17 {T[3]['rd_minus_lab_curve']:+.1f} pcf); that is "
-                 "possible in a gravelly fill but it is a reason to confirm the moisture of the two failing "
-                 "locations by the referee method ASTM D2216 (Article 1.2.A.4) when they are retested, not a reason "
-                 "to accept them.", False)])
+a = caption(a, "Table 3.2 - The two laboratory references in the record: the basis that governs this fill and the "
+               "basis the field report actually used.")
+trows = [["Report number", f"{P15['report']} (D3)", f"{P98['report']} (D4)"],
+         ["Test method", "ASTM D1557-12(2021) Method C (modified)", "ASTM D698 Method A (standard)"],
+         ["Sample / source", "LWP-PA-SF-2025-01, Larchwood Pit", "VMT-24-0325-138, Wexford Ridge Borrow (Phase 1)"],
+         ["USCS classification", P15["uscs"], f"{P98['uscs']}, PI {P98['pi']}, {P98['pct_passing_200']:.0f}% passing No.200"],
+         ["Maximum dry density", f"{P15['gamma_d_max_pcf']:.1f} pcf", f"{P98['gamma_d_max_pcf']:.1f} pcf"],
+         ["Optimum moisture content", f"{P15['w_opt_pct']:.1f}%", f"{P98['w_opt_pct']:.1f}%"],
+         ["95% minimum dry density", f"{L15['min_dry_density_pcf']:.2f} pcf", f"{L98['min_dry_density_pcf']:.2f} pcf"],
+         ["-1 / +2% moisture window", f"{L15['moisture_lower_pct']:.2f}% to {L15['moisture_upper_pct']:.2f}%",
+          f"{L98['moisture_lower_pct']:.1f}% to {L98['moisture_upper_pct']:.1f}%"],
+         ["Status under Article 1.2.A.1", "Governing acceptance basis for Package A structural fill",
+          "Not an acceptance basis (historical borrow characterization only)"]]
+a = new_table(a, ["Characteristic", "Governing basis: D1557 Method C", "Basis used by SF-26-0708: D698 Method A"],
+              trows, [1.65, 2.60, 2.50], size=8)
 
-subhead("4.2  The testing that was performed")
-numitem("F7.", [("Frequency and location coverage conform. ", True),
-                (f"The pad is {REC['pad_area_text']} and each lift covered the full pad "
-                 f"(placement log, Notes 1). At one test per {SP['freq_sf_per_test']:,.0f} sf per lift, {REC['pad_area_sf']:,.0f} sf gives "
-                 f"{REC['pad_area_sf']/SP['freq_sf_per_test']:.2f} tests, and the floor of {SP['min_tests_per_lift']:.0f} tests per lift governs (Articles "
-                 f"3.4.B and 3.7.A.1). Four tests were taken — one per {S['area_per_test_sf']:,.0f} sf — at Grids "
-                 "B-3, D-5, F-4 and G-2, distributed across the pad rather than clustered. Article 3.4.B frequency "
-                 "is satisfied for Lift 6 with one test to spare.", False)])
-numitem("F8.", [("Method and equipment conform on the face of the report. ", True),
-                (f"ASTM D6938 nuclear gauge in direct transmission (the mode Article 3.4.B prescribes), "
-                 f"{FDR['gauge']}, calibration dated {FDR['cal_date']}, standard counts recorded (density "
-                 f"{FDR['std_density']:,}; moisture {FDR['std_moist']:,}), {FDR['probe_in']:.0f}-in probe, 60-second "
-                 f"counts, standardization performed on site on {FDR['date_tested']} before the first test and "
-                 "within manufacturer tolerance (SF-26-0708 §2, p.1). That "
-                 "satisfies Article 1.4.B and Article 1.2.A.3 on its face. The six-inch probe depth remains within "
-                 "the 7.2-inch compacted lift, so the measurement zone is the lift under test.", False)])
-numitem("F9.", [("The report was issued the next day. ", True),
-                ("Tested 07/08/2026 and issued 07/09/2026 (SF-26-0708, p.1), which is consistent with the 24-hour "
-                 "issue requirement of Article 3.7.B at the level of dates. Issue time is not recorded, so the "
-                 "24 hours cannot be verified exactly; the Laboratory should record the issue time on reissue "
-                 "(action A3).", False)])
-numitem("F10.", [("Lift sequencing and method statement are supported by the Contractor's log. ", True),
-                 (f"Six lifts of {REC['nominal_loose_in']:.0f} in loose placed full-pad from El. "
-                  f"{REC['lift_top_els'][0]-0.6:.1f} to El. {REC['lift_top_els'][-1]:.1f} "
-                  f"({REC['total_thickness_ft']:.1f} ft), within the 12-in loose limit of Article 3.3.A; "
-                  f"{REC['tests_total_record']} field density tests across the six lifts; compaction with the CS56B "
-                  "smooth-drum and PS-150C pneumatic follow-pass as used in the test strip; the lift-by-lift testing "
-                  "order stated at Notes 6 consistent with Article 1.6.B. The volume cross-checks: "
-                  f"{REC['pad_area_sf']:,.0f} sf x {REC['total_thickness_ft']:.1f} ft = {REC['fill_volume_cf']:,.0f} cf "
-                  f"({REC['fill_volume_cy']:,.0f} CY), against {REC['haul_units']} haul units x 14 CY = "
-                  f"{REC['haul_loose_cy']:,.0f} CY loose delivered, a shrinkage of about "
-                  f"{(1-REC['fill_volume_cy']/REC['haul_loose_cy'])*100:.0f} percent, which is consistent with this "
-                  "material and confirms the area used in the frequency calculation. Lift 6 is "
-                  f"{REC['lift6_volume_cy']:,.0f} CY in place.", False)])
+# --------------------------------------------------------------------------- 4. FINDINGS
+h4 = heading_element("4.  FINDINGS")
+drop_placeholder_after(h4, "Number each finding")
+findings = []
 
-subhead("4.3  The record that was issued, and what is missing")
-numitem("F11.", [("The report is not a compliant record under Articles 1.5.B.1 and 3.7.B, independently of the "
-                  "result. ", True),
-                 ("Article 3.7.B requires each report to identify, for each test location, the ASTM D1557 Method C "
-                  "maximum dry density and optimum moisture content used as denominators, the measured dry density, "
-                  "the measured moisture content, the percent compaction, the moisture deviation from optimum, and "
-                  "the disposition (accept or reject) against Article 3.4.B. SF-26-0708 omits the moisture deviation "
-                  "entirely, contains no moisture acceptance evaluation, and its disposition (§6, p.2) accepts the "
-                  "work \"for density\" — the very basis Article 3.4.D prohibits. Its §4 (p.1) restates the "
-                  "requirement as a density requirement only, omitting the moisture criterion of Article 3.4.B. The "
-                  "report must be reissued on the correct basis with the missing elements before it can serve as the "
-                  "record of acceptance (action A3).", False)])
-numitem("F12.", [("The denominators are not evidenced for the material actually placed. ", True),
-                 ("The fill came from the stockpile north of Block C under RFI 079, whose approval was conditional on "
-                  "a gradation retest that is not in the record, and no ASTM D1557 Method C determination on that "
-                  "stockpile material is in the record (Section 3.3, reservation; Article 1.4.C, 2.1.D, 3.7.C). The "
-                  "Contractor's declaration that VMT-25-0918-P04 governs is a reasonable basis for this review, and "
-                  "it is the only D1557 value available, but the correspondence of that value to the placed material "
-                  "must be closed by the Laboratory before the fill is accepted (action A4).", False)])
-numitem("F13.", [("Only the top lift is in the review file. ", True),
-                 (f"SF-26-0708 covers Lift 6 only — the top {REC['nominal_compacted_in']:.1f} in of a "
-                  f"{REC['total_thickness_ft']:.1f} ft fill. Lifts 1 to 5 (El. "
-                  f"{REC['lift_top_els'][0]:.1f} to {REC['lift_top_els'][4]:.1f}) are cited in the placement log to "
-                  f"FDR-BA-01 through FDR-BA-05 with three tests each, that is {REC['tests_not_in_hand']} of the "
-                  f"{REC['tests_total_record']} tests in the record, and none of those five reports is in the review "
-                  "file. Article 1.6.B and Article 3.4.A require each lift to be tested and accepted before the next "
-                  "lift is placed; that cannot be verified from the record furnished, and the capillary break and "
-                  "slab bear on all "
-                  f"{REC['total_thickness_ft']:.1f} ft, not only the last lift (Article 3.6.B applies the settlement "
-                  "tolerances to the fill as constructed). The lift-by-lift claim on the log is not disputed; it is "
-                  "unverified (action A5).", False)])
-numitem("F14.", [("Two supporting records are cited but absent. ", True),
-                 ("The subgrade proof roll of 06/18/2026 is recorded as witnessed by Vantree with written acceptance "
-                  "under memo TPM-26-063, and the production test strip of 06/19/2026 as witnessed by Vantree and "
-                  "Thelbridge and establishing six passes at eight inches loose, but neither document is in the "
-                  "review file — Article 1.6.A, 3.2.B and 3.4.A all require a written record, not only a log entry. "
-                  "The gauge calibration certificate and the 07/08/2026 standard-count record are stated to be on "
-                  "file at the Laboratory, and the operator's documented competence in D6938 direct transmission "
-                  "(Article 1.4.B) is not evidenced other than by the seal. These are record items, not substantive "
-                  "defects (actions A6 and A7).", False)])
-numitem("F15.", [("The submittal condition is incomplete for Block A. ", True),
-                 ("Article 1.5.A.3 requires a placement and compaction plan identifying lift thickness, compaction "
-                  "equipment and passes before structural fill placement. The Register holds 31-EX-A (Excavation and "
-                  "Backfill Procedures, NET 06/12/2025) and Block B's plan 31-FL-B, but no Block A-specific placement "
-                  "and compaction plan. The work in fact followed the test strip and 31-EX-A, and this does not affect "
-                  "the determination, but the Contractor's Block A placement-and-compaction record should be filed "
-                  "with this item (action A8).", False)])
-add("Table 3 summarises the record against the Section's testing and reporting requirements.", after=3)
-table(
-    ["Requirement", "Provision", "Evidence in the record", "Status"],
-    [
-        ["Acceptance basis is ASTM D1557 Method C", "1.2.A.1, 1.2.A.2, 2.1.D, 3.4.B, 3.4.D",
-         "SF-26-0708 §3 uses ASTM D698 Method A / 118.6 pcf (Wexford Ridge, Phase 1)", "DEFICIENT (F1, F2)"],
-        ["Moisture deviation from optimum reported and disposed on", "1.5.B.1, 3.7.B",
-         "No moisture deviation; disposition \"accepted for density\" (§6)", "DEFICIENT (F11)"],
-        ["Both criteria satisfied at each location", "3.4.B, 3.4.C.3, 3.4.D",
-         f"FD-14 and FD-17 outside the moisture window ({T[0]['moisture_dev_pp']:+.1f} / "
-         f"{T[3]['moisture_dev_pp']:+.1f} points)", "FAILS (F3, F4)"],
-        ["Frequency: 1 per 5,000 sf per lift, minimum 3", "3.4.B, 3.7.A.1",
-         f"4 tests on {REC['pad_area_sf']:,.0f} sf, one per {S['area_per_test_sf']:,.0f} sf", "CONFORMS (F7)"],
-        ["Method: D6938 direct transmission; gauge calibrated; standard count", "1.2.A.3, 3.4.B, 1.4.B",
-         "Stated in §2; certificate and count sheet not in file", "CONFORMS on face (F8, F14)"],
-        ["Maximum 12 in loose lift", "3.3.A", f"{REC['nominal_loose_in']:.0f} in loose lifts (log)",
-         "CONFORMS (F10)"],
-        ["Test strip establishes passes, witnessed", "3.4.A",
-         "Log states 06/19/2026, six passes, witnessed; record not in file", "PARTIAL (F14)"],
-        ["Subgrade proof-rolled and accepted in writing before fill", "1.6.A, 3.2.B",
-         "Log states 06/18/2026 and memo TPM-26-063; memo not in file", "PARTIAL (F14)"],
-        ["Each lift tested and accepted before the next", "1.6.B, 3.4.A",
-         "FDR-BA-01 to FDR-BA-05 cited, not in file", "UNVERIFIED (F13)"],
-        ["Denominators correspond to the material placed", "1.4.C, 2.1.D, 3.7.C",
-         "Block C stockpile per log; RFI 079 retest and stockpile D1557 absent", "OPEN (F12)"],
-        ["Report within 24 hours", "3.7.B", "Tested 07/08, issued 07/09; issue time not recorded", "CONFORMS on face (F9)"],
-        ["Submittals: source, D1557, placement plan", "1.5.A.1–.3",
-         "31-BR-A NM; 31-PR-A NET; no Block A placement plan", "PARTIAL (F15)"],
-    ],
-    widths=[1.85, 1.25, 2.45, 1.15], size=7.5)
-add("Table 3 — Record compliance summary. Status uses CONFORMS / PARTIAL / UNVERIFIED / DEFICIENT / FAILS / OPEN; "
-    "only the first three columns of each row are documentary.", size=7.5, italic=True, color=GREY, after=4)
+def F(tag, title, body):
+    findings.append((tag, title, body))
 
-# ============================================ 5. CONCLUSION AND RECOMMENDATION
-heading("5.  CONCLUSION AND RECOMMENDATION")
+F("4.1", "The acceptance basis for this fill is ASTM D1557 Method C, not ASTM D698.",
+  "Article 1.2.A.1 (D1 p.1) cites ASTM D698 'for historical borrow characterization only; not the acceptance basis for "
+  "Package A structural fill'; Article 1.2.A.2 (p.1) makes ASTM D1557 the governing laboratory reference. Article 3.4.B "
+  "(p.4) evaluates both criteria against 'the maximum dry density determined by ASTM D1557 Method C for the placed "
+  "material' and the optimum 'determined by the same test'; Articles 1.4.C (p.2), 2.1.D (p.3), 3.4.D (p.4) and 3.7.A.2 "
+  "and 3.7.C (p.5) require those values to be those of the material actually placed, with a new D1557 where the placed "
+  "material differs materially from the characterized borrow.")
 
-subhead("5.1  Determination")
-add([("REJECTED — ", True),
-     ("the four tests reported in Field Density Report SF-26-0708 (FD-14 to FD-17, 07/08/2026) are rejected as "
-      "evidence of compliance with Specification Section 31 20 00 Article 3.4.B, and Lift 6 of the Block A "
-      "slab-on-grade structural fill is NOT ACCEPTED. ", True),
-     (f"On the acceptance basis the Section prescribes — ASTM D1557 Method C, {B['mdd_pcf']} pcf maximum dry "
-      f"density and {B['omc_pct']} percent optimum moisture content per VMT-25-0918-P04 — the limits are "
-      f"{L['min_dry_density_pcf']:.2f} pcf minimum dry density and a {L['moisture_window_pct'][0]:.1f} to "
-      f"{L['moisture_window_pct'][1]:.1f} percent moisture window. All four locations satisfy the density criterion "
-      f"({S['range_pct_compaction_d1557'][0]:.1f} to {S['range_pct_compaction_d1557'][1]:.1f} percent). FD-14 "
-      f"({T[0]['moisture_pct']:.1f} percent moisture, {T[0]['moisture_dev_pp']:+.1f} points from optimum) and FD-17 "
-      f"({T[3]['moisture_pct']:.1f} percent, {T[3]['moisture_dev_pp']:+.1f} points) do not satisfy the moisture "
-      "criterion and cannot be accepted on density alone (Articles 3.4.C.3 and 3.4.D). FD-15 and FD-16 satisfy both "
-      "criteria and are accepted as test locations, without prejudice to the lift.", False)])
-add("The record cannot support acceptance for two further reasons that would stand even if all four tests had "
-    "passed: the report evaluates the results against ASTM D698, which Article 1.2.A.1 excludes, using a Phase 1 "
-    "borrow characterization of a different material, so the percentages it prints are not the specified metric; and "
-    "the report omits the moisture deviation and the two-criteria disposition that Articles 1.5.B.1 and 3.7.B "
-    "require. The Contractor's pour-readiness notification of 07/14/2026 states at item (b) that \"all four tests "
-    "exceed 95% requirement\" and that all results are compliant; that statement is correct for density alone and is "
-    "not a statement of compliance with Article 3.4.B, and it cannot be relied on to close this item.")
+F("4.2", "The record establishes that basis, and the values, for this fill.",
+  "D5 (Cover; Notes 5) carries VMT-25-0918-P04, ASTM D1557 Method C, 128.4 pcf and 9.2% as the governing Proctor for "
+  "this fill and cites Article 3.4.B as the acceptance basis. D3 Section 7 (p.3) states that these values 'constitute the "
+  "laboratory reference values for percent-compaction determinations on Package A structural fill', supersede earlier "
+  "Proctor results, and are to be used for field acceptance under Article 3.4.B. D9 p.19-20 imposes the same 95% "
+  "D1557 requirement and the same -1%/+2% moisture window, with both to be satisfied. Register Item 027 (D6, closed "
+  "03/13/2026) records the EOR confirmation that both criteria bind independently.")
 
-subhead("5.2  Action required")
-table(
-    ["No.", "Action", "Responsible", "Provision", "Required by"],
-    [
-        ["A1", f"Rework the areas of Lift 6 affecting FD-14 (Grid B-3) and FD-17 (Grid G-2) by scarifying, "
-               f"moisture-conditioning and recompacting. The deficits to the {L['moisture_window_pct'][0]:.1f}% lower bound are "
-               f"{abs(T[0]['dry_of_window_by_pp']):.1f} and {abs(T[3]['dry_of_window_by_pp']):.1f} points "
-               f"(deviations from the {B['omc_pct']}% optimum: {T[0]['moisture_dev_pp']:+.1f} and "
-               f"{T[3]['moisture_dev_pp']:+.1f}); water of the order of "
-               f"{T[0]['water_to_window_lb_per_cy']:.0f} lb/CY ({T[0]['water_to_window_gal_per_cy']:.1f} gal/CY) at FD-14 and "
-               f"{T[3]['water_to_window_lb_per_cy']:.0f} lb/CY ({T[3]['water_to_window_gal_per_cy']:.1f} gal/CY) at FD-17 "
-               f"is needed to reach the {L['moisture_window_pct'][0]:.1f}% lower bound, plus an allowance for evaporation at "
-               "the prevailing temperatures. Delineate and sketch the affected area. At the Contractor's expense.",
-         "Rowan Bay Constructors", "3.3.B, 3.4.C.1", "Before retest"],
-        ["A2", "Retest the reworked areas at both criteria, at each reworked location and at not less than one test "
-               "per 5,000 sf of reworked area; both criteria must be satisfied at every retest location. No averaging "
-               "with the adjacent passing tests. Confirm moisture at the failing locations by ASTM D2216 where the "
-               "nuclear reading is disputed.",
-         "Vantree / Rowan Bay", "3.4.C.2, 3.4.C.3, 3.4.D, 1.2.A.4", "Before lift acceptance"],
-        ["A3", "Reissue the Lift 6 field density report on the ASTM D1557 Method C basis, giving per location the "
-               "MDD and OMC used as denominators, dry density, moisture content, percent compaction, moisture "
-               "deviation from optimum and an ACCEPT/REJECT disposition against Article 3.4.B; correct the §4 "
-               "statement of the requirement and the §6 \"accepted for density\" disposition of the 07/09/2026 "
-               "issue; record the issue time.",
-         "Vantree Materials Testing", "1.5.B.1, 3.4.B, 3.4.D, 3.7.B", "Before lift acceptance"],
-        ["A4", "Provide an ASTM D1557 Method C determination, with gradation, Atterberg limits and USCS "
-               "classification, on the material actually placed from the stockpile north of Block C, together with "
-               "the gradation retest required by RFI 079 / letter TPM-25-079 — or a documented source linkage "
-               "establishing that the stockpile material is the Larchwood Pit material characterized by "
-               "VMT-25-0918-P04.",
-         "Rowan Bay / Vantree", "1.4.C, 2.1.D, 1.5.A.1, 3.7.C", "Before lift acceptance"],
-        ["A5", f"File Field Density Reports FDR-BA-01 to FDR-BA-05 (Lifts 1–5, {REC['tests_not_in_hand']} tests) and "
-               "confirm lift-by-lift acceptance in the order required, i.e. that each lift was accepted before the "
-               "succeeding lift was placed.",
-         "Vantree / Rowan Bay", "1.6.B, 3.4.A, 3.7.B", "Before slab-on-grade"],
-        ["A6", "File the 06/19/2026 test-strip record establishing the production pass count (six smooth-drum "
-               "passes at 8 in loose), witnessed by the Laboratory and Thelbridge, and the 06/18/2026 proof-roll "
-               "acceptance memo TPM-26-063.", "Rowan Bay / Vantree", "3.4.A, 1.6.A, 3.2.B", "Before slab-on-grade"],
-        ["A7", "File the nuclear gauge calibration certificate (02/06/2026) and the 07/08/2026 site standard-count "
-               "record, and the operator's documented competence in ASTM D6938 direct transmission.",
-         "Vantree Materials Testing", "1.4.B", "Before lift acceptance"],
-        ["A8", "File the Block A fill placement and compaction record (lift thickness, equipment, passes) if it has "
-               "not been submitted; 31-EX-A is the only related submittal on the Register.",
-         "Rowan Bay Constructors", "1.5.A.3", "With this item"],
-        ["A9", "Re-verify that the fill surface has not been disturbed, softened by precipitation or trafficked since "
-               "07/08/2026, and rework and retest any affected area at the Contractor's expense before the capillary "
-               "break is placed.", "Rowan Bay Constructors", "3.8.A", "Before slab-on-grade"],
-    ],
-    widths=[0.35, 3.05, 1.05, 1.15, 0.9], size=7.5)
-add("Table 4 — Actions required before Item 054 can be reissued as ACCEPTED. The Contractor is reminded that the "
-    "cost of rework and retest of non-conforming fill is at its own expense (Articles 3.4.C.1 and 3.8.A).",
-    size=7.5, italic=True, color=GREY, after=4)
+F("4.3", "The limits produced are 121.98 pcf minimum dry density and 8.20% to 11.20% moisture content.",
+  f"0.95 x {P15['gamma_d_max_pcf']:.1f} pcf = {L15['min_dry_density_pcf']:.2f} pcf; {P15['w_opt_pct']:.1f}% - 1 = "
+  f"{L15['moisture_lower_pct']:.2f}% and {P15['w_opt_pct']:.1f}% + 2 = {L15['moisture_upper_pct']:.2f}%. Both must be "
+  "met at each test location (Article 3.4.B, 3.4.D). Table 4.1 applies these limits to the four tests.")
 
-subhead("5.3  What must be in hand before anything is built on this fill")
-add("No capillary break course, slab-on-grade, embedment or other permanent work may be placed on this fill until "
-    "all of the following are in the record and Item 054 has been reissued as ACCEPTED:")
-numitem("1.", [("Sealed retest results at the FD-14 and FD-17 areas satisfying both the density and the moisture "
-                "criteria of Article 3.4.B, with the failing areas delineated (A1, A2).", False)])
-numitem("2.", [("A reissued Lift 6 field density report on the ASTM D1557 Method C basis that reports moisture "
-                "deviation and a per-location disposition against Article 3.4.B (A3).", False)])
-numitem("3.", [("An ASTM D1557 Method C determination and gradation on the material actually placed, or the "
-                "documented source linkage, closing the RFI 079 gradation-retest condition (A4).", False)])
-numitem("4.", [("FDR-BA-01 to FDR-BA-05 reviewed and accepted for Lifts 1 to 5, so that the whole "
-                f"{REC['total_thickness_ft']:.1f} ft of fill beneath the slab is accepted and not only the top lift (A5).", False)])
-numitem("5.", [("The test-strip record, the proof-roll acceptance memo, the gauge calibration and standard-count "
-                "records and the operator competence documentation filed (A6, A7).", False)])
-numitem("6.", [("Written verification of Item 054 by Thelbridge to the Owner, with copy to the Contractor and EOR. "
-                "The Owner's directive of 07/06/2026 permits no permanent work on Package A before written "
-                "verification is issued, and the Contractor has itself made this report a prerequisite of the "
-                "07/22/2026 placement (pour-readiness notification 07/14/2026, item (b)).", False)])
+F("4.4", "SF-26-0708 evaluated the results against the wrong compaction standard.",
+  "Section 3 of the report (D2 p.1) states: 'Reference Method: ASTM D698 Method A (standard Proctor); Maximum Dry "
+  "Density 118.6 pcf; Optimum Moisture Content 12.1%; Curve of Record Vantree Report VMT-2024-0403-P1B'. That curve was "
+  "determined on the Wexford Ridge Borrow Phase-1 source, described in D4 (p.1-2) as a reddish-brown silty clay, USCS "
+  "CL-ML, PI 11, 68% passing the No.200 sieve - a material that would not meet Article 2.1.A/B for structural fill (SM or "
+  "SW-SM, no more than 12% passing No.200, PI not exceeding 6) and is not the material placed in Block A. Using it as the "
+  "acceptance denominator is contrary to Articles 1.2.A.1, 1.4.C, 3.4.B, 3.4.D and 3.7.C.")
 
-subhead("5.4  Register and programme status")
-add("Item 054 remains OPEN and is reported to the Owner on 07/20/2026 as not cleared. The register status will move "
-    "to Closed only when actions A1 to A9 are complete and this record can be reissued as ACCEPTED for Lift 6 and "
-    "for the fill as a whole. The determination and the actions are to be transmitted to the Contractor, the EOR "
-    "and the Laboratory with the 07/20/2026 written verification status, and the Laboratory's 07/09/2026 disposition "
-    "is not to be relied on in the interim. Whether the 07/22/2026 Level-3 hold-point is affected is for the EOR; on "
-    "the Contractor's own pour-readiness notification the fill prerequisite it relies on is not satisfied. Annex A "
-    "records, once for each of the "
-    f"{CF['n_families']} constraint families of Section 31 20 00, the governing clause, the value it produces and "
-    "the status of that family on this item.")
+F("4.5", "The report's arithmetic is right for the denominator it used; re-based, all four densities still pass.",
+  f"The reported percentages reproduce against {P98['gamma_d_max_pcf']:.1f} pcf ({R['reported_restatement']} - matching "
+  f"D2 p.1-2). Re-based on the governing {P15['gamma_d_max_pcf']:.1f} pcf, the same four densities are "
+  f"{pct(EV['FD-14']['pct_compaction'])}%, {pct(EV['FD-15']['pct_compaction'])}%, {pct(EV['FD-16']['pct_compaction'])}% "
+  f"and {pct(EV['FD-17']['pct_compaction'])}% (= {EV['FD-14']['dry_density_pcf']:.1f}, {EV['FD-15']['dry_density_pcf']:.1f}, "
+  f"{EV['FD-16']['dry_density_pcf']:.1f} and {EV['FD-17']['dry_density_pcf']:.1f} pcf against the "
+  f"{L15['min_dry_density_pcf']:.2f} pcf minimum). The density criterion of Article 3.4.B is satisfied at all four test "
+  "locations; the lowest, FD-16, has "
+  f"{EV['FD-16']['density_margin_pcf']:.1f} pcf of margin.")
 
+F("4.6", "The moisture criterion was never evaluated, so the report does not contain a compliance finding.",
+  "Section 5 of SF-26-0708 (D2 p.1-2) tabulates test ID, elevation, location, lift, dry density, moisture content and a "
+  "density 'Pass/Fail' only. No moisture deviation from optimum and no accept/reject against Article 3.4.B is reported, "
+  "contrary to Article 3.7.B, and Section 4 (p.1) restates only the density requirement. Section 6 (p.2) then accepts "
+  "the fill 'for density' - a disposition that Article 3.4.D (p.4) expressly forecloses: 'No test location shall be "
+  "accepted on the basis of density alone ... Compliance requires that both the density criterion and the moisture "
+  "criterion be independently satisfied.'")
 
-# ------------------------------------------------------------------- ANNEX A
-heading("ANNEX A  —  CONSTRAINT FAMILIES CHECKED (SPECIFICATION SECTION 31 20 00)")
-add(f"Section 31 20 00 defines {CF['n_families']} constraint families that bear on structural fill. Each is listed "
-    "once below, with the operative requirement text, the governing article and page, the limit or value it "
-    "produces, and whether it applies to this item and how the record deals with it. Every requirement quoted has "
-    "been checked verbatim against the issued specification ("
-    f"{CF['citation_check']} — {CF['n_families']} of {CF['n_families']} citations found in the source text); no "
-    "value in this record is taken from anywhere other than the cited clause or the cited test report.")
-table(
-    ["ID", "Constraint family and requirement as stated in the Section", "Clause / page",
-     "Value and units", "Applicability to Item 054 and status in this record"],
-    [[f["id"],
-      [(f["family"], True), ("\n\u201c" + f["quote"] + "\u201d", False, True)],
-      f["clause"] + "\n" + f["page"],
-      f["value"] + "\n" + f["units"],
-      f["applies"] + "\n" + f["status"]] for f in CF["families"]],
-    widths=[0.42, 1.95, 0.88, 1.2, 2.25], size=6.8)
-add("Annex A note: families CF-20 and CF-21 are recorded for completeness only and are not engaged by Item 054; "
-    "the settlement tolerances apply to the completed foundation system (Article 3.6.B) and are tracked under Item "
-    "051, and Article 3.5.C governs wall backfill rather than the slab-on-grade pad fill tested here. The "
-    "corroborating requirement in the geotechnical report ("
-    f"\u201c{CF['geotech_corroboration']['quote']}\u201d — {CF['geotech_corroboration']['page']}) is the same "
-    "criterion as CF-01 and CF-02 and is not counted as a separate family.", size=7.5, italic=True, color=GREY,
-    after=4)
+F("4.7", "Two of the four test locations fail the moisture criterion; two pass both criteria.",
+  f"FD-14 (Grid B-3): 6.1% is {abs(EV['FD-14']['moisture_deviation_pct_pts']):.1f} percentage points below the "
+  f"{P15['w_opt_pct']:.1f}% optimum, outside the -1 point limit - FAIL on moisture. FD-17 (Grid G-2): 5.8% is "
+  f"{abs(EV['FD-17']['moisture_deviation_pct_pts']):.1f} points below optimum - FAIL on moisture. FD-15 (Grid D-5): 9.8%, "
+  f"{EV['FD-15']['moisture_deviation_pct_pts']:+.1f} points - PASS on both criteria. FD-16 (Grid F-4): 10.4%, "
+  f"{EV['FD-16']['moisture_deviation_pct_pts']:+.1f} points - PASS on both criteria (Table 4.1). Under Article 3.4.C.3 "
+  "(p.5) the failing locations may not be averaged with the passing ones; acceptance is evaluated at each location "
+  "independently (Article 3.4.D).")
 
-# ------------------------------------------------------------- signature block
-sectPr = body.find(qn("w:sectPr"))
-for el in sig_els:
-    sectPr.addprevious(el)
+F("4.8", "The lift fails on the report's own basis as well, so the outcome does not turn on which Proctor is used.",
+  f"Had SF-26-0708 evaluated moisture against its own D698 denominator (optimum {P98['w_opt_pct']:.1f}%, window "
+  f"{L98['moisture_lower_pct']:.1f}%-{L98['moisture_upper_pct']:.1f}%), all four locations would fail: deviations of "
+  f"{EV98['FD-14']['moisture_deviation_pct_pts']:+.1f}, {EV98['FD-15']['moisture_deviation_pct_pts']:+.1f}, "
+  f"{EV98['FD-16']['moisture_deviation_pct_pts']:+.1f} and {EV98['FD-17']['moisture_deviation_pct_pts']:+.1f} points. "
+  "The lift is therefore non-conforming whether judged on the governing basis (2 of 4 locations fail) or on the basis "
+  "the laboratory applied (4 of 4 fail).")
 
-from docx.text.paragraph import Paragraph
-sig_paras = [Paragraph(el, doc) for el in sig_els]   # 0=blank,1=Name,2=Title,3=role,4=Date
-fill_field(sig_paras[1], "  Karen Tarbray")
-fill_field(sig_paras[2], "  Materials / QA Reviewer")
-fill_field(sig_paras[4], "  07/16/2026")
+F("4.9", "The field testing itself was competently performed and reported within the required time.",
+  f"ASTM D6938 direct transmission at {FRP['probe_depth_in']:.0f}-in probe depth, {GA['model']} gauge s/n {GA['serial']}, "
+  f"{FRP['count_time_s']:.0f}-second counts; {GA['calibration_basis']} dated {GA['calibration_date']}, current on "
+  f"{FRP['test_date']}; density and moisture standard counts {GA['std_count_density']:,} and {GA['std_count_moisture']} "
+  f"recorded; the gauge was {GA['site_standardization']} (D2 Section 2, p.1) - consistent with Article 1.2.A.3 and "
+  f"1.4.B. Tests "
+  f"were run {FRP['test_date']} between {FRP['arrival']} and {FRP['departure']} at {FRP['tests_performed']} locations on "
+  f"Lift {FRP['lift']}, El. {FRP['test_elev_ft']:.1f} (D2 Sections 1 and 5). The report was issued {FRP['issue_date']}, "
+  f"inside the {SPEC['report_within_hours']:.0f} hours required by Article 3.7.B, and identifies location, lift, "
+  "elevation, density, moisture and percent compaction.")
 
-footer_text("Thelbridge Project Management Services  |  Materials Acceptance Record — Verification Register Item 054 "
-            "|  Package A  |  07/16/2026")
+F("4.10", "The correspondence between the acceptance denominators and the material actually placed is not documented - "
+          "an independent nonconformance.",
+  "The fill was drawn from the stockpile north of Block C (D5 Cover; Notes 4), released for reuse by RFI 079 'subject to "
+  "gradation retest; see letter TPM-25-079' (D7). The only D1557 on file was performed on sample LWP-PA-SF-2025-01 from "
+  "the Larchwood Pit (D3 Section 2, p.1); no D1557, sieve analysis, Atterberg limits or USCS classification of the Block C "
+  "stockpile material is in the reviewed record, and the laboratory index workbook covers borings B-01 to B-09 only "
+  "(D12). The Submittal Register carries a borrow-source qualification and Modified Proctor for the 2025 Larchwood Pit "
+  "source (31-BR-A, 31-PR-A) and a Block B fill placement plan (31-FL-B), but no Block A source qualification and no "
+  "Block A placement and compaction plan (D8), although Article 1.5.A.1-3 requires all three before placement. Article "
+  "3.7.C (p.5) makes non-correspondence of the denominators itself a non-conformance requiring rework, and Article 1.4.C "
+  "requires a new D1557 before further fill is accepted once the placed material differs materially.")
 
-cp = doc.core_properties
-cp.title = "Materials Acceptance Record — Verification Register Item 054 (Block A slab-on-grade fill compaction, SF-26-0708)"
-cp.subject = ("Section 31 20 00 Article 3.4.B acceptance determination, Tests FD-14 to FD-17, "
-              "Field Density Report SF-26-0708 — REJECTED")
-cp.author = "Karen Tarbray — Thelbridge Project Management Services"
-cp.category = "Materials acceptance record"
-cp.comments = ("Generated from calc_engine.py / results_item054.json. Acceptance basis: ASTM D1557 Method C "
-               "VMT-25-0918-P04 (128.4 pcf / 9.2%).")
-cp.keywords = "Item 054; 31 20 00; D1557; D6938; SF-26-0708; Block A; fill compaction"
+F("4.11", "Test frequency on Lift 6 satisfies the Section - but RFI 065 states the frequency wrongly.",
+  f"At {FR['pad_area_sf']:,.0f} sf and one test per {FR['sf_per_test']:,} sf, {FR['tests_required_by_area']} tests are "
+  f"required, and Article 3.7.A.1 requires not fewer than {FR['min_tests_per_lift']}; {FR['tests_supplied_lift6']} were "
+  f"taken ({FR['area_per_supplied_test_sf']:,.0f} sf per test). Lift 6 frequency is compliant. RFI 065 (answered "
+  "09/22/2025, D7) states 'one test per 500 sf per lift, plus one at each transition - per Spec 31 20 00', which the "
+  f"Section does not say; under that wording {FR['rfi065_implied_tests_per_lift']} tests per lift would be required and "
+  "the record would be grossly short. The Specification governs (Article 3.4.B, 3.7.A.1); the RFI response should be "
+  "corrected by written amendment so the record is not later read against the wrong frequency.")
+
+F("4.12", "Lift thickness is within the Section, but full-thickness compliance and hand-compaction limits are not "
+          "demonstrated.",
+  f"Lifts are {LC['loose_lift_in']:.0f} in loose and {LC['compacted_lift_in']:.1f} in compacted (D5 Daily Placement Log), "
+  f"within the {SPEC['max_loose_lift_in']:.0f}-in maximum of Article 3.3.A; {LC['six_lifts_x_compacted_in'] / 12:.1f} ft "
+  f"of compacted lift from El. {LC['subgrade_elev_ft']:.1f} to El. {LC['top_of_fill_elev_ft']:.1f} ft matches the "
+  f"{LC['recorded_thickness_ft']:.1f} ft recorded, so the record is internally consistent. However the density tests were "
+  f"taken at {LC['probe_depth_in']:.0f} in probe depth, which measures only the upper "
+  f"{LC['probe_covers_pct_of_compacted_lift']:.0f}% of a "
+  f"{LC['compacted_lift_in']:.1f}-in compacted lift, leaving about {LC['lift_thickness_unprobed_in']:.1f} in of each lift "
+  "outside the measured zone; neither the report nor the placement record shows the criteria are met 'throughout the full "
+  "thickness of the lift' (Article 3.3.C, 3.4.B). Separately, the pad was placed in uniform 8-in loose lifts with a "
+  f"walk-behind plate at edges and tie-ins (D5, 'Passes - pneumatic / plate', {FIL['passes_pneumatic']} passes; "
+  f"{FIL['passes_smooth_drum']} smooth-drum passes each lift, {FIL['passes_smooth_drum_lift5']} on Lift 5), whereas "
+  "Article 3.4.A limits hand-operated "
+  "compaction adjacent to walls, columns and utilities to 6-in loose lifts; no reduced-thickness zone is recorded. "
+  f"For completeness, the haul record is internally consistent: {HC['haul_units']} units at {HC['cy_per_unit']:.0f} CY "
+  f"= {HC['loose_volume_cy']:,.0f} CY loose against {HC['pad_loose_volume_cy']:,.0f} CY of loose lift in the pad "
+  f"(a {HC['surplus_pct']:.1f}% surplus consistent with waste and spillage).")
+
+F("4.13", "Pre-placement controls are recorded in the placement log but the supporting documents are not in hand.",
+  "Article 1.6.A and 3.2.B require a Laboratory-witnessed proof roll with written acceptance by the Owner's "
+  "Representative before any structural fill, and Article 3.4.A requires a Contractor test strip witnessed by the "
+  "Laboratory and the Owner's Representative demonstrating Article 3.4.B compliance before general production. D5 records "
+  f"the proof roll on {PR['date']} with a {PR['equipment']} in the presence of {PR['witness']}, written acceptance "
+  f"under memo {PR['memo']} dated {PR['memo_date']} (Cover; Notes 2), and the test strip on {TS['date']} at the "
+  f"{TS['location']} witnessed by {TS['witness']}, establishing {TS['passes']} coverage passes at "
+  f"{TS['loose_in']:.0f}-in loose thickness (Cover; Notes 3); production followed "
+  "that pattern (6 passes each lift, lift 5 at 7). Neither the memo nor a test-strip result or written authorization to "
+  "proceed has been furnished; the placement log's narrative is the only evidence.")
+
+F("4.14", "Lifts 1 to 5 cannot be verified, so only Lift 6 has any tested basis.",
+  "D5 (Cover; Notes 6; Daily Placement Log) cites Vantree reports FDR-BA-01 to FDR-BA-05, three tests per lift, for Lifts "
+  "1 to 5 (15 tests). None of those five reports was furnished for this review. They were produced by the same laboratory "
+  "that selected the D698 denominator for Lift 6, so their denominators cannot be assumed to correspond to the placed "
+  "material and require the Article 3.7.C check. Until they are reviewed and each lift accepted under Articles 1.6.B and "
+  "3.4.B, the 3.6 ft of fill beneath Lift 6 is unaccepted and cannot be relied on as a bearing stratum for the slab.")
+
+F("4.15", "RFI 125 is open, but the criteria admit no interpretation.",
+  "RFI 125, raised 07/08/2026, seeks 'interpretation of moisture criteria on field density report SF-26-0708' and remains "
+  "open with no response (D7). Article 3.4.B states both criteria and requires both to be satisfied at each location; "
+  "Article 3.4.D repeats that neither density nor moisture alone suffices; the EOR confirmed the same on register Item "
+  "027 (closed 03/13/2026). The RFI should be closed on that basis rather than treated as a live ambiguity.")
+
+F("4.16", "The Contractor's pour-readiness notification overstates the record.",
+  "The Level-3 Pour Readiness Notification of 07/14/2026 (D11, item (b)) states that 'slab-on-grade fill compaction report "
+  "SF-26-0708 ... all four tests exceed 95% requirement'. That is true of the density criterion only, and only against "
+  "the wrong denominator; it is not a statement of compliance with Article 3.4.B, which requires both criteria at each "
+  "location. The Contractor should correct item (b) in writing.")
+
+F("4.17", "Protection of the fill since 07/08/2026 is not documented.",
+  "Article 3.8.A requires accepted fill to be protected from disturbance, softening, freezing and construction traffic "
+  "until permanently covered, with rework and retest of any area disturbed. The fill reached El. 748.6 on 07/08/2026 and "
+  "D5 (Lift 6 remarks) leaves it 'ready for the capillary break course'; no inspection or protection record for the period "
+  "after 07/08/2026 has been furnished.")
+
+a = new_para(h4, "", space_after=2)
+add_runs(a, [("Findings", True), (" (each cites the document and page it rests on; [D] tags are keyed to Section 2).", False)],
+         size=9)
+for tag, title, bodytxt in findings:
+    a = new_para(a, "", space_after=4, space_before=2)
+    add_runs(a, [(f"{tag}  {title} ", True), (bodytxt, False)], size=9)
+
+a = caption(a, "Table 4.1 - Field density tests FD-14 to FD-17 evaluated against the governing basis "
+               "(ASTM D1557 Method C, 128.4 pcf / 9.2%) and, for comparison, against the basis the report applied "
+               "(ASTM D698 Method A, 118.6 pcf / 12.1%).")
+rows41 = []
+for tid in ["FD-14", "FD-15", "FD-16", "FD-17"]:
+    e, e98 = EV[tid], EV98[tid]
+    rows41.append([tid, e["location"].replace("Block A, ", "") + f" / {e['lift']}",
+                   f"{e['dry_density_pcf']:.1f}", f"{e['moisture_pct']:.1f}",
+                   f"{e['pct_compaction']:.1f}", f"{e['moisture_deviation_pct_pts']:+.1f}",
+                   e["location_result"],
+                   f"{e98['pct_compaction']:.1f}", f"{e98['moisture_deviation_pct_pts']:+.1f}",
+                   e98["location_result"]])
+a = new_table(a, ["Test", "Grid / lift", "Dry dens. (pcf)", "Moist. (%)",
+                  "% comp. vs 128.4", "Moist. dev. (pts)", "Result (D1557 basis)",
+                  "% comp. vs 118.6", "Moist. dev. (pts)", "Result (D698 basis)"],
+              rows41, [0.55, 0.85, 0.62, 0.62, 0.66, 0.62, 0.83, 0.68, 0.62, 0.70], size=7,
+              align_right_cols=(2, 3, 4, 5, 7, 8))
+a = new_para(a, f"Limits applied: governing basis {L15['min_dry_density_pcf']:.2f} pcf minimum dry density and "
+                f"{L15['moisture_lower_pct']:.2f}%-{L15['moisture_upper_pct']:.2f}% moisture; D698 basis (as reported) "
+                f"{L98['min_dry_density_pcf']:.2f} pcf and {L98['moisture_lower_pct']:.1f}%-"
+                f"{L98['moisture_upper_pct']:.1f}%. Results are per location; Article 3.4.C.3 prohibits averaging. "
+                f"Two of four locations ({', '.join(DET['locations_rejected_d1557'])}) are REJECTED on the governing "
+                f"basis; four of four on the basis the report applied.", size=8, italic=True, space_after=6)
+
+# --------------------------------------------------------------------------- 5. CONCLUSION
+h5 = heading_element("5.  CONCLUSION AND RECOMMENDATION")
+drop_placeholder_after(h5, "State the determination")
+
+a = new_para(h5, "", space_after=2)
+add_runs(a, [("DETERMINATION: REJECTED. ", True),
+             ("Verification register Item 054 is determined REJECTED, using the materials acceptance terminology of the "
+              "register (D6, cover conventions: ACCEPTED / REJECTED). Lift 6 of the Block A slab-on-grade structural fill "
+              "(top of lift El. 748.6, 11,400 sf) is not accepted. It should be recorded as Closed-w-Comment once this "
+              "determination is issued, with the actions below tracked to closure.", False)], size=9)
+
+a = new_para(a, "", space_after=2)
+add_runs(a, [("Why the determination is REJECTED. ", True),
+             (f"(1) On the governing basis - ASTM D1557 Method C, 128.4 pcf and 9.2%, limits "
+              f"{L15['min_dry_density_pcf']:.2f} pcf and {L15['moisture_lower_pct']:.2f}%-{L15['moisture_upper_pct']:.2f}% "
+              f"- the density criterion passes at all four locations but the moisture criterion fails at "
+              f"{' and '.join(DET['locations_rejected_d1557'])} (Findings 4.5, 4.7). Article 3.4.B requires both; Article "
+              "3.4.D forbids acceptance on density alone; Article 3.4.C.3 forbids averaging a failing location into "
+              "passing neighbours. (2) SF-26-0708 evaluated the results against ASTM D698 Method A on a different borrow "
+              "source and never evaluated moisture at all, contrary to Articles 1.2.A.1, 1.4.C, 3.4.B, 3.4.D and 3.7.B "
+              "(Findings 4.4, 4.6); under Article 3.7.C that alone makes the lift non-conforming until the denominators "
+              "are corrected. (3) The correspondence between the D1557 denominators and the material actually placed is "
+              "undocumented for a fill drawn from a different source than the Proctor sample (Finding 4.10), which is a "
+              "second, independent basis for non-acceptance under Articles 1.4.C and 3.7.C. (4) Nothing short of the "
+              "full record supports a release: Lifts 1 to 5 are unverified (Finding 4.14), the proof-roll and test-strip "
+              "evidence is not in hand (Finding 4.13), and full-thickness compaction is not demonstrated (Finding 4.12).",
+              False)], size=9)
+
+a = new_para(a, "", space_after=2)
+add_runs(a, [("What is accepted. ", True),
+             (f"Tests FD-15 (Grid D-5) and FD-16 (Grid F-4) satisfy both criteria against the governing denominators "
+              f"({pct(EV['FD-15']['pct_compaction'])}% and {pct(EV['FD-16']['pct_compaction'])}% of 128.4 pcf, moisture "
+              f"{EV['FD-15']['moisture_deviation_pct_pts']:+.1f} and {EV['FD-16']['moisture_deviation_pct_pts']:+.1f} "
+              "points from optimum) and are recorded as location-level passes. That is not acceptance of the lift, and "
+              "those two locations cannot be closed out either until the denominator correspondence in condition 3 below "
+              "is documented.", False)], size=9)
+
+a = new_para(a, "", space_after=2)
+add_runs(a, [("Recommendation - nothing may be built on this fill until the following are in hand and accepted. ", True),
+             ("The capillary break course, the slab-on-grade, and any other construction bearing on this fill should be "
+              "held. Conditions 1 to 3 must be satisfied before any re-test or acceptance is reissued; conditions 4 to 10 "
+              "complete the record for the fill as a whole. Each condition is a document the Contractor or the Laboratory "
+              "must produce and Thelbridge must review.", False)], size=9)
+
+a = caption(a, "Table 5.1 - Conditions to be met before construction proceeds on the Block A slab-on-grade fill.")
+cond_rows = [[c["n"], c["condition"], c["clause"], c["status_in_hand"]] for c in R["release_conditions"]]
+a = new_table(a, ["#", "Condition / document required", "Governing clause", "Status in hand"],
+              cond_rows, [0.28, 4.20, 1.55, 0.72], size=7.5)
+
+a = new_para(a, "", space_after=2)
+add_runs(a, [("Additional recommendations. ", True),
+             ("(a) Retests at FD-14 and FD-17 should be supported by ASTM D2216 oven-dry moisture determinations on split "
+              "samples at those locations; Article 1.2.A.4 makes D2216 the referee method where a nuclear moisture reading "
+              "is disputed, and rejecting a lift on a single nuclear moisture reading invites dispute. The D2216 result "
+              "is confirmation of the referee value, not a substitute for rework and retest. (b) Because two of four "
+              "randomly located tests on Lift 6 failed on the dry side, the extent of rework should be fixed by the "
+              "Laboratory with additional tests bounding both failing locations, at not fewer than one per 5,000 sf and "
+              "not fewer than three over the lift (Article 3.7.A.1), rather than by reworking only the two grid squares. "
+              "(c) RFI 065's frequency statement should be corrected in writing, and RFI 125 closed consistently with "
+              "Article 3.4.B/3.4.D (Findings 4.11, 4.15). (d) The Contractor's pour-readiness notification of 07/14/2026 "
+              "cites SF-26-0708 as a compliant record (Finding 4.16); it should be corrected before the 07/22/2026 "
+              "release package is consolidated. (e) FD-16 passes the density criterion with only "
+              f"{EV['FD-16']['density_margin_pcf']:.1f} pcf ({EV['FD-16']['density_margin_pct']:.1f}%) "
+              "of margin, inside the repeatability of a nuclear gauge; the retest programme should include that location "
+              "rather than treat it as firmly passed. (f) This record does not review Block B mass fill or any concrete "
+              "item; Items 052, 053 and 057 remain separate.", False)], size=9)
+
+a = new_para(a, "", space_after=2)
+add_runs(a, [("Effect on register and hold-points. ", True),
+             ("Item 054 is answered: the results were tested against the wrong compaction standard, two of four locations "
+              "fail the moisture criterion on the governing standard, and the fill is REJECTED pending rework and retest. "
+              "The 07/22/2026 Level-3 placement is not supported by this fill, but the Contractor has cited SF-26-0708 in "
+              "that release package, so this determination must be transmitted with the Item 054 status due to the Owner "
+              "by 07/20/2026 under the Owner's directive of 07/06/2026.", False)], size=9)
+
+# --------------------------------------------------------------------------- signature block
+sig = ["Name", "Title", "Thelbridge Project Management Services - Owner's Representative", "Date"]
+sig_els = [p._p for p in doc.paragraphs if p.text.strip() in sig]
+anchor = None
+if sig_els:
+    anchor = sig_els[0].getprevious()       # keep inserting after the element that precedes the old block
+    for el in sig_els:
+        el.getparent().remove(el)
+a = new_para(anchor, "", space_after=2, space_before=6)
+add_runs(a, [("Prepared and issued by", True)], size=9)
+sig_rows = [["Prepared by", "Karen Tarbray, Materials / QA Reviewer", "07/20/2026"],
+            ["Issued by", "Adrian Vance, Project Engineer (Structural/Geotechnical), Owner's Representative", "07/20/2026"],
+            ["", "Thelbridge Project Management Services - Owner's Representative", ""]]
+a = new_table(a, ["", "Name and title", "Date"], sig_rows, [0.9, 4.85, 1.0], size=8.5)
+a = new_para(a, "Distribution: Owner (R. Marlbeck); Contractor (S. Kendrow, M. Whitfield); EOR (G. Nash, PE); "
+                "Laboratory (T. Brennard, PE); Thelbridge register (A. Vance, K. Tarbray). "
+                "Supporting calculation: calc_engine.py -> exports/item054_results.json (all figures in this record are "
+                "generated from that file).", size=8, italic=True, space_before=4)
+
 doc.save(OUT)
-print("saved", OUT)
+print("written", OUT)

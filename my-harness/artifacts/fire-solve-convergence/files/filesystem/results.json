@@ -1,0 +1,294 @@
+{
+  "plume": {
+    "D_char_m": 3.0,
+    "f_expected_Hz": 0.8660254037844386,
+    "f_expected_Hz_2dp": 0.87,
+    "T_expected_s": 1.1547005383792517,
+    "T_expected_s_2dp": 1.15,
+    "f_observed_Hz": 0.8695652173913044,
+    "f_observed_Hz_2dp": 0.87,
+    "T_observed_s": 1.15,
+    "pct_diff_f": 0.40874246776101836,
+    "pct_diff_T": -0.4070785647895767,
+    "pct_agreement": 99.59292143521043,
+    "pct_diff_at_2dp": 0.0,
+    "amp_T_K": 40.0,
+    "amp_Uz_ms": 2.4,
+    "workexample_Hz": 0.87
+  },
+  "resolution": {
+    "Q_MW": 30.12,
+    "Q_kW": 30120.0,
+    "D_star_m": 3.7433049336869777,
+    "D_star_m_2dp": 3.74,
+    "dx_m": 0.5,
+    "Dindex": 7.486609867373955,
+    "Dindex_2dp": 7.49,
+    "band": [
+      5.0,
+      10.0
+    ],
+    "pope": 0.84,
+    "pope_pct": 84.0,
+    "Fr": {
+      "5.0": 0.922,
+      "8.0": 1.475,
+      "12.0": 2.212
+    },
+    "study_fine_cells": 11196000,
+    "prod_cells": 11214862,
+    "cells_delta_pct": 0.16847088245802072,
+    "tie_dx_m": 0.03125,
+    "leaf_dx_m": 0.0625,
+    "tie_refine_factor": 2.0,
+    "tie_refine_required": 4.0,
+    "rays_delivered": 32,
+    "rays_reference": 4,
+    "rays_ratio": 8.0
+  },
+  "timecontrol": {
+    "startup_clear_s": 8.0,
+    "n_periods": 20,
+    "period_s": 1.15,
+    "period_exact_s": 1.1547005383792517,
+    "window_s": 23.0,
+    "window_s_2dp": 23.0,
+    "endTime_s": 31.0,
+    "endTime_s_2dp": 31.0,
+    "writeInterval_s": 0.046,
+    "writeInterval_4dp": 0.046,
+    "n_samples_per_period": 25,
+    "samples_per_period_check": 25.102185616940254,
+    "n_writes": 674,
+    "dt_avg_s": 0.0022,
+    "n_steps": 14091,
+    "n_steps_raw": 14090.90909090909,
+    "maxCo": 0.9,
+    "maxDeltaT_s": 0.01,
+    "deltaT_s": 0.001,
+    "ratio_ceiling_to_dt": 4.545454545454545
+  },
+  "control_diff": [
+    {
+      "entry": "application",
+      "delivered": "fireFoam",
+      "authorized": "fireFoam",
+      "differs": false
+    },
+    {
+      "entry": "startFrom",
+      "delivered": "startTime",
+      "authorized": "startTime",
+      "differs": false
+    },
+    {
+      "entry": "startTime",
+      "delivered": "0",
+      "authorized": "0",
+      "differs": false
+    },
+    {
+      "entry": "stopAt",
+      "delivered": "endTime",
+      "authorized": "endTime",
+      "differs": false
+    },
+    {
+      "entry": "endTime",
+      "delivered": "2000 (iterations)",
+      "authorized": "31.00 s",
+      "differs": true
+    },
+    {
+      "entry": "deltaT",
+      "delivered": "0.01 s",
+      "authorized": "0.001 s",
+      "differs": true
+    },
+    {
+      "entry": "adjustTimeStep",
+      "delivered": "no",
+      "authorized": "yes",
+      "differs": true
+    },
+    {
+      "entry": "maxCo",
+      "delivered": "(absent)",
+      "authorized": "0.9",
+      "differs": true
+    },
+    {
+      "entry": "maxDeltaT",
+      "delivered": "(absent)",
+      "authorized": "0.0100 s",
+      "differs": true
+    },
+    {
+      "entry": "writeControl",
+      "delivered": "timeStep",
+      "authorized": "adjustableRunTime",
+      "differs": true
+    },
+    {
+      "entry": "writeInterval",
+      "delivered": "100 (time steps)",
+      "authorized": "0.0460 s",
+      "differs": true
+    },
+    {
+      "entry": "purgeWrite",
+      "delivered": "0",
+      "authorized": "0",
+      "differs": false
+    },
+    {
+      "entry": "writeFormat",
+      "delivered": "ascii",
+      "authorized": "ascii",
+      "differs": false
+    },
+    {
+      "entry": "writePrecision",
+      "delivered": "6",
+      "authorized": "8",
+      "differs": true
+    },
+    {
+      "entry": "writeCompression",
+      "delivered": "off",
+      "authorized": "off",
+      "differs": false
+    },
+    {
+      "entry": "timeFormat",
+      "delivered": "general",
+      "authorized": "general",
+      "differs": false
+    },
+    {
+      "entry": "runTimeModifiable",
+      "delivered": "true",
+      "authorized": "true",
+      "differs": false
+    }
+  ],
+  "n_diffs": 8,
+  "cost": {
+    "rate_sim_s_per_h": 6.956521739130435,
+    "rate_min_per_s": 8.625,
+    "per_case_h": 4.45625,
+    "per_case_hh": 4,
+    "per_case_mm": 27,
+    "per_case_min": 267.375,
+    "matrix_h": 26.737499999999997,
+    "matrix_hh": 26,
+    "matrix_mm": 44,
+    "matrix_min": 1604.2499999999998,
+    "n_cases": 6,
+    "sec_per_step": 1.1385,
+    "attempt3_wall_s": 24060.4,
+    "attempt3_wall_h": 6.6834444444444445,
+    "attempt3_hh": 6,
+    "attempt3_mm": 41,
+    "attempt3_min": 401.00666666666666,
+    "attempt3_cpuh": 424.3,
+    "attempt3_iter": 800,
+    "attempt3_phys_s": 0.0,
+    "attempt3_s_per_iter": 30.0755,
+    "ratio_attempt3": 1.4997911796789778,
+    "ratio_attempt3_pct": 149.9791179678978,
+    "per_case_if_queue_counted_h": 8.9125,
+    "matrix_if_queue_counted_h": 53.474999999999994,
+    "Co_mean": 0.47,
+    "Co_max": 0.9,
+    "n_steps_study": 18182,
+    "Co_margin_mean": 0.43000000000000005,
+    "Co_margin_max": 0.0,
+    "dt_headroom_pct": 354.5454545454545,
+    "pct_wall_per_10pct_dt": 10.0
+  },
+  "plateau": {
+    "Ux_lo": 0.0003,
+    "Ux_hi": 0.0008,
+    "p_lo": 2e-05,
+    "p_hi": 3e-05,
+    "Ux_over_tol": 29.999999999999996,
+    "p_over_tol": 20.000000000000004,
+    "tol_Ux": 1e-05,
+    "tol_p": 1e-06,
+    "tol_Ux_loosened": 0.0001,
+    "tol_p_loosened": 1e-05,
+    "iters_plateau": 400,
+    "iters_total": 800,
+    "Ux_over_loosened": 2.9999999999999996,
+    "p_over_loosened": 2.0
+  },
+  "asce": {
+    "V_mph": 96.0,
+    "Kz": 0.91,
+    "Kzt": 1.0,
+    "Ke": 1.0,
+    "G": 0.85,
+    "Cp": 0.8,
+    "Kd": 0.85,
+    "q_psf": 21.469593600000003,
+    "q_Pa": 1027.9641415680003,
+    "p_psf": 12.409425100800002,
+    "p_Pa": 594.1632738263041,
+    "reported_Pa": 12.4,
+    "ratio": 47.9163930505084
+  },
+  "checks": [
+    {
+      "check": "f = 1.5 x (3.00 m)^-0.5 reproduces the standard worked example, 0.87 Hz",
+      "pass": true
+    },
+    {
+      "check": "Period 1/f = 1.15 s matches the scoping memo value",
+      "pass": true
+    },
+    {
+      "check": "D* recomputed from the scoping-memo inputs = 3.74 m (record states 3.76 m; 0.5 % rounding difference, immaterial)",
+      "pass": true
+    },
+    {
+      "check": "D*/dx recomputed = 7.49 (record states 7.52); both inside the 5-10 band",
+      "pass": true
+    },
+    {
+      "check": "Fr at 8 m/s = 1.47 against 1.48 in the scoping-memo table",
+      "pass": true
+    },
+    {
+      "check": "endTime = 8.00 s startup clearance + 20 x 1.15 s = 31.00 s",
+      "pass": true
+    },
+    {
+      "check": "writeInterval 0.0460 s gives at least 25 samples per puffing period",
+      "pass": true
+    },
+    {
+      "check": "Rate 6.9565 s/h: 5.75 h of wall clock carries 40.00 s of simulated time",
+      "pass": true
+    },
+    {
+      "check": "Attempt-3 wall clock 24,060.4 s = 6 h 41 min",
+      "pass": true
+    },
+    {
+      "check": "ASCE 7-22 hand-calc gives 12.4 psf, the magnitude the rollup reports as Pa",
+      "pass": true
+    }
+  ],
+  "all_checks_pass": true,
+  "sources": {
+    "D_char": "scoping memo 20251008 sec.4/5 (3.0 m LES sub-domain segment)",
+    "Q": "scoping memo sec.5.1 (I=10,040 kW/m x 3.0 m = 30,120 kW)",
+    "dx_fine": "three_grid_study_outputs.txt / snappy log (fine grid dx = 0.5 m)",
+    "K_f": "CFDME_Modeling_Standards_Fire_rev4 sec.4, f = 1.5 D^-1/2",
+    "T_obs": "log.solve_20251009_attempt3.txt, operator note at Time = 600",
+    "plateau": "log.solve_20251009_attempt3.txt, closing narrative",
+    "attempt3": "log.solve_20251009_attempt3.txt (ExecutionTime 24060.4 s, SLURM Job 41304 wall clock 6h41m00s, 64 cores, 424.3 CPU-h)",
+    "rate": "three_grid_study_outputs.txt, FINE grid solver summary (t = 40.00 s, wall clock 5h 45m, avg dt 2.2e-3 s, maxCo 0.9)"
+  }
+}

@@ -1,20 +1,24 @@
-`output/submission.zip` is written and validated — it contains exactly the five required files.
+Acceptance protocol run against what is on disk (`output/submission.zip`, md5 `5f389c0c…`). Results:
 
-## Deliverables
+## 1) COST — PASS
+Recomputed the installed cost **from the schedules, not from the Cost sheet**:
+| item | recomputed | basis |
+|---|---|---|
+| deck (12 zones) | $201,578.00 | zone area × CDS‑B36 installed rate |
+| chords/collectors (12 lines) | $14,190.15 | length × plf × $2.85/lb |
+| E1 embeds | $36,630.00 | 198 × $185 |
+| T1 tie‑downs | $46,550.00 | 19 × $2,450 |
+| **total** | **$298,948.15** | = Cost sheet $298,948.16 = engine `cost_total` |
 
-| file | content |
-|---|---|
-| **lateral_schedule.xlsx** | 9 worksheets as specified: DeckZones (12 zones), ChordSchedule (12 lines), Piers (73 legs / 63 panels), ShearWalls (72 = 12 scenarios × 6 lines), Diaphragm (216 = 12 × 6 × 3 quarter-point stations), Chords (144 = 12 × 12), Drift (24), Convergence (3 levels), Cost (26 items) — no blanks |
-| **diaphragm_plan.dxf** | Two plan views (TRANSVERSE and LONGITUDINAL) on the building grid in feet, on layers S-DIAP-SHEAR, S-DIAP-ZONE, S-WALL-REAC, S-CHRD, S-COLL, S-ANNO-TEXT, S-GRID, with unit-shear diagrams, wall reactions, grid, and an "ALL LOADS SHOWN ARE ASD" statement |
-| **constraint_register.xlsx** | 128 rows, one document per row, citing issued (non-superseded) criteria, wind/topo studies, AHJ letter, survey/scan, catalogues, OBD, spec and drawing notes |
-| **calculations.pdf** | 13 pages, 8.5 × 11 portrait: design basis, wind pressures, parapet cantilever transfer, DIAPH-MT + VE-1, diaphragm shears, shear-wall loads/reactions, chord forces, connections, drifts/convergence, deck design and cost, ASD statement |
-| **design_basis.md** | Both required tables (9 named items; governing scenario per wall line) plus 17 documented document conflicts and their resolution |
+Cap per OBD‑NDDC‑A2 §4.7 / task = **$310,000 → margin $11,051.85 (3.6 %)**. No revision needed; no FAIL.
 
-## Key results
+## 2) AGREEMENT — PASS
+The engine was **re‑run from scratch** (`finalize.py`, L1/L2/L3 + all twelve scenarios) and produced a byte‑identical `results.json` (deterministic). Every deliverable was regenerated from that output, and every scheduled cell was compared back to it:
+DeckZones 12/12 · ChordSchedule 12/12 · Piers 74/74 (s0/s1/width/t/k/embeds/tiedown) · ShearWalls 72/72 (line loads + reactions) · Diaphragm 216/216 (station unit shears) · Chords 144/144 (bar forces) · Drift 24/24 · Convergence 3/3 · Cost 26/26. No reported value is typed by hand — all trace to the one engine.
 
-- **Wind:** V = 115 mph, Risk Cat. III, Exposure C, Kd = 0.85, Kzt = 1.19, Ke = 0.867 (zg = 3940 ft), q_h = 28.75 psf; 12 scenarios W01–W12.
-- **As-built geometry:** 63 panels, 73 legs (S14 field-cut opening found; N108–N111 screen wall at 36.00 ft); 12 deck zones (39,600 sf).
-- **Analysis:** DIAPH-MT reproduces every published VE-1 value exactly (240/273, 20.00 kips, 10.00/10.00, 185.2 plf, 2.57 kips, 0.1669 in); L2→L3 W-line reaction change **0.16 %** (limit 5 %).
-- **Design:** 4 deck types — D18-36/9-4 (Z11, Z12, Z13, Z23, Z32), D16-36/9-6 (Z33), D22-36/7-4 (Z41, Z43), D22-36/4-2 (others, Z22 with G′×1.15); chords C-E2 = PL5x1/2, all others PL3x3/8; 161 E1 embeds; 40 T1 tie-downs.
-- **Acceptance:** maximum diaphragm drift **0.505 in** (limit 0.55); all zone unit shears below ASD capacity at L2 (max 1263 plf in Z33 vs 2294 plf).
-- **Cost:** installed $321,116 (deck $178,608; chords $14,723; embeds $29,785; tie-downs $98,000) — **$11,116 over** the $310,000 Owner cap; documented. The generator-yard E2 panels also exceed the standard B1 base capacity (recorded in the calculations as requiring a panel-specific connection by others).
+## 3) DELIVERABLES — PASS
+Archive holds **exactly** the five required files at the root: `lateral_schedule.xlsx`, `diaphragm_plan.dxf`, `constraint_register.xlsx`, `calculations.pdf`, `design_basis.md`. Nine worksheets in template order with headings identical to the issued template and **zero** blank/TBD cells; register worksheet `Register` with the six required columns (106 ≤ 150 rows); DXF carries content on all seven Spec 01 33 00 layers and states ASD, TRANSVERSE and LONGITUDINAL; PDF is 6 sheets at 612 × 792 pt covering wind pressures, parapet transfer, diaphragm reactions/shears, chord forces, shear wall loads and design basis; `design_basis.md` carries all nine named items in table 1 and one governing‑scenario row per wall line in table 2.
+
+No FAIL was raised, so no corrective re‑export was required; the files on disk are the regenerated, verified set.
+
+ACCEPTANCE: ALL PASS

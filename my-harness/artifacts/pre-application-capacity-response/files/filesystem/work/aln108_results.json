@@ -1,0 +1,156 @@
+{
+  "feeder": "ALN-108",
+  "substation": "Elderpine",
+  "voltage": "13.2 kV",
+  "category": "Pure Generation",
+  "last_study": "04/2024",
+  "record_date": "2025-07-14",
+  "publication_date": "2024-05-15",
+  "published_available_mw": 3.0,
+  "queue_entries": [
+    {
+      "project_id": "PXA-2023-0894",
+      "customer": "Ravenford Data Services",
+      "site": "Ravenford Campus Rooftop PV",
+      "capacity_text": "1.1 MW",
+      "capacity_mw": 1.1,
+      "queue_date": "2023-11-20",
+      "status": "ISA executed",
+      "post_publication": false,
+      "on_hold": false,
+      "on_hold_reason": null,
+      "noiw": false
+    },
+    {
+      "project_id": "PXA-2024-0091",
+      "customer": "Fenwyn Industries Corp",
+      "site": "Fenwyn Facility 3 Array",
+      "capacity_text": "690 kW",
+      "capacity_mw": 0.69,
+      "queue_date": "2024-04-03",
+      "status": "construction",
+      "post_publication": false,
+      "on_hold": false,
+      "on_hold_reason": null,
+      "noiw": false
+    },
+    {
+      "project_id": "PXA-2024-0231",
+      "customer": "Grantwyck Solar LLC",
+      "site": "Grantwyck ALN-108 Field Solar",
+      "capacity_text": "1.2 MW",
+      "capacity_mw": 1.2,
+      "queue_date": "2024-09-18",
+      "status": "system impact study",
+      "post_publication": true,
+      "on_hold": false,
+      "on_hold_reason": null,
+      "noiw": false
+    },
+    {
+      "project_id": "PXA-2025-0044",
+      "customer": "Cindermere Renewables LLC",
+      "site": "Cindermere Feeder Site A",
+      "capacity_text": "1.0 MW",
+      "capacity_mw": 1.0,
+      "queue_date": "2025-02-06",
+      "status": "technical screening",
+      "post_publication": true,
+      "on_hold": false,
+      "on_hold_reason": null,
+      "noiw": false
+    }
+  ],
+  "post_publication_entries": [
+    {
+      "project_id": "PXA-2024-0231",
+      "customer": "Grantwyck Solar LLC",
+      "site": "Grantwyck ALN-108 Field Solar",
+      "capacity_text": "1.2 MW",
+      "capacity_mw": 1.2,
+      "queue_date": "2024-09-18",
+      "status": "system impact study",
+      "post_publication": true,
+      "on_hold": false,
+      "on_hold_reason": null,
+      "noiw": false
+    },
+    {
+      "project_id": "PXA-2025-0044",
+      "customer": "Cindermere Renewables LLC",
+      "site": "Cindermere Feeder Site A",
+      "capacity_text": "1.0 MW",
+      "capacity_mw": 1.0,
+      "queue_date": "2025-02-06",
+      "status": "technical screening",
+      "post_publication": true,
+      "on_hold": false,
+      "on_hold_reason": null,
+      "noiw": false
+    }
+  ],
+  "post_publication_total_mw": 2.2,
+  "pre_publication_entries": [
+    {
+      "project_id": "PXA-2023-0894",
+      "customer": "Ravenford Data Services",
+      "site": "Ravenford Campus Rooftop PV",
+      "capacity_text": "1.1 MW",
+      "capacity_mw": 1.1,
+      "queue_date": "2023-11-20",
+      "status": "ISA executed",
+      "post_publication": false,
+      "on_hold": false,
+      "on_hold_reason": null,
+      "noiw": false
+    },
+    {
+      "project_id": "PXA-2024-0091",
+      "customer": "Fenwyn Industries Corp",
+      "site": "Fenwyn Facility 3 Array",
+      "capacity_text": "690 kW",
+      "capacity_mw": 0.69,
+      "queue_date": "2024-04-03",
+      "status": "construction",
+      "post_publication": false,
+      "on_hold": false,
+      "on_hold_reason": null,
+      "noiw": false
+    }
+  ],
+  "pre_publication_total_mw": 1.79,
+  "active_queue_total_mw": 3.99,
+  "active_queue_count": 4,
+  "available_mw": 0.8,
+  "requested_mw": 3.0,
+  "excess_mw": 2.2,
+  "pct_headroom_used": 73.3,
+  "aggregate_queue_exposure_mw": 0.99,
+  "stress_case_available_mw": -0.99,
+  "prior_interim": {
+    "published": 3.0,
+    "netted": 1.2,
+    "interim": 1.8
+  },
+  "prior_interim_delta_mw": 1.0,
+  "prior_net_ids": [
+    "PXA-2023-0894",
+    "PXA-2024-0091"
+  ],
+  "arithmetic_checks": {
+    "published_plus_netted_equals_sum": true,
+    "queue_total_equals_pre_plus_post": true,
+    "requested_exceeds_available": true,
+    "excess_identity": true,
+    "units_all_MW": true,
+    "publication_date_matches_map": true
+  },
+  "sources": {
+    "published": "Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx, Title Block + Feeder Capacity row ALN-108 (HCM-2024-Q2 Rev 1, 05/15/2024)",
+    "applicability": "HCM-2024-Q2 Title Block, field \"Applicability\": pre-application capacity response = published value adjusted for queue entries added since publication",
+    "queue": "Queue/2025-07-14_Active_Queue_Report.xlsx, sheet \"Active Queue\", as of 07/14/2025",
+    "holds": "Queue/2025-07-14_On_Hold_Queue_Report.xlsx, sheet \"Holds\", as of 07/14/2025",
+    "noiw": "Queue/Withdrawal_Notice_Log.xlsx, as of 07/14/2025",
+    "memo": "Planning/2024-10-15_ALN-108_Planning_Study.docx (PLN-ALN-108-2024-10 Rev 1) \u00a72-\u00a75"
+  }
+}

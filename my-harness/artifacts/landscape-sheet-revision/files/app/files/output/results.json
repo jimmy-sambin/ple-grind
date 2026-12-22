@@ -1,208 +1,377 @@
 {
-  "tree_compliance": {
-    "segments": [
+  "project": {
+    "name": "Desert Sage Ranch Phase 3",
+    "job_no": "2201-03",
+    "applications": [
+      "TM-22-500041",
+      "IP-26-100288",
+      "FM-26-100290"
+    ],
+    "memo_date": "2026-10-31",
+    "prepared_by": "Sundial Engineering & Survey",
+    "topic": "County comment L-4 street frontage tree revision - resubmittal-date commitment"
+  },
+  "units": {
+    "lf": "linear feet of dedicated street frontage (landscape-strip side)",
+    "sf": "square feet of irrigated / planted footprint",
+    "ac_ft": "acre-feet per year of annual irrigation demand",
+    "gal": "US gallons per year",
+    "cu_ft": "cubic feet per year",
+    "AC_ft_per_sf": "1 acre-foot = 43,560 cu ft = 325,851 gal; 1 acre = 43,560 sf",
+    "ft_per_yr": "annual depth of applied water (gross, incl. uniformity allowance)",
+    "bd": "business days (Mon-Fri, County holidays excluded)",
+    "usd": "US dollars"
+  },
+  "sources": {
+    "sheets_L": {
+      "doc": "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
+      "date": "08/21/2026 (Issue for Plan Check, Rev 0)",
+      "used_for": "frontage summary, plant schedule, general notes, compliance note, turf label"
+    },
+    "tab": {
+      "doc": "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx",
+      "date": "08/15/2026",
+      "used_for": "frontage tabulation, tree counts, turf/planting areas, play-area turf = 0 sf"
+    },
+    "idw": {
+      "doc": "Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx",
+      "date": "08/15/2026",
+      "used_for": "irrigation rates and baseline annual demand (3.28 ac-ft/yr)"
+    },
+    "wb": {
+      "doc": "Reports-Studies/DSR_Ph3_Water_Budget.xlsx",
+      "date": "08/15/2026",
+      "used_for": "hydrozone applied-water cross-check (3.28 ac-ft/yr)"
+    },
+    "ccpw": {
+      "doc": "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf",
+      "date": "10/09/2026 (D. Yeoman, PE)",
+      "used_for": "comments L-1..L-6; resubmittal instructions (20-business-day second round)"
+    },
+    "tracker": {
+      "doc": "Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx",
+      "date": "working document dated 10/31/2026",
+      "used_for": "comment log, milestones, budget, outstanding items"
+    },
+    "gm": {
+      "doc": "Reference/CC_Shade_Canopy_Guidance.pdf (CP-PW-GM-2025-04)",
+      "date": "March 2025",
+      "used_for": "sec. 30.64.030(k) tree standard, measurement rule, 30% shade target, alternative standards"
+    },
+    "snwa": {
+      "doc": "Reference/FunctionalTurf_Compliance_Bulletin.pdf (WRC-2024-07)",
+      "date": "Q4 2024",
+      "used_for": "lot-based carve-out, functional turf test, 12/31/2026 deadline"
+    },
+    "coa": {
+      "doc": "Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf",
+      "date": "03/14/2022",
+      "used_for": "conditions 7, 14, 22, 25-28; NRS 278.360 statutory presentation summary"
+    },
+    "ext": {
+      "doc": "Correspondence/Agency/DSR_ExtensionOfTime_request_and_response.pdf",
+      "date": "10/28/2024 application / 12/30/2024 response",
+      "used_for": "extension mechanism and jurisdictional preconditions"
+    },
+    "map12": {
+      "doc": "Design-Drafting/Survey/DSR_Ph1-2_FinalMap_recorded_12232024.pdf",
+      "date": "recorded 12/23/2024",
+      "used_for": "recordation date of the first final map in the TM-22-500041 series"
+    },
+    "est": {
+      "doc": "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx",
+      "date": "10/10/2026 (sealed J.R. Kessler, PE NV #14203)",
+      "used_for": "bond-basis estimate; line items 7.09, 7.10, 7.16, 7.42"
+    },
+    "ucs": {
+      "doc": "Cost Estimates/CC_Unit_Cost_Schedule.pdf",
+      "date": "effective 01/01/2026",
+      "used_for": "unit prices; Sec. 11 allowances; Sec. 12.02 rounding to next $1,000"
+    },
+    "preapp": {
+      "doc": "Meeting Notes/DSR_Ph3_PreApp_Meeting_Notes.docx",
+      "date": "06/22/2026",
+      "used_for": "Condition 14 significant-change process; palette red-line comparison action"
+    },
+    "tab_cal": {
+      "doc": "Meeting Notes/EnterpriseTAB_Calendar_Agenda.pdf",
+      "date": "2026 calendar",
+      "used_for": "21-day TAB application cutoff; 11/18/2026 and 12/16/2026 meetings"
+    },
+    "hoa": {
+      "doc": "Correspondence/Client/DSR_HOA_park_landscape_letter.pdf",
+      "date": "10/17/2026 (Sagebrook / HOA)",
+      "used_for": "playground-amenity request; turf-conversion pricing $2.85/sf"
+    },
+    "nokes": {
+      "doc": "Correspondence/Client/Nokes_redline_and_resubmit.eml",
+      "date": "10/22/2026",
+      "used_for": "client instruction: L-2/L-4 as clerical redlines; 11/30; 12/18 recordation"
+    },
+    "vogel": {
+      "doc": "Correspondence/Client/Callaway_counsel_turf_exemption.eml",
+      "date": "10/20/2026",
+      "used_for": "counsel position that AB 356 does not apply to Phase 3"
+    },
+    "mtg": {
+      "doc": "Meeting Notes/DSR_Ph3_Weekly_Meeting_Notes.docx",
+      "date": "08/07/2026 - 10/30/2026",
+      "used_for": "10/30/2026 landscape approach; 11/04 revised-sheet commitment"
+    },
+    "willserve": {
+      "doc": "Correspondence/Agency/WillServe_Water_07222026.pdf",
+      "date": "07/22/2026",
+      "used_for": "LVVWD will-serve validity (to 07/22/2028) and demand basis"
+    },
+    "sewer": {
+      "doc": "Correspondence/Agency/SewerCapacity_Confirmation_09302025.pdf",
+      "date": "09/30/2025",
+      "used_for": "CCWRD capacity confirmation - EXPIRED 09/30/2026"
+    }
+  },
+  "frontage": {
+    "rows": [
       {
-        "segment": "Windmill Ln., Phase 3 frontage (landscape-strip side)",
+        "frontage": "Windmill Ln. north frontage, Phase 3 extension",
         "lf": 2560,
+        "trees_shown": 34,
         "required": 128,
-        "shown": 34,
-        "deficit": 94
+        "deficit": 94,
+        "as_drawn_spacing_lf": 75.29,
+        "required_spacing_lf": 20.0,
+        "source": "L-2 Streetscape Frontage Summary; tab Frontage & Trees row 1"
       },
       {
-        "segment": "Phase 3 interior collector (both sides)",
+        "frontage": "Phase 3 interior collector (both sides)",
         "lf": 1180,
+        "trees_shown": 16,
         "required": 59,
-        "shown": 16,
-        "deficit": 43
+        "deficit": 43,
+        "as_drawn_spacing_lf": 73.75,
+        "required_spacing_lf": 20.0,
+        "source": "L-2 Streetscape Frontage Summary; tab Frontage & Trees row 2"
       },
       {
-        "segment": "Rainbow Blvd. entry frontage (east side)",
+        "frontage": "Rainbow Blvd. entry frontage (east side)",
         "lf": 420,
+        "trees_shown": 8,
         "required": 21,
-        "shown": 8,
-        "deficit": 13
+        "deficit": 13,
+        "as_drawn_spacing_lf": 52.5,
+        "required_spacing_lf": 20.0,
+        "source": "L-2 Streetscape Frontage Summary; tab Frontage & Trees row 3"
       }
     ],
     "total_lf": 4160,
+    "trees_shown": 58,
     "required": 208,
-    "required_check_vs_ccpw": 0,
-    "shown": 58,
     "deficit": 150,
-    "pct_increase": 258.6,
-    "ratio_required_to_shown": 3.586,
-    "rounding_effect": 0,
-    "alt_windmill_2640": {
-      "total_lf": 4240,
-      "required": 212,
-      "delta_vs_4160": 4
-    },
-    "trees_per_20lf": 1.0,
-    "revised_species_split_even": {
-      "even_share": 69,
-      "remainder": 1,
-      "illustrative": {
-        "CHL": 70,
-        "PAR": 69,
-        "PBR": 69
-      }
-    },
-    "total_trees_on_project_now": 74,
-    "total_trees_on_project_revised": 224,
-    "lf_per_tree_shown_now": 71.7
+    "multiple": 3.586,
+    "additional_tree_pits": 150,
+    "sensitivity_collector_both_sides_lf": 5340,
+    "sensitivity_required": 267,
+    "sensitivity_delta": 59
   },
   "irrigation": {
-    "scenarios": {
-      "S1_as_submitted_08212026": {
-        "turf_sf": 18400,
-        "drip_sf": 22200,
-        "trees": 74,
-        "turf_acft": 2.3232,
-        "drip_acft": 0.5096,
-        "tree_acft": 0.4542,
-        "total_acft": 3.2871,
-        "tree_gal": 148000,
-        "planted_sf": 40600,
-        "matches_worksheet_3p28": true,
-        "worksheet_reported_acft": 3.28
+    "rates": {
+      "turf": {
+        "rate": 5.5,
+        "units": "ft/yr",
+        "area_sf": 18400.0
       },
-      "S2_208_street_trees_turf_retained": {
-        "turf_sf": 18400,
-        "drip_sf": 22200,
-        "trees": 224,
-        "turf_acft": 2.3232,
-        "drip_acft": 0.5096,
-        "tree_acft": 1.3749,
-        "total_acft": 4.2077,
-        "tree_gal": 448000,
-        "planted_sf": 40600
+      "drip": {
+        "rate": 1.0,
+        "units": "ft/yr",
+        "area_sf": 22200.0
       },
-      "S3_208_street_trees_turf_converted_to_drip": {
-        "turf_sf": 0,
-        "drip_sf": 40600,
-        "trees": 224,
-        "turf_acft": 0.0,
-        "drip_acft": 0.932,
-        "tree_acft": 1.3749,
-        "total_acft": 2.3069,
-        "tree_gal": 448000,
-        "planted_sf": 40600
+      "trees": {
+        "rate": 2000.0,
+        "units": "gal/tree/yr"
       }
     },
-    "delta_S2_vs_S1_acft": 0.921,
-    "delta_S2_vs_S1_pct": 28.0,
-    "delta_S3_vs_S2_acft": -1.901,
-    "marginal_cost_of_street_trees": {
-      "n_added": 150,
-      "gal_per_yr": 300000,
-      "acft_per_yr": 0.9207
+    "baseline": {
+      "trees": 74,
+      "turf_ac_ft": 2.3232,
+      "drip_ac_ft": 0.5096,
+      "tree_ac_ft": 0.4542,
+      "tree_gal": 148000.0,
+      "total_ac_ft": 3.2871,
+      "total_ac_ft_2dp": 3.29
     },
-    "rates_cited": {
-      "turf": "5.5 ft/yr spray (DSR_Irrigation_Demand_Worksheet, Inputs & Rates row 21)",
-      "drip": "1.0 ft/yr drip (row 22)",
-      "tree": "2,000 gal/tree/yr (row 23)",
-      "conversions": "row 26-31 (43,560 sf/ac; 325,851 gal/ac-ft)"
+    "revised": {
+      "trees": 224,
+      "turf_ac_ft": 2.3232,
+      "drip_ac_ft": 0.5096,
+      "tree_ac_ft": 1.3749,
+      "tree_gal": 448000.0,
+      "total_ac_ft": 4.2077,
+      "total_ac_ft_2dp": 4.21
+    },
+    "delta": {
+      "tree_ac_ft": 0.9207,
+      "tree_gal": 300000.0,
+      "total_ac_ft": 0.9207,
+      "total_pct": 28.0
+    },
+    "scenario_turf_converted": {
+      "converted_sf": 18400.0,
+      "conversion_drip_ac_ft": 0.4224,
+      "total_ac_ft": 2.3069,
+      "total_ac_ft_2dp": 2.31,
+      "vs_baseline_ac_ft": -0.9802,
+      "vs_revised_ac_ft": -1.9008
     }
   },
-  "estimate": {
-    "tree_qty_now": 64,
-    "tree_qty_revised": 214,
-    "d_tree_qty": 150,
-    "d_tree_cost": 72750.0,
-    "d_emitter_qty": 150,
-    "d_emitter_cost": 1875.0,
-    "sod_line_7_16_cost": 39560.0,
-    "d_dg_cost_if_converted": 21160.0,
-    "scenario_A_playground_turf": {
-      "label": "A - playground amenities reinstated; turf qualifies as functional",
-      "section6_delta": 74625.0,
-      "construction_subtotal": 4931190.75,
-      "pre_round": 5431190.75,
-      "bond_total": 5432000.0,
-      "bond_delta_vs_5357000": 75000.0,
-      "open_allowance": "playground equipment & safety surfacing - not in the Uniform Unit Cost Schedule; alternate unit price under Sched. sec. 12.04 to be added by Kessler"
+  "cost": {
+    "estimate_basis": {
+      "date": "10/10/2026",
+      "grand_total": 5357000.0,
+      "construction_subtotal": 4856565.75,
+      "allowances": 500000.0,
+      "section6_landscape_irrigation": 389340.0,
+      "landscape_subtotal": 257165.0,
+      "irrigation_subtotal": 131990.0
     },
-    "scenario_B_turf_converted": {
-      "label": "B - 18,400 sf turf converted to drip-irrigated desert planting",
-      "section6_delta": 56225.0,
-      "construction_subtotal": 4912790.75,
-      "pre_round": 5412790.75,
-      "bond_total": 5413000.0,
-      "bond_delta_vs_5357000": 56000.0,
-      "note": "DG area added at item 7.02; plant material in the converted area pending Ocotillo take-off"
+    "line_items": {
+      "7.09_tree_24inbox": {
+        "qty_base": 64,
+        "qty_revised": 214,
+        "unit_price": 485,
+        "ext_base": 31040,
+        "ext_revised": 103790,
+        "delta": 72750.0
+      },
+      "7.10_tree_36inbox_park": {
+        "qty": 10,
+        "unit_price": 1150,
+        "ext": 11500
+      },
+      "7.16_turf_sod": {
+        "qty": 18400,
+        "unit_price": 2.15,
+        "ext": 39560.0
+      },
+      "7.42_emitter_assembly": {
+        "qty_base": 750,
+        "qty_revised": 900,
+        "unit_price": 12.5,
+        "delta": 1875.0
+      }
     },
-    "scenario_C_trees_only_not_admissible": {
-      "label": "C - trees only, 18,400 sf sod line retained as submitted",
-      "section6_delta": 74625.0,
-      "construction_subtotal": 4931190.75,
-      "pre_round": 5431190.75,
-      "bond_total": 5432000.0,
-      "bond_delta_vs_5357000": 75000.0,
-      "admissible": false,
-      "reason": "Unit Cost Schedule Section 7 note (a): nonfunctional turf shall not be included in the engineer's estimate for bonding"
+    "revised": {
+      "landscape_subtotal": 329915.0,
+      "section6_trees_only": 462090.0,
+      "section6_full": 463965.0,
+      "construction_subtotal_trees_only": 4929315.75,
+      "construction_subtotal_full": 4931190.75,
+      "grand_total_trees_only_rounded": 5430000,
+      "grand_total_full_rounded": 5432000,
+      "bond_increase_trees_only": 73000.0,
+      "bond_increase_full": 75000.0
     },
-    "cost_per_required_street_tree": 485.0,
-    "hoa_conversion_quote_per_sf": 2.85,
-    "hoa_conversion_quote_total": 52440.0
+    "turf_conversion_order_of_magnitude": {
+      "sf": 18400.0,
+      "rate_per_sf": 2.85,
+      "cost": 52440.0,
+      "sod_line_credit": 39560.0,
+      "net_add": 12880.0,
+      "basis": "Sagebrook HOA letter 10/17/2026 contractor quotes; NOT a County schedule price; not bond-basis"
+    }
   },
-  "schedule": {
-    "prior_map_recorded": "2024-12-23",
-    "successive_map_deadline": "2026-12-23",
-    "recordation_target": "2026-12-18",
-    "margin_recordation_to_statute_days": 5,
-    "resubmittal_target": "2026-11-30",
-    "resub_11_13": {
-      "resubmittal": "2026-11-13",
-      "second_round_complete_20bd": "2026-12-15",
-      "business_days_until_1223": 27,
-      "days_between_resub_and_recordation_target": 35
+  "cost_controls": {
+    "cap_stated_in_task": false,
+    "cap_stated_in_record": false,
+    "cap_search_note": "No cost cap, not-to-exceed or ceiling is stated in the assignment or in any project document. The only 'cap' in the record is hydrologic (Q100 <= 78 cfs at the shared outfall, master drainage study sec. 5), unrelated to landscape cost.",
+    "estimate_recompute": {
+      "sections": [
+        {
+          "section": "SECTION 1 \u2014 EARTHWORK",
+          "lines": 9,
+          "recomputed": 504191.75,
+          "extensions_sum": 504191.75,
+          "matches": true
+        },
+        {
+          "section": "SECTION 2 \u2014 STORM DRAIN AND DETENTION",
+          "lines": 13,
+          "recomputed": 1276934.0,
+          "extensions_sum": 1276934.0,
+          "matches": true
+        },
+        {
+          "section": "SECTION 3 \u2014 STREETS AND PAVING",
+          "lines": 10,
+          "recomputed": 1037800.0,
+          "extensions_sum": 1037800.0,
+          "matches": true
+        },
+        {
+          "section": "SECTION 4 \u2014 WET UTILITIES (WATER AND SANITARY SEWER)",
+          "lines": 18,
+          "recomputed": 1031100.0,
+          "extensions_sum": 1031100.0,
+          "matches": true
+        },
+        {
+          "section": "SECTION 5 \u2014 DRY UTILITIES (JOINT TRENCH AND APPURTENANCES)",
+          "lines": 13,
+          "recomputed": 517200.0,
+          "extensions_sum": 517200.0,
+          "matches": true
+        },
+        {
+          "section": "SECTION 6 \u2014 LANDSCAPE AND IRRIGATION (COMMON AREAS)",
+          "lines": 28,
+          "recomputed": 389340.0,
+          "extensions_sum": 389340.0,
+          "matches": true
+        },
+        {
+          "section": "SECTION 7 \u2014 MONUMENTATION AND SURVEY",
+          "lines": 8,
+          "recomputed": 40000.0,
+          "extensions_sum": 40000.0,
+          "matches": true
+        },
+        {
+          "section": "SECTION 8 \u2014 TRAFFIC CONTROL AND SIGNAGE",
+          "lines": 12,
+          "recomputed": 60000.0,
+          "extensions_sum": 60000.0,
+          "matches": true
+        }
+      ],
+      "construction_subtotal": 4856565.75,
+      "allowances": 500000.0,
+      "grand_total": 5357000,
+      "line_extension_errors": []
     },
-    "resub_11_20": {
-      "resubmittal": "2026-11-20",
-      "second_round_complete_20bd": "2026-12-22",
-      "business_days_until_1223": 22,
-      "days_between_resub_and_recordation_target": 28
+    "revised_installed_cost": {
+      "added_tree_line": 72750,
+      "added_emitter_line": 1875.0,
+      "delta": 74625.0,
+      "construction_subtotal": 4931190.75,
+      "grand_total_rounded": 5432000
     },
-    "resub_11_30": {
-      "resubmittal": "2026-11-30",
-      "second_round_complete_20bd": "2026-12-29",
-      "business_days_until_1223": 18,
-      "days_between_resub_and_recordation_target": 18
-    },
-    "calendar_days_resub_to_recordation_target": 18,
-    "business_days_resub_to_recordation_target": 14,
-    "tab_1118_app_deadline": "2026-10-28",
-    "tab_1118_deadline_passed_by_days": 3,
-    "tab_1216_app_deadline": "2026-11-25",
-    "tab_1216_app_deadline_days_available": 25,
-    "tab_1216_meeting": "2026-12-16",
-    "days_tab1216_to_statute": 7,
-    "ccwrd_expired": "2026-09-30",
-    "ccwrd_days_lapsed_at_memo": 31,
-    "lvvwd_expires": "2028-07-22",
-    "title_report_expires": "2027-01-01",
-    "title_report_current_at_resubmittal": true,
-    "turf_deadline": "2026-12-31"
-  },
-  "package": {
-    "comments_total": 30,
-    "status_counts": {
-      "In progress": 17,
-      "Open": 10,
-      "Pending client": 3
-    },
-    "pct_not_started_or_client": 43.3,
-    "landscape_items": [
-      "L-1",
-      "L-2",
-      "L-3",
-      "L-4",
-      "L-5",
-      "L-6"
-    ],
-    "landscape_open_or_client": [
-      "L-2",
-      "L-3",
-      "L-4"
+    "documented_cost_controls": [
+      {
+        "control": "Performance bond = full engineer's estimate (CoA Condition 7)",
+        "value": 5432000,
+        "units": "USD",
+        "status": "estimate must be re-sealed"
+      },
+      {
+        "control": "Resubmittal-phase fee budget, tracker B-02..B-09",
+        "value": 116950,
+        "units": "USD",
+        "status": "B-04 landscape line 14,300 excludes the shade exhibit and palette comparison"
+      },
+      {
+        "control": "Resubmittal-phase budget incl. 10% contingency (B-10)",
+        "value": 128645,
+        "units": "USD",
+        "status": "recomputed; tracker leaves subtotal and total blank"
+      }
     ],
     "budget": {
       "lines": {
@@ -215,522 +384,928 @@
         "B-08": 12000,
         "B-09": 2200
       },
-      "B-02_to_B-09_subtotal": 116950,
-      "B-10_contingency_exact": 11695.0,
-      "B-10_contingency_rounded": 11695,
-      "total_resubmittal_phase": 128645.0,
-      "note": "Tracker tab 3 rows 16-17 are blank; computed per the B-10 formula '10% of B-02 through B-09'."
+      "subtotal_b02_b09": 116950,
+      "contingency_b10_10pct": 11695,
+      "total_b02_b10": 128645
+    },
+    "design_levers": {
+      "large_canopy_tier": {
+        "basis": "Title 30 sec. 30.64.030(k) large-canopy tier, 1 tree per 30 lf",
+        "rows": [
+          {
+            "frontage": "Windmill Ln. north frontage, Phase 3 extension",
+            "lf": 2560,
+            "required_large_tier": 86
+          },
+          {
+            "frontage": "Phase 3 interior collector (both sides)",
+            "lf": 1180,
+            "required_large_tier": 40
+          },
+          {
+            "frontage": "Rainbow Blvd. entry frontage (east side)",
+            "lf": 420,
+            "required_large_tier": 14
+          }
+        ],
+        "required": 140,
+        "tree_line_qty": 146,
+        "tree_cost": 70810,
+        "saving_vs_medium_tier": 32980,
+        "irrigation_total_ac_ft": 3.7904,
+        "assessment": "Reduces the bonded tree cost but requires a large-canopy species palette (not the 2022-approved medium-canopy palette), re-opens the Planning significant-change question and cannot be verified against the 30% shade target without the Regional Plant List canopy tables. Not recommended inside the current window."
+      },
+      "alternative_standards": {
+        "basis": "sec. 30.64.050 (CP-PW-GM-2025-04 sec. 4)",
+        "assessment": "Could relieve specific frontages (utility conflicts, sight triangles), but requires a written proposal and discretionary approval, and the frontage affected by the 20 ft dry utility easement is not quantified in the record. Adds process; not recommended for an 11/18 filing."
+      },
+      "no_reduction_recommended": "The 208-tree count is a code minimum, not a design choice. Cutting trees to hit a cost number would fail sec. 30.64.030(k) and repeat comment L-4."
     }
+  },
+  "schedule": {
+    "memo_date": "2026-10-31",
+    "target_resubmittal": "2026-11-30",
+    "target_recordation": "2026-12-18",
+    "prior_map_recorded": "2024-12-23",
+    "successive_map_deadline": "2026-12-23",
+    "days_recordation_to_deadline": 5,
+    "days_recordation_to_turf_deadline": 13,
+    "second_round_bd": 20,
+    "review_complete_from_1130": "2026-12-29",
+    "review_complete_from_1130_no_holidays": "2026-12-28",
+    "review_complete_vs_recordation_days_late": 11,
+    "review_complete_vs_deadline_days_late": 6,
+    "last_complete_resubmittal_for_1218": "2026-11-18",
+    "last_complete_resubmittal_for_1223": "2026-11-23",
+    "resubmittal_gap_to_hold_1218_bd": 6,
+    "resubmittal_gap_to_hold_1223_bd": 3,
+    "tab": [
+      {
+        "meeting": "2026-11-18",
+        "application_cutoff": "2026-10-28",
+        "cutoff_passed_as_of_memo": true
+      },
+      {
+        "meeting": "2026-12-16",
+        "application_cutoff": "2026-11-25",
+        "cutoff_passed_as_of_memo": false
+      }
+    ],
+    "county_holidays": [
+      "2026-11-11",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-12-25",
+      "2027-01-01"
+    ],
+    "note": "Review period is 'generally completed within twenty (20) business days of receipt of a complete resubmittal' (CC-PW letter 10/09/2026, Resubmittal Instructions). An incomplete package restarts the clock."
   },
   "constraint_register": [
     {
-      "family": "Street tree count standard",
-      "document": "CP-PW-GM-2025-04 Shade and Canopy Guidance (Mar 2025)",
-      "clause": "sec. 2, quoting Clark County Code Title 30 sec. 30.64.030(k)",
-      "requirement": "Large canopy trees at 30 lf spacing, medium canopy at 20 lf, small canopy at 10 lf; measured along the property line abutting each street; fractional lengths rounded up; this palette is medium canopy class",
-      "value": "30 / 20 / 10",
-      "units": "lf per tree (large / medium / small)",
-      "items": "L-2, L-1 plant schedule"
+      "family": "Street frontage tree standard",
+      "document": "Clark County Code Title 30 ch. 30.64 sec. 30.64.030(k), quoted in CP-PW-GM-2025-04 sec. 2; restated on L-1 General Note 7 and in CC-PW comment L-4 (10/09/2026)",
+      "clause": "sec. 30.64.030(k) via CP-PW-GM-2025-04 sec. 2; CoA Condition 25",
+      "requirement": "Medium-canopy streetscape palette: one tree per 20 lf of street frontage, measured along the property line abutting each street, each frontage summed, fractions rounded up; lf tabulation and required count shown on the cover/tabulation sheet",
+      "value": 20,
+      "units": "lf of frontage per tree (medium-canopy tier)",
+      "items": "4,160 lf in 3 frontages; 208 required; 58 shown; 150 additional"
     },
     {
-      "family": "Required street tree count, Phase 3",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Landscape item L-4",
-      "requirement": "Street frontage planting at 1 tree per 20 lf of frontage; the comment states the measured frontage, the number of trees required and the number shown, and calls for a revised planting plan and revised annual irrigation demand with the resubmittal",
-      "value": "4,160 / 208 / 58",
-      "units": "lf / trees required / trees shown",
-      "items": "L-2, L-1, irrigation demand worksheet"
+      "family": "Turf placement restriction and 10 ft street/curb setback",
+      "document": "Clark County Code Title 30 sec. 30.64.030(j), as quoted on L-1 General Note 2 and L-2 Sections A-C and carried in CoA Condition 26",
+      "clause": "sec. 30.64.030(j); CoA Condition 26",
+      "requirement": "Turf permitted only in conjunction with cemeteries, parks and schools; no turf in any streetscape, median or right-of-way and none within 10 ft of a street or curb; the restriction cannot be waived or varied",
+      "value": 10,
+      "units": "ft minimum turf setback from street or curb",
+      "items": "0 sf of turf in streetscapes, median or entry treatment; 18,400 sf park turf"
     },
     {
-      "family": "Minimum tree size at planting",
-      "document": "DSR Ph3 Landscape L-1 (Ocotillo, 08/21/2026)",
-      "clause": "General Landscape Note 8",
-      "requirement": "24-inch box minimum, single trunk unless noted, minimum caliper 1.5 in measured 6 in above finish grade",
-      "value": "24 / 1.5 / 6",
-      "units": "in box / in caliper / in above grade",
-      "items": "L-1, L-2"
+      "family": "Understory and shrub massing standard",
+      "document": "Clark County Code Title 30 sec. 30.64.040, referenced (outside the scope of the memorandum) by CP-PW-GM-2025-04 sec. 2",
+      "clause": "sec. 30.64.040",
+      "requirement": "Understory and shrub massing are governed separately from the canopy standard; the guidance memorandum expressly does not restate that standard and no numeric requirement appears in the project record",
+      "value": "not stated",
+      "units": "no quantitative requirement in the project record",
+      "items": "L-1 shrub and accent schedule: 1,192 plants across 8 species"
     },
     {
-      "family": "Shade coverage performance target",
-      "document": "CP-PW-GM-2025-04 Shade and Canopy Guidance (Mar 2025)",
-      "clause": "sec. 3, with submittal items at sec. 6",
-      "requirement": "30% of streetscape area at 15-year canopy, demonstrated by a Shade Coverage Exhibit (per-tree canopy circles, canopy area, streetscape area, ratio); added to, not instead of, the numerical standard",
-      "value": "30",
+      "family": "Alternative Standards mechanism",
+      "document": "Clark County Code Title 30 sec. 30.64.050, described in CP-PW-GM-2025-04 sec. 4",
+      "clause": "sec. 30.64.050; CP-PW-GM-2025-04 sec. 4",
+      "requirement": "Written alternative-standards proposal identifying the standard, the reason it cannot be met and the equivalency basis; approval by Comprehensive Planning is discretionary; expressly unavailable for the sec. 30.64.030(j) turf restrictions",
+      "value": "discretionary",
+      "units": "approval route (no numeric threshold)",
+      "items": "Not proposed as of 10/31/2026; typical bases include overhead utility conflicts, sight triangles, joint-trench conflicts and narrow frontage"
+    },
+    {
+      "family": "Sight visibility zone planting",
+      "document": "TM-22-500041 Conditions of Approval Condition 6 (sec. 30.52.025 Sight Zones), with the height limit restated on Sheet L-4 Note 4",
+      "clause": "CoA Condition 6; L-4 Note 4",
+      "requirement": "Sight visibility triangles shown on the landscape plans at every intersection and driveway; planting, signage and walls within the zone comply with sec. 30.52.025",
+      "value": 24,
+      "units": "inches maximum planting height within the sight-distance triangle",
+      "items": "Rainbow Blvd. / Phase 3 interior collector triangle (L-4)"
+    },
+    {
+      "family": "Shade coverage performance target and exhibit",
+      "document": "CP-PW-GM-2025-04 (Clark County Shade and Canopy Guidance), March 2025",
+      "clause": "sec. 3 (Shade Coverage Target); sec. 6 (Submittal Notes)",
+      "requirement": "30% of streetscape area covered at 15-year canopy, in addition to the numerical tree standard, demonstrated by a Shade Coverage Exhibit drawing each tree's 15-year canopy circle with a canopy-area/streetscape-area tabulation",
+      "value": 30,
       "units": "% of streetscape area at 15-year canopy",
-      "items": "Shade Coverage Exhibit (not yet produced)"
+      "items": "1 exhibit required and not yet prepared; 3 frontages tabulated"
     },
     {
-      "family": "Relief from tree and landscape standards",
-      "document": "CP-PW-GM-2025-04 Shade and Canopy Guidance (Mar 2025)",
-      "clause": "sec. 4, citing Title 30 sec. 30.64.050; sec. 4 closing paragraph",
-      "requirement": "Alternative Standards proposal in writing, approved at Comprehensive Planning's discretion and documented in writing; expressly not available to modify or waive the turf restrictions of sec. 30.64.030(j)",
-      "value": "not available for sec. 30.64.030(j)",
-      "units": "relief route",
-      "items": "L-1, L-2, L-3"
+      "family": "Functional turf confirmation in HOA common areas",
+      "document": "CP-PW-GM-2025-04 sec. 5 item 2 (coordination with the SNWA nonfunctional turf program)",
+      "clause": "sec. 5 item 2; sec. 6 final bullet",
+      "requirement": "Applicants must confirm before submittal that any turf in an HOA common area meets a functional turf definition and sits in a location permitted by sec. 30.64.030(j), and must so note on the cover sheet",
+      "value": 0,
+      "units": "sf of HOA common-area turf confirmed functional under GM sec 5 item 2",
+      "items": "1 cover-sheet compliance note on L-1 to be revised (comment L-3)"
     },
     {
-      "family": "Nonfunctional turf prohibition - applicability",
-      "document": "SNWA Compliance Bulletin WRC-2024-07 (Q4 2024)",
-      "clause": "sec. 2 (single-family residential carve-out)",
-      "requirement": "Carve-out is lot-based, not project-based; HOA-owned or managed common-area property including park parcels remains subject; a single-family zoning designation does not confer the carve-out on common-area turf",
-      "value": "lot line",
-      "units": "basis of the carve-out",
-      "items": "L-1 compliance note, L-3 (Parcel A turf)"
+      "family": "Submittal documentation content",
+      "document": "CP-PW-GM-2025-04 sec. 6 (Submittal Notes)",
+      "clause": "sec. 6",
+      "requirement": "Landscape cover or tabulation sheet to show total lf by frontage, required count per frontage, trees shown per frontage, streetscape and 15-year canopy areas with the ratio, any alternative-standards narrative, and the turf note",
+      "value": 6,
+      "units": "required submittal content items (GM sec 6 bullets)",
+      "items": "4 absent (frontage lf, required count, trees shown per frontage, canopy areas); 1 to be revised (turf note); 1 not applicable (alternative standards)"
+    },
+    {
+      "family": "Nonfunctional turf prohibition - applicability (carve-out)",
+      "document": "SNWA Compliance Bulletin WRC-2024-07 (AB 356 (2021)), Q4 2024",
+      "clause": "sec. 2 (Single-Family Residential Carve-Out)",
+      "requirement": "Carve-out is lot-based, not project-based: HOA-owned or managed common-area parcels, including park parcels, stay subject to the prohibition regardless of the underlying zoning district",
+      "value": 18400,
+      "units": "sf of HOA park turf subject to the prohibition",
+      "items": "Parcel A (Common-Area Parcel D on the civil sheets); hydrozone HZ-1"
+    },
+    {
+      "family": "Functional turf qualifying test",
+      "document": "SNWA Compliance Bulletin WRC-2024-07, Q4 2024",
+      "clause": "sec. 3.1 (playground turf); sec. 3.2 (athletic field turf)",
+      "requirement": "Playground turf needs a designated play area containing installed and operable slides, swings and climbing structures; athletic turf needs 1,500 sf and a 30 ft minimum dimension with documented organised athletic use",
+      "value": 0,
+      "units": "sf of Phase 3 turf meeting either qualifying test",
+      "items": "18,400 sf fails both (amenities VE'd out 07/2026; passive lawn per L-3); 1,500 sf / 30 ft athletic thresholds not met"
     },
     {
       "family": "Nonfunctional turf conversion deadline",
-      "document": "SNWA Compliance Bulletin WRC-2024-07 (Q4 2024)",
-      "clause": "sec. 1 (compliance deadline); sec. 5 (enforcement)",
-      "requirement": "All nonfunctional turf on subject properties removed or converted by the deadline; presence on or after that date is a continuing violation",
+      "document": "SNWA Compliance Bulletin WRC-2024-07, Q4 2024",
+      "clause": "sec. 1 (Purpose); sec. 5 (Enforcement)",
+      "requirement": "All nonfunctional turf removed or converted on or before the deadline; presence thereafter is a continuing violation with enforcement through notice of violation, excess-use rates, water-waste fees, flow restriction and referral for injunctive relief",
       "value": "12/31/2026",
-      "units": "date",
-      "items": "L-2, L-3, L-1"
+      "units": "calendar date",
+      "items": "18,400 sf; 13 days after the 12/18/2026 recordation target"
     },
     {
-      "family": "Functional turf - playground category",
-      "document": "SNWA Compliance Bulletin WRC-2024-07 (Q4 2024)",
-      "clause": "sec. 3.1 (definition and qualifying test)",
-      "requirement": "Turf within a designated play area containing installed and operable playground amenities (slides, swings, climbing structures) on HOA-owned or managed property; turf outside the designated play area is classified separately",
-      "value": "installed amenities required",
-      "units": "qualifying test element",
-      "items": "L-3 designated play area (0 sf on current sheets)"
+      "family": "Waiver / alternative compliance route",
+      "document": "SNWA Compliance Bulletin WRC-2024-07, Q4 2024",
+      "clause": "sec. 4 (Waiver and Alternative Compliance)",
+      "requirement": "Waiver only where the turf substantially complies with a functional category; application requires a dimensioned exhibit, a written statement addressing each element of the qualifying test, and an owner declaration; not available for passive or decorative lawn, nor by promising future amenities",
+      "value": 3,
+      "units": "required elements of a waiver application (exhibit, statement, declaration)",
+      "items": "Not pursued; no functional category asserted for Phase 3"
     },
     {
-      "family": "Functional turf - athletic field category",
-      "document": "SNWA Compliance Bulletin WRC-2024-07 (Q4 2024)",
-      "clause": "sec. 3.2 (definition and qualifying test)",
-      "requirement": "Contiguous turf not less than 1,500 sf with no dimension less than 30 ft, used or dedicated for organized athletic activity; passive lawn use does not satisfy the use element",
-      "value": "1,500 / 30",
-      "units": "sf minimum / ft minimum dimension",
-      "items": "L-3 turf area (18,400 sf)"
+      "family": "Irrigation demand application rates",
+      "document": "DSR Irrigation Demand Worksheet, 08/15/2026 (SNWA landscape water budget methodology, per CP-PW-GM-2025-04 sec. 5 item 4)",
+      "clause": "Tab 1 Inputs & Rates rows 1-3",
+      "requirement": "Spray-irrigated turf 5.5 ft/yr; drip-irrigated desert planting 1.0 ft/yr; 2,000 gallons per tree per year; spray and drip computed separately with per-tree allowances added",
+      "value": 4.21,
+      "units": "ac-ft/yr total annual demand after the L-4 revision (3.28 before)",
+      "items": "18,400 sf turf; 22,200 sf drip planting; 224 trees"
     },
     {
-      "family": "Waiver and alternative compliance",
-      "document": "SNWA Compliance Bulletin WRC-2024-07 (Q4 2024)",
-      "clause": "sec. 4 (waiver and alternative compliance)",
-      "requirement": "Waiver only where the turf substantially complies with a functional category; a play area without installed amenities cannot be waived by promising future amenities; amenity installation complete on or before the deadline",
-      "value": "12/31/2026",
-      "units": "date (installation complete)",
-      "items": "L-3"
+      "family": "Landscape water budget parameters",
+      "document": "DSR Ph3 Landscape Water Budget, 08/15/2026",
+      "clause": "Hydrozones tab (plant factors and irrigation efficiency); Totals tab",
+      "requirement": "Applied water by hydrozone using plant factor 0.7 (turf) and 0.2 (desert planting) and irrigation efficiency 0.7 (spray) and 0.85 (drip), reported to two decimals",
+      "value": 3.28,
+      "units": "ac-ft/yr applied water, 08/21/2026 submittal",
+      "items": "HZ-1 2.32; HZ-2 0.51; HZ-3 0.45"
     },
     {
-      "family": "Turf setback from street or curb",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Landscape item L-5, citing Title 30 sec. 30.64.030(j)",
-      "requirement": "Confirm no turf within 10 ft of a street or curb and dimension the desert-planting strip on each typical streetscape section",
-      "value": "10",
-      "units": "ft",
-      "items": "L-2 Sections A, B, C"
+      "family": "Irrigation demand worksheet requirement",
+      "document": "TM-22-500041 Conditions of Approval, 03/14/2022",
+      "clause": "Condition 28 (E. Landscape)",
+      "requirement": "Irrigation demand worksheet submitted with the landscape plans showing application rates by method, area by hydrozone and total annual demand, updated to reflect any revision to the planting palette before landscape approval",
+      "value": 4.21,
+      "units": "ac-ft/yr revised total (+0.92)",
+      "items": "1 revised worksheet and 1 revised water budget to be issued with the resubmittal"
     },
     {
-      "family": "Turf permitted locations",
-      "document": "DSR Ph3 Landscape L-1 (Ocotillo, 08/21/2026)",
-      "clause": "General Landscape Note 2, citing Title 30 sec. 30.64.030(j)",
-      "requirement": "Turf permitted in conjunction with cemeteries, parks and schools and prohibited within ten feet of a street or curb; the restrictions may not be waived or varied",
-      "value": "10",
-      "units": "ft (setback within which turf is prohibited)",
-      "items": "L-3, L-1"
+      "family": "Landscape architect seal and Title 30 compliance at submittal",
+      "document": "TM-22-500041 Conditions of Approval Condition 25; CC-PW comment L-1 (10/09/2026)",
+      "clause": "Condition 25; comment L-1",
+      "requirement": "Landscape and irrigation plans prepared and sealed by a Nevada-registered landscape architect, complying with Title 30 ch. 30.64 as in effect at the time of submittal",
+      "value": 4,
+      "units": "sheets to be sealed (L-1 through L-4)",
+      "items": "Bea Cortland, PLA, NV LA #742"
     },
     {
-      "family": "Landscape architect seal at resubmittal",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Landscape item L-1",
-      "requirement": "Landscape sheets L-1 through L-4 sealed by the landscape architect of record on the resubmittal; current sheets bear an unsigned seal block",
-      "value": "L-1 through L-4",
-      "units": "sheets to be sealed",
-      "items": "L-1, L-2, L-3, L-4"
+      "family": "Streetscape palette - Regional Plant List",
+      "document": "TM-22-500041 Conditions of Approval Condition 26 (first paragraph); CP-PW-GM-2025-04 sec. 2 (final paragraph)",
+      "clause": "Condition 26; CP-PW-GM-2025-04 sec. 2",
+      "requirement": "Streetscapes and medians planted with low-water, climate-adapted material from the Southern Nevada Regional Plant List; species selection conforms to the current list",
+      "value": "Regional Plant List",
+      "units": "species source (no numeric threshold)",
+      "items": "CHL, PAR, PBR street palette; shrub/accent layer subject to Planning review of any substitution"
     },
     {
-      "family": "Turf excluded from the bond estimate",
-      "document": "Clark County Uniform Unit Cost Schedule, eff. 01/01/2026",
-      "clause": "Section 7, note (a)",
-      "requirement": "Turf items estimated only for functional turf classifications recognised under Chapter 30.64 and SNWA guidance; nonfunctional turf not to be included in the engineer's estimate for bonding",
-      "value": "excluded",
-      "units": "eligibility (no numeric threshold in clause)",
-      "items": "Engineer's Estimate item 7.16 (18,400 sf sod)"
+      "family": "Significant change / design review trigger",
+      "document": "TM-22-500041 Conditions of Approval Condition 14; CC-PW Advisory A-3; Pre-Application meeting notes 06/22/2026 sec. 3.3",
+      "clause": "Condition 14; Advisory A-3; Pre-App notes sec. 3.3",
+      "requirement": "A significant change to approved plans, expressly including landscape and streetscape treatments in common areas, requires design review as a public hearing before the Town Advisory Board and Planning Commission before staff-level action; the threshold is determined by Comprehensive Planning on the actual proposed change",
+      "value": 21,
+      "units": "days TAB application cutoff before the meeting",
+      "items": "TAB 11/18/2026 cutoff 10/28/2026 (passed); TAB 12/16/2026 cutoff 11/25/2026; palette red-line comparison not yet prepared"
     },
     {
-      "family": "Street tree price basis",
-      "document": "Clark County Uniform Unit Cost Schedule, eff. 01/01/2026",
-      "clause": "Section 7, note (b), with item 7.09",
-      "requirement": "Trees on the street frontage tree schedule priced at the 24-inch box unit price at minimum",
-      "value": "$485.00",
-      "units": "USD per tree (24-inch box)",
-      "items": "Engineer's Estimate item 7.09"
+      "family": "Street tree minimum installation size",
+      "document": "Sheets L-1 through L-4, 08/21/2026",
+      "clause": "L-1 General Note 8; L-1 Detail 1",
+      "requirement": "24-inch box, single-trunk unless noted, minimum 1.5 in caliper measured 6 in above finish grade; two lodgepole stakes and 3 in mulch held clear of the trunk",
+      "value": 24,
+      "units": "inch box size (1.5 in minimum caliper)",
+      "items": "150 additional street trees at this size"
     },
     {
-      "family": "Irrigation demand rate basis",
-      "document": "DSR Irrigation Demand Worksheet, tab 'Inputs & Rates' (08/15/2026)",
-      "clause": "tab 'Inputs & Rates', application rate table rows 1-3 and unit conversion notes",
-      "requirement": "Annual gross application: spray-irrigated turf, drip-irrigated desert planting, and a per-tree allowance for drip-irrigated trees; acreage and volume conversions per the worksheet unit-conversion notes",
-      "value": "5.5 / 1.0 / 2,000",
-      "units": "ft/yr / ft/yr / gal per tree per yr",
-      "items": "revised annual irrigation demand (comment L-4)"
+      "family": "Root barrier at street trees",
+      "document": "Sheets L-1 through L-4, 08/21/2026",
+      "clause": "L-1 Detail 6; L-2 streetscape note 4",
+      "requirement": "Linear panel root barrier at every street tree adjacent to a public walk: 24 in deep, 10 ft long centred on the trunk, set against the back of walk, top 1/2 in above finish grade, not encircling the root ball",
+      "value": "24 in deep x 10 ft long",
+      "units": "barrier dimensions (top 0.5 in above grade)",
+      "items": "required at each of the 150 additional trees adjacent to walk"
     },
     {
-      "family": "Irrigation delivery method per hydrozone",
-      "document": "DSR Ph3 Landscape L-1 (Ocotillo, 08/21/2026)",
-      "clause": "General Landscape Note 6",
-      "requirement": "Turf spray-irrigated on a dedicated station; all other planted areas drip-irrigated on separate stations",
-      "value": "separate stations",
-      "units": "delivery configuration",
-      "items": "L-1, L-2, L-3, L-4"
+      "family": "Planting pit excavation and backfill",
+      "document": "Sheets L-1 through L-4, 08/21/2026",
+      "clause": "L-1 General Note 9; L-1 Detail 1",
+      "requirement": "Pit excavated to twice the root-ball width and one-and-one-half times its depth; backfill native soil amended one part amendment to three parts native; root crown 1 in above finish grade",
+      "value": "2x width, 1.5x depth",
+      "units": "pit dimensions relative to root ball (1:3 amendment ratio)",
+      "items": "150 additional tree pits"
     },
     {
-      "family": "Successive final map presentation deadline",
-      "document": "TM-22-500041 Notice of Approval, 03/14/2022",
-      "clause": "Statutory Presentation Requirements, quoting NRS 278.360",
-      "requirement": "Each successive final map presented within two years after the immediately preceding final map is recorded; extension of not more than two years only on written application filed after the period has expired",
-      "value": "2 / 2",
-      "units": "years (successive map period / maximum extension)",
-      "items": "FM-26-100290 (preceding map recorded 12/23/2024)"
+      "family": "Decomposed granite mulch",
+      "document": "Sheets L-1 through L-4, 08/21/2026",
+      "clause": "L-1 General Note 10; L-1 Detail 5",
+      "requirement": "Three-inch layer of 3/4-inch minus tan decomposed granite over all planted areas outside the park turf; wood or bark mulch not permitted; mulch not placed within the park turf area",
+      "value": 3,
+      "units": "inches of mulch depth",
+      "items": "23,480 sf of DG across Parcel A, Windmill Ln. and the interior collector (tabulation)"
+    },
+    {
+      "family": "Irrigation controls and station separation",
+      "document": "Sheets L-1 through L-4, 08/21/2026",
+      "clause": "L-1 General Notes 5 and 6; L-1 Irrigation Legend",
+      "requirement": "Automatic controller with rain-sensor and freeze-sensor lockout; turf spray-irrigated on a dedicated station and all other planting drip-irrigated on separate stations",
+      "value": "rain + freeze sensor",
+      "units": "controller lockout devices (turf and drip stations kept separate)",
+      "items": "controller station #3 dedicated to the 18,400 sf turf (L-3); street trees on drip"
+    },
+    {
+      "family": "Planting within dedicated easements",
+      "document": "Sheets L-1 through L-4, 08/21/2026; L-2 Streetscape Notes",
+      "clause": "L-1 General Note 12; L-2 streetscape note 5",
+      "requirement": "No tree planted within any dedicated utility easement without the utility's written permission; contractor to verify existing utilities before excavation",
+      "value": 0,
+      "units": "trees permitted in a dedicated easement without written utility permission",
+      "items": "20 ft dry utility easement along the north boundary (FM-26-100290) - relevant to the Alternative Standards basis for any spacing relief"
+    },
+    {
+      "family": "CC&R common-area maintenance obligation",
+      "document": "TM-22-500041 Conditions of Approval Condition 18; L-1 General Note 11",
+      "clause": "Condition 18; L-1 General Note 11",
+      "requirement": "CC&Rs establishing the HOA and defining common-area maintenance obligations for streetscapes, park parcels and entry features recorded concurrently with the final map, with a common-area maintenance exhibit attached",
+      "value": "recorded with map",
+      "units": "instrument (no numeric threshold)",
+      "items": "Parcel A park, Windmill Ln. and interior collector streetscape strips, entry monument"
+    },
+    {
+      "family": "Utility confirmations current at recordation",
+      "document": "TM-22-500041 Conditions of Approval Conditions 21-22; CC-PW comments U-2 and A-4",
+      "clause": "Conditions 21-22; comment U-2",
+      "requirement": "LVVWD will-serve and CCWRD capacity confirmation current at the time of final map recordation, each on its own expiration terms, and included with the resubmittal",
+      "value": "1 yr CCWRD / 2 yr LVVWD",
+      "units": "validity period from issuance",
+      "items": "CCWRD-SCC-2025-1187 expired 09/30/2026 (renewal needed); LVVWD-WS-2026-3341 valid to 07/22/2028 or recordation"
+    },
+    {
+      "family": "Resubmittal package composition",
+      "document": "CC-PW first-round comment letter, 10/09/2026",
+      "clause": "General Comments preamble; Resubmittal Instructions",
+      "requirement": "Each resubmittal to contain the annotated comment matrix, a red-lined set showing every change, a clean set of revised sheets, and any revised or reissued supporting documents, with revision triangles and revision blocks updated and both application numbers cited on the transmittal",
+      "value": 4,
+      "units": "required package components",
+      "items": "matrix; red-lined set; clean set; revised irrigation worksheet / ESC plan / utility confirmations / title report"
     },
     {
       "family": "Preliminary title report currency",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Mapping item M-4",
-      "requirement": "Preliminary title report of current date, within six months of resubmittal, with Schedule B exceptions plotted or addressed in writing",
-      "value": "6",
-      "units": "months before resubmittal",
-      "items": "SBT-2026-04188 (effective 07/01/2026)"
+      "document": "CC-PW comment M-4 (10/09/2026); tracker outstanding item 6",
+      "clause": "Comment M-4",
+      "requirement": "Preliminary title report of current date, within six months of resubmittal, with Schedule B exceptions plotted on the map or addressed in a written response",
+      "value": 6,
+      "units": "months maximum report age at resubmittal",
+      "items": "SBT-2026-04188 effective 07/01/2026, current to 01/01/2027 - satisfies the test for a 11/30/2026 submittal"
     },
     {
-      "family": "Owner's certificate and notary form",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Mapping item M-5",
-      "requirement": "Owner's Certificate and Dedication completed with the current authorized signatory; notary acknowledgment in the current Nevada statutory form",
-      "value": "current signatory required",
-      "units": "form requirement",
-      "items": "FM-26-100290 Sheet 1"
+      "family": "County second-round review period",
+      "document": "CC-PW first-round comment letter, 10/09/2026",
+      "clause": "Resubmittal Instructions (final paragraph)",
+      "requirement": "Second-round review generally completed within 20 business days of receipt of a complete resubmittal; comments not addressed are repeated in the second-round matrix",
+      "value": 20,
+      "units": "business days after a complete resubmittal",
+      "items": "a 11/30/2026 submittal completes 12/29/2026; last submittal for 12/18 is 11/18/2026"
     },
     {
-      "family": "Lot closure precision",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Mapping item M-7",
-      "requirement": "Closure sheets and geometric calculations per the Clark County Land Surveyor's Manual, with curve and line tables cross-referenced to the map faces",
-      "value": "per Land Surveyor's Manual",
-      "units": "standard (no number in clause)",
-      "items": "closure sheets, FM-26-100290"
+      "family": "Statutory presentation deadline - successive final map",
+      "document": "NRS 278.360 as quoted in the TM-22-500041 approval letter; Comprehensive Planning response 12/30/2024 sec. 4",
+      "clause": "Approval letter, Statutory Presentation Requirements; Planning response sec. 4",
+      "requirement": "Each successive final map presented within 2 years after the immediately preceding map is recorded; failure terminates all proceedings; extension of not more than 2 years only on written application filed after the period has expired and discretionary",
+      "value": "12/23/2026",
+      "units": "calendar date (2 yrs after the 12/23/2024 recording)",
+      "items": "FM-26-100290; extension route unexercised"
     },
     {
-      "family": "Sanitary sewer capacity confirmation currency",
-      "document": "CCWRD capacity confirmation CCWRD-SCC-2025-1187 (09/30/2025)",
-      "clause": "para. 3 Validity",
-      "requirement": "Issued for one year; renewal requested in writing before expiration; an expired confirmation requires re-review and reissuance before plan approval",
-      "value": "1 / 09/30/2026",
-      "units": "year validity / expiry date",
-      "items": "comment U-2; COA condition 22"
-    },
-    {
-      "family": "Domestic water will-serve currency",
-      "document": "LVVWD will-serve LVVWD-WS-2026-3341 (07/22/2026)",
-      "clause": "Validity",
-      "requirement": "Valid two years from issuance or until final map recordation, whichever occurs first; renewal requires re-verification of system capacity",
-      "value": "2 / 07/22/2028",
-      "units": "years / expiry date",
-      "items": "comment U-2; COA condition 21"
-    },
-    {
-      "family": "Water-to-sewer separation",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Utilities item U-4",
-      "requirement": "Minimum 10 ft horizontal and 18 in vertical separation between water main and sanitary sewer main at all crossings; crossings at Sta. 3+15 and 7+90 to be called out",
-      "value": "10 / 18",
-      "units": "ft horizontal / in vertical",
-      "items": "C-6, C-7, utility plan"
-    },
-    {
-      "family": "Minimum public sewer main diameter",
-      "document": "CCWRD capacity confirmation CCWRD-SCC-2025-1187 (09/30/2025)",
-      "clause": "para. 5 Connection and Design Requirements",
-      "requirement": "Minimum pipe diameter for public sewer mains is 8 in; manholes, laterals and appurtenances to CCWRD standard details",
-      "value": "8",
-      "units": "in",
-      "items": "utility plan, C-7"
-    },
-    {
-      "family": "Offsite contour extent",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Grading and Drainage item G-2",
-      "requirement": "Existing contours at 1-ft interval shown a minimum of 50 ft beyond the boundary on C-4 through C-7 for offsite tie-in verification along the north and east limits",
-      "value": "1 / 50",
-      "units": "ft contour interval / ft beyond boundary",
-      "items": "C-4, C-5, C-6, C-7"
-    },
-    {
-      "family": "Storm drain minimum cover",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Grading and Drainage item G-5",
-      "requirement": "Minimum cover over the pipe for the pipe class shown; cover at Sta. 4+80 currently scales at approximately 2.6 ft against the 3.0 ft minimum",
-      "value": "3.0",
-      "units": "ft minimum cover",
-      "items": "C-8"
-    },
-    {
-      "family": "Inlet capacity and gutter spread",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Grading and Drainage item G-6",
-      "requirement": "Inlet capacity calculations for each on-grade and sag inlet; gutter spread at the Windmill Ln. / Desert Sage Pkwy. low point not to exceed the half-street width criterion of the Uniform Standard Drawings",
-      "value": "half-street width",
-      "units": "spread criterion (no number in clause)",
-      "items": "C-8"
-    },
-    {
-      "family": "Detention basin summary content",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Grading and Drainage item G-3",
-      "requirement": "Basin summary block on C-9 stating the required allocation, the volume provided, and the governing accepted district study by title and date",
-      "value": "allocation / provided / study reference",
-      "units": "content requirement (no number in clause)",
-      "items": "C-9"
-    },
-    {
-      "family": "Emergency spillway sizing and freeboard",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Grading and Drainage item G-4",
-      "requirement": "Spillway sizing calculations, section and erosion protection consistent with the RFCD Hydrologic Criteria and Drainage Design Manual",
-      "value": "per RFCD manual",
-      "units": "design manual (no number in clause)",
-      "items": "C-9"
-    },
-    {
-      "family": "Construction stormwater coverage",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Grading and Drainage item G-8",
-      "requirement": "Stand-alone ESC sheet per the Construction Site BMP Manual, identifying coverage under NDEP General Permit NVR100000 and the applicable NOI number",
-      "value": "NVR100000",
-      "units": "general permit number",
-      "items": "new ESC sheet; C-1"
-    },
-    {
-      "family": "Design storm criteria",
-      "document": "DSR Master Drainage Study",
-      "clause": "sec. 3.1 Design Storm; sec. 7.1 Summary",
-      "requirement": "100-year 6-hour storm for peak discharge and storm drain sizing; 100-year 24-hour storm for detention sizing; per the CCRFCD Hydrologic Criteria and Drainage Design Manual",
-      "value": "100-yr 6-hr / 100-yr 24-hr",
-      "units": "return period / duration",
-      "items": "C-1 narrative, C-8, C-9"
-    },
-    {
-      "family": "Detention volume allocation, Phase 3",
-      "document": "DSR Master Drainage Study",
-      "clause": "sec. 7.1 Summary (phase allocations and outfall allowance)",
-      "requirement": "Fixed shared-detention volume allocations by phase with a site total and a capped shared-outfall allowance, adopted under the CCRFCD manual",
-      "value": "4.2 / 5.8 / 6.4 / 16.4 / 78",
-      "units": "ac-ft by phase / ac-ft site / cfs cap",
-      "items": "C-9 basin summary block"
-    },
-    {
-      "family": "Pavement section",
-      "document": "DSR Geotechnical Report",
-      "clause": "sec. 6.4 Pavement Section Recommendations",
-      "requirement": "Light-duty residential and heavy-duty collector sections, asphalt concrete over Type II aggregate base, based on an assumed subgrade R-value and relative compaction (D1557) subject to verification by R-value testing",
-      "value": "3.0 / 6.0 / 4.0 / 8.0 / 40 / 95",
-      "units": "in AC / in base / in AC / in base / R-value / % compaction",
-      "items": "C-5 pavement callouts"
-    },
-    {
-      "family": "Two-point fire access",
-      "document": "TM-22-500041 Notice of Approval, 03/14/2022",
-      "clause": "Conditions of Approval B, conditions 11-13 (secondary access)",
-      "requirement": "Secondary emergency access provided in accordance with the Fire Code; any secondary access designated temporary shall be identified on the plans with the expiration event stated",
-      "value": "second point required",
-      "units": "access requirement",
-      "items": "C-2; comment F-1"
-    },
-    {
-      "family": "Fire hydrant spacing and coverage",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Fire Access item F-3",
-      "requirement": "Maximum spacing along interior residential streets 500 ft, with hydrants within 250 ft of the farthest lot corner; locations, spacing and flow assumptions shown on the wet utility plans",
-      "value": "500 / 250",
-      "units": "ft maximum spacing / ft to farthest lot corner",
-      "items": "wet utility plan"
-    },
-    {
-      "family": "Cul-de-sac turning radius",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Fire Access item F-2",
-      "requirement": "Cul-de-sac inside radius to satisfy the fire apparatus template minimum of 45 ft; turning-movement exhibits at the two east-limit cul-de-sacs",
-      "value": "45",
-      "units": "ft inside radius",
-      "items": "C-2, C-3"
-    },
-    {
-      "family": "Fire lane signage threshold",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "General Comments, Fire Access item F-4",
-      "requirement": "\"NO PARKING - FIRE LANE\" signage plan for all street segments narrower than 32 ft face-to-face and for aerial apparatus access at the common-area park",
-      "value": "32",
-      "units": "ft face-to-face width",
-      "items": "signage plan, C-2"
-    },
-    {
-      "family": "Design review of common-area landscape changes",
-      "document": "TM-22-500041 Notice of Approval, 03/14/2022",
-      "clause": "Conditions of Approval C, condition 14",
-      "requirement": "Any significant change to approved plans, including landscape and streetscape treatments in common areas, subject to design review as a public hearing before the Town Advisory Board and Planning Commission prior to staff-level action",
-      "value": "public hearing required",
-      "units": "process requirement",
-      "items": "L-2, L-3; advisory comment A-3"
-    },
-    {
-      "family": "TAB design review submittal window",
-      "document": "Enterprise TAB 2026 Calendar and Standard Agenda",
-      "clause": "sec. 1 calendar (11/18/2026 and 12/16/2026 rows); sec. 3 submittal window",
-      "requirement": "Complete application package received by Comprehensive Planning no later than 21 days before the meeting; agenda posted 10 days before the meeting",
-      "value": "21 / 10",
-      "units": "days before meeting",
-      "items": "design review item (condition 14)"
-    },
-    {
-      "family": "Second-round plan check duration",
-      "document": "CC-PW first-round comment letter 10/09/2026",
-      "clause": "Resubmittal Instructions, final paragraph",
-      "requirement": "Second-round review generally completed within 20 business days of receipt of a complete resubmittal, subject to workload; matrix, red-lined set, clean set and revised supporting documents required",
-      "value": "20",
-      "units": "business days",
-      "items": "resubmittal package"
-    },
-    {
-      "family": "Performance security before recordation",
-      "document": "TM-22-500041 Notice of Approval, 03/14/2022",
-      "clause": "Conditions of Approval A, condition 7",
-      "requirement": "Performance bond, cash-in-lieu or other security acceptable to the Director of Public Works in the full amount of the engineer's estimate of probable cost, prior to recordation of the final map",
-      "value": "full amount of the engineer's estimate",
-      "units": "USD",
-      "items": "Engineer's Estimate 10/10/2026 ($5,357,000); SIA"
-    },
-    {
-      "family": "Bonded amount rounding and basis",
-      "document": "Clark County Uniform Unit Cost Schedule, eff. 01/01/2026",
-      "clause": "Section 12.02 Rounding",
-      "requirement": "Unit prices carried to the cent as published, total costs to the dollar, and the final bonded amount rounded up to the next $1,000",
-      "value": "$1,000",
-      "units": "USD rounding increment",
-      "items": "Engineer's Estimate revision 1"
+      "family": "Performance security basis",
+      "document": "TM-22-500041 Conditions of Approval Condition 7; Clark County Uniform Unit Cost Schedule eff. 01/01/2026 sec. 11-12; Engineer's Estimate 10/10/2026",
+      "clause": "CoA Condition 7; UCS sec. 11; UCS sec. 12.02",
+      "requirement": "Performance bond in the full amount of the engineer's estimate of probable cost; Sec. 11 allowances applied to the itemised construction cost; bonded amount rounded up to the next $1,000",
+      "value": 5432000,
+      "units": "USD bond basis (5,357,000 before revision)",
+      "items": "150 trees; 150 emitter assemblies; Sec. 9 allowances 500,000 unchanged"
     }
   ],
-  "sources": [
-    [
-      "Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf",
-      "General Comments L-1..L-6, A-3, A-6, Resubmittal Instructions",
-      "landscape comments, 4,160 lf / 208 / 58, 20-business-day second round"
+  "family_enumeration": {
+    "Clark County Code Title 30 ch. 30.64 (as quoted in CoA Conditions 25-26, CP-PW-GM-2025-04 and the L-1..L-4 notes)": [
+      "Street frontage tree standard",
+      "Turf placement restriction and 10 ft street/curb setback",
+      "Understory and shrub massing standard",
+      "Alternative Standards mechanism",
+      "Sight visibility zone planting"
     ],
-    [
-      "Reference/CC_Shade_Canopy_Guidance.pdf (CP-PW-GM-2025-04, Mar 2025)",
-      "sec. 2, 3, 4, 5, 6",
-      "1 tree per 20 lf medium canopy citing sec. 30.64.030(k); measurement rule; 30% shade coverage exhibit; Alternative Standards sec. 30.64.050"
+    "CP-PW-GM-2025-04 Shade and Canopy Guidance (March 2025)": [
+      "Shade coverage performance target and exhibit",
+      "Functional turf confirmation in HOA common areas",
+      "Submittal documentation content"
     ],
-    [
-      "Reference/FunctionalTurf_Compliance_Bulletin.pdf (WRC-2024-07, Q4 2024)",
-      "sec. 1, 2, 3.1, 3.2, 4, 5",
-      "lot-based carve-out; HOA common area subject; functional turf tests; 12/31/2026 deadline"
+    "SNWA Compliance Bulletin WRC-2024-07 (Q4 2024)": [
+      "Nonfunctional turf prohibition - applicability (carve-out)",
+      "Functional turf qualifying test",
+      "Nonfunctional turf conversion deadline",
+      "Waiver / alternative compliance route"
     ],
-    [
-      "Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf",
-      "L-1 notes 2/6/7/12, plant schedule, compliance note; L-2 frontage summary, sections A-C; L-3 turf label and park counts; L-4 entry counts",
-      "frontage 4,160 lf / 58 trees; 18,400 sf turf; compliance note text; unsigned seal blocks"
+    "TM-22-500041 Conditions of Approval (03/14/2022)": [
+      "Performance security basis",
+      "Significant change / design review trigger",
+      "CC&R common-area maintenance obligation",
+      "Utility confirmations current at recordation",
+      "Landscape architect seal and Title 30 compliance at submittal",
+      "Streetscape palette - Regional Plant List",
+      "Irrigation demand worksheet requirement"
     ],
-    [
-      "Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx",
-      "tabs 'Common Area Areas' and 'Frontage & Trees'",
-      "areas, 2,640 ft note, species distribution, Phase 1/2 comparison"
+    "Sheets L-1 through L-4 (08/21/2026) general notes and details": [
+      "Street tree minimum installation size",
+      "Root barrier at street trees",
+      "Planting pit excavation and backfill",
+      "Decomposed granite mulch",
+      "Irrigation controls and station separation",
+      "Planting within dedicated easements"
     ],
-    [
-      "Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx",
-      "Inputs & Rates rows 20-31; Trees tab; SUMMARY",
-      "5.5 / 1.0 ft per yr; 2,000 gal per tree per yr; 3.28 ac-ft/yr baseline"
+    "CC-PW first-round comment letter (10/09/2026)": [
+      "Preliminary title report currency",
+      "Resubmittal package composition",
+      "County second-round review period"
     ],
-    [
-      "Reports-Studies/DSR_Ph3_Water_Budget.xlsx",
-      "Hydrozones, Totals",
-      "HZ-1 2.32, HZ-2 0.51, HZ-3 0.45 ac-ft/yr"
+    "NRS 278.360 as quoted in the TM-22-500041 approval letter": [
+      "Statutory presentation deadline - successive final map"
     ],
-    [
-      "Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx",
-      "Estimate Section 6 items 7.02/7.09/7.16/7.41/7.42; rows 172-193",
-      "quantities, unit prices, $5,357,000 bond basis"
-    ],
-    [
-      "Cost Estimates/CC_Unit_Cost_Schedule.pdf (eff. 01/01/2026)",
-      "Section 7 notes (a) and (b); items 7.02, 7.09, 7.16, 7.41, 7.42; sec. 12.02",
-      "unit prices, turf exclusion, 24-inch box minimum, rounding rule"
-    ],
-    [
-      "Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx",
-      "tabs Comment Response Log, Milestones, Budget, Outstanding Items",
-      "30 comments and status, milestone dates, B-02..B-10, items 1-10"
-    ],
-    [
-      "Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf",
-      "Statutory Presentation Requirements; Conditions 7, 14, 17, 21, 22",
-      "NRS 278.360 quoted text; design-review hearing condition; utility currency conditions"
-    ],
-    [
-      "Correspondence/Agency/DSR_ExtensionOfTime_request_and_response.pdf",
-      "Part 2 sec. 1-4",
-      "extension only after the period expires; 10/28/2024 application declined as premature; first-map clock satisfied"
-    ],
-    [
-      "Design-Drafting/Survey/DSR_Ph1-2_FinalMap_recorded_12232024.pdf",
-      "Sheet 1 recorder's note",
-      "recorded 12/23/2024, Book 175 Page 60, Instr. 20241223-0004421"
-    ],
-    [
-      "Correspondence/Agency/RE_DSR_tentative_map_status_thread.eml",
-      "Marchetti 10/16/2026",
-      "operative document is the 03/14/2022 approval letter; staff email is not an extension; she requires the recording reference in writing"
-    ],
-    [
-      "Correspondence/Client/Title_officer_map_runway.eml",
-      "26 Oct 2026",
-      "title officer's 03/14/2028 view (not supported by the approval letter)"
-    ],
-    [
-      "Correspondence/Client/Nokes_redline_and_resubmit.eml",
-      "22 Oct 2026",
-      "client direction: clerical redline, no TAB agenda time, 11/30 target"
-    ],
-    [
-      "Correspondence/Client/Callaway_counsel_turf_exemption.eml",
-      "20 Oct 2026",
-      "counsel's AB 356 position on a zoning/project basis"
-    ],
-    [
-      "Correspondence/Client/DSR_HOA_park_landscape_letter.pdf",
-      "17 Oct 2026",
-      "HOA amenity request; $2.85/sf conversion pricing; 11/18 TAB attendance"
-    ],
-    [
-      "Correspondence/Agency/WillServe_Water_07222026.pdf",
-      "Validity",
-      "expires 07/22/2028"
-    ],
-    [
-      "Correspondence/Agency/SewerCapacity_Confirmation_09302025.pdf",
-      "para. 3",
-      "expired 09/30/2026; renewal required"
-    ],
-    [
-      "Meeting Notes/EnterpriseTAB_Calendar_Agenda.pdf",
-      "sec. 1, sec. 3",
-      "11/18 and 12/16 meetings; 21-day application deadline"
-    ],
-    [
-      "Design-Drafting/Landscape/DSR_Ph1-2_Landscape_APPROVED_2022.pdf",
-      "L-1 compliance note; plant schedule",
-      "approved 2022 precedent: 4,200 sf functional playground turf, 140 street trees"
-    ],
-    [
-      "Design-Drafting/Survey/DSR_Ph3_FinalMap_FM-26-100290_checkprint.pdf",
-      "Sheets 1-4",
-      "Parcel D park / Parcel E detention; 20-ft dry utility easement; 10-ft PUE in front of all lots"
-    ],
-    [
-      "Design-Drafting/Phase 3/DSR_Ph3_QAQC_Checklist.xlsx",
-      "Tab 2 notes",
-      "unsigned seal convention on review submittals (internal)"
+    "Irrigation Demand Worksheet and Landscape Water Budget (08/15/2026, SNWA methodology)": [
+      "Irrigation demand application rates",
+      "Landscape water budget parameters"
     ]
+  },
+  "comments": [
+    {
+      "item": "L-1",
+      "county_comment": "L-1: L-1 through L-4 must be sealed by the landscape architect of record on the resubmittal; current sheets bear an unsigned seal block.",
+      "sheets_now": "L-1, L-2, L-3, L-4 seal blocks read 'Signed: ____ (unsigned - review submittal)'.",
+      "tracker_says": "Item 9 - owner Bea Cortland, PLA; due 11/22/2026; status In progress; 'L-1 through L-4 to be sealed ... at resubmittal.' Agrees with the letter.",
+      "gap": "Seal must follow final sheet content; cannot be sealed twice. Seal is the last act, after the L-4 tree revision, L-6 schedule fix and the turf response are final.",
+      "closes_with_1130_package": "Yes, if sheets are final by 11/13",
+      "what_must_happen": "Ocotillo seals L-1..L-4 after all other landscape revisions are closed",
+      "owner": "Bea Cortland, PLA",
+      "date": "11/13/2026"
+    },
+    {
+      "item": "L-2",
+      "county_comment": "L-2: Provide the turf classification analysis and supporting tabulation required by the applicable code standard and SNWA guidance for turf areas within the common-area park; include area, category and configuration for each turf hydrozone.",
+      "sheets_now": "L-1 Compliance Note: project 'is exempt from the SNWA nonfunctional turf conversion mandate'; L-3 shows 18,400 sf passive lawn, no delineated play area, no play amenities; Turf & Planting Tabulation records designated-play-area turf = 0 sf.",
+      "tracker_says": "Item 10 - status 'Pending client'; due 11/22/2026; paraphrases the comment as 'per Title 30 sec. 30.64.030(j)' and adds 'Conversion plan required ... against 12/31/2026'. Neither element is in the letter. Letter asks for classification, not a conversion plan.",
+      "gap": "The response cannot be built on counsel's exemption position: WRC-2024-07 sec. 2 makes the carve-out lot-based and expressly lists HOA park parcels as subject; with amenities VE'd out the 18,400 sf fails sec. 3.1 and sec. 3.2. A tabulation showing 'functional' would be contradicted by our own 08/15/2026 tabulation.",
+      "closes_with_1130_package": "Only with a client decision by 11/07 and a compliant L-3 configuration",
+      "what_must_happen": "Callaway decision: reinstate a delineated play area with amenities over a defined turf area, or convert the lawn; re-issue tabulation by hydrozone",
+      "owner": "Callaway (Nokes) decision / Bea Cortland drafting",
+      "date": "decision 11/07/2026; sheets 11/13/2026"
+    },
+    {
+      "item": "L-3",
+      "county_comment": "L-3: Revise the compliance note on L-1 to cite the applicable code standard and address the functional turf classification requirements of Title 30 sec. 30.64.030(j) for all turf areas within common-area parcels.",
+      "sheets_now": "Compliance note cites no code section and asserts a project-wide SNWA exemption; L-1 General Note 2 cites sec. 30.64.030(j) for turf placement only.",
+      "tracker_says": "Item 11 - status 'Pending client'; due 11/22/2026; outstanding item 4 (revised note) due 11/13/2026 'coordinate wording with Callaway counsel'. Date conflict.",
+      "gap": "Note must cite sec. 30.64.030(j) (placement) and state the functional-turf test applied to each common-area turf hydrozone; the exemption sentence must come out.",
+      "closes_with_1130_package": "Only with the L-2 decision",
+      "what_must_happen": "Re-draft note (Vogel & Marsh review) -> Ocotillo -> seal",
+      "owner": "Bea Cortland with Vogel & Marsh",
+      "date": "11/13/2026"
+    },
+    {
+      "item": "L-4",
+      "county_comment": "L-4: Street frontage planting shall meet the Title 30 ch. 30.64 standard of one tree per 20 lf. Based on 4,160 lf, 208 trees required; 58 shown. Provide revised planting plan and revised annual irrigation demand.",
+      "sheets_now": "L-2 Frontage Summary: 2,560 + 1,180 + 420 = 4,160 lf, 58 trees (75.29-52.5 lf average spacing vs the 20 ft o.c. called in Sections A/B/C and L-1 Gen. Note 7).",
+      "tracker_says": "Item 12 - status 'Open'; due 11/22/2026; matches the letter (4,160 lf, 208 vs 58). Budget B-04 covers 'plant schedule, revised irrigation demand' but not the shade coverage exhibit or the palette red-line comparison.",
+      "gap": "150 trees short. Fix is clerical in intent but changes 150 tree pits, root barriers, drip assemblies, 300,000 gal/yr of water and $72,750 of bonded work.",
+      "closes_with_1130_package": "Yes - arithmetic is not in dispute",
+      "what_must_happen": "Re-space L-2 plan graphic; rebuild L-1 plant schedule from the graphic; revise irrigation worksheet and water budget; add shade coverage exhibit",
+      "owner": "Bea Cortland, PLA",
+      "date": "11/13/2026"
+    },
+    {
+      "item": "L-5",
+      "county_comment": "L-5: Streetscape sections on L-2 do not dimension the setback of planting from face of curb; confirm no turf within 10 ft of street or curb and dimension the desert-planting strip on each typical section.",
+      "sheets_now": "Sections A (5'-0\" walk / 5'-0\" landscape / 4'-0\" landscape), B (8'-0\" meandering DG / 6'-0\" DG / 6'-0\" offset walk / 4'-0\" curb) and C show widths but no dimension from face of curb to planting; notes state no turf within 10 ft.",
+      "tracker_says": "Item 13 - status 'In progress'; due 11/22/2026; agrees with the letter.",
+      "gap": "Dimension strings from face of curb (and a 10 ft turf-free dimension) must be added on L-2; no design change needed.",
+      "closes_with_1130_package": "Yes",
+      "what_must_happen": "Add dimension strings to Sections A/B/C and a 10 ft turf-free note callout",
+      "owner": "Bea Cortland, PLA",
+      "date": "11/13/2026"
+    },
+    {
+      "item": "L-6",
+      "county_comment": "L-6: Update the plant schedule on L-1 so that quantities match the quantities plotted on the plan; current schedule totals do not agree with the graphic count on L-2 and L-3.",
+      "sheets_now": "Schedule shrubs: LEU 260, DAS 96, HES 188, ENC 280, MUH 112, AGE 48, SAS 180, YUC 28; graphic counts on L-3 + L-4 give LEU 74, DAS 22, HES 60, ENC 96, MUH 34, AGE 8, YUC 16 -- the balance (if any) is not plotted on L-2.",
+      "tracker_says": "Item 14 - status 'In progress'; due 11/22/2026; agrees with the letter.",
+      "gap": "Tree quantities in the schedule (58) also have to be replaced with the re-spaced count (208) or L-6 re-opens.",
+      "closes_with_1130_package": "Yes",
+      "what_must_happen": "Take all schedule quantities off the revised graphics, not by scaling",
+      "owner": "Bea Cortland, PLA",
+      "date": "11/13/2026"
+    },
+    {
+      "item": "GAP-1",
+      "county_comment": "Not a County comment - required by CP-PW-GM-2025-04 sec. 3 and sec. 6.",
+      "sheets_now": "No shade coverage exhibit in the L-set; no 15-year canopy tabulation.",
+      "tracker_says": "Not on the tracker at all (comment log or outstanding items).",
+      "gap": "30% streetscape shade coverage at 15-year canopy cannot be demonstrated without the exhibit; it may require more than 208 trees or higher-canopy substitutions.",
+      "closes_with_1130_package": "Yes if prepared with the L-4 revision",
+      "what_must_happen": "Overlay + tabulation; canopy data from SNWA Regional Plant List canopy tables (not in the project record - must be obtained)",
+      "owner": "Bea Cortland, PLA",
+      "date": "11/13/2026"
+    },
+    {
+      "item": "GAP-2",
+      "county_comment": "Not a County comment - Condition 14 / A-3 / Pre-App action item 3.",
+      "sheets_now": "No red-line comparison of the Phase 3 palette against the 2022 approved palette.",
+      "tracker_says": "Not on the tracker (outstanding item 9 refers to the TAB question but not the comparison Planning asked for on 06/22/2026).",
+      "gap": "Planning cannot make the significant-change call without it; the call decides whether a TAB/Planning Commission hearing is on the critical path.",
+      "closes_with_1130_package": "Must be delivered before the landscape response is filed",
+      "what_must_happen": "Prepare comparison; request written determination from O. Marchetti",
+      "owner": "Bea Cortland / Max Braddock",
+      "date": "submit 11/06/2026; determination 11/13/2026"
+    },
+    {
+      "item": "GAP-3",
+      "county_comment": "Not a County comment - CoA Condition 7 / UCS sec. 12.02.",
+      "sheets_now": "Engineer's estimate (10/10/2026) carries a bond basis of $5,357,000 with 64 24-inch box trees; the revised count is 214.",
+      "tracker_says": "Budget B-01 carries $5,357,000 as the bond basis; no line for estimate re-seal.",
+      "gap": "Bond basis moves to $5,432,000 (+$75,000.0) and must be re-sealed before posting.",
+      "closes_with_1130_package": "Yes - estimate re-seal is a 1-day task once quantities are fixed",
+      "what_must_happen": "Update items 7.09 and 7.42, re-round, re-seal, reissue to surety broker",
+      "owner": "Sundial (M. Braddock / J.R. Kessler, PE)",
+      "date": "11/13/2026"
+    }
+  ],
+  "actions": [
+    {
+      "n": 1,
+      "action": "Client decision on Parcel A park: (a) reinstate a delineated play area with slides/swings/climbing structures over a defined turf area, or (b) convert the 18,400 sf lawn to desert planting. No landscape sheet can be finalised without it.",
+      "owner": "Callaway Land Partners (G. Nokes)",
+      "due": "11/07/2026",
+      "gate": true,
+      "why": "Tracker outstanding item 3; L-2/L-3 are 'Pending client'; drives L-3, L-6, turf tabulation, irrigation demand and the estimate."
+    },
+    {
+      "n": 2,
+      "action": "Written determination from Comprehensive Planning (O. Marchetti) on whether the revised landscape/streetscape is a significant change under Condition 14 (design review before TAB and Planning Commission). File the palette red-line comparison with the request.",
+      "owner": "Sundial (M. Braddock) / Ocotillo",
+      "due": "submit 11/06/2026; answer 11/13/2026",
+      "gate": true,
+      "why": "If a hearing is required, the earliest TAB date is 12/16/2026 (cutoff 11/25/2026) and the Planning Commission follows - the 12/18 recordation cannot survive it."
+    },
+    {
+      "n": 3,
+      "action": "Re-space the L-2 streetscape plan to 20 ft o.c. (208 trees), rebuild the L-1 plant schedule from the graphics (L-6), add face-of-curb dimensions (L-5), and issue the shade coverage exhibit (30% at 15-year canopy).",
+      "owner": "Bea Cortland, PLA (Ocotillo)",
+      "due": "11/13/2026",
+      "gate": true,
+      "why": "Closes L-4/L-5/L-6 and the guidance memo submittal notes; 150 trees to add."
+    },
+    {
+      "n": 4,
+      "action": "Revise the irrigation demand worksheet and water budget for 224 trees (4.21 ac-ft/yr, +0.92) and update the turf hydrozone to whatever the 11/07 decision produces.",
+      "owner": "Bea Cortland, PLA",
+      "due": "11/13/2026",
+      "gate": true,
+      "why": "Comment L-4 requires the revised annual irrigation demand; Condition 28 requires the worksheet to track any palette revision."
+    },
+    {
+      "n": 5,
+      "action": "Revise and re-seal the engineer's estimate (items 7.09/7.42): bond basis $5,357,000 -> $5,432,000; notify the surety broker.",
+      "owner": "Sundial (M. Braddock / J.R. Kessler, PE)",
+      "due": "11/13/2026",
+      "gate": true,
+      "why": "Condition 7 bond is sized from the sealed estimate; the surety conversation is already live at $5,357,000."
+    },
+    {
+      "n": 6,
+      "action": "Re-draft the L-1 compliance note to cite sec. 30.64.030(j) and the functional-turf test, and remove the project-wide exemption statement; counsel review before issue.",
+      "owner": "Ocotillo + Vogel & Marsh (A. Vogel)",
+      "due": "11/13/2026",
+      "gate": true,
+      "why": "Comment L-3; outstanding item 4. Counsel's 10/20 email position cannot be cited as the basis for exemption under WRC-2024-07 sec. 2."
+    },
+    {
+      "n": 7,
+      "action": "Renew the CCWRD sanitary sewer capacity confirmation (CCWRD-SCC-2025-1187 expired 09/30/2026) and confirm the LVVWD will-serve demand basis still covers the revised landscape demand.",
+      "owner": "Sundial (M. Braddock)",
+      "due": "11/13/2026",
+      "gate": true,
+      "why": "Comments U-2 and CoA Condition 22 require current confirmations with the resubmittal and at recordation; an expired letter makes the package incomplete."
+    },
+    {
+      "n": 8,
+      "action": "Fix the resubmittal date: target the complete package at the Public Works counter by November 18, 2026 (20 business days before 12/18), and not later than November 23, 2026 to preserve the 12/23/2026 statutory presentation deadline.",
+      "owner": "Sundial (M. Braddock) with Callaway",
+      "due": "decision now",
+      "gate": true,
+      "why": "A 11/30 submittal puts second-round completion at 2026-12-29, after both dates."
+    },
+    {
+      "n": 9,
+      "action": "Confirm the presentation clock in writing with Comprehensive Planning (submit the Phase 1/2 recordation reference, 12/23/2024, for a letterhead response).",
+      "owner": "Sundial (M. Braddock)",
+      "due": "11/06/2026",
+      "gate": false,
+      "why": "Tracker outstanding item 1 / Milestones placeholder 'CONFIRM WITH PLANNING'; the operative deadline is 12/23/2026, not 03/14/2028 as advised by the title officer."
+    },
+    {
+      "n": 10,
+      "action": "Advise the HOA (Sagebrook) and prepare for the 11/18/2026 TAB public comment on the Phase 3 park; no design-review item can be filed for that meeting (cutoff passed 10/28/2026).",
+      "owner": "Callaway / Sundial",
+      "due": "11/10/2026",
+      "gate": false,
+      "why": "HOA letter 10/17/2026; TAB calendar sec. 3 (21-day cutoff)."
+    }
+  ],
+  "findings": {
+    "tree_deficit": 150,
+    "required_trees": 208,
+    "trees_shown": 58,
+    "irrigation_total_revised_ac_ft": 4.21,
+    "irrigation_delta_ac_ft": 0.9207,
+    "bond_basis_revised": 5432000,
+    "bond_increase": 75000.0,
+    "successive_map_deadline": "2026-12-23",
+    "review_complete_from_1130": "2026-12-29",
+    "last_submittal_for_1218": "2026-11-18",
+    "last_submittal_for_1223": "2026-11-23"
+  },
+  "checks": [
+    {
+      "check": "sum of frontage = 4,160 lf as stated in comment L-4",
+      "pass": true,
+      "detail": "4160"
+    },
+    {
+      "check": "sum of trees shown = 58 (L-1 plant schedule street subtotal)",
+      "pass": true,
+      "detail": "58"
+    },
+    {
+      "check": "required count = ceil(4160/20) = 208 (comment L-4)",
+      "pass": true,
+      "detail": "208"
+    },
+    {
+      "check": "per-frontage round-up gives the same total as the global quotient",
+      "pass": true,
+      "detail": "208"
+    },
+    {
+      "check": "baseline: sum of rounded components = worksheet total 3.28 ac-ft/yr",
+      "pass": true,
+      "detail": "3.2800000000000002"
+    },
+    {
+      "check": "baseline: exact sum = 3.287 ac-ft/yr (rounds to 3.29)",
+      "pass": true,
+      "detail": "3.2871"
+    },
+    {
+      "check": "tree count baseline = 74 (58 + 6 + 10)",
+      "pass": true,
+      "detail": "74"
+    },
+    {
+      "check": "revised tree count = 224 (208 + 6 + 10)",
+      "pass": true,
+      "detail": "224"
+    },
+    {
+      "check": "added tree demand = 150 x 2,000 gal = 300,000 gal/yr",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "estimate item 7.09 = 64 EA @ $485 (58 street + 6 entry)",
+      "pass": true,
+      "detail": "64,485"
+    },
+    {
+      "check": "estimate item 7.42 = 750 EA @ $12.50",
+      "pass": true,
+      "detail": "750,12.5"
+    },
+    {
+      "check": "estimate item 7.16 sod = 18,400 sf @ $2.15 matches L-3 turf area",
+      "pass": true,
+      "detail": "18400,2.15"
+    },
+    {
+      "check": "Section 6 subtotal = landscape + irrigation + field adjustments",
+      "pass": true,
+      "detail": "389340.0"
+    },
+    {
+      "check": "construction subtotal + allowances, rounded up to next $1,000 = grand total",
+      "pass": true,
+      "detail": "5356565.75 -> 5357000"
+    },
+    {
+      "check": "grand total is the construction total rounded up to next $1,000",
+      "pass": true,
+      "detail": "5357000.0"
+    },
+    {
+      "check": "tree line increase = 150 x $485 = $72,750",
+      "pass": true,
+      "detail": "72750.0"
+    },
+    {
+      "check": "estimate: every line extension equals qty x unit price",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "estimate: every section recomputes to its stated subtotal",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "estimate: sections 1-8 recompute to the sealed construction subtotal 4,856,565.75",
+      "pass": true,
+      "detail": "4,856,565.75"
+    },
+    {
+      "check": "estimate: construction + Sec. 9 allowances, rounded up, = sealed total 5,357,000",
+      "pass": true,
+      "detail": "5,357,000"
+    },
+    {
+      "check": "revised cost re-extended from the schedule equals the revised bond basis",
+      "pass": true,
+      "detail": "5,432,000 vs 5,432,000"
+    },
+    {
+      "check": "large-canopy tier at 1 per 30 lf would require 140 trees (86 + 40 + 14)",
+      "pass": true,
+      "detail": "140"
+    },
+    {
+      "check": "tracker budget: B-01 bond basis equals the sealed estimate",
+      "pass": true,
+      "detail": "5357000"
+    },
+    {
+      "check": "tracker budget: B-02..B-09 recompute to 116,950",
+      "pass": true,
+      "detail": "116950"
+    },
+    {
+      "check": "successive-map presentation deadline = 12/23/2026 (2 yrs after 12/23/2024 recordation)",
+      "pass": true,
+      "detail": "2026-12-23"
+    },
+    {
+      "check": "constraint register: no duplicate family",
+      "pass": true,
+      "detail": "31 rows"
+    },
+    {
+      "check": "constraint register: every enumerated family has a row",
+      "pass": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "constraint register: no row outside the enumerated families",
+      "pass": true,
+      "detail": "extra=[]"
+    },
+    {
+      "check": "constraint register: enumeration has no duplicate family",
+      "pass": true,
+      "detail": "31"
+    },
+    {
+      "check": "register row \"Street frontage tree standard\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=6"
+    },
+    {
+      "check": "register row \"Turf placement restriction and 10 ft street/curb setback\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=3"
+    },
+    {
+      "check": "register row \"Understory and shrub massing standard\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=1 numbers=2"
+    },
+    {
+      "check": "register row \"Alternative Standards mechanism\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=0"
+    },
+    {
+      "check": "register row \"Sight visibility zone planting\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=2"
+    },
+    {
+      "check": "register row \"Shade coverage performance target and exhibit\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=4"
+    },
+    {
+      "check": "register row \"Functional turf confirmation in HOA common areas\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=4"
+    },
+    {
+      "check": "register row \"Submittal documentation content\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=1 numbers=5"
+    },
+    {
+      "check": "register row \"Nonfunctional turf prohibition - applicability (carve-out)\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=1 numbers=1"
+    },
+    {
+      "check": "register row \"Functional turf qualifying test\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=7"
+    },
+    {
+      "check": "register row \"Nonfunctional turf conversion deadline\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=2"
+    },
+    {
+      "check": "register row \"Waiver / alternative compliance route\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=1 numbers=2"
+    },
+    {
+      "check": "register row \"Irrigation demand application rates\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=1 numbers=5"
+    },
+    {
+      "check": "register row \"Landscape water budget parameters\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=4"
+    },
+    {
+      "check": "register row \"Irrigation demand worksheet requirement\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=1 numbers=4"
+    },
+    {
+      "check": "register row \"Landscape architect seal and Title 30 compliance at submittal\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=2"
+    },
+    {
+      "check": "register row \"Streetscape palette - Regional Plant List\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=0"
+    },
+    {
+      "check": "register row \"Significant change / design review trigger\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=3 numbers=1"
+    },
+    {
+      "check": "register row \"Street tree minimum installation size\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=3"
+    },
+    {
+      "check": "register row \"Root barrier at street trees\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=4"
+    },
+    {
+      "check": "register row \"Planting pit excavation and backfill\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=5"
+    },
+    {
+      "check": "register row \"Decomposed granite mulch\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=2"
+    },
+    {
+      "check": "register row \"Irrigation controls and station separation\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=2"
+    },
+    {
+      "check": "register row \"Planting within dedicated easements\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=2"
+    },
+    {
+      "check": "register row \"CC&R common-area maintenance obligation\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=0"
+    },
+    {
+      "check": "register row \"Utility confirmations current at recordation\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=2"
+    },
+    {
+      "check": "register row \"Resubmittal package composition\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=1"
+    },
+    {
+      "check": "register row \"Preliminary title report currency\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=1 numbers=1"
+    },
+    {
+      "check": "register row \"County second-round review period\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=1 numbers=3"
+    },
+    {
+      "check": "register row \"Statutory presentation deadline - successive final map\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=2 numbers=1"
+    },
+    {
+      "check": "register row \"Performance security basis\": <=3 clauses and <=8 numbers",
+      "pass": true,
+      "detail": "clauses=3 numbers=6"
+    },
+    {
+      "check": "revised bond basis is at least the tree-line delta above the old basis",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "turf conversion scenario lowers demand vs the revised (with-turf) figure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recordation target falls before the successive-map deadline",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "turf compliance deadline falls after the recordation target",
+      "pass": true,
+      "detail": ""
+    }
   ]
 }

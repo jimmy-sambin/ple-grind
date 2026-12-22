@@ -1,0 +1,527 @@
+{
+  "loading": {
+    "P_soil": 11622.177601532541,
+    "P_water": 7987.199995007998,
+    "P_total": 19609.37759654054,
+    "arm_soil": 10.679871138234677,
+    "arm_water": 14.16666665833352,
+    "M_soil": 124123.35913004492,
+    "M_water": 113151.99986272147,
+    "M_total": 237275.35899276639,
+    "p_at_sg": 1820.364,
+    "pa_sg": 821.9640000000002,
+    "pw_sg": 998.4,
+    "sigma_v0": 3106.0,
+    "P_water_closed_form": 7987.2,
+    "M_water_closed_form": 113151.9999999997
+  },
+  "base_heave": {
+    "plug_t": 6.0,
+    "W": 720.0,
+    "W_fact": 648.0,
+    "at_control": {
+      "head": 726.5,
+      "u": 405.59999999999997,
+      "fs": 1.5976331360946747
+    },
+    "at_trigger": {
+      "head": 727.0,
+      "u": 436.8,
+      "fs": 1.4835164835164836
+    },
+    "at_uncontrolled": {
+      "head": 738.0,
+      "u": 1123.2,
+      "fs": 0.5769230769230769
+    },
+    "head_for_fs150": 726.9230769230769
+  },
+  "embedment": {
+    "M_required": 355913.0384891496,
+    "D_max_in_clay": 6.0,
+    "cases": [
+      {
+        "su": 900.0,
+        "D_required": 23.180000000000824,
+        "toe_elev": 702.8199999999991
+      },
+      {
+        "su": 1000.0,
+        "D_required": 14.799999999999729,
+        "toe_elev": 711.2000000000003
+      },
+      {
+        "su": 1100.0,
+        "D_required": 11.00999999999981,
+        "toe_elev": 714.9900000000002
+      },
+      {
+        "su": 1400.0,
+        "D_required": 6.30999999999991,
+        "toe_elev": 719.69
+      }
+    ],
+    "fs_at_full_clay": [
+      {
+        "su": 900.0,
+        "D": 6.0,
+        "FS": 0.281065848064034
+      },
+      {
+        "su": 1000.0,
+        "D": 6.0,
+        "FS": 0.5086495307069765
+      },
+      {
+        "su": 1100.0,
+        "D": 6.0,
+        "FS": 0.736233213349919
+      }
+    ]
+  },
+  "toe": {
+    "sigma_v0": 3106.0,
+    "designer": {
+      "su": 1400.0,
+      "D": 6.5,
+      "pn": 2494.0,
+      "Pp": 16211.0,
+      "z_p": 22.75,
+      "MR": 368800.25,
+      "FS": 1.554313315826627,
+      "FS_req": 1.5,
+      "ok": true
+    },
+    "cases": [
+      {
+        "su": 900.0,
+        "D": 6.5,
+        "pn": 494.0,
+        "Pp": 3211.0,
+        "z_p": 22.75,
+        "MR": 73050.25,
+        "FS": 0.3078712020923632,
+        "FS_req": 1.5,
+        "ok": false
+      },
+      {
+        "su": 1000.0,
+        "D": 6.5,
+        "pn": 894.0,
+        "Pp": 5811.0,
+        "z_p": 22.75,
+        "MR": 132200.25,
+        "FS": 0.5571596248392159,
+        "FS_req": 1.5,
+        "ok": false
+      },
+      {
+        "su": 1100.0,
+        "D": 6.5,
+        "pn": 1294.0,
+        "Pp": 8411.0,
+        "z_p": 22.75,
+        "MR": 191350.25,
+        "FS": 0.8064480475860687,
+        "FS_req": 1.5,
+        "ok": false
+      }
+    ]
+  },
+  "anchor": {
+    "designer": {
+      "su": 1400.0,
+      "Pp": 16211.0,
+      "Pp_allow": 10807.333333333334,
+      "Th": 8802.044263207206,
+      "Tdesign_lb": 56201.63914352535,
+      "Tdesign_kip": 56.201639143525355,
+      "Qult_lb": 108573.44210806325,
+      "Qult_kip": 108.57344210806325,
+      "FS": 1.9318554362941802,
+      "proof_1p33": 74.74818006088873,
+      "lock_0p75": 42.15122935764401
+    },
+    "cases": [
+      {
+        "su": 900.0,
+        "Pp": 3211.0,
+        "Pp_allow": 2140.6666666666665,
+        "Th": 17468.710929873872,
+        "Tdesign_lb": 111538.88331227278,
+        "Tdesign_kip": 111.53888331227279,
+        "Qult_lb": 108573.44210806325,
+        "Qult_kip": 108.57344210806325,
+        "FS": 0.9734133862905257,
+        "proof_1p33": 148.34671480532282,
+        "lock_0p75": 83.65416248420459
+      },
+      {
+        "su": 1000.0,
+        "Pp": 5811.0,
+        "Pp_allow": 3874.0,
+        "Th": 15735.37759654054,
+        "Tdesign_lb": 100471.43447852331,
+        "Tdesign_kip": 100.4714344785233,
+        "Qult_lb": 108573.44210806325,
+        "Qult_kip": 108.57344210806325,
+        "FS": 1.0806399119470302,
+        "proof_1p33": 133.62700785643602,
+        "lock_0p75": 75.35357585889248
+      },
+      {
+        "su": 1100.0,
+        "Pp": 8411.0,
+        "Pp_allow": 5607.333333333333,
+        "Th": 14002.044263207208,
+        "Tdesign_lb": 89403.98564477383,
+        "Tdesign_kip": 89.40398564477383,
+        "Qult_lb": 108573.44210806325,
+        "Qult_kip": 108.57344210806325,
+        "FS": 1.2144138913387468,
+        "proof_1p33": 118.9073009075492,
+        "lock_0p75": 67.05298923358038
+      }
+    ],
+    "bond_zone_top": 736.9494964168583,
+    "bond_zone_bot": 728.7410129770423,
+    "bond_zone_horiz_top": 23.49231551964771,
+    "bond_zone_horiz_bot": 46.04493841850951,
+    "length_to_reach_aquifer": 74.55701220415872,
+    "n_anchors": 38,
+    "perimeter": 224.0
+  },
+  "bending": {
+    "Mallow_kipft": 121.25,
+    "designer": {
+      "T": 8802.044263207206,
+      "Mmax_kipft": 62.444638745809044,
+      "Mmax_ftlb": -62444.63874580905,
+      "M_hog_kipft": -62.444638745809044,
+      "M_sag_kipft": 1.326848846612043,
+      "z_zero_shear": 16.882199999999997,
+      "elev_zero_shear": 733.1178,
+      "FS_vs_Mallow": 1.9417199368158353
+    },
+    "sensitivity": [
+      {
+        "T": 17468.710929873872,
+        "Mmax_kipft": 196.8150254693513,
+        "Mmax_ftlb": -196815.0254693513,
+        "M_hog_kipft": -196.8150254693513,
+        "M_sag_kipft": 1.326848846612043,
+        "z_zero_shear": 22.7898,
+        "elev_zero_shear": 727.2102,
+        "FS_vs_Mallow": 0.6160606880031193
+      },
+      {
+        "T": 15735.37759654054,
+        "Mmax_kipft": 166.0021869908651,
+        "Mmax_ftlb": -166002.1869908651,
+        "M_hog_kipft": -166.0021869908651,
+        "M_sag_kipft": 1.326848846612043,
+        "z_zero_shear": 21.754199999999997,
+        "elev_zero_shear": 728.2458,
+        "FS_vs_Mallow": 0.7304120638282449
+      },
+      {
+        "T": 14002.044263207208,
+        "Mmax_kipft": 137.03422767459438,
+        "Mmax_ftlb": -137034.22767459438,
+        "M_hog_kipft": -137.03422767459438,
+        "M_sag_kipft": 1.326848846612043,
+        "z_zero_shear": 20.659799999999997,
+        "elev_zero_shear": 729.3402,
+        "FS_vs_Mallow": 0.8848154366799799
+      }
+    ],
+    "rev1_reported": 71.2
+  },
+  "deflection": {
+    "H_in": 288.0,
+    "H200": 1.44,
+    "predicted_R2": 1.3,
+    "predicted_R1": 1.2,
+    "lvl_notify": 0.75,
+    "lvl_stop": 1.2,
+    "lvl_suspend": 1.44,
+    "exceeds_stop": true,
+    "exceeds_H200": false
+  },
+  "drawdown_effects": {
+    "dhead": 11.5,
+    "du_base": 717.6,
+    "du_mid": 358.8,
+    "Sc_in": 2.42501695468808,
+    "tol_total": 1.0,
+    "tol_diff": 0.5,
+    "ratio_total": 2.42501695468808,
+    "table_8_1": [
+      {
+        "q": 100,
+        "Sc_in": 0.7201808132243813
+      },
+      {
+        "q": 300,
+        "Sc_in": 2.0559020426466326
+      },
+      {
+        "q": 600,
+        "Sc_in": 3.842822212787839
+      },
+      {
+        "q": 1000,
+        "Sc_in": 5.911703645573139
+      },
+      {
+        "q": 1200,
+        "Sc_in": 6.839535494728821
+      }
+    ]
+  },
+  "permanent": {
+    "u_at_plug_base": 1123.2,
+    "u_at_plant_room_floor": 748.8,
+    "fs_uplift": 0.5769230769230769,
+    "fs_required": 1.5
+  },
+  "as_built": {
+    "mat_thickness": 3.0,
+    "mat_dead_load": 450.0,
+    "mat_dead_over_surcharge": 1.8,
+    "mat_soffit": 731.5,
+    "subgrade": 726.0,
+    "excavation_below_soffit": 5.5,
+    "sheet_line_lf": 224.0,
+    "plan_area": 2992.0,
+    "toe_below_aquifer_top": 0.5
+  },
+  "recompute": {
+    "W_720_assert": true,
+    "W09_648_assert": true,
+    "u_405p6_assert": true,
+    "fs_160": 1.6,
+    "P_19610_err": 0.622403459459747,
+    "M_237293_err": 17.6410072336148,
+    "pn_2494": 2494.0,
+    "Pp_16211_err": 0.0,
+    "MR_368800_err": 0.25,
+    "FS_155": 1.55,
+    "Th_8803_err": 0.9557367927936866,
+    "Tdes_56p2": 56.2,
+    "Mmax_62p4": 62.4,
+    "Mmax_vs_62p4": 0.0,
+    "zs_elev_733p1": 733.12
+  },
+  "constraint_register": {
+    "rows": [
+      {
+        "id": "GEO-01",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Sec. 7.1 / Table 7-1",
+        "req": "Design water table, upper sand (unconfined)",
+        "value": "742.0",
+        "units": "ft (El.)",
+        "items": "048"
+      },
+      {
+        "id": "GEO-02",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Sec. 7.2 / Table 7-1",
+        "req": "Confined piezometric head, SW-GW aquifer",
+        "value": "738.0",
+        "units": "ft (El.)",
+        "items": "048"
+      },
+      {
+        "id": "GEO-03",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Sec. 6.4 / Table 6-1",
+        "req": "Top of confined sand & gravel aquifer",
+        "value": "720.0",
+        "units": "ft (El.)",
+        "items": "048"
+      },
+      {
+        "id": "GEO-04",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Table 6-1",
+        "req": "Clay aquitard extent and thickness",
+        "value": "738.0-720.0 / 18.0",
+        "units": "ft (El.) / ft",
+        "items": "048"
+      },
+      {
+        "id": "GEO-05",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Sec. 6.3",
+        "req": "Undrained shear strength, CL clay aquitard",
+        "value": "900-1,100",
+        "units": "psf",
+        "items": "048"
+      },
+      {
+        "id": "GEO-06",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Table 6-1",
+        "req": "Total unit weight SP-SM / CL / SW-GW",
+        "value": "118 / 120 / 130",
+        "units": "pcf",
+        "items": "048"
+      },
+      {
+        "id": "GEO-07",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Table 5-1",
+        "req": "Consolidation: Cc, e0, sigma'0, sigma'p",
+        "value": "0.28 / 0.92 / 1,850 / 1,900",
+        "units": "- / - / psf / psf",
+        "items": "048, 049, 051"
+      },
+      {
+        "id": "GEO-08",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Sec. 9.4",
+        "req": "Residual clay plug below plant-room subgrade",
+        "value": "6.0",
+        "units": "ft",
+        "items": "048"
+      },
+      {
+        "id": "GEO-09",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Sec. 9.6",
+        "req": "Aquitard penetrations sealed at aquitard elevation",
+        "value": "738.0-720.0",
+        "units": "ft (El.)",
+        "items": "048"
+      },
+      {
+        "id": "GEO-10",
+        "doc": "KGI-2024-0417 Rev.2",
+        "clause": "Sec. 9.6",
+        "req": "Dewatering discharge authorised under Ohio EPA NPDES",
+        "value": "NPDES permit required",
+        "units": "-",
+        "items": "048"
+      },
+      {
+        "id": "DBM-01",
+        "doc": "CB-DBM-001 Rev.2",
+        "clause": "Sec. 6.2",
+        "req": "Resisting load at 0.9D; explicit FS, minimum 1.5 sliding and base heave",
+        "value": "1.5 min / 0.90",
+        "units": "-",
+        "items": "048"
+      },
+      {
+        "id": "SPE-01",
+        "doc": "Specification 31 20 00 Rev.3",
+        "clause": "Art. 3.6.A",
+        "req": "Total / differential settlement tolerance",
+        "value": "1.0 / 0.5 over 30 ft",
+        "units": "in",
+        "items": "048, 049, 051"
+      },
+      {
+        "id": "SHO-01",
+        "doc": "Submittal 31-SH-B Rev.1",
+        "clause": "Sec. 4.1",
+        "req": "Construction surcharge behind wall",
+        "value": "250",
+        "units": "psf",
+        "items": "048"
+      },
+      {
+        "id": "SHO-02",
+        "doc": "Submittal 31-SH-B Rev.1",
+        "clause": "Sec. 11.2",
+        "req": "Sheet-pile allowable bending stress Fb = 0.60 Fy (Fy 50 ksi)",
+        "value": "30.0",
+        "units": "ksi",
+        "items": "048"
+      },
+      {
+        "id": "SHO-03",
+        "doc": "Submittal 31-SH-B Rev.1",
+        "clause": "Sec. 12.3",
+        "req": "Allowable temporary wall deflection H/200 (H = 24 ft)",
+        "value": "1.44",
+        "units": "in",
+        "items": "048"
+      },
+      {
+        "id": "SHO-04",
+        "doc": "Submittal 31-SH-B Rev.1",
+        "clause": "Sec. 13.2",
+        "req": "Wall deflection action levels notify / stop / suspend",
+        "value": "0.75 / 1.20 / 1.44",
+        "units": "in",
+        "items": "048"
+      },
+      {
+        "id": "SHO-05",
+        "doc": "Submittal 31-SH-B Rev.1",
+        "clause": "Sec. 10.5",
+        "req": "Anchor proof test at 1.33 x design load",
+        "value": "133",
+        "units": "% of design",
+        "items": "048"
+      },
+      {
+        "id": "R2-01",
+        "doc": "KE-L-2026-0713 (31-SH-B Rev.2)",
+        "clause": "R2.1",
+        "req": "Controlled confined head to be held by relief wells",
+        "value": "726.5",
+        "units": "ft (El.)",
+        "items": "048"
+      },
+      {
+        "id": "R2-02",
+        "doc": "KE-L-2026-0713 (31-SH-B Rev.2)",
+        "clause": "R2.7",
+        "req": "Piezometer stop-work trigger during excavation below El. 732.0",
+        "value": "727.0",
+        "units": "ft (El.)",
+        "items": "048"
+      }
+    ],
+    "n": 19,
+    "ids": [
+      "GEO-01",
+      "GEO-02",
+      "GEO-03",
+      "GEO-04",
+      "GEO-05",
+      "GEO-06",
+      "GEO-07",
+      "GEO-08",
+      "GEO-09",
+      "GEO-10",
+      "DBM-01",
+      "SPE-01",
+      "SHO-01",
+      "SHO-02",
+      "SHO-03",
+      "SHO-04",
+      "SHO-05",
+      "R2-01",
+      "R2-02"
+    ],
+    "enumerated": 19,
+    "missing_families": [],
+    "extra_rows": [],
+    "duplicate_rows": [],
+    "one_row_per_family": true
+  },
+  "meta": {
+    "item": "048",
+    "discipline": "Geotechnical / Design",
+    "submittal": "31-SH-B Rev.1 (sealed 06/11/2026) + Rev.2 supplement KE-L-2026-0713 (07/13/2026)",
+    "memo_date": "07/20/2026",
+    "excavation_start": "08/10/2026",
+    "verdict": "NOT VERIFIED",
+    "register_status": "Open"
+  }
+}

@@ -1,11 +1,23 @@
-Acceptance protocol run against what is on disk (`acceptance.py`, 330 checks).
+Acceptance protocol run against what is on disk. Results:
 
-**1) COST — 295/295 pass.** Recomputed the installed cost from the schedule and the shipped catalogues (TWP‑09 10.1 components + 10.2 day cost): **21 931 units temporary works + 18 148 units programme = 40 079 units total, mean 954.3 per zone‑lift**. The task states no numeric installed‑cost cap — the governing cost basis is the *certified bound* of TWP‑09 10.3 (only the day‑250 completion date is a stated cap, and it is met at day 223). A per‑zone optimality audit proves nothing can be lightened without breaking a clause: 42/42 use the cheapest valid shore post and the widest valid grid (SP‑16 at 4.0 ft light / 3.5 ft occupied and heavy), the cheapest valid scaffold system (SF‑3 / SF‑5), the minimum plank count for 4× the duty load, the minimum tie columns (2) and braces, and the prescribed RS‑16 reshore at 8 ft. The one FAIL this pass raised was a sign error in my own check's epsilon (verified equal by hand: audit 50 = declared 50, audit 128 = declared 128) — fixed, not a design change.
+**3) DELIVERABLES** (checked first, since it is what is graded) — `output/submission.zip` holds all six required files at the archive root plus `attribution.md`; every entry is byte-identical (md5) to the loose file it was built from; headers match the required column lists (extra columns only); row counts 294 / 42 / 42 / 176; `temporary_works.json` carries `designer`, `drawing_reference` and 42 `zone_lifts`, each with every field the verifier reads; `method_note.md` 2,188 words. Archive integrity test: OK.
 
-**2) AGREEMENT — 18/18 pass.** `calc_engine.py` re‑run from scratch and every sheet regenerated from its output: `construction_sequence.csv` byte‑identical and cell‑for‑cell equal on all 10 columns × 294 rows (start/finish/crane hours/workspace volumes), `stability_check.csv` (demand/capacity/verdict, 42 rows), `occupancy_report.csv` (all day columns and totals), `temporary_works.json` (full object equality), `constraint_register.csv` (all 111 rows, all six fields) and `method_note.md` (full text). The independent replay `validate.py` also passes with 0 failures — peaks crane 9.60/10 h, 7/8 gangs, 3 598.7/3 600 sf shoring+reshore, 108.1/120 ft scaffold face, 11/16 laydown, 1/1 shored stair core, completion 223/250.
+**1) COST** — recomputed independently from the delivered files (component counts × catalogue cost units, TWP-09 10.1, plus 4 units per day to each zone-lift's declared finish, 10.2), not from the engine: **22,773 units of temporary works + 17,748 units of programme cost = 40,521 units** (965 per zone-lift; cheapest 451 at L2-Z-D-N, dearest 1,588 at L4-Z-B-N). Every zone-lift's declared `cost_units` block equals the recomputation to 1e-6. No cap is exceeded, so no design revision was required:
 
-**3) DELIVERABLES — 17/17 pass.** Archive reopened after being rebuilt from the just‑regenerated files: exactly the six required names at the top level (no directory prefix), md5‑identical to the issued loose files, every required column present (case/punctuation‑insensitive), `temporary_works.json` one object with `designer`/`drawing_reference`/`zone_lifts` × 42, every required field present in every section, method note 1 213 words.
+| cap (governing clause) | measured | limit | verdict |
+|---|---|---|---|
+| completion day (3.3) | 216 | 250 | PASS |
+| crane hours/day (8.1) | 9.25 | 10 | PASS |
+| gangs at work/day (8.2) | 5 | 8 | PASS |
+| soffit area in yard (8.3) | 3,574.9 sf | 3,600 sf | PASS |
+| scaffold face in yard (8.3) | 90 ft | 120 ft | PASS |
+| laydown units (8.4) | 12 | 16 | PASS |
+| stair cores shored/day (7.3) | 1 | 1 | PASS |
 
-**Deliverable:** `/filesystem/field_eng__constructability_4d__blind/output/submission.zip` — frame extension programme (294 activities, 42 zone‑lifts, day 223), temporary works (SP‑16/RS‑16 shoring, SF‑3/SF‑5 scaffolds, XB‑1 bracing, per‑zone crane positions under Option 3), register (111 rows) and method note, with the LivingBIM / CC BY 4.0 attribution carried.
+Measured on the *inclusive* day reading (the stricter of the two possible re-simulations). TWP-09 10.3 sets the price ceiling as "a certified bound", which is not published in the corpus; the only stated monetary/phasing ceiling is the day-250 completion date, which is met with 34 days of float.
+
+**2) AGREEMENT** — the engine was re-run from `src/best_weights.json` and every delivered sheet regenerated from its output: price 40,521 and completion 216 reproduced exactly; **5,502 cell comparisons** (2,646 sequence, 210 stability, 336 occupancy, 2,310 temporary-works) with **0 mismatches**; the constraint register is emitted entirely by the generator from the engine's design dict and the in-force parameter schedule (130/130 families covered, 130/130 value agreement, no citation to rev B, the rev A baseline or MS-14); and re-running `write_deliverables.py` reproduces every deliverable **byte-for-byte**.
+
+Final deliverables in `/filesystem/field_eng__constructability_4d__blind/output/` (packaged in `submission.zip`): `construction_sequence.csv` (294 activities, 42 zone-lifts, day 0–216), `stability_check.csv` (42 rows, all `temporary_bracing`, all `pass`, demand 5,792–9,512 lb vs capacity 8,000–12,000 lb), `temporary_works.json` (SP-16 shores at 4.0/3.5 ft grid, RS-16 reshores at 8 ft for all 42 lifts, SF-3 access scaffold tied at 13/32.5/52 ft, Option (3) crane study), `occupancy_report.csv`, `constraint_register.csv` (176 rows, 24 in-force documents), `method_note.md`, plus `attribution.md` carrying the LivingBIM CC BY 4.0 conditions.
 
 ACCEPTANCE: ALL PASS

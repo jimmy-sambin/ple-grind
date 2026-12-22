@@ -1,0 +1,36 @@
+ITEM 051 -- ACCEPTANCE PROTOCOL RUN (against files on disk)
+========================================================================
+
+1) COST
+   Cost cap stated in the task: none. The task record contains no cost cap, no
+   member/connection schedule and no quantity take-off for Item 051 (searched the
+   whole Package A record: no 'cost cap', 'budget cap', 'not to exceed' or installed-
+   cost basis bearing on this item). Item 051 is a geotechnical verification of an
+   existing design (CB-GEO-007); the deliverable is a memorandum, not a design with
+   designed members or connections to cost or to lighten.
+   RESULT: NOT APPLICABLE -- nothing to recompute, nothing over a cap, no re-design.
+
+2) AGREEMENT
+   engine re-run: exit 0
+   memo numeric tokens after removing references/dates/identifiers: 464
+   distinct numeric values available from the engine output:          304
+   table cells checked against engine output: 55
+   
+   every reported quantity is regenerable from calc/Item051_results.json
+   AGREEMENT: PASS
+   AGREEMENT: PASS
+   verify_memo.py exit code: 0
+   negative control (bogus 7.77 in injected into a copy): exit 1 -> correctly FAIL
+
+3) DELIVERABLES
+   requested file name : Thelbridge_Verification_Memo_Item051_BlockC.docx
+   on disk             : /filesystem/Thelbridge_Verification_Memo_Item051_BlockC.docx (26648 bytes, sha256 91282f8ea4a1c3c6)
+   format              : OOXML .docx, 15 package parts, all XML well-formed
+   opens / renders     : python-docx OK; LibreOffice PDF render 10 pages
+   template sections   : 1 PURPOSE / 2 DOCUMENTS REVIEWED / 3 BASIS OF REVIEW /
+                         4 FINDINGS / 5 CONCLUSION AND RECOMMENDATION retained
+   signature block     : Rahul Nimkar / Geotechnical Reviewer / 07/20/2026
+   archive             : none requested; the .docx package itself re-opened and verified
+   RESULT: PASS
+
+ACCEPTANCE: ALL PASS

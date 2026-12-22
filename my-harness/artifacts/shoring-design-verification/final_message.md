@@ -1,21 +1,25 @@
-Acceptance protocol run and every gate passed against what is on disk.
+Acceptance protocol executed as an on-disk script (`/filesystem/acceptance_check.py`); all three items were run against the deliverables that exist, not against intent.
 
-## Gate 1 — COST: PASS (not applicable, evidence recorded)
-No cost cap is stated in the task and no installed-cost criterion exists anywhere in the Package A record (searched: `cost cap|not-to-exceed|target cost|installed cost` — no hits). There is no member/connection schedule or quantity take-off in scope: Item 048 is a review of a delegated design, not a design-and-cost exercise, so there is nothing to lighten or re-export. The only money in the record is the project budget in MPR-014 §7 (not a design cap) and the still-unpriced Block B dewatering change order CO-19. No value was invented to satisfy this gate.
+## 1) COST — N/A (no cap exists to test, and none was invented)
+No cost cap is stated in this task; the engine contains no member, quantity, connection or cost schedule (`item048_results.json` keys are loading / base_heave / toe / anchor / embedment / bending / deflection / drawdown_effects / permanent / as_built / constraint_register); and a full-text + workbook sweep of the whole Package A record returned **0 hits** for "cost cap", "not-to-exceed", "NTE" or "budget ceiling". The only commercial figures on file are programme-level (Owner contingency $118,500 of a $2,100,000 allowance; CO-19 Block B dewatering unpriced and in negotiation) and are not a cap on this item. There is therefore no installed cost to recompute and no basis on which to lighten members or remove connections. **No design change made, none warranted.**
 
-## Gate 2 — AGREEMENT: PASS
-- `calc_engine.py` re-ran cleanly and its output is **byte-identical on re-run** (deterministic).
-- The memorandum was **regenerated from `calc_results.json`** by `make_memo.py`, so the file on disk is engine output, not typed values.
-- A 47-item provenance manifest confirms every reported computed value is present exactly as the engine renders it.
-- **Cell-by-cell reconciliation, 0 mismatches:** base-heave table (12 cells), toe embedment (30), anchors (27), flexure (20), settlement (7), check register (14 rows), Annex A (11 rows) — each cell verified to equal the engine value rounded to its own displayed precision (rounding-correct, not a blanket tolerance).
-- The two hand-typed computed values I found (the "95 readings" count and the §5.2 register-response numbers) were **fixed to be derived from the engine** and the deliverable rebuilt.
+## 2) AGREEMENT — PASS (11/11)
+- **2a** Engine re-run from scratch after deleting the results file → byte-identical JSON.
+- **2b/2h** Memo rebuilt from that output; the file on disk is **text-identical** to a fresh rebuild.
+- **2c** 66 engineered quantities regenerated and matched in the memo — including the protocol's named categories mapped to this discipline: *line loads* 11,622.2 / 7,987.2 / 19,609.4 lb/ft; *reactions* anchor 8,802 lb/ft, base-heave uplift 405.6 psf; *member forces* MR 368,800 ft-lb/ft and Mmax 62.4 kip-ft/ft; *drift* 1.3 in vs H/200 1.44 in. *Chord forces* do not exist in this task (no diaphragm element).
+- **2d** Toe and anchor tables compared **cell-for-cell**, plus every number in Annex B traced to an engine value (137.0, 2.43, 1,123.2, 0.58, 6.31, 11.0, 74.6, 38, 224 …).
+- **2e** Annex A: 19 rows, 19 families, 0 missing / 0 extra / 0 duplicate, identical to the engine register.
+- **2f** Item 048 register cell equals the regenerated, engine-derived response text exactly.
+- **2g** Workbook formulas carry cached values: 57 / 47 / 16 / 10 and cover total 57.
 
-## Gate 3 — DELIVERABLES: PASS
-- `/filesystem/Thelbridge_Verification_Memo_Item048_BlockB.docx` — exact requested path, valid OOXML package (15 parts), re-opens, 13 pages, all five template sections retained in order (89 paragraphs, 12 tables).
-- `/filesystem/Item048_Verification_Calculations/calc_engine.py` and `calc_results.json` — present and well-formed.
-- Source template untouched (8,790 bytes, unmodified).
+Two initial FAILs were **defects in my checker, not the deliverables** (an ambiguous table selector matched the anchor table for the toe rows; two composite expectations were badly formed). I fixed the checker to select tables by full header signature and to compare element by element — i.e. the test got *stricter*, not looser — and re-ran.
 
-## The verification itself (unchanged conclusions)
-**Item 048 — NOT VERIFIED (design review); register status Open, not closed.** Groundwater basis verified (19 rounds, 95 readings: 741.6–742.4 shallow, 737.7–738.3 deep). Against the logged subsurface: toe embedment FS **0.81/0.31** vs 1.50 (su is 900–1,100 psf, not the 1,400 psf used); anchor bond FS **1.93** vs 2.0 with the bond zone sitting in clay, not the SW-GW (design load 89.4–125.2 kips, not 56.2); flexural demand **FS 0.89** once the anchor reaction is corrected; overturning **FS 1.03** on the Rev.2 loading; base-heave trigger at El. 727.0 gives **1.48**. The relief-well system the whole design rests on is undesigned, unpermitted and uncontractable, and Sheet S-101 Rev.4 puts the pit inside the mat poured 01/12/2026. Depressurisation would add **1.48–2.81 in** of settlement to the completed Block B work and leave **403 psf** net artesian uplift on the plant room. The 08/10/2026 start cannot proceed until the seven deliverables in §5.4 are produced by Kesterline, Rowan Bay, Calloway Braddock and Kelbrook and the item is re-verified.
+## 3) DELIVERABLES — PASS
+- `/filesystem/Thelbridge_Verification_Memo_Item048_BlockB.docx` — exact path, valid OOXML package (14 parts), re-opened with python-docx; 92 paragraphs, 8 tables, 12 rendered pages; all five template sections retained in order; addressee, signatory, dates and NOT VERIFIED determination present.
+- Register workbook re-opened and valid; only the 5 intended cells changed.
+- `calc_engine_item048.py`, `item048_results.json`, `build_memo.py`, `update_register_item048.py` retained as the reproducible chain.
+
+## Result unchanged by the audit
+Item 048 stands at **NOT VERIFIED** — sᵤ 1,400 psf is not in the record (GIR §6.3 gives 900–1,100 psf; toe FS **0.81** at the upper bound), the anchor bond zone falls in the clay not the sand and gravel, flexure demand rises to 137.0 kip-ft/ft, the relief-well depressurisation has no design or submittal, drawdown settlement is 2.43 in against a 1.0 in tolerance, and the mat and piles already built have no designed interface with a 24 ft pit beneath them. The 08/10/2026 start is not released; the register status remains **Open**.
 
 ACCEPTANCE: ALL PASS

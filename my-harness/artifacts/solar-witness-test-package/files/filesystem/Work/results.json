@@ -1,0 +1,1161 @@
+{
+ "meta": {
+  "title": "Municipal Witness-Test Package",
+  "batch": "Municipal (school-district / municipal) array batch 2025-06",
+  "as_of": "2025-07-14",
+  "anchor_basis": "backlog review anchor date (DIR-2025-0627; RA-2025-07-01 \u00a72)",
+  "cel_current": {
+   "edition": "CEL-2025-Q2",
+   "file": "Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx",
+   "published": "",
+   "effective": "04/30/2025",
+   "supersedes": "CEL-2024-Q4 (10/31/2024)",
+   "next_edition": "CEL-2025-Q3 (planned 07/31/2025)"
+  },
+  "cel_superseded": {
+   "edition": "CEL-2024-Q4",
+   "file": "Standards/Superseded/CEL-2024-Q4_Certified_Equipment_List.xlsx",
+   "superseded_on": "04/30/2025 by CEL-2025-Q2"
+  },
+  "checklists_considered": 6,
+  "in_scope": 5,
+  "not_carried": 2,
+  "carried": 3,
+  "soc_release": 2,
+  "generated": "2026-12-21T21:00:35",
+  "engine": "Work/calc_engine.py"
+ },
+ "sites": [
+  {
+   "site": "Cravenwood High School Array",
+   "customer": "Cravenwood Community School District",
+   "checklist_file": "Commissioning/Municipal/Checklist_Cravenwood_High.pdf",
+   "checklist_doc_no": "COMM-CK-CRV-HS-01",
+   "checklist_date": "06/18/2025",
+   "application": "PXA-2024-0779",
+   "feeder": "ALN-137",
+   "nameplate_kw": 860,
+   "installed_model_token": "SM-215K-3P",
+   "installed_manufacturer": "Solmery Power",
+   "model_token_pages": [
+    1,
+    1
+   ],
+   "all_model_tokens_seen": {
+    "SM-215K-3P": [
+     1,
+     1
+    ]
+   },
+   "cel_current_hits": [
+    {
+     "tab": "Inverters",
+     "row_ref": "Inverters!A6:F6",
+     "excel_row": 6,
+     "manufacturer": "Solmery Power",
+     "model": "SM-215K-3P",
+     "rated_kw": 215,
+     "basis": "UL 1741-SB",
+     "effective": "11/18/2024",
+     "notes": "Carried from CEL-2024-Q4 (Q4 addendum listing)."
+    }
+   ],
+   "cel_superseded_hits": [
+    {
+     "tab": "Inverters",
+     "row_ref": "Inverters!A6:F6",
+     "excel_row": 6,
+     "manufacturer": "Solmery Power",
+     "model": "SM-215K-3P",
+     "rated_kw": 215,
+     "basis": "UL 1741-SB",
+     "effective": "11/18/2024",
+     "notes": "Q4 addendum listing; certification finalized post-publication."
+    }
+   ],
+   "cel_carried_current_edition": true,
+   "cel_status": "carried on CEL-2025-Q2",
+   "telemetry_open_pages": [
+    2,
+    3
+   ],
+   "telemetry_live_pages": [],
+   "telemetry_live_TCS02_s5": false,
+   "record_values": {
+    "ov_uv": null,
+    "of_uf": null,
+    "anti_islanding_trip_s": "1.7",
+    "anti_islanding_trip_within_s": null,
+    "scada_ticket": null,
+    "live_since": null,
+    "ride_through": null,
+    "firmware": null
+   },
+   "evidence": {
+    "telemetry": "5.1 Utility-owned RTU installed and cabinet keyed to Alleniom standard Pending RTU delivery scheduled per DER",
+    "witness_mark": "Witness test: waiver eligible [X] Marked Copy-forward \u2014",
+    "cel_claim": "UL 1741-SB \u00b7 listed on CEL-2025-Q2 (published 04/30/2025)"
+   },
+   "waiver_eligibility": "eligible (CEL carriage confirmed; disposition reserved to Standards Engineering)",
+   "in_batch_scope": true,
+   "scope_basis": "checklist on file for the 06/2025 municipal batch; no withdrawal, cancellation or PTO on the record as of 2025-07-14"
+  },
+  {
+   "site": "Darnwick Elementary School Array",
+   "customer": "Darnwick Community School District",
+   "checklist_file": "Commissioning/Municipal/Checklist_Darnwick_Elementary.pdf",
+   "checklist_doc_no": "COMM-CHK-DARN-ELEM",
+   "checklist_date": "06/15/2025",
+   "application": null,
+   "feeder": null,
+   "nameplate_kw": 640,
+   "installed_model_token": "PV-750",
+   "installed_manufacturer": "Arvexa",
+   "model_token_pages": [
+    1,
+    1,
+    1
+   ],
+   "all_model_tokens_seen": {
+    "PV-750": [
+     1,
+     1,
+     1
+    ]
+   },
+   "cel_current_hits": [],
+   "cel_superseded_hits": [],
+   "cel_carried_current_edition": false,
+   "cel_status": "not carried on CEL-2025-Q2 and not on superseded CEL-2024-Q4",
+   "telemetry_open_pages": [
+    2,
+    3
+   ],
+   "telemetry_live_pages": [],
+   "telemetry_live_TCS02_s5": false,
+   "record_values": {
+    "ov_uv": null,
+    "of_uf": null,
+    "anti_islanding_trip_s": null,
+    "anti_islanding_trip_within_s": null,
+    "scada_ticket": null,
+    "live_since": null,
+    "ride_through": null,
+    "firmware": null
+   },
+   "evidence": {
+    "telemetry": "5.1 Utility-owned RTU installation Pending RTU allocation not yet scheduled 5.2",
+    "witness_mark": "Witness test: waiver eligible Witness test scheduled Witness test completed",
+    "cel_claim": null
+   },
+   "waiver_eligibility": "NOT eligible \u2014 on-site witness test required before PTO",
+   "in_batch_scope": true,
+   "scope_basis": "checklist on file for the 06/2025 municipal batch; no withdrawal, cancellation or PTO on the record as of 2025-07-14"
+  },
+  {
+   "site": "Holcott Public Library Array",
+   "customer": "Town of Holcott",
+   "checklist_file": "Commissioning/Municipal/Checklist_Holcott_Library.pdf",
+   "checklist_doc_no": "CX-HOL-LIB-01",
+   "checklist_date": "06/17/2025",
+   "application": null,
+   "feeder": null,
+   "nameplate_kw": 510,
+   "installed_model_token": "SV-720",
+   "installed_manufacturer": "Selvix",
+   "model_token_pages": [
+    1,
+    1
+   ],
+   "all_model_tokens_seen": {
+    "SV-720": [
+     1,
+     1
+    ]
+   },
+   "cel_current_hits": [],
+   "cel_superseded_hits": [
+    {
+     "tab": "Inverters",
+     "row_ref": "Inverters!A29:F29",
+     "excel_row": 29,
+     "manufacturer": "Selvix SV-720",
+     "model": "SV-720",
+     "rated_kw": 720,
+     "basis": "UL 1741-SB",
+     "effective": "10/31/2024",
+     "notes": "Initial listing this edition; central inverter, \u2265500 kW class."
+    }
+   ],
+   "cel_carried_current_edition": false,
+   "cel_status": "only on superseded CEL-2024-Q4 (not carried forward)",
+   "telemetry_open_pages": [
+    2,
+    3
+   ],
+   "telemetry_live_pages": [],
+   "telemetry_live_TCS02_s5": false,
+   "record_values": {
+    "ov_uv": null,
+    "of_uf": null,
+    "anti_islanding_trip_s": null,
+    "anti_islanding_trip_within_s": "2.0",
+    "scada_ticket": null,
+    "live_since": null,
+    "ride_through": [
+     "II",
+     null
+    ],
+    "firmware": null
+   },
+   "evidence": {
+    "telemetry": "E-1 Utility-owned RTU installed and enclosure sealed [ ] Pass [ ] Fail [X] Pending E-2",
+    "witness_mark": "Witness test disposition (Alleniom Standards Engineering to confirm): [X] Witness test: waiver eligible [ ] Witness test: required \u2014 schedule with Standards Engineering",
+    "cel_claim": "\u00b9 Reference: Selvix SV-720 listed in CEL-2024-Q4 (published 10/31/2024)."
+   },
+   "waiver_eligibility": "NOT eligible \u2014 on-site witness test required before PTO",
+   "in_batch_scope": true,
+   "scope_basis": "checklist on file for the 06/2025 municipal batch; no withdrawal, cancellation or PTO on the record as of 2025-07-14"
+  },
+  {
+   "site": "Lockmere Middle School Array",
+   "customer": "Lockmere Community School District",
+   "checklist_file": "Commissioning/Municipal/Checklist_Lockmere_Middle.pdf",
+   "checklist_doc_no": "COMM-LKM-MS-2025-06",
+   "checklist_date": "06/18/2025",
+   "application": "PXA-2024-0793",
+   "feeder": "ALN-152",
+   "nameplate_kw": 720,
+   "installed_model_token": "TE-180K",
+   "installed_manufacturer": "Torvane Electric",
+   "model_token_pages": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    3
+   ],
+   "all_model_tokens_seen": {
+    "TE-180K": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     3
+    ]
+   },
+   "cel_current_hits": [
+    {
+     "tab": "Inverters",
+     "row_ref": "Inverters!A14:F14",
+     "excel_row": 14,
+     "manufacturer": "Torvane Electric",
+     "model": "TE-180K",
+     "rated_kw": 180,
+     "basis": "UL 1741-SB",
+     "effective": "12/09/2024",
+     "notes": "Carried from CEL-2024-Q4 (Q4 addendum listing)."
+    }
+   ],
+   "cel_superseded_hits": [
+    {
+     "tab": "Inverters",
+     "row_ref": "Inverters!A12:F12",
+     "excel_row": 12,
+     "manufacturer": "Torvane Electric",
+     "model": "TE-180K",
+     "rated_kw": 180,
+     "basis": "UL 1741-SB",
+     "effective": "12/09/2024",
+     "notes": "Q4 addendum listing."
+    }
+   ],
+   "cel_carried_current_edition": true,
+   "cel_status": "carried on CEL-2025-Q2",
+   "telemetry_open_pages": [
+    3
+   ],
+   "telemetry_live_pages": [
+    3
+   ],
+   "telemetry_live_TCS02_s5": true,
+   "record_values": {
+    "ov_uv": [
+     [
+      "27",
+      "0.88",
+      "2.0"
+     ],
+     [
+      "59",
+      "1.10",
+      "1.0"
+     ],
+     [
+      "59",
+      "1.20",
+      "0.16"
+     ]
+    ],
+    "of_uf": [
+     [
+      "81U",
+      "58.5",
+      "2.0"
+     ],
+     [
+      "81O",
+      "61.2",
+      "2.0"
+     ]
+    ],
+    "anti_islanding_trip_s": "2.0",
+    "anti_islanding_trip_within_s": null,
+    "scada_ticket": "TKT-25-04188",
+    "live_since": [
+     "06/17/2025",
+     "15:20"
+    ],
+    "ride_through": [
+     "II",
+     "III"
+    ],
+    "firmware": "Torvane FW 4.11.02"
+   },
+   "evidence": {
+    "telemetry": "Telemetry & Communications Provisioning Item Result Notes Utility-owned RTU installed (TCS-02 \u00a75) Pass",
+    "witness_mark": "Witness test: waiver eligible I (checkbox marked \u2014 copy-forward from application) Witness test: witness attendance",
+    "cel_claim": "Certified Equipment List edition"
+   },
+   "waiver_eligibility": "eligible (CEL carriage confirmed; disposition reserved to Standards Engineering)",
+   "in_batch_scope": true,
+   "scope_basis": "checklist on file for the 06/2025 municipal batch; no withdrawal, cancellation or PTO on the record as of 2025-07-14"
+  },
+  {
+   "site": "Marden Falls Water Reclamation Facility Array",
+   "customer": "City of Marden Falls",
+   "checklist_file": "Commissioning/Municipal/Checklist_Marden_Falls_WRF.pdf",
+   "checklist_doc_no": "DER-CX-2025-0624-MFWRF",
+   "checklist_date": "06/24/2025",
+   "application": null,
+   "feeder": null,
+   "nameplate_kw": 980,
+   "installed_model_token": "SM-245K-3P",
+   "installed_manufacturer": "Solmery Power",
+   "model_token_pages": [
+    1,
+    1,
+    1,
+    2
+   ],
+   "all_model_tokens_seen": {
+    "SM-245K-3P": [
+     1,
+     1,
+     1,
+     2
+    ]
+   },
+   "cel_current_hits": [
+    {
+     "tab": "Inverters",
+     "row_ref": "Inverters!A7:F7",
+     "excel_row": 7,
+     "manufacturer": "Solmery Power",
+     "model": "SM-245K-3P",
+     "rated_kw": 245,
+     "basis": "UL 1741-SB",
+     "effective": "01/27/2025",
+     "notes": "Carried from CEL-2024-Q4 (Q4 addendum listing)."
+    }
+   ],
+   "cel_superseded_hits": [
+    {
+     "tab": "Inverters",
+     "row_ref": "Inverters!A7:F7",
+     "excel_row": 7,
+     "manufacturer": "Solmery Power",
+     "model": "SM-245K-3P",
+     "rated_kw": 245,
+     "basis": "UL 1741-SB",
+     "effective": "01/27/2025",
+     "notes": "Q4 addendum listing; certification finalized during edition period."
+    }
+   ],
+   "cel_carried_current_edition": true,
+   "cel_status": "carried on CEL-2025-Q2",
+   "telemetry_open_pages": [
+    2
+   ],
+   "telemetry_live_pages": [
+    1
+   ],
+   "telemetry_live_TCS02_s5": true,
+   "record_values": {
+    "ov_uv": null,
+    "of_uf": null,
+    "anti_islanding_trip_s": null,
+    "anti_islanding_trip_within_s": null,
+    "scada_ticket": null,
+    "live_since": null,
+    "ride_through": [
+     "II",
+     null
+    ],
+    "firmware": null
+   },
+   "evidence": {
+    "telemetry": "Telemetry provisioning (RTU + SCADA) Pass",
+    "witness_mark": "Witness test: waiver eligible I Marked Waiver eligible \u2014 inverter model listed on current CEL",
+    "cel_claim": "Certified Equipment List 2025-Q2"
+   },
+   "waiver_eligibility": "eligible (CEL carriage confirmed; disposition reserved to Standards Engineering)",
+   "in_batch_scope": true,
+   "scope_basis": "checklist on file for the 06/2025 municipal batch; no withdrawal, cancellation or PTO on the record as of 2025-07-14"
+  },
+  {
+   "site": "Tresbay Community Center Array",
+   "customer": "Town of Tresbay",
+   "checklist_file": "Commissioning/Municipal/Checklist_Tresbay_Community_Center.pdf",
+   "checklist_doc_no": "COMM-2025-TRB-01",
+   "checklist_date": "06/18/2025",
+   "application": "PXA-2025-0061",
+   "feeder": "ALN-176",
+   "nameplate_kw": 560,
+   "installed_model_token": "VX-140C",
+   "installed_manufacturer": "Vexlar Energy",
+   "model_token_pages": [
+    1
+   ],
+   "all_model_tokens_seen": {
+    "VX-140C": [
+     1
+    ]
+   },
+   "cel_current_hits": [
+    {
+     "tab": "Inverters",
+     "row_ref": "Inverters!A18:F18",
+     "excel_row": 18,
+     "manufacturer": "Vexlar Energy",
+     "model": "VX-140C",
+     "rated_kw": 140,
+     "basis": "UL 1741-SB",
+     "effective": "09/16/2024",
+     "notes": "Carried from prior edition."
+    }
+   ],
+   "cel_superseded_hits": [
+    {
+     "tab": "Inverters",
+     "row_ref": "Inverters!A15:F15",
+     "excel_row": 15,
+     "manufacturer": "Vexlar Energy",
+     "model": "VX-140C",
+     "rated_kw": 140,
+     "basis": "UL 1741-SB",
+     "effective": "09/16/2024",
+     "notes": "\u2014"
+    }
+   ],
+   "cel_carried_current_edition": true,
+   "cel_status": "carried on CEL-2025-Q2",
+   "telemetry_open_pages": [
+    1,
+    2
+   ],
+   "telemetry_live_pages": [],
+   "telemetry_live_TCS02_s5": false,
+   "record_values": {
+    "ov_uv": null,
+    "of_uf": null,
+    "anti_islanding_trip_s": "1.7",
+    "anti_islanding_trip_within_s": null,
+    "scada_ticket": null,
+    "live_since": null,
+    "ride_through": null,
+    "firmware": null
+   },
+   "evidence": {
+    "telemetry": "Telemetry provisioning \u2014 utility-owned RTU comm test to SOC (TCS-02 \u00a75) Pending",
+    "witness_mark": "Witness test disposition [X] Waiver eligible",
+    "cel_claim": "e pre-mark: installed inverter model appears on the current Certified Equipment List"
+   },
+   "waiver_eligibility": "not determined \u2014 out of batch (withdrew 07/09/2025)",
+   "in_batch_scope": false,
+   "scope_basis": "OpenProject project 3 (der-backlog-review) work package 45 \u2014 'Tresbay Community Center withdrew its request on 07/09/2025 and is out of this batch.'"
+  }
+ ],
+ "scope_out": [
+  {
+   "site": "Tresbay Community Center Array",
+   "date": "07/09/2025",
+   "basis": "OpenProject project 3 (der-backlog-review) work package 45 \u2014 'Tresbay Community Center withdrew its request on 07/09/2025 and is out of this batch.'"
+  }
+ ],
+ "in_scope": [
+  "Cravenwood High School Array",
+  "Darnwick Elementary School Array",
+  "Holcott Public Library Array",
+  "Lockmere Middle School Array",
+  "Marden Falls Water Reclamation Facility Array"
+ ],
+ "not_carried": [
+  "Darnwick Elementary School Array",
+  "Holcott Public Library Array"
+ ],
+ "carried": [
+  "Cravenwood High School Array",
+  "Lockmere Middle School Array",
+  "Marden Falls Water Reclamation Facility Array"
+ ],
+ "soc_release": [
+  "Lockmere Middle School Array",
+  "Marden Falls Water Reclamation Facility Array"
+ ],
+ "soc_blocked": [
+  "Cravenwood High School Array",
+  "Darnwick Elementary School Array",
+  "Holcott Public Library Array"
+ ],
+ "register": [
+  {
+   "fam": "Procedure scope / DER class coverage",
+   "doc": "ENG-PRC-014 Rev 3 (Witness Test & Waiver Procedure)",
+   "clause": "\u00a72 Scope",
+   "req": "Procedure applies to DER Program facilities in the commercial small-scale and medium-scale classes; domestic rooftop and sub-500 kW Simplified Small-Systems facilities are out of scope.",
+   "val": "500 kW \u2013 1 MW (commercial small-scale); 1 MW \u2013 5 MW (medium-scale); < 500 kW excluded",
+   "units": "kW",
+   "items": "All five in-scope arrays (510\u2013980 kW); Tresbay 560 kW (out of batch by withdrawal)"
+  },
+  {
+   "fam": "Waiver eligibility \u2014 current CEL edition only",
+   "doc": "ENG-PRC-014 Rev 3",
+   "clause": "\u00a73 (rule); \u00a74.1",
+   "req": "A witness-test waiver applies ONLY to equipment listed on the CURRENT edition of the CEL at the waiver date; equipment not carried requires an on-site witness test before PTO.",
+   "val": "Current edition only; unlisted component \u21d2 ineligible",
+   "units": "\u2014",
+   "items": "5 in-scope arrays; 2 not carried (Darnwick Arvexa PV-750; Holcott Selvix SV-720)"
+  },
+  {
+   "fam": "Waiver date definition",
+   "doc": "ENG-PRC-014 Rev 3",
+   "clause": "\u00a73 corollary 1",
+   "req": "The waiver date is the date Standards Engineering signs the waiver disposition \u2014 not the application, ISA or construction-complete date.",
+   "val": "Determination/waiver date = date of Standards Engineering signature; disposition pending at 07/14/2025",
+   "units": "date",
+   "items": "All in-scope arrays"
+  },
+  {
+   "fam": "Every installed component must be listed",
+   "doc": "ENG-PRC-014 Rev 3",
+   "clause": "\u00a73 corollary 2",
+   "req": "Every protective device and every inverter (or power conversion system) installed must appear on the current edition; a facility with any single unlisted component is ineligible.",
+   "val": "6 inverter models tested (one per checklist); 2 unlisted",
+   "units": "count",
+   "items": "Cravenwood, Darnwick, Holcott, Lockmere, Marden Falls, (Tresbay)"
+  },
+  {
+   "fam": "Withdrawal of a listing at republication",
+   "doc": "ENG-PRC-014 Rev 3",
+   "clause": "\u00a73 corollary 3",
+   "req": "Withdrawal of a listing at republication is a substantive event; a model not carried forward confers no waiver eligibility once the successor edition takes effect.",
+   "val": "2 inverter models removed between CEL-2024-Q4 and CEL-2025-Q2",
+   "units": "count",
+   "items": "Holcott Public Library (Selvix SV-720)"
+  },
+  {
+   "fam": "Front-matter footnotes to a prior edition",
+   "doc": "ENG-PRC-014 Rev 3",
+   "clause": "\u00a73 corollary 4",
+   "req": "Front-matter footnotes, cross-references or historical annotations describing a prior edition's contents are informational only and do not extend eligibility.",
+   "val": "1 applicant footnote relied on (Holcott cover-sheet footnote \u00b9 citing CEL-2024-Q4)",
+   "units": "count",
+   "items": "Holcott Public Library"
+  },
+  {
+   "fam": "CEL edition in force; row reference recording",
+   "doc": "ENG-PRC-014 Rev 3",
+   "clause": "\u00a73 corollary 5; \u00a74.1",
+   "req": "The edition in force on the waiver date is the sole reference; the coordinator confirms the edition identifier and the 'supersedes' reference and records the CEL row reference on the checklist.",
+   "val": "CEL-2025-Q2 (effective 04/30/2025); row refs Inverters!A6:F6, A7:F7, A14:F14",
+   "units": "edition / row",
+   "items": "Cravenwood, Marden Falls, Lockmere (carried); Darnwick, Holcott (no row)"
+  },
+  {
+   "fam": "Witness-test content and standard",
+   "doc": "ENG-PRC-014 Rev 3 (with IEEE 1547.1 and DIS-01 Rev 4)",
+   "clause": "\u00a74.2",
+   "req": "Testing shall be performed per IEEE 1547.1 and shall include, at minimum, the protective-function trip tests, the anti-islanding test and the ride-through verifications.",
+   "val": "3 mandatory test groups (protective trip; anti-islanding; ride-through)",
+   "units": "groups",
+   "items": "Darnwick Elementary; Holcott Public Library"
+  },
+  {
+   "fam": "No post-PTO deferral / no conditional PTO",
+   "doc": "ENG-PRC-014 Rev 3",
+   "clause": "\u00a74.2",
+   "req": "On-site witness testing is not to be deferred to a post-PTO date under any circumstance and PTO is not to be issued conditionally against a future witness test.",
+   "val": "0 deferrals permitted; PTO withheld until test disposition signed",
+   "units": "count/rule",
+   "items": "Darnwick Elementary; Holcott Public Library"
+  },
+  {
+   "fam": "Commissioning record prerequisites",
+   "doc": "ENG-PRC-014 Rev 3",
+   "clause": "\u00a74.3 (a)\u2013(e)",
+   "req": "Single commissioning record per facility: completed checklist with CEL edition and row refs and the determination; signed waiver disposition or witness-engineer test record; manufacturer CoC/factory test report; scheduling correspondence. The record is a prerequisite to PTO.",
+   "val": "5 record elements; 2 signature gates (waiver disposition or witness-test disposition)",
+   "units": "elements",
+   "items": "All in-scope arrays"
+  },
+  {
+   "fam": "CEL edition identity and supersession",
+   "doc": "CEL-2025-Q2",
+   "clause": "Front Matter \u2014 document control",
+   "req": "Current edition identification, effective date, superseded edition and next scheduled edition.",
+   "val": "Published 04/30/2025; effective 04/30/2025; supersedes CEL-2024-Q4 (10/31/2024); next CEL-2025-Q3 (planned 07/31/2025)",
+   "units": "date",
+   "items": "All arrays"
+  },
+  {
+   "fam": "Inverter listings (UL 1741-SB)",
+   "doc": "CEL-2025-Q2",
+   "clause": "Inverters tab (body of the edition)",
+   "req": "Smart-inverter models with a valid UL 1741-SB certification of record as of the edition date; lookup is make + model in the body of the current edition.",
+   "val": "34 inverter models listed; listing basis UL 1741-SB",
+   "units": "count / listing basis",
+   "items": "Carried: Solmery SM-215K-3P (A6), Solmery SM-245K-3P (A7), Torvane TE-180K (A14)"
+  },
+  {
+   "fam": "Power Control System listings (UL 3141)",
+   "doc": "CEL-2025-Q2",
+   "clause": "Power Control Systems tab",
+   "req": "UL 3141-certified PCS assemblies eligible for the DIS-01 \u00a73.6 controlled-capacity recognition path.",
+   "val": "6 PCS models listed; listing basis UL 3141; 0 of them installed in this batch",
+   "units": "count",
+   "items": "None in this batch (no PCS installed)"
+  },
+  {
+   "fam": "Superseded editions not to be used",
+   "doc": "CEL-2025-Q2",
+   "clause": "Notes and Cross-References \u2014 'Superseded editions' / 'Listing removals'",
+   "req": "CEL-2024-Q4 is superseded by this edition and is not to be used for new commissioning determinations; delisted models are removed from the current tabs without further notation.",
+   "val": "1 superseded edition (CEL-2024-Q4, published 10/31/2024)",
+   "units": "edition",
+   "items": "Holcott Public Library (relied on CEL-2024-Q4)"
+  },
+  {
+   "fam": "Superseded-edition listing relied on",
+   "doc": "CEL-2024-Q4 (superseded)",
+   "clause": "Front Matter \u2014 'Superseded on'; Inverters row 29",
+   "req": "The superseded edition carries Selvix SV-720 but was superseded on 04/30/2025 by CEL-2025-Q2; it confers no eligibility on the current-edition date.",
+   "val": "1 relevant listing (Selvix SV-720, UL 1741-SB, effective 10/31/2024); superseded 04/30/2025",
+   "units": "count / date",
+   "items": "Holcott Public Library"
+  },
+  {
+   "fam": "Telemetry applicability threshold",
+   "doc": "TCS-02 Rev 1",
+   "clause": "\u00a72 Scope (with DIS-01 \u00a73)",
+   "req": "Applies to every in-scope DER whose nameplate capacity meets or exceeds the 500 kW program threshold.",
+   "val": "500 kW threshold",
+   "units": "kW",
+   "items": "All six checklists (510, 560, 640, 720, 860, 980 kW); the five in-scope arrays are all above the threshold"
+  },
+  {
+   "fam": "No PTO without live telemetry",
+   "doc": "TCS-02 Rev 1",
+   "clause": "\u00a75 Telemetry condition for PTO",
+   "req": "\u2265500 kW requires utility-owned RTU + SCADA telemetry; live telemetry means installed, end-to-end commissioned, communicating on an approved transport and presenting all required points valid at the SCADA operator display at the moment PTO issues. SOC Shift Supervisor confirms.",
+   "val": "3 live-telemetry conditions (a)\u2013(c); 0 interim provisions",
+   "units": "conditions",
+   "items": "Telemetry live: Lockmere, Marden Falls. Open: Cravenwood, Darnwick, Holcott, (Tresbay)"
+  },
+  {
+   "fam": "RTU end-to-end commissioning",
+   "doc": "TCS-02 Rev 1",
+   "clause": "\u00a73.6 (with \u00a73.1, \u00a73.2)",
+   "req": "Prior to acceptance the RTU shall be end-to-end point-to-point tested at the SCADA operator display; RTU is utility-owned and one of the three approved models (no substitution).",
+   "val": "3 approved RTU models (YOT-8963, YOT-8856, YOT-7963)",
+   "units": "models",
+   "items": "Marden Falls (verified end-to-end); Lockmere (verified with SOC 06/17/2025)"
+  },
+  {
+   "fam": "Telemetry data points and refresh",
+   "doc": "TCS-02 Rev 1",
+   "clause": "\u00a76.1\u2013\u00a76.2",
+   "req": "Required analog and status points; refresh cadence: analog \u2264 4 s, integrity poll \u2264 60 s, energy registers \u2264 5 min.",
+   "val": "4 s (analog); 60 s (integrity poll); 5 min (energy registers)",
+   "units": "s / min",
+   "items": "All in-scope arrays at PTO"
+  },
+  {
+   "fam": "DER classification thresholds",
+   "doc": "DIS-01 Rev 4",
+   "clause": "\u00a73 Table 3-1",
+   "req": "Class placement by aggregate nameplate at the PCC; program-scope threshold 500 kW; review path Category 2 for 500 kW \u2013 1 MW.",
+   "val": "< 500 kW; 500 kW \u2013 1 MW; 1 MW \u2013 5 MW; > 5 MW",
+   "units": "kW / MW",
+   "items": "All five in-scope arrays fall in Category 2"
+  },
+  {
+   "fam": "Category 2 protective equipment",
+   "doc": "DIS-01 Rev 4",
+   "clause": "\u00a75 Table 5-1 (Category 2)",
+   "req": "DER-side lockable visible-break disconnect; protective functions by certified inverter and/or dedicated relay; POI recloser not required for Category 2 export sites; bidirectional revenue meter; utility RTU and SCADA telemetry required.",
+   "val": "5 Category-2 equipment rows; POI recloser 'not required' at Category 2",
+   "units": "equipment items",
+   "items": "All in-scope arrays; conflict with DPS-07 \u00a74.2 noted for ERP-9 \u00a73"
+  },
+  {
+   "fam": "POI recloser requirement (conflicting standard)",
+   "doc": "DPS-07 Rev 2",
+   "clause": "\u00a74.2",
+   "req": "Every export-capable in-scope DER site shall be equipped with a utility-owned POI recloser \u2014 'no exceptions are specified'. Standards conflict with DIS-01 Table 5-1 routed via ERP-9 \u00a73, not resolved here.",
+   "val": "1 requirement; 0 exceptions stated",
+   "units": "count",
+   "items": "All in-scope export-capable arrays"
+  },
+  {
+   "fam": "Witnessed site-acceptance of POI recloser",
+   "doc": "DPS-07 Rev 2",
+   "clause": "\u00a76.2\u2013\u00a76.3",
+   "req": "Seven site-acceptance activities performed and witnessed by Alleniom Utilities before the site is placed in service; cutover only after written acceptance.",
+   "val": "7 witnessed activities",
+   "units": "count",
+   "items": "Sites with a POI recloser installed"
+  },
+  {
+   "fam": "Permission to operate instrument",
+   "doc": "Tariff \u00a712.6",
+   "clause": "\u00a712.6 (Interconnection Service Agreement)",
+   "req": "Interconnection requires an executed ISA and the Company's written Permission to Operate; neither is issued on a conditional basis.",
+   "val": "2 instruments (executed ISA + written PTO)",
+   "units": "count",
+   "items": "All in-scope arrays"
+  },
+  {
+   "fam": "Program tasking \u2014 CEL verification duty",
+   "doc": "RA-2025-07-01 (Regulatory Affairs tasking memo)",
+   "clause": "\u00a73.8 Witness-test dispositions",
+   "req": "Verify each inverter model against the applicable certified equipment list under the commissioning procedure in effect; waiver eligibility determined against the applicable CEL.",
+   "val": "Determination date 07/14/2025 (anchor date for the backlog review)",
+   "units": "date",
+   "items": "All five in-scope arrays"
+  },
+  {
+   "fam": "Tariff-defensibility of every disposition",
+   "doc": "DIR-2025-0627 (VP backlog-review directive)",
+   "clause": "Ground rules",
+   "req": "Every disposition must be tariff-defensible, citing the specific tariff section, standard or operating guideline; dispositions not supported on paper are not ready.",
+   "val": "Citation required for 100% of dispositions",
+   "units": "rule",
+   "items": "All determinations in this package"
+  },
+  {
+   "fam": "Program scope threshold (tariff)",
+   "doc": "APUC Tariff \u00a712 (Interconnection Provisions)",
+   "clause": "\u00a712.2 Scope of the DER Interconnection Program",
+   "req": "The Program applies at or above 500 kW; classes are commercial small-scale 500 kW - 1 MW and medium-scale 1 MW - 5 MW; sub-500 kW is processed under the Simplified Small-Systems Process.",
+   "val": ">= 500 kW; 500 kW - 1 MW; 1 MW - 5 MW; sub-500 kW excluded",
+   "units": "kW / MW",
+   "items": "Five in-scope arrays (510-980 kW)"
+  },
+  {
+   "fam": "Ride-through profile verified at the witness test",
+   "doc": "IEEE 1547-2018 / IEEE 1547.1 (incorporated by DIS-01 Rev 4 \u00a72 and invoked by ENG-PRC-014 \u00a74.2)",
+   "clause": "DIS-01 Rev 4 \u00a75 Table 5-1 (Category 2, IEEE 1547-2018 clause 4); ENG-PRC-014 \u00a74.2",
+   "req": "Protective and ride-through functions are provided by the certified inverter and/or a dedicated relay per the approved settings sheet; the witness test verifies ride-through against the settings sheet profile.",
+   "val": "IEEE 1547-2018 Category II / Region III where recorded on the settings sheet",
+   "units": "category / region",
+   "items": "Darnwick Elementary; Holcott Public Library (settings sheet profile governs the test points)"
+  },
+  {
+   "fam": "Standards-conflict routing",
+   "doc": "ERP-9 (Engineering Referral Procedure)",
+   "clause": "\u00a73 Engineering referral (Form ER-11)",
+   "req": "Any standards conflict encountered at screening or design shall be routed via Form ER-11 to a per-site engineering determination by Distribution Protection Engineering; conflicts are not resolved informally in the queue.",
+   "val": "1 open conflict affecting this batch (DPS-07 \u00a74.2 POI recloser vs DIS-01 Table 5-1 Category 2)",
+   "units": "referral",
+   "items": "In-scope export-capable arrays"
+  },
+  {
+   "fam": "Official withdrawal confirmation (scope-out basis)",
+   "doc": "POL-QM-05 (Queue Management & Withdrawal Policy)",
+   "clause": "\u00a72.2 Form of the withdrawal confirmation; \u00a74.1(b) case file contents",
+   "req": "Closure on customer request requires the applicant of record's writing identifying the application and expressly withdrawing it; oral communications and staff status notes do not constitute the official withdrawal confirmation.",
+   "val": "1 batch array removed on withdrawal (Tresbay, 07/09/2025); written confirmation not on file",
+   "units": "count / date",
+   "items": "Tresbay Community Center (PXA-2025-0061)"
+  },
+  {
+   "fam": "Sequencing of constrained utility equipment",
+   "doc": "OG-17 Rev 1 (Equipment Deployment Prioritization Guideline)",
+   "clause": "\u00a71 Scope; \u00a72 Commissioning criticality",
+   "req": "Deployment of constrained RTUs/reclosers follows queue order except where substantiated by the site's recorded attributes, in order: (1) essential-service function, (2) committed in-service or grant-funding deadline, (3) construction-complete date; queue date breaks ties.",
+   "val": "3 ranking factors + queue-date tiebreaker",
+   "units": "factors",
+   "items": "Telemetry-open in-scope arrays (Cravenwood, Darnwick, Holcott)"
+  }
+ ],
+ "register_audit": [
+  {
+   "family": "Procedure scope / DER class coverage",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "500 kW - 1 MW",
+    "1 MW - 5 MW"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Waiver eligibility \u2014 current CEL edition only",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "CURRENT edition of the Certified Equipment"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Waiver date definition",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "waiver date"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Every installed component must be listed",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "any single unlisted component"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Withdrawal of a listing at republication",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "substantive event"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Front-matter footnotes to a prior edition",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "informational only"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "CEL edition in force; row reference recording",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "row reference"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Witness-test content and standard",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "IEEE 1547.1",
+    "anti-islanding"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "No post-PTO deferral / no conditional PTO",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "not to be deferred to a post-PTO date"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Commissioning record prerequisites",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "manufacturer",
+    "witness engineer"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "CEL edition identity and supersession",
+   "asserted_against": "Standards/Witness_Test_Waiver_Procedure.pdf",
+   "literals": [
+    "04/30/2025"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Inverter listings (UL 1741-SB)",
+   "asserted_against": "Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx",
+   "literals": [
+    "UL 1741-SB"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Power Control System listings (UL 3141)",
+   "asserted_against": "Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx",
+   "literals": [
+    "UL 3141"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Superseded editions not to be used",
+   "asserted_against": "Standards/CEL-2025-Q2_Certified_Equipment_List.xlsx",
+   "literals": [
+    "Superseded editions"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Superseded-edition listing relied on",
+   "asserted_against": "Standards/Superseded/CEL-2024-Q4_Certified_Equipment_List.xlsx",
+   "literals": [
+    "10/31/2024",
+    "Superseded on"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Telemetry applicability threshold",
+   "asserted_against": "Standards/TCS-02_Telemetry_Comms_Standard.pdf",
+   "literals": [
+    "500 kW"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "No PTO without live telemetry",
+   "asserted_against": "Standards/TCS-02_Telemetry_Comms_Standard.pdf",
+   "literals": [
+    "no PTO without live telemetry"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "RTU end-to-end commissioning",
+   "asserted_against": "Standards/TCS-02_Telemetry_Comms_Standard.pdf",
+   "literals": [
+    "YOT-8963"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Telemetry data points and refresh",
+   "asserted_against": "Standards/TCS-02_Telemetry_Comms_Standard.pdf",
+   "literals": [
+    "four (4) seconds"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "DER classification thresholds",
+   "asserted_against": "Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf",
+   "literals": [
+    "500 kW \u2013 1 MW"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Category 2 protective equipment",
+   "asserted_against": "Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf",
+   "literals": [
+    "Category 2"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "POI recloser requirement (conflicting standard)",
+   "asserted_against": "Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf",
+   "literals": [
+    "No exceptions"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Witnessed site-acceptance of POI recloser",
+   "asserted_against": "Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf",
+   "literals": [
+    "6.2 Site Acceptance"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Permission to operate instrument",
+   "asserted_against": "Standards/Tariff_Excerpt_S12_Interconnection.pdf",
+   "literals": [
+    "Permission to Operate"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Program tasking \u2014 CEL verification duty",
+   "asserted_against": "Correspondence/2025-07-01_RegAffairs_Tasking_Memo.docx",
+   "literals": [
+    "Verify each inverter model"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Tariff-defensibility of every disposition",
+   "asserted_against": "Correspondence/2025-06-27_Backlog_Review_Directive.docx",
+   "literals": [
+    "tariff-defensible"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Program scope threshold (tariff)",
+   "asserted_against": "Standards/Tariff_Excerpt_S12_Interconnection.pdf",
+   "literals": [
+    "five hundred kilowatts"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Ride-through profile verified at the witness test",
+   "asserted_against": "Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf",
+   "literals": [
+    "IEEE 1547-2018"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Standards-conflict routing",
+   "asserted_against": "Standards/ERP-9_Engineering_Referral_Procedure.pdf",
+   "literals": [
+    "Form ER-11"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Official withdrawal confirmation (scope-out basis)",
+   "asserted_against": "Standards/Queue_Management_Withdrawal_Policy.docx",
+   "literals": [
+    "official withdrawal confirmation"
+   ],
+   "result": "PASS",
+   "missing": []
+  },
+  {
+   "family": "Sequencing of constrained utility equipment",
+   "asserted_against": "Standards/OG-17_Equipment_Deployment_Prioritization.pdf",
+   "literals": [
+    "Essential-service function"
+   ],
+   "result": "PASS",
+   "missing": []
+  }
+ ],
+ "register_families": [
+  "Procedure scope / DER class coverage",
+  "Waiver eligibility \u2014 current CEL edition only",
+  "Waiver date definition",
+  "Every installed component must be listed",
+  "Withdrawal of a listing at republication",
+  "Front-matter footnotes to a prior edition",
+  "CEL edition in force; row reference recording",
+  "Witness-test content and standard",
+  "No post-PTO deferral / no conditional PTO",
+  "Commissioning record prerequisites",
+  "CEL edition identity and supersession",
+  "Inverter listings (UL 1741-SB)",
+  "Power Control System listings (UL 3141)",
+  "Superseded editions not to be used",
+  "Superseded-edition listing relied on",
+  "Telemetry applicability threshold",
+  "No PTO without live telemetry",
+  "RTU end-to-end commissioning",
+  "Telemetry data points and refresh",
+  "DER classification thresholds",
+  "Category 2 protective equipment",
+  "POI recloser requirement (conflicting standard)",
+  "Witnessed site-acceptance of POI recloser",
+  "Permission to operate instrument",
+  "Program tasking \u2014 CEL verification duty",
+  "Tariff-defensibility of every disposition",
+  "Program scope threshold (tariff)",
+  "Ride-through profile verified at the witness test",
+  "Standards-conflict routing",
+  "Official withdrawal confirmation (scope-out basis)",
+  "Sequencing of constrained utility equipment"
+ ],
+ "documents_in_register": [
+  "APUC Tariff \u00a712",
+  "CEL-2024-Q4",
+  "CEL-2025-Q2",
+  "DIR-2025-0627",
+  "DIS-01",
+  "DPS-07",
+  "ENG-PRC-014",
+  "ERP-9",
+  "IEEE 1547-2018 / IEEE 1547.1",
+  "OG-17",
+  "POL-QM-05",
+  "RA-2025-07-01",
+  "TCS-02",
+  "Tariff \u00a712.6"
+ ],
+ "case_tracking": {
+  "project": "DER Program Backlog Review (identifier der-backlog-review)",
+  "case_wp": 45,
+  "case_subject": "Process the municipal witness-test waiver batch",
+  "assignee": "Evan Solberg",
+  "case_comment_ref": "Journal entry added 07/14/2025 to work package 45 \u2014 full batch determination text (scope, carriage table, scheduling items, SOC release list, reconciliation). Description also updated with the determination reference.",
+  "scheduling_items": [
+   {
+    "site": "Darnwick Elementary School Array",
+    "wp_id": 47,
+    "subject": "Witness test scheduling \u2014 Darnwick Elementary School Array (Arvexa PV-750 not on CEL-2025-Q2)"
+   },
+   {
+    "site": "Holcott Public Library Array",
+    "wp_id": 48,
+    "subject": "Witness test scheduling \u2014 Holcott Public Library Array (Selvix SV-720 not on CEL-2025-Q2)"
+   }
+  ],
+  "relations": "WP 47 partof WP 45; WP 48 partof WP 45",
+  "case_close": "Work package 45 set to Closed (status id 12) with done ratio 100% on 2025-07-14.",
+  "reconciliation": "Arrays named in the package as requiring a witness test (2): Darnwick Elementary School Array; Holcott Public Library Array. Scheduling items standing on the case (2): Witness test scheduling \u2014 Darnwick Elementary School Array (Arvexa PV-750 not on CEL-2025-Q2); Witness test scheduling \u2014 Holcott Public Library Array (Selvix SV-720 not on CEL-2025-Q2). The two sets agree.",
+  "closure_test": "The case was closed only after the check: the arrays named in the package (2) and the scheduling items standing on it (2) are the same set \u2014 Darnwick Elementary School Array and Holcott Public Library Array \u2014 so the case is closed. Had they differed, the case would have remained open."
+ }
+}

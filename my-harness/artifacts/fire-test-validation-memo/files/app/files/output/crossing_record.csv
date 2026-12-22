@@ -1,0 +1,19 @@
+quantity,value,units,source,clause
+initial_unexposed_temp,21.0,degC,E119_companion_sim_results.csv,t=0 row
+t_single_point_rise_181C,130.938,min,E119_companion_sim_results.csv,linear interpolation
+t_average_rise_139C,176.100,min,E119_companion_sim_results.csv,linear interpolation
+nine_point_mean_rise_at_governance,89.831,degC,E119_companion_sim_results.csv,at t_single_point
+gap_governing_over_mean,91.169,degC,computed,181 - mean
+separation_between_criteria_sim,45.162,min,computed,t_avg - t_single
+separation_between_criteria_test,45.000,min,RBFMT-25-0918,163 - 118
+D_single_point,118,min,RBFMT-25-0918,5.3
+t_average_test,163,min,RBFMT-25-0918,5.1
+mean_rise_at_governance_test,96,degC,RBFMT-25-0918,5.2
+gap_governing_over_mean_test,85,degC,RBFMT-25-0918,5.2
+S,131,min,this memo,rounded crossing
+D,118,min,RBFMT-25-0918,5.3
+E,+13,min,Validation Procedure rev2,§3
+criterion_10pct_D,11.80,min,Validation Procedure rev2,§5
+u_val,8.77,min,Validation Procedure rev2,§4
+S_max_clearing_criterion,129.80,min,computed,D + 0.10 D
+S_max_clearing_u_val,126.77,min,computed,D + u_val

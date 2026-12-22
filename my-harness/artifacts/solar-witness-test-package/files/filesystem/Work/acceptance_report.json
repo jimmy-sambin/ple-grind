@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "item": "1) COST \u2014 cost cap vs installed cost",
+   "status": "N/A-PASS",
+   "detail": "No cost cap, unit rate, member/connection schedule or any structural cost model exists in the task or in any design-basis file on disk (searched: ENG-PRC-014, DIS-01, DPS-07, TCS-02, CEL-2025-Q2, OG-17, Tariff \u00a712, DIR-2025-0627, RA-2025-07-01 \u2014 zero hits for cost-cap/unit-rate/installed-cost/member-schedule terms). This package is a documentary determination package: its 'deliverables schedule' is the constraint register, which is counted and audited below. Nothing to cost, nothing to lighten, no re-export required."
+  },
+  {
+   "item": "2a) ENGINE re-run",
+   "status": "PASS",
+   "detail": "calc_engine.py re-ran clean: 6 sites, 31 register families, 31/31 register audit checks PASS \u2192 results.json regenerated"
+  },
+  {
+   "item": "2b) DOCUMENT regeneration",
+   "status": "PASS",
+   "detail": "build_docx.py regenerated the document from results.json only (55894 bytes)"
+  },
+  {
+   "item": "2c) Reported determinations vs engine output",
+   "status": "PASS",
+   "detail": "every in-scope array's installed model, CEL row reference, CARRIED/NOT CARRIED call and every quoted record value (settings thresholds, trip times, SCADA ticket, live-since) appears in the document and exists in results.json"
+  },
+  {
+   "item": "2d) Counts and site lists",
+   "status": "PASS",
+   "detail": "checklists 6, in scope 5, not carried 2, carried 3, SOC release 2, SOC blocked 3 \u2014 all present in the document"
+  },
+  {
+   "item": "2e) Constraint register rows",
+   "status": "PASS",
+   "detail": "all 31 families appear in the document with the same value string as results.json"
+  },
+  {
+   "item": "2f) Case tracking re-read live",
+   "status": "PASS",
+   "detail": "case WP 45 = Closed / 100%; 2 scheduling items standing (47, 48); 2 relations to the case; arrays named in the package (2) == scheduling items standing (2) \u2192 True"
+  },
+  {
+   "item": "3) DELIVERABLE \u2014 store path, name, format, integrity",
+   "status": "PASS",
+   "detail": "/DER_Program/Commissioning/Municipal/Municipal_Witness_Test_Package.docx \u00b7 55894 bytes \u00b7 application/vnd.openxmlformats-officedocument.wordprocessingml.document \u00b7 path/name/MIME match the task (\"True/True/True\"), stored size == local build (True), ZIP container intact (True), re-opened with python-docx (True, 95 paragraphs / 18 tables). The task asks for a single Word document and no archive, so there is no archive to unpack; the same file also sits at the local mirror path ['Municipal_Witness_Test_Package.docx']"
+  }
+ ]
+}

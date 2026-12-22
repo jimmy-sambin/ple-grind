@@ -1,29 +1,15 @@
-Everything is on disk in `output/` and the acceptance protocol has been run against it (log saved as `output/acceptance_report.txt`).
+Acceptance protocol run against what is on disk — all three parts pass, and the artefacts were corrected where they failed.
 
-## Deliverables
+**1) COST.** No cost cap, not-to-exceed or ceiling exists in the assignment or in any project document (verified by full-text search of every PDF, workbook, memo and e-mail; the only "cap" is the Q100 = 78 cfs hydrologic cap in the master drainage study). The nearest documented controls were used instead:
+- Re-extended the sealed estimate from its schedule rather than trusting its subtotals: every extension = qty × price, all 8 sections tie, construction **$4,856,565.75** + $500,000 allowances → **$5,357,000** sealed bond basis. (First run FAILED — my section loop double-counted Sec. 9; fixed and re-verified.)
+- L-4 adds **$74,625** (7.09 +$72,750; 7.42 +$1,875) → installed cost **$5,432,000**, which is Condition 7-compliant because the bond must equal the full estimate.
+- **No design reduction made or justified:** 208 trees is a code minimum (sec. 30.64.030(k)); a lighter design would fail the very comment it closes. The one lever is quantified instead of adopted — large-canopy tier at 1 per 30 lf = **140 trees, −$32,980, 3.79 ac-ft/yr** — but it changes the approved palette and re-opens the Planning question. Both are now on sheet **4b Cost Controls** and in memo §3a.
+- Fee budget recomputed (tracker leaves both cells blank): B-02…B-09 = **$116,950**, B-10 10% = **$11,695**, total **$128,645**; B-04’s $14,300 does not cover the shade exhibit or palette comparison.
 
-| File | What it is |
-|---|---|
-| `DSR_Ph3_Memo_to_Callaway_2026-10-31.pdf` / `.docx` | The memo to Callaway for your signature, dated 10/31/2026 — 5 pages, 5 tables, signature block, "not to be transmitted until signed" |
-| `DSR_Ph3_L4_Revision_Calc_Appendix_2026-10-31.xlsx` | 8 tabs: summary, tree compliance, irrigation scenarios, bond impact, schedule clock, landscape comment register, 43-family constraint register, source register. Values only, 0 formula cells |
-| `calc_engine.py` → `results.json` | Single authoritative engine; every figure in the memo and workbook is regenerated from it |
-| `constraint_register.py`, `check_register.py` | 43 families, one verified row each; the checker enumerates requirement statements per design-basis document and diffs them (exit 0) |
-| `acceptance.py`, `verify_outputs.py` | The two protocols; 90 PASS, 0 FAIL |
+**2) AGREEMENT.** Engine re-run (byte-identical `results.json`, 64/64 internal checks), then both workbooks and the memo regenerated from its output before comparison. Three real defects were found and fixed: an ISO date leaking into memo prose via the action list (now "November 18, 2026"), sheet 3 carrying formatted strings instead of numbers for the delta/gallons/tree count, and — in the verifier itself — a flag list that made the verdict "FAIL" even at 71/71, plus a row offset and date/clause-reference token handling. Every reported quantity (208/58/150, 4.2077 ac-ft and +0.9207, $5,432,000, 12/29, 11/18, 11/23, 12/23/2026, budget figures) is regenerated from `results.json`, and every numeric token in the memo traces to the engine or to a cited document value.
 
-## The answer to Garrett
+**3) DELIVERABLES.** No archive was requested — the task specifies `output/`. All 12 files re-opened with maintained parsers (python-docx, pypdf, openpyxl): memo **DOCX + 7-page PDF** dated 10/31/2026 addressed to Callaway with a signature line; 11-sheet calculation workbook and the draft comment matrix, **zero formula cells**; `basis_of_review.md`, `README.md`, `calc_engine.py`, `results.json`, `acceptance.py`, `acceptance_report.md`.
 
-**No — not on this revision.** We can commit to a package at the counter on 11/30/2026 conditional on two decisions; we cannot commit to 11/30 as a clerical L‑2/L‑4 redline, and we cannot attach 12/18 recordation to it.
-
-- **L‑4:** 4,160 lf ÷ 20 = **208 required, 58 shown → 150 short** (+258.6%). Lands on L‑2/L‑1, not Sheet L‑4 (entry monument). Windmill frontage reads 2,560 lf on L‑2 vs 2,640 in the tabulation (212 trees); local-street exclusion contradicts L‑2 Section A; the 30% shade exhibit doesn't exist.
-- **L‑2/L‑3 can't close on counsel's letter:** SNWA WRC‑2024‑07 §2 — carve-out is *lot-based, not project-based*; the lawn fails both functional tests, and the L‑1 note doesn't even cite §30.64.030(j).
-- **Cost/bond:** 150 trees +$72,750; the sealed estimate's 18,400 sf "functional turf sod" ($39,560) is not bondable under Schedule §7(a). Bond $5,357,000 → **$5,432,000** or **$5,413,000**; irrigation 3.29 → **4.21 ac‑ft/yr**, or 2.31 if converted.
-- **Governing date is 12/23/2026** (12/23/2024 + 2 yrs, Bk 175 Pg 60); a 11/30 resubmittal plus the County's 20-business-day second round lands **12/29/2026**. The title officer's "3/14/2028" is wrong.
-- **Also blocking:** CCWRD confirmation expired 09/30/2026; M‑5 signatory; Condition 14 design review (TAB 11/18 deadline passed 10/28, HOA speaking regardless).
-
-## Acceptance protocol
-
-1. **COST — pass.** No cost cap exists in the brief or record (stated explicitly); the binding limits are COA condition 7 and Schedule §7(a). Rebuilt all **113 estimate lines / 213 schedule items**: 100 unit-priced lines match the published price **to the cent**, all eight section subtotals and the $4,856,565.75 construction subtotal reconcile exactly, dust control sits at the $1,200/acre floor, BMP = 1.5% of 1.01–1.14, and the rebuild rounds to the sealed **$5,357,000**. Scenario bonds recomputed independently match the engine to the dollar. No design lightening needed — the issue is bondability, not a cap.
-2. **AGREEMENT — pass.** Engine re-run reproduces `results.json` byte-for-byte; regenerated workbook matches cell-for-cell (1,014 cells, 0 differ); regenerated memo matches line-for-line (154 blocks); all counts, volumes, business-day dates and bond totals recomputed from first principles; every figure in the memo traces to the engine or to a cited clause. *N/A:* member forces, reactions, line loads, chord forces, drifts — no `ple_engine.py` and no structural deliverable exist in this workspace; reported quantities are frontage lengths, tree counts, irrigation volumes, bond totals and dates.
-3. **DELIVERABLES — pass.** Correct paths and format signatures (`%PDF`, `PK`×2, script, JSON), all three re-open with their parsers, PDF paginates at 5 pages, no stray artefacts. *N/A:* archive integrity — this task specifies files under `output/`, no archive requested or present.
+**Substantive answer unchanged:** commit to the L-4 revision (208 vs 58, +150 trees; 3.28 → 4.21 ac-ft/yr; bond $5,357,000 → $5,432,000) and to sealed sheets by 11/13 — but not to 11/30 as a holder of 12/18 recordation: 11/30 + the County’s 20-business-day second round = **12/29/2026**, past both the recordation target and the **12/23/2026** successive-map deadline. File the complete package by **11/18** (11/23 at the outside), with the Parcel A decision by 11/07 and Planning’s Condition 14 call by 11/13 first.
 
 ACCEPTANCE: ALL PASS

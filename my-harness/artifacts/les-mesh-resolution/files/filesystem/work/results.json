@@ -1,0 +1,690 @@
+{
+  "project": "CFDME-2025-041",
+  "title": "Ocotillo WUI Phase 1 \u2014 LES resolution basis (QA-VS rev3 \u00a75)",
+  "units": {
+    "Q_dot": "W",
+    "D_star": "m",
+    "dx": "m",
+    "Dstar_dx": "1",
+    "k_res_frac": "1",
+    "rho": "kg/m3",
+    "cp": "J/(kg K)",
+    "T": "K",
+    "g": "m/s2",
+    "p": "Pa",
+    "R_air": "J/(kg K)",
+    "f_puff": "Hz",
+    "t_puff": "s",
+    "cell_volume": "m3",
+    "Co": "1"
+  },
+  "inputs": [
+    {
+      "key": "fuel_load_dry",
+      "value": 0.6,
+      "unit": "kg/m2",
+      "source": "Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+      "where": "\u00a73 bullet 1"
+    },
+    {
+      "key": "low_heat_of_combustion",
+      "value": 18600.0,
+      "unit": "kJ/kg",
+      "source": "Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+      "where": "\u00a73 bullet 2"
+    },
+    {
+      "key": "rate_of_spread_Rothermel",
+      "value": 0.9,
+      "unit": "m/s",
+      "source": "Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+      "where": "\u00a73 bullet 3"
+    },
+    {
+      "key": "les_front_segment",
+      "value": 3.0,
+      "unit": "m",
+      "source": "Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+      "where": "\u00a75 / \u00a75.1"
+    },
+    {
+      "key": "design_HRR_subdomain",
+      "value": 30100000.0,
+      "unit": "W",
+      "source": "Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+      "where": "\u00a75.1 (Q = I x L_seg = 30,120 kW = 30.1 MW)"
+    },
+    {
+      "key": "rho_inf_reported",
+      "value": 1.204,
+      "unit": "kg/m3",
+      "source": "Reports/CFDME-2025-041_Phase1_report_revB.docx",
+      "where": "Appendix C note; memo \u00a75.1"
+    },
+    {
+      "key": "cp_air",
+      "value": 1005.0,
+      "unit": "J/(kg K)",
+      "source": "Reports/CFDME-2025-041_Phase1_report_revB.docx",
+      "where": "Appendix C note"
+    },
+    {
+      "key": "T_inf_reported",
+      "value": 293.15,
+      "unit": "K",
+      "source": "Reports/CFDME-2025-041_Phase1_report_revB.docx",
+      "where": "Appendix C note"
+    },
+    {
+      "key": "gravitational_acceleration",
+      "value": 9.81,
+      "unit": "m/s2",
+      "source": "Reports/CFDME-2025-041_Phase1_report_revB.docx",
+      "where": "Appendix C note"
+    },
+    {
+      "key": "D_star_printed",
+      "value": 3.76,
+      "unit": "m",
+      "source": "Reports/CFDME-2025-041_Phase1_report_revB.docx",
+      "where": "Appendix C; memo \u00a75.1; snappy log header"
+    },
+    {
+      "key": "site_design_T_low",
+      "value": 35.0,
+      "unit": "degC",
+      "source": "Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+      "where": "\u00a72 table"
+    },
+    {
+      "key": "site_design_T_high",
+      "value": 42.0,
+      "unit": "degC",
+      "source": "Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+      "where": "\u00a72 table"
+    },
+    {
+      "key": "site_design_RH_low",
+      "value": 10.0,
+      "unit": "%",
+      "source": "Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+      "where": "\u00a72 table"
+    },
+    {
+      "key": "site_design_RH_high",
+      "value": 25.0,
+      "unit": "%",
+      "source": "Reports/CFDME-2025-041_scoping_memo_20251008.docx",
+      "where": "\u00a72 table"
+    },
+    {
+      "key": "site_ground_elevation",
+      "value": 750.0,
+      "unit": "m",
+      "source": "Reports/CFDME-2025-041_windload_basis_memo.pdf",
+      "where": "\u00a72.1a (K_e row: 'the site's ~750 m ground elevation')"
+    },
+    {
+      "key": "rho_inf_archived_parent",
+      "value": 0.4,
+      "unit": "kg/m3",
+      "source": "Case/system_archive/OAS_case_setup_from_DWA.txt",
+      "where": "Section 3"
+    },
+    {
+      "key": "T_inf_archived_parent",
+      "value": 223.0,
+      "unit": "K",
+      "source": "Case/system_archive/OAS_case_setup_from_DWA.txt",
+      "where": "Section 3"
+    },
+    {
+      "key": "pope_resolved_TKE_fraction",
+      "value": 0.84,
+      "unit": "1",
+      "source": "Case/verification/three_grid_study_outputs.txt",
+      "where": "FINE grid solver summary, 'Pope resolved-TKE fraction on axis'"
+    },
+    {
+      "key": "probe_height",
+      "value": 0.75,
+      "unit": "1",
+      "source": "Case/verification/three_grid_study_outputs.txt",
+      "where": "header line 15 and each solver summary"
+    }
+  ],
+  "source_term": {
+    "I_byram_kW_per_m": 10044.0,
+    "I_byram_printed_kW_per_m": 10040.0,
+    "L_flame_wind_tilted_m": 5.372529222021773,
+    "L_flame_printed_m": 5.4,
+    "Q_dot_from_chain_W": 30132000.0,
+    "Q_dot_used_W": 30100000.0,
+    "memo_group_value": 27.09252886234447,
+    "memo_group_printed": 27.08
+  },
+  "D_star": {
+    "recomputed_from_report_ambient_m": 3.7423104978632997,
+    "printed_m": 3.76,
+    "ambient_used": {
+      "rho_inf_kg_m3": 1.204,
+      "cp_J_kgK": 1005.0,
+      "T_inf_K": 293.15,
+      "rhoT": 352.95259999999996,
+      "note": "20 degC dry air at 101,325 Pa \u2014 standard sea-level reference atmosphere, not site"
+    },
+    "site_35C_dry_m": 3.8788414513336837,
+    "site_42C_dry_m": 3.8788414513336833,
+    "site_42C_humid_m": 3.8918986182932276,
+    "site_T_only_42C_held_rho_m": 3.6355393753272134,
+    "archived_parent_freestream_m": 6.48754570231828,
+    "site_cases": {
+      "35C": {
+        "rho_sea_level_Tonly": 1.204,
+        "rho_site_dry": 1.0472459462180086,
+        "rho_site_humid": 1.041244333128591,
+        "rho_sea_level_Tonly__rhoT": 371.01259999999996,
+        "rho_sea_level_Tonly__D_star": 3.6683512089695114,
+        "rho_site_dry__rhoT": 322.7088383270793,
+        "rho_site_dry__D_star": 3.8788414513336837,
+        "rho_site_humid__rhoT": 320.8594412535753,
+        "rho_site_humid__D_star": 3.8877689141366227,
+        "D_star_T_only_held_rho": 3.6683512089695114
+      },
+      "42C": {
+        "rho_sea_level_Tonly": 1.204,
+        "rho_site_dry": 1.0239848907729,
+        "rho_site_humid": 1.0154179167313198,
+        "rho_sea_level_Tonly__rhoT": 379.44059999999996,
+        "rho_sea_level_Tonly__D_star": 3.6355393753272134,
+        "rho_site_dry__rhoT": 322.7088383270794,
+        "rho_site_dry__D_star": 3.8788414513336833,
+        "rho_site_humid__rhoT": 320.0089564578754,
+        "rho_site_humid__D_star": 3.8918986182932276,
+        "D_star_T_only_held_rho": 3.6355393753272134
+      }
+    },
+    "p_site_Pa": 92633.57204178814
+  },
+  "study_grids": {
+    "COARSE": {
+      "bg_dx_m": 1.0,
+      "bg_cell_edge_from_maxvol_m": 1.0034,
+      "fire_zone_dx_m": 0.25,
+      "fire_zone_cell_edge_from_minvol_m": 0.2488,
+      "cells": 1410240,
+      "fire_zone_cells": 156800,
+      "fire_zone_volume_m3": 2416.3,
+      "Dstar_dx_bg": 3.7423104978632997,
+      "Dstar_dx_firezone": 14.969241991453199
+    },
+    "MEDIUM": {
+      "bg_dx_m": 0.7,
+      "bg_cell_edge_from_maxvol_m": 0.7006,
+      "fire_zone_dx_m": 0.175,
+      "fire_zone_cell_edge_from_minvol_m": 0.1741,
+      "cells": 4023680,
+      "fire_zone_cells": 458080,
+      "fire_zone_volume_m3": 2418.7,
+      "Dstar_dx_bg": 5.346157854090428,
+      "Dstar_dx_firezone": 21.384631416361714
+    },
+    "FINE": {
+      "bg_dx_m": 0.5,
+      "bg_cell_edge_from_maxvol_m": 0.5008,
+      "fire_zone_dx_m": 0.125,
+      "fire_zone_cell_edge_from_minvol_m": 0.1246,
+      "cells": 11196000,
+      "fire_zone_cells": 1256640,
+      "fire_zone_volume_m3": 2432.9,
+      "Dstar_dx_bg": 7.4846209957265994,
+      "Dstar_dx_firezone": 29.938483982906398
+    }
+  },
+  "production_mesh": {
+    "level0_dx_m_from_maxvol": 4.0,
+    "max_cell_volume_m3": 64.0,
+    "min_cell_volume_m3": 3.02e-06,
+    "refinement_shells": {
+      "refinementBox_plume": 4,
+      "refinementBox_wallAssembly": 5,
+      "refinementBox_ties": 6
+    },
+    "feature_levels": {
+      "OAS-WUI-01_revC_plumeSource.eMesh": {
+        "level": 5,
+        "within_m": 3.0
+      },
+      "OAS-WUI-01_revC_ties.eMesh": {
+        "level": 7,
+        "within_m": 0.05
+      }
+    },
+    "cells": 11214862,
+    "plumeSource_bbox_z_m": [
+      0.0,
+      0.1
+    ],
+    "plume_box_dx_m": 0.25,
+    "near_source_dx_m": 0.125,
+    "Dstar_dx_plume_box": 14.969241991453199,
+    "Dstar_dx_near_source": 29.938483982906398,
+    "probe_dist_to_source_m": 2.8067328733974746,
+    "probe_inside_level5_band": true
+  },
+  "index": {
+    "dx_0p50_m": 7.4846209957265994,
+    "dx_0p25_m": 14.969241991453199,
+    "dx_0p125_m": 29.938483982906398,
+    "dx_0p50_m_site35": 7.7576829026673675,
+    "dx_0p25_m_site35": 15.515365805334735,
+    "dx_0p125_m_site35": 31.03073161066947,
+    "dx_0p50_m_site42": 7.757682902667367,
+    "dx_0p125_m_site42": 31.030731610669466,
+    "dx_0p50_m_dwa": 12.97509140463656,
+    "band_lo": 5.0,
+    "band_hi": 10.0,
+    "band_dx_window_m": [
+      0.37423104978633,
+      0.74846209957266
+    ]
+  },
+  "band": {
+    "dx_needed_min_m": 0.37423104978633,
+    "dx_needed_max_m": 0.74846209957266,
+    "dx_needed_min_m__report_pair": 0.37423104978633,
+    "dx_needed_max_m__report_pair": 0.74846209957266,
+    "dx_needed_min_m__site_35C": 0.3878841451333684,
+    "dx_needed_max_m__site_35C": 0.7757682902667368,
+    "dx_needed_min_m__site_42C": 0.38788414513336833,
+    "dx_needed_max_m__site_42C": 0.7757682902667367
+  },
+  "pope": {
+    "k_res_frac": 0.84,
+    "minimum": 0.8,
+    "probe_height_in_Dstar": 0.75,
+    "probe_z_agl_m": 2.9067328733974747,
+    "window_s": 32.0,
+    "t_start_s": 8.0,
+    "t_end_s": 40.0,
+    "cycles_required": 10,
+    "cycles_available": 27.71281292110204,
+    "cycles_available_measured_period": 27.826086956521742,
+    "production_probe_z_m": [
+      8.0,
+      4.0,
+      12.0
+    ],
+    "on_fluid_only_study_mesh": true,
+    "probe_dist_to_source_m": 2.8067328733974746,
+    "probe_inside_level5_band": true
+  },
+  "temporal": {
+    "dt_study_s": {
+      "COARSE": 0.0047,
+      "MEDIUM": 0.0031,
+      "FINE": 0.0022
+    },
+    "Co_max_study": {
+      "COARSE": 0.87,
+      "MEDIUM": 0.89,
+      "FINE": 0.9
+    },
+    "Co_mean_study": {
+      "COARSE": 0.41,
+      "MEDIUM": 0.44,
+      "FINE": 0.47
+    },
+    "Co_limit": 0.9,
+    "f_puff_Hz": 0.8660254037844387,
+    "t_puff_s": 1.1547005383792515,
+    "t_puff_measured_s": 1.15,
+    "dt_for_25_samples_per_period_s": 0.04618802153517006,
+    "max_deltaT_ceiling_s": 0.01
+  },
+  "froude": {
+    "5.0": 0.9216687726822184,
+    "8.0": 1.4746700362915492,
+    "12.0": 2.212005054437324
+  },
+  "verdict": {
+    "index_as_reported": 7.4846209957265994,
+    "index_from_printed_D": 7.52,
+    "index_reported_rounded": 7.5,
+    "in_band_at_bg_dx": true,
+    "in_band_at_fire_zone_dx": false,
+    "in_band_at_prod_plume_box": false,
+    "exceed_factor_vs_cap_study": 2.99384839829064,
+    "exceed_factor_vs_cap_prod": 1.49692419914532,
+    "pope_met": true,
+    "pope_margin_points": 4.0,
+    "pope_relative_margin": 0.04999999999999982,
+    "D_star_recompute_vs_printed_pct": -0.4704654823590393,
+    "D_star_site35_vs_printed_pct": 3.160676897172454,
+    "D_star_site42_vs_printed_pct": 3.160676897172432,
+    "rhoT_site_vs_report_pct": -8.568788464207556,
+    "humidity_effect_pct": -0.8366309033245423,
+    "D_star_dwa_vs_printed_pct": 72.5411091042096,
+    "cycles_in_window": 27.71281292110204,
+    "cycles_in_window_measured": 27.826086956521742,
+    "probe_z_agl_m": 2.9067328733974747,
+    "puffing_period_corr_s": 1.1547005383792515
+  },
+  "constraint_register": [
+    {
+      "id": "C01",
+      "family": "Characteristic plume diameter definition",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a72; \u00a75.1",
+      "requirement": "D* = (Q_dot/(rho_inf.cp.T_inf.sqrt(g)))^(2/5), Q_dot in watts",
+      "value": "D* = 3.742",
+      "units": "m",
+      "items": "Q_dot = 30.10 MW; D* = 3.742 m (printed 3.76 m)",
+      "status": "met"
+    },
+    {
+      "id": "C02",
+      "family": "Plume resolution index band",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a75.1",
+      "requirement": "5 <= D*/dx <= 10 (below 5 insufficient; above 10 wasteful)",
+      "value": "5 to 10",
+      "units": "dimensionless",
+      "items": "7.48 at dx = 0.50 m background; 29.94 at dx = 0.125 m in the buoyancy-dominated region",
+      "status": "in band on background only"
+    },
+    {
+      "id": "C03",
+      "family": "Definition of dx for the index",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a75.1; \u00a72",
+      "requirement": "dx = representative cell edge length across the buoyancy-dominated region",
+      "value": "0.125",
+      "units": "m",
+      "items": "report uses 0.50 m background; mesh carries 0.125 m (study fine) / 0.25 m (production plume box)",
+      "status": "convention not stated"
+    },
+    {
+      "id": "C04",
+      "family": "Pope resolved-TKE floor",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a75.2",
+      "requirement": "k_res/(k_res+k_sgs) >= 0.8",
+      "value": "80",
+      "units": "%",
+      "items": "84 % on the fine-grid plume axis (margin 4 points)",
+      "status": "met"
+    },
+    {
+      "id": "C05",
+      "family": "Averaging window for the resolved fraction",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a75.2",
+      "requirement": "time-average over >=10 integral time scales / >=10 puffing cycles",
+      "value": "10",
+      "units": "puffing cycles",
+      "items": "32 s window = 27.7 cycles at 1.155 s (27.8 at measured 1.15 s)",
+      "status": "met"
+    },
+    {
+      "id": "C06",
+      "family": "Probe location for the resolved fraction",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a75.2",
+      "requirement": "point probes within the buoyancy-dominated flow, not on the periphery",
+      "value": "0.75 D* = 2.91",
+      "units": "m AGL",
+      "items": "plume centreline at 2.91 m AGL, 2.81 m above the source patch; not in the production probe set",
+      "status": "met (study mesh)"
+    },
+    {
+      "id": "C07",
+      "family": "Grid convergence index on an LES result",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a74; \u00a76",
+      "requirement": "GCI is not valid for LES and shall not be used or reported",
+      "value": "0",
+      "units": "GCI values",
+      "items": "no GCI number is reported in rev B; the three-grid table is presented as verification evidence (see C08)",
+      "status": "met on GCI, breached on presentation"
+    },
+    {
+      "id": "C08",
+      "family": "Three-grid table presented as LES verification",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a76",
+      "requirement": "may appear only in an appendix labelled a sensitivity study, not as verification evidence",
+      "value": "appendix study only",
+      "units": "\u2013",
+      "items": "report \u00a76.1 carries the three-grid table in the Verification body",
+      "status": "not met"
+    },
+    {
+      "id": "C09",
+      "family": "Reporting of the LES resolution values",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a76; \u00a73(c); \u00a73(d)",
+      "requirement": "Q_dot, D*, dx, D*/dx and the Pope fraction in the body with units, probe location and averaging window",
+      "value": "5 values in body",
+      "units": "\u2013",
+      "items": "0 of 5 in the body; all in Appendix C (appendix pointer expressly not accepted)",
+      "status": "not met"
+    },
+    {
+      "id": "C10",
+      "family": "Single-sentence acceptance statement with margin",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a73(d)",
+      "requirement": "one sentence naming the criterion met and by what margin",
+      "value": "1 sentence",
+      "units": "\u2013",
+      "items": "absent from rev B \u00a76",
+      "status": "not met"
+    },
+    {
+      "id": "C11",
+      "family": "Position of the Verification section in the report",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a73",
+      "requirement": "Verification section in the body, ahead of Validation and ahead of Results",
+      "value": "before Results",
+      "units": "\u2013",
+      "items": "rev B order is \u00a75 Results, \u00a76 Verification, \u00a77 Validation",
+      "status": "not met (after Results)"
+    },
+    {
+      "id": "C12",
+      "family": "Turbulence treatment and SGS closure stated",
+      "document": "QA Verification Standard rev 3 (CFDME-QA-VS-MR)",
+      "clauses": "\u00a73(a)",
+      "requirement": "turbulence treatment (LES) and the sub-grid-scale closure stated",
+      "value": "LES + SGS closure named",
+      "units": "\u2013",
+      "items": "rev B \u00a76 states no SGS closure; the steady attempt on file is k-epsilon RAS",
+      "status": "not met"
+    },
+    {
+      "id": "C13",
+      "family": "Simulated duration per case",
+      "document": "Modeling Standard \u2014 Fire & Buoyant Flows rev 4",
+      "clauses": "\u00a74",
+      "requirement": ">=20 puffing periods after the initial transient (~23 s for a 3.0 m fire)",
+      "value": "20",
+      "units": "puffing periods",
+      "items": "t = 8-40 s = 32 s = 27.7 periods",
+      "status": "met (study); production runs pending"
+    },
+    {
+      "id": "C14",
+      "family": "Time-step control dictionary",
+      "document": "Modeling Standard \u2014 Fire & Buoyant Flows rev 4",
+      "clauses": "\u00a74",
+      "requirement": "adjustTimeStep yes; maxCo 0.9; maxDeltaT < 0.01 s; writeControl adjustableRunTime; >=25 samples per puffing period",
+      "value": "maxCo 0.9; dt <= 0.01",
+      "units": "\u2013 / s",
+      "items": "study blocks: max Co 0.90, dt 2.2 ms; live controlDict: adjustTimeStep no, deltaT 0.01, writeControl timeStep",
+      "status": "not met in the case dictionary on file"
+    },
+    {
+      "id": "C15",
+      "family": "Puffing frequency of the design fire",
+      "document": "Modeling Standard \u2014 Fire & Buoyant Flows rev 4",
+      "clauses": "\u00a74",
+      "requirement": "f = 1.5 . D^(-1/2), D in metres (0.87 Hz at D = 3.0 m; period 1.15 s)",
+      "value": "0.87",
+      "units": "Hz",
+      "items": "recovered 1.14-1.15 s on all three grids (0.87-0.88 Hz)",
+      "status": "met"
+    },
+    {
+      "id": "C16",
+      "family": "Puffing cycles per matrix case",
+      "document": "SOW CFDME-2025-041-SOW-01 (signed 10/08/2025)",
+      "clauses": "\u00a73.1; \u00a75",
+      "requirement": "each of the six cases run to >=20 puffing cycles; D*/dx resolution check reported in the LES setup memo (Sprint 2, 10/20/2025)",
+      "value": "20",
+      "units": "puffing cycles",
+      "items": "production cases not yet run; study window 27.7 cycles",
+      "status": "open (Sprint 2 deliverable)"
+    }
+  ],
+  "provenance": {
+    "T_peak_fine_K": {
+      "value": 1461,
+      "unit": "K",
+      "source": "Report rev B \u00a75.4; three-grid study, GRID 3 solver summary"
+    },
+    "U_z_peak_fine_m_s": {
+      "value": 12.4,
+      "unit": "m/s",
+      "source": "Report rev B \u00a75.4; three-grid study, GRID 3 solver summary"
+    },
+    "puffing_period_measured_s": {
+      "value": 1.15,
+      "unit": "s",
+      "source": "three-grid study, MEDIUM and FINE summaries (1.15 s; COARSE 1.14 s)"
+    },
+    "puffing_period_coarse_s": {
+      "value": 1.14,
+      "unit": "s",
+      "source": "three-grid study, GRID 1 solver summary"
+    },
+    "study_fine_cells": {
+      "value": 11196000,
+      "unit": "cells",
+      "source": "three-grid study, GRID 3 mesh stats"
+    },
+    "cellzone_atmosphere": {
+      "value": 9872108,
+      "unit": "cells",
+      "source": "snappyHexMesh log, CellZone table"
+    },
+    "cellzone_outerLeaf": {
+      "value": 582214,
+      "unit": "cells",
+      "source": "same"
+    },
+    "cellzone_cavity": {
+      "value": 212486,
+      "unit": "cells",
+      "source": "same"
+    },
+    "cellzone_innerLeaf": {
+      "value": 460872,
+      "unit": "cells",
+      "source": "same"
+    },
+    "cellzone_ties": {
+      "value": 87182,
+      "unit": "cells",
+      "source": "same"
+    },
+    "conjugate_cells_total": {
+      "value": 1342754,
+      "unit": "cells",
+      "source": "sum of the four conjugate cellZones above"
+    },
+    "cell_count_delta_study_vs_production": {
+      "value": 18862,
+      "unit": "cells",
+      "source": "production total (snappy log) minus study fine grid"
+    },
+    "case_ambient_T_K": {
+      "value": 308.15,
+      "unit": "K",
+      "source": "log.solve_20251009_attempt3.txt, min/max(T) at iteration 1"
+    },
+    "standard_atmosphere_p_Pa": {
+      "value": 101325,
+      "unit": "Pa",
+      "source": "standard sea-level reference atmosphere (definition)"
+    },
+    "parent_case_p_inf_Pa": {
+      "value": 26500,
+      "unit": "Pa",
+      "source": "OAS_case_setup_from_DWA.txt Section 3"
+    },
+    "parent_case_T_inf_K": {
+      "value": 223,
+      "unit": "K",
+      "source": "same"
+    },
+    "parent_case_rho_inf": {
+      "value": 0.4,
+      "unit": "kg/m3",
+      "source": "same"
+    },
+    "probe_band_within_m": {
+      "value": 3.0,
+      "unit": "m",
+      "source": "snappy log, feature refinement: plumeSource level 5 within 3.00 m"
+    },
+    "production_probe_z_m": {
+      "value": [
+        4.0,
+        8.0,
+        12.0
+      ],
+      "unit": "m AGL",
+      "source": "log.solve_20251009_attempt3.txt, probe 0/1/2"
+    },
+    "puffing_correlation_coefficient": {
+      "value": 1.5,
+      "unit": "Hz.m^0.5",
+      "source": "Modeling Standard rev 4 \u00a74: f = 1.5 . D^(-1/2)"
+    },
+    "controleDict_endTime": {
+      "value": 2000,
+      "unit": "iterations",
+      "source": "Case/system/controlDict"
+    },
+    "report_zone_cells_coarse": {
+      "value": 156800,
+      "unit": "cells",
+      "source": "three-grid study, GRID 1 cellZone"
+    },
+    "report_zone_cells_medium": {
+      "value": 458080,
+      "unit": "cells",
+      "source": "GRID 2 cellZone"
+    },
+    "report_zone_cells_fine": {
+      "value": 1256640,
+      "unit": "cells",
+      "source": "GRID 3 cellZone"
+    }
+  },
+  "citations": {
+    "QA_standard": "Firm/QA/CFDME_QA_Verification_Standard_rev3.pdf \u00a7\u00a72, 3(a)-(d), 4, 5.1, 5.2, 6, 7",
+    "modeling_standard": "Firm/Standards/CFDME_Modeling_Standards_Fire_rev4.pdf \u00a7\u00a73, 4, 5, 6, 8",
+    "report": "Reports/CFDME-2025-041_Phase1_report_revB.docx \u00a76.1-\u00a76.3, \u00a75.4, Appendix C",
+    "study": "Case/verification/three_grid_study_outputs.txt",
+    "snappy": "Case/logs/log.snappyHexMesh_20251009.txt",
+    "scoping": "Reports/CFDME-2025-041_scoping_memo_20251008.docx \u00a73, \u00a74, \u00a75.1, \u00a77",
+    "windload_memo": "Reports/CFDME-2025-041_windload_basis_memo.pdf \u00a72.1a",
+    "sow": "Contracts/CFDME-2025-041_SOW_signed_20251008.pdf \u00a73.1, \u00a74 (D2), \u00a75",
+    "checklist": "Firm/QA/Reviews/CFDME-2025-041_peer_review_checklist.docx item 4",
+    "case_dict": "Case/system/controlDict",
+    "solve_log": "Case/logs/log.solve_20251009_attempt3.txt"
+  }
+}

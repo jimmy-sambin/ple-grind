@@ -1,0 +1,247 @@
+{
+  "generated_for": "Halbray Field Solar Site 3 (PXA-2024-0002) pre-PTO backfeed determination",
+  "record_date": "2025-07-14",
+  "dates": {
+    "isa_executed": {
+      "date": "2024-11-18",
+      "weekday": "Monday"
+    },
+    "queue_date": {
+      "date": "2024-01-03",
+      "weekday": "Wednesday"
+    },
+    "permit_issued": {
+      "date": "2025-05-12",
+      "weekday": "Monday"
+    },
+    "poi_recloser_settings_issued": {
+      "date": "2025-06-16",
+      "weekday": "Monday"
+    },
+    "construction_completed_per_customer": {
+      "date": "2025-07-03",
+      "weekday": "Thursday"
+    },
+    "rtu_e2e_test_accepted": {
+      "date": "2025-07-02",
+      "weekday": "Wednesday"
+    },
+    "poi_recloser_sat_accepted": {
+      "date": "2025-07-07",
+      "weekday": "Monday"
+    },
+    "revenue_meter_set": {
+      "date": "2025-07-08",
+      "weekday": "Tuesday"
+    },
+    "backfeed_request": {
+      "date": "2025-07-09",
+      "weekday": "Wednesday"
+    },
+    "record_date": {
+      "date": "2025-07-14",
+      "weekday": "Monday"
+    },
+    "ahj_final_inspection_booked": {
+      "date": "2025-07-24",
+      "weekday": "Thursday"
+    },
+    "requested_energization": {
+      "date": "2025-07-29",
+      "weekday": "Tuesday"
+    }
+  },
+  "business_days_between_inspection_and_backfeed": 3,
+  "inverters": {
+    "NG-XT-225_count": 8,
+    "NG-XT-225_kw_each": 225,
+    "NG-XT-125_count": 4,
+    "NG-XT-125_kw_each": 125,
+    "skids": 4,
+    "nameplate_kw_total": 2300,
+    "source": "SKID Skids tab (E-301 Rev B); CX item 'Nameplate: 2.3 MW ac (2,300 kW), four inverter skids'"
+  },
+  "derived": {
+    "T1_primary_fla_A": 109.3,
+    "T1_secondary_fla_A": 1804.0,
+    "T1_secondary_bolted_fault_kA": 31.4,
+    "NG_XT_225_output_A": 162.4,
+    "NG_XT_125_output_A": 90.2,
+    "skid_output_A": 415.0,
+    "aux1_max_kva_at_100A": 138.6,
+    "aux1_pct_of_T1": 5.5,
+    "aux1_primary_A": 6.1,
+    "note": "Backfeed is a load-only condition: only station auxiliaries (AUX-1, eight 15 A branch circuits to tracker controllers TC-1 to TC-8) are energised; inverters isolated."
+  },
+  "equipment": {
+    "t1_kva": 2500,
+    "t1_z_pct": 5.75,
+    "t1_primary_kv": 13.2,
+    "t1_secondary_v": 800,
+    "t1_secondary_kv_equiv": 0.8,
+    "t1_primary_fla_A_schedule": 109,
+    "psw1_kv": 15.0,
+    "psw1_A": 600,
+    "psw1_fuse": "150E",
+    "csb1_v": 800,
+    "csb1_bus_A": 2500,
+    "csb1_main_A": 2000,
+    "csb1_feeder_A": 600,
+    "csb1_fault_kA": 31.4,
+    "csb1_fault_rating_kA": 65,
+    "aux1_A": 100,
+    "aux1_v": 800,
+    "aux1_breakers": "eight",
+    "ad_A": 600,
+    "ad_kv": 1000,
+    "skid_breakers": "2 x 225 A, 1 x 125 A",
+    "source": "Equipment Schedule E-201 Rev B (T-1, PSW-1, CSB-1); Inverter Skid Schedule E-301 Rev B (Disconnects tab, AD-1 to AD-4); Auxiliary Power and Controls Schedule E-202 Rev B (AUX-1)"
+  },
+  "commissioning_items": [
+    {
+      "item": "Interconnection Service Agreement",
+      "basis": "ISA-Halbray-Field-Site-3",
+      "status": "Executed 11/18/2024",
+      "ok": true
+    },
+    {
+      "item": "Utility RTU installed and end-to-end point-to-point test",
+      "basis": "TCS-02 \u00a73.6",
+      "status": "Accepted by SCADA/EMS Engineering (M. Deele), 07/02/2025",
+      "ok": true
+    },
+    {
+      "item": "POI recloser settings and protection coordination study",
+      "basis": "DPS-07 \u00a75.1",
+      "status": "Issued by Distribution Protection Engineering (N. Achterberg, P.E.), 06/16/2025",
+      "ok": true
+    },
+    {
+      "item": "POI recloser site acceptance, items 1 to 7",
+      "basis": "DPS-07 \u00a76.2",
+      "status": "Complete and accepted in writing by Distribution Protection Engineering, 07/07/2025",
+      "ok": true
+    },
+    {
+      "item": "Revenue meter RM-0002",
+      "basis": "ISA",
+      "status": "Set by Alleniom Metering, 07/08/2025",
+      "ok": true
+    },
+    {
+      "item": "Inverter CEL check",
+      "basis": "ENG-PRC-014 \u00a74.1",
+      "status": "NG-XT-225 (8) and NG-XT-125 (4) in the body of CEL-2025-Q2",
+      "ok": true
+    },
+    {
+      "item": "AHJ final inspection and final approval",
+      "basis": "Permit EP-25-0418",
+      "status": "Final inspection BOOKED for 07/24/2025; no final approval on file at 07/14/2025",
+      "ok": false
+    },
+    {
+      "item": "Witness test determination",
+      "basis": "ENG-PRC-014 \u00a74.1",
+      "status": "At the permission-to-operate request (not a backfeed prerequisite)",
+      "ok": null
+    },
+    {
+      "item": "SOC confirmation of live telemetry",
+      "basis": "TCS-02 \u00a75",
+      "status": "At the permission-to-operate request (not a backfeed prerequisite)",
+      "ok": null
+    }
+  ],
+  "cel_check": {
+    "edition": "CEL-2025-Q2 (published 04/30/2025; supersedes CEL-2024-Q4)",
+    "NG-XT-225": {
+      "kw": 225,
+      "basis": "UL 1741-SB",
+      "effective": "12/16/2024"
+    },
+    "NG-XT-125": {
+      "kw": 125,
+      "basis": "UL 1741-SB",
+      "effective": "08/26/2024"
+    },
+    "both_listed": true
+  },
+  "queue_record": {
+    "project_id": "PXA-2024-0002",
+    "customer": "Halbray Community Solar LP",
+    "site": "Halbray Field Solar Site 3",
+    "capacity": "2.3 MW",
+    "feeder": "ALN-159",
+    "queue_date": "2024-01-03",
+    "status": "ISA executed"
+  },
+  "halbray_in_equipment_register": [],
+  "halbray_in_soc_pto_hold_log": [],
+  "determination": {
+    "answer": "NO on the record as it stands at 07/14/2025 - one item stands in the way",
+    "blocker": "Kelloway Township final electrical approval under permit EP-25-0418 is not on file",
+    "governing_text": "Permit EP-25-0418, 'Final inspection' line: 'No permitted work shall be energized before final approval.' Adopted code: NFPA 70 (NEC) 2023 edition, adopted by Township Ordinance 2024-03.",
+    "permit_scope": "2.3 MW ac ground-mounted PV: four inverter skids, the ac collection system, a 2,500 kVA pad-mounted step-up transformer and its 13.2 kV interconnection.",
+    "why_this_bites_us": "The equipment the requested backfeed would energize from ALN-159 - T-1 and its 13.2 kV primary switch PSW-1 and the 800 V collection system CSB-1/C-1 to C-4 - is within the permitted scope. Energizing it would energize permitted work that the authority having jurisdiction has not released.",
+    "clears_when": "Kelloway Township Building Department passes the final inspection and issues final approval in writing, and that approval is transmitted to the DER Program Office on or before 07/28/2025.",
+    "cannot_be_waived": "Neither the ISA nor any Alleniom standard can substitute for the AHJ's approval; the ISA pre-PTO backfeed term is permissive ('the Company may energize') and is exercised on a record that is lawful, not in place of one that is not."
+  },
+  "customer_actions": [
+    {
+      "short": "Kelloway Township final inspection passed and the Township's written final approval obtained",
+      "action": "Pass the Kelloway Township final inspection under EP-25-0418 and obtain the Township's written final approval",
+      "rests_on": "Permit EP-25-0418 (issued 05/12/2025), final inspection line",
+      "by": "Halbray Community Solar LP / Tamsworth Electrical Constructors Inc. (permit holder, Lic. #EC-11847), with Kelloway Township Building Department (G. Telford, Electrical Inspector, (612) 555-0391)",
+      "due": "2025-07-28"
+    },
+    {
+      "short": "Written final approval transmitted to the DER Program Office",
+      "action": "Transmit the Township's written final approval to the DER Program Office (der.program@alleniom.com) and to Commissioning",
+      "rests_on": "Permit EP-25-0418; CX-HB-03 item 'AHJ final inspection'",
+      "by": "Halbray Community Solar LP",
+      "due": "2025-07-28"
+    },
+    {
+      "short": "Written confirmation that the generating facility stays disabled for the whole backfeed (see section 3.2)",
+      "action": "Written confirmation that the generating facility will stay disabled for the duration of the backfeed: skid disconnects AD-1 to AD-4 open and padlocked, inverter start inhibited, no parallel operation",
+      "rests_on": "ISA pre-PTO backfeed term: 'During a backfeed the generating facility stays disabled and does not operate in parallel'; SKID Disconnects tab (AD-1 to AD-4, 600 A, padlockable)",
+      "by": "Halbray Community Solar LP",
+      "due": "2025-07-28"
+    },
+    {
+      "short": "24-hour site contact, site access and the points to be opened, tagged and locked (see section 3.2)",
+      "action": "Nominate a 24-hour site contact and confirm site access for the switching crew, and confirm the isolation points to be opened and tagged (PSW-1, CSB-1 main, C-1 to C-4, AD-1 to AD-4)",
+      "rests_on": "ISA: 'Distribution Operations performs the switching for a backfeed under its own switching order'; EQP Equipment tab (PSW-1 padlockable; CSB-1 main 2,000 A; C-1 to C-4 600 A)",
+      "by": "Halbray Community Solar LP",
+      "due": "2025-07-25"
+    }
+  ],
+  "separate_review": [
+    {
+      "item": "Utility RTU and POI recloser",
+      "with": "SCADA/EMS Engineering and Distribution Protection Engineering",
+      "posture": "Accepted 07/02/2025 (TCS-02 \u00a73.6) and 07/07/2025 (DPS-07 \u00a76.2) - complete"
+    },
+    {
+      "item": "POI recloser settings and protection coordination study",
+      "with": "Distribution Protection Engineering (issuer)",
+      "posture": "Issued 06/16/2025 (DPS-07 \u00a75.1); held outside the DER Program record"
+    },
+    {
+      "item": "Backfeed switching",
+      "with": "Distribution Operations",
+      "posture": "To be performed under its own switching order once the AHJ approval is on file"
+    },
+    {
+      "item": "Queue position",
+      "with": "Meera Vellanki, Interconnection Studies",
+      "posture": "PXA-2024-0002, queue date 01/03/2024, status 'ISA executed' (07/14/2025 active queue report); unaffected by a backfeed"
+    },
+    {
+      "item": "System impact study and its conditions",
+      "with": "Interconnection Studies",
+      "posture": "Held outside the DER Program record; not engaged by a load-only backfeed"
+    }
+  ]
+}

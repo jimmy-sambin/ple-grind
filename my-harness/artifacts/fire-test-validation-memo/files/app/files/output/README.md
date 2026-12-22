@@ -1,45 +1,53 @@
-# CFDME-2025-041 — Section 7 validation memo (10/10/2025)
+# CFDME-2025-041 — Section 7 validation memo (deliverables)
 
-Contents of `output/` and what each file is.
+Prepared 10/10/2025 from the file server as it stands. No new runs, no new tests, and no action
+requested of Red Butte Fire & Materials Testing or Ironwood Fire Protection Engineering.
+
+## Files
 
 | File | What it is |
-|---|---|
-| `CFDME-2025-041_validation_memo_E119_20251010.docx` | **The deliverable.** Word memo from Gordon Selby, PE (analyst of record) to Marguerite Falk, PE (reviewing engineer), dated 10/10/2025. Answers the validation question, gives the Section 7 rollup, the assembly-identity check, the disposition on the client's amended burn figure, the two diagnostic comparisons and where the rework belongs, the E119-versus-wildfire scope, the rating consequence and stamp language, the peer-review checklist disposition, and a sendable paragraph for the client. |
-| `calc_engine.py` | Single source of truth. Reads the run of record (`Validation/E119_companion_sim_results.csv`) and the cited criteria, computes every reported quantity, writes `validation_results.json`, `E119_crossing_analysis.csv` and `constraint_register.csv`. Re-running it reproduces the memo. |
-| `validation_results.json` | Every computed value with its unit basis and citation, plus the diagnostics. |
-| `E119_crossing_analysis.csv` | Crossings of both ASTM E119 criteria in the run: bracketing samples, interpolated crossing, nearest-minute value, and the sample that would have tripped the limit (for audit only). |
-| `constraint_register.csv` | Constraint register: one row per constraint family defined by the design-basis documents, with governing clause, the value the clause states, the project application, the evidence and a machine key used by the checker. |
-| `enumerate_families.py` | Enumerates the numbered-section families of every design-basis document and diffs them against the register; exits non-zero on any gap. |
-| `families_check.txt` | Output of the checker: 32 register rows, 41 substantive sections covered, 8 administrative sections needing no row, **0 gaps**. |
-| `build_memo.py` | Builds the DOCX from `validation_results.json` and `constraint_register.csv`. No value is typed into the memo by hand. |
-| `acceptance_protocol.py` | Runs the three-item acceptance protocol end to end and prints PASS/FAIL per item. Exit 0 = all pass. |
-| `check_cost.py` | Item 1 (COST): establishes mechanically that no installed-cost cap, design schedule, member/connection count or take-off exists in this engagement, so the cost step is **NOT APPLICABLE** rather than unperformed; also confirms no source document was modified. |
-| `check_agreement.py` | Item 2 (AGREEMENT): strips citations and identifiers from the memo, then requires every remaining numeric token to be regenerable from the engine's JSON output. |
-| `check_deliverables.py` | Item 3 (DELIVERABLES): re-opens the Word file (OOXML package, Word parser, LibreOffice render), checks every required section is present, parses each supporting artefact, and confirms nothing was written outside `output/`. |
-| `verify_deliverables.py` | Self-check: asserts the memo reproduces the computed values, the rollup is in the S, D, E, u_val order the procedure requires, the crossings bracket the 160.0 °C / 202.0 °C thresholds, the register holds one row per family, and no placeholder survives. Exits non-zero on any failure; currently 42/42 PASS. |
+| --- | --- |
+| `CFDME-2025-041_Section7_validation_memo_revA.docx` | **The deliverable** — Word memo, 15 pp., §1 answers on request, §2 sources, §3 assembly identity, §4 governing criterion and crossing times, §5 the §7 stub, §6 D and the client's 129 min figure, §7 the E = S − D rollup with u_val and both comparisons, §8 the largest prediction that would have cleared the criterion, §9 the two diagnostic comparisons, §10 where the rework belongs and whether it has started, §11 consequences for the rest of Phase 1, §12 what it does and does not establish about the wildfire claim, §13 the rating consequence and who may act, §14 checklist disposition, §15 drop-in replacement text for report §7, §16 paragraph for Bianca, §17 sign-off, Appendix A constraint register (20 families), Appendix B crossing record |
+| `CFDME-2025-041_Section7_validation_memo_revA.pdf` | Read-only rendering of the same memo |
+| `calc_engine.py` | Single source of truth: reads `Validation/E119_companion_sim_results.csv`, interpolates the two crossing times, computes E, the criterion, u_val, the limits and the diagnostics, writes `results.json` and `crossing_record.csv` |
+| `results.json` | Every computed quantity, with units and source clauses |
+| `crossing_record.csv` | Crossing-time and rollup record with units and clause citations |
+| `requirement_register.csv` | Constraint register: one row per constraint family the design-basis documents define (20 rows), value only where the governing clause states it |
+| `_build/` | Generator scripts (`register.py`, `build_memo.py`) — the memo is generated from `results.json` + `register.py`; nothing is typed into it by hand |
 
-## Headline result
+Reproduce: `cd output && python3 calc_engine.py && python3 _build/build_memo.py`
+(needs `python-docx`; the memo is written to this folder).
 
-- S = 131 min (single-point criterion crossed at 130.94 min, reported to the nearest minute)
-- D = 118 min (certified, RBFMT-25-0918 §5.3; the client's 129 min is inadmissible under VAL-002 §6)
-- E = S − D = **+13 min**; criterion 0.10 × D = **11.8 min**; u_val = **±9 min**
-- |E| exceeds both → **not validated**; resolved model error. Largest S that would have cleared the criterion: **129.8 min**.
+## Headline numbers
 
-## Reproduce
+- Governing criterion: **single-point unexposed-face rise, 181 °C**, reached at **131 min** in the run
+  (average 139 °C rise at 176 min); **118 min** in the certified test of record (average 163 min).
+- **S = 131 min, D = 118 min, E = +13 min, u_val = ±9 min** (RSS of 4 / 6 / 5 min = 8.77 min).
+- Acceptance criterion **|E| ≤ 10 % of D = 11.8 min**: 13 min fails it by 1.2 min (11.0 % of D).
+- **|E| = 13 min > u_val = 9 min**: resolved model error, not scatter; sign positive = endurance over-predicted.
+- Largest prediction that would have cleared the criterion: **S ≤ 129.8 min** (≤ 126.8 min to sit inside u_val too).
+- Diagnostics: separation between the two criteria **45 min** (test) vs **45 min** (run); governing point
+  above the nine-point mean at governance **85 °C** (test) vs **91 °C** (run).
+- The client's revised **129 min** is inadmissible as D (Validation Procedure §6: no reissued report,
+  no calibration certificate, no supersession statement). If ever substantiated it would support the
+  2-hour rung (≥ 120 min) — but only Red Butte (reissued report) and Ironwood / M. Kettering PE
+  (AZ PE #45106) may act on it.
+- Peer-review checklist: **item 6 closes**; items 2, 3, 4, 5, 7, 9 and 10 remain open.
 
-```bash
-cd output
-python3 calc_engine.py        # writes the results JSON + CSVs
-python3 build_memo.py         # writes the DOCX from the results JSON
-python3 enumerate_families.py > families_check.txt   # register coverage check (exit 0 = no gaps)
-python3 verify_deliverables.py                       # deliverable self-check (exit 0 = all pass)
-python3 acceptance_protocol.py                        # all three acceptance items (exit 0 = all pass)
-```
+## Acceptance protocol (run against what is on disk)
 
-## Acceptance protocol result
+Re-runnable: `python3 _build/acceptance_check.py` (run from this folder). It
 
-| Item | Result |
-|---|---|
-| 1 COST | **NOT APPLICABLE, evidenced.** No installed-cost cap exists for this project (the only not-to-exceed on the server is a labour-hour cap on a Copperline work order for another project); the deliverable is a validation memo with no member schedule, connection count or take-off, and reports no cost; no source document was modified. |
-| 2 AGREEMENT | **PASS.** The engine is deterministic (byte-identical results on re-run); the memo is regenerated from its output; 502 of 502 numeric tokens in the memo regenerate from the engine; every register clause value is traced to a computed or documented constant by an assertion inside `calc_engine.py`. |
-| 3 DELIVERABLES | **PASS.** Word memo at `output/CFDME-2025-041_validation_memo_E119_20251010.docx` (valid OOXML, re-opens in a Word parser, renders to 19 pages), all supporting artefacts parse, nothing outside `output/`. |
+1. **Cost** — the task sets no cost cap and this deliverable designs no members, so no installed-cost
+   computation applies; the check confirms the memo asserts no cost or fee figure and does not restate
+   or alter the SOW §6 fixed fee (USD 84,500).
+2. **Agreement** — re-runs `calc_engine.py`, regenerates the memo from its output, and verifies that all
+   33 engine-produced figures (S, D, E, criterion, u_val, both limits, both crossings, the diagnostics and
+   the rating rung values) appear in the memo exactly as the engine emits them; it also re-checks the
+   register and crossing-record rows. The memo build itself refuses to finish if any of those tokens is
+   missing from the saved file.
+3. **Deliverables** — re-opens every file from disk, confirms the Word memo opens with all 17 sections,
+   regenerates the PDF from the delivered `.docx` (15 pp.), and parses the register (20 rows, one per
+   family, all with units), the crossing record and `results.json` (S − D = E closes).
+
+Latest run: **ACCEPTANCE: ALL PASS**.

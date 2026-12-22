@@ -1,0 +1,7 @@
+site,application,nameplate_kw,installed_model,cel_2025_Q2_row,carried_on_current_CEL,cel_status,telemetry_live,in_batch_scope,waiver_eligibility
+Cravenwood High School Array,PXA-2024-0779,860,Solmery Power SM-215K-3P,Inverters!A6:F6,True,carried on CEL-2025-Q2,False,True,eligible (CEL carriage confirmed; disposition reserved to Standards Engineering)
+Darnwick Elementary School Array,,640,Arvexa PV-750,,False,not carried on CEL-2025-Q2 and not on superseded CEL-2024-Q4,False,True,NOT eligible — on-site witness test required before PTO
+Holcott Public Library Array,,510,Selvix SV-720,,False,only on superseded CEL-2024-Q4 (not carried forward),False,True,NOT eligible — on-site witness test required before PTO
+Lockmere Middle School Array,PXA-2024-0793,720,Torvane Electric TE-180K,Inverters!A14:F14,True,carried on CEL-2025-Q2,True,True,eligible (CEL carriage confirmed; disposition reserved to Standards Engineering)
+Marden Falls Water Reclamation Facility Array,,980,Solmery Power SM-245K-3P,Inverters!A7:F7,True,carried on CEL-2025-Q2,True,True,eligible (CEL carriage confirmed; disposition reserved to Standards Engineering)
+Tresbay Community Center Array,PXA-2025-0061,560,Vexlar Energy VX-140C,Inverters!A18:F18,True,carried on CEL-2025-Q2,False,False,not determined — out of batch (withdrew 07/09/2025)

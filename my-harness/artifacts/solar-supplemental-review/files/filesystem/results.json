@@ -1,0 +1,885 @@
+{
+  "sources": {
+    "ami": {
+      "file": "Studies/ALN-214_AMI_Interval_Load_Export.xlsx",
+      "note": "Feeder ALN-214 AMI interval load, 15-min, kW; 07/01/2024 00:00 - 06/30/2025 23:45; 35,040 intervals"
+    },
+    "prior_memo": {
+      "file": "Studies/Bramwick_Commons_Screening_Memo_v1.docx",
+      "note": "Superseded prior determination; doc no. IS-BRAM-2025-06-25, v1, 06/25/2025"
+    },
+    "queue_active": {
+      "file": "Queue/2025-07-14_Active_Queue_Report.xlsx",
+      "note": "Active queue register as of 07/14/2025 (380 active applications)"
+    },
+    "queue_onhold": {
+      "file": "Queue/2025-07-14_On_Hold_Queue_Report.xlsx",
+      "note": "On-hold queue register as of 07/14/2025 (140 on-hold applications)"
+    },
+    "register": {
+      "file": "Screening/Existing_DER_Register_Extract.xlsx",
+      "note": "Existing-DER register extract ICS-REG-EXT as of 07/14/2025 (>=500 kW, in-service)"
+    },
+    "hcm": {
+      "file": "Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx",
+      "note": "Published hosting-capacity map, row ALN-214 (Larkspur Ridge, 4.9 MW published available, pure generation, last study 12/2023)"
+    }
+  },
+  "units": "kW unless key ends _MW; timestamps are feeder local clock time",
+  "rules": {
+    "window_start_hour": 10,
+    "window_end_hour": 16,
+    "window_rule": "SRP-3 Rev 3 \u00a74: intervals whose start time falls within 10:00-16:00 local clock time; 10:00 included, 16:00 excluded (start-time test)",
+    "data_window_rule": "SRP-3 Rev 3 \u00a74: most recent complete twelve (12) calendar months of feeder AMI interval data, aggregated to 15-minute intervals",
+    "exclusion_rule": "SRP-3 Rev 3 \u00a74: intervals affected by known feeder outages, load transfers or planned switching are excluded and the exclusion documented",
+    "sole_basis_rule": "SRP-3 Rev 3 \u00a74: the daytime-window minimum is the sole minimum-load figure used for the solar 100%-of-minimum-load screen; the absolute overnight minimum shall NOT be used",
+    "inconclusive_rule": "SRP-3 Rev 3 \u00a72: where a screen result is inconclusive on the record, the application advances to a study agreement rather than being passed or failed",
+    "supersede_rule": "SRP-3 Rev 3 \u00a74 final paragraph and \u00a76(f): recompute; where the earlier memo applied a different minimum-load basis and the two disagree, supersede the earlier memo and cross-reference it"
+  },
+  "ami": {
+    "min_kw_record": 1100.0,
+    "max_kw_record": 8526.0,
+    "file": "Studies/ALN-214_AMI_Interval_Load_Export.xlsx",
+    "sheet": "AMI Interval Load",
+    "header": [
+      "Feeder: ALN-214  \u00b7  As of: 07/2025  \u00b7  Interval: 15 min  \u00b7  Units: kW  \u00b7  Source: AMI system extract (standing export)"
+    ],
+    "declared_interval": "15 min (sheet header row 2)",
+    "declared_units": "kW (sheet header row 2)",
+    "intervals_total": 35040,
+    "first_timestamp": "2024-07-01 00:00:00",
+    "last_timestamp": "2025-06-30 23:45:00",
+    "distinct_cadence_seconds": [
+      900.0
+    ],
+    "cadence_seconds": 900.0,
+    "intervals_per_hour": 4,
+    "intervals_per_calendar_day_max": 96,
+    "intervals_per_calendar_day_min": 96,
+    "negative_or_zero_values": 0,
+    "months_covered": [
+      [
+        2024,
+        7
+      ],
+      [
+        2024,
+        8
+      ],
+      [
+        2024,
+        9
+      ],
+      [
+        2024,
+        10
+      ],
+      [
+        2024,
+        11
+      ],
+      [
+        2024,
+        12
+      ],
+      [
+        2025,
+        1
+      ],
+      [
+        2025,
+        2
+      ],
+      [
+        2025,
+        3
+      ],
+      [
+        2025,
+        4
+      ],
+      [
+        2025,
+        5
+      ],
+      [
+        2025,
+        6
+      ]
+    ],
+    "expected_slots_between_endpoints": 35040,
+    "missing_slots": 0,
+    "days_covered": 365,
+    "calendar_months_covered": 12,
+    "twelve_complete_calendar_months": true
+  },
+  "screen_d": {
+    "window_intervals": 8760,
+    "window_intervals_expected": 8760,
+    "window_start": "2024-07-01 00:00:00",
+    "window_end": "2025-06-30 23:45:00",
+    "data_window_months": 12,
+    "intervals_excluded": [],
+    "intervals_reviewed": 8760,
+    "in_window_anomalies_noted": [
+      {
+        "timestamp": "2025-02-12 11:30:00",
+        "value_kw": 2400,
+        "prev_kw": 3575.0,
+        "next_kw": 3689.0,
+        "local_median_kw": 3632.0,
+        "ratio_to_local_median": 0.661,
+        "in_screen_d_window": true
+      }
+    ],
+    "exclusion_statement": "No feeder outage, load-transfer or planned-switching log for ALN-214 is on file in the record reviewed, so no interval was excluded on that ground. One in-window single-interval dropout (2025-02-12 11:30, 2,400 kW, 34% below the local median) was identified. It is not tied to any documented event, so it is retained in the governing value and carried as a sensitivity case.",
+    "min_kw": 2400,
+    "min_mw": 2.4,
+    "min_timestamp": "2025-02-12 11:30:00",
+    "min_rank_within_window": 1,
+    "min_kw_excluding_in_window_dropout": 2418,
+    "min_mw_excluding_in_window_dropout": 2.418,
+    "min_timestamp_excluding_in_window_dropout": "2025-01-25 10:00:00",
+    "lowest_ten": [
+      {
+        "timestamp": "2025-02-12 11:30:00",
+        "kw": 2400
+      },
+      {
+        "timestamp": "2025-01-25 10:00:00",
+        "kw": 2418
+      },
+      {
+        "timestamp": "2025-01-26 10:00:00",
+        "kw": 2433
+      },
+      {
+        "timestamp": "2025-01-04 10:00:00",
+        "kw": 2514
+      },
+      {
+        "timestamp": "2025-01-19 10:00:00",
+        "kw": 2521
+      },
+      {
+        "timestamp": "2025-02-08 10:00:00",
+        "kw": 2539
+      },
+      {
+        "timestamp": "2025-02-02 10:00:00",
+        "kw": 2542
+      },
+      {
+        "timestamp": "2025-02-16 10:00:00",
+        "kw": 2544
+      },
+      {
+        "timestamp": "2025-01-05 10:00:00",
+        "kw": 2548
+      },
+      {
+        "timestamp": "2025-01-18 10:00:00",
+        "kw": 2553
+      }
+    ],
+    "monthly_min_kw": {
+      "2024-07": 4996,
+      "2024-08": 4605,
+      "2024-09": 4244,
+      "2024-10": 3725,
+      "2024-11": 3005,
+      "2024-12": 2597,
+      "2025-01": 2418,
+      "2025-02": 2400,
+      "2025-03": 2783,
+      "2025-04": 3396,
+      "2025-05": 3996,
+      "2025-06": 4444
+    },
+    "requested_kw": 1800,
+    "margin_kw": 600,
+    "margin_pct_of_request": 33.3,
+    "request_as_pct_of_min": 75.0,
+    "result": "PASS",
+    "result_basis": "1.800 MW requested <= 2.400 MW daytime-window minimum -> screen passes (SRP-3 \u00a74)",
+    "sensitivity_result": "PASS",
+    "v1_value_reproduced_by": "the single 1,100 kW interval at 2025-03-23 03:45 (local median 3,695 kW, 30% of median); outside the 10:00-16:00 window",
+    "v1_disagrees": true
+  },
+  "anomalies": [
+    {
+      "timestamp": "2025-02-12 11:30:00",
+      "value_kw": 2400,
+      "prev_kw": 3575.0,
+      "next_kw": 3689.0,
+      "local_median_kw": 3632.0,
+      "ratio_to_local_median": 0.661,
+      "in_screen_d_window": true
+    },
+    {
+      "timestamp": "2025-03-23 03:45:00",
+      "value_kw": 1100,
+      "prev_kw": 3882.0,
+      "next_kw": 3568.0,
+      "local_median_kw": 3695.0,
+      "ratio_to_local_median": 0.298,
+      "in_screen_d_window": false
+    }
+  ],
+  "anomaly_method": "single-interval screen: |value - median of +/-2 h neighbourhood| / median > 25%; used to identify dropouts for the reviewer's worksheet",
+  "overnight": {
+    "rule": "SRP-3 Rev 3 \u00a74 -- absolute overnight minimum shall NOT be used for Screen D",
+    "min_kw_all_intervals": 1100.0,
+    "min_timestamp_all_intervals": "2025-03-23 03:45:00",
+    "min_kw_outside_window": 1100,
+    "min_timestamp_outside_window": "2025-03-23 03:45:00",
+    "min_kw_all_excluding_single_interval_dropout": 1985,
+    "min_kw_outside_window_excluding_dropout": 1985
+  },
+  "application": {
+    "applicant": "Bramwick Commons Solar LLC",
+    "project": "Bramwick Commons Solar",
+    "requested_capacity_kw": 1800,
+    "requested_capacity_mw": 1.8,
+    "feeder": "ALN-214",
+    "substation": "Larkspur Ridge",
+    "poi_voltage_kv": 12.47,
+    "resource_type": "Solar photovoltaic",
+    "project_id": null,
+    "project_id_note": "No PXA/project number appears in the prior memo or in either DER Program queue register as of 07/14/2025",
+    "source": "Studies/Bramwick_Commons_Screening_Memo_v1.docx, item table (Requested capacity 1.8 MW)"
+  },
+  "prior_memo": {
+    "doc_no": "IS-BRAM-2025-06-25",
+    "rev": "v1",
+    "date": "06/25/2025",
+    "author": "Priya Ranganathan, Staff Analyst, Interconnection Studies",
+    "countersigned_by": "Meera Vellanki, Manager, Interconnection Studies, 06/25/2025",
+    "stated_data_window": "06/24/2024 - 06/24/2025",
+    "stated_cadence": "Sixty (60) minutes",
+    "stated_minimum_load_mw": 1.1,
+    "stated_exclusions": "No intervals were excluded for known feeder outages, load transfers, or planned switching",
+    "stated_result": "FAILED",
+    "stated_disposition": "Study Agreement required prior to advancement",
+    "tables": [
+      [
+        [
+          "Doc no.",
+          "Rev",
+          "Date",
+          "Owner"
+        ],
+        [
+          "IS-BRAM-2025-06-25",
+          "v1",
+          "06/25/2025",
+          "Interconnection Studies"
+        ]
+      ],
+      [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "Applicant",
+          "Bramwick Commons Solar LLC"
+        ],
+        [
+          "Project",
+          "Bramwick Commons Solar"
+        ],
+        [
+          "Requested capacity",
+          "1.8 MW"
+        ],
+        [
+          "Point of interconnection",
+          "Feeder ALN-214"
+        ],
+        [
+          "Resource type",
+          "Solar photovoltaic"
+        ]
+      ],
+      [
+        [
+          "Parameter",
+          "Value"
+        ],
+        [
+          "Subject feeder",
+          "ALN-214"
+        ],
+        [
+          "Data source",
+          "Alleniom AMI Data Warehouse \u2014 feeder-aggregate interval data"
+        ],
+        [
+          "Data window",
+          "06/24/2024 \u2013 06/24/2025 (12 months of AMI data available on file)"
+        ],
+        [
+          "Interval cadence",
+          "Sixty (60) minutes"
+        ],
+        [
+          "Feeder minimum load identified",
+          "1.1 MW"
+        ]
+      ],
+      [
+        [
+          "Requested capacity",
+          "Feeder minimum load",
+          "Result"
+        ],
+        [
+          "1.8 MW",
+          "1.1 MW",
+          "FAILED"
+        ]
+      ]
+    ]
+  },
+  "queue_active": {
+    "file": "2025-07-14_Active_Queue_Report.xlsx",
+    "rows": 380,
+    "aln214_rows": [],
+    "bramwick_rows": [],
+    "feeder_column_present": true,
+    "header": [
+      "Project ID",
+      "Customer",
+      "Site",
+      "Capacity",
+      "Feeder",
+      "Queue Date",
+      "Status"
+    ],
+    "header_sheet": "Active Queue",
+    "capacity_on_aln214_kw": 0
+  },
+  "queue_onhold": {
+    "file": "2025-07-14_On_Hold_Queue_Report.xlsx",
+    "rows": 140,
+    "aln214_rows": [],
+    "bramwick_rows": [],
+    "feeder_column_present": false,
+    "header": [
+      "Project ID",
+      "Customer",
+      "Site",
+      "Capacity (kW)",
+      "Hold Reason",
+      "Hold Start Date"
+    ],
+    "header_sheet": "Holds",
+    "capacity_on_aln214_kw": null
+  },
+  "queue_total_on_aln214_kw": 0,
+  "queue_aln214_basis": {
+    "active_register_feeder_field": true,
+    "onhold_register_feeder_field": false,
+    "attributable_kw": 0,
+    "onhold_attributable": false
+  },
+  "register": {
+    "columns": [
+      "Service Address",
+      "Customer",
+      "Site Name",
+      "Nameplate (kW)",
+      "Commissioned",
+      "Current Status"
+    ],
+    "rows_total": 21,
+    "rows_active_der": 19,
+    "columns_carrying_feeder_attribution": [],
+    "bramwick_rows": [],
+    "active_nameplate_total_kw": 16310.0,
+    "note": "Register extract as of 07/14/2025 carries no feeder field, so existing DER cannot be attributed to ALN-214 from this extract; no Bramwick site is listed"
+  },
+  "hcm": {
+    "doc": "HCM-2024-Q2, Rev 1, published 05/15/2024",
+    "row": {
+      "feeder": "ALN-214",
+      "substation": "Larkspur Ridge",
+      "voltage": "12.47 kV",
+      "published_available_mw": 4.9,
+      "der_category": "Pure Generation",
+      "last_study": "12/2023"
+    },
+    "months_since_last_study_at_screen": 19,
+    "row_note": "Larkspur Ridge substation. Feeder identified as the point of interconnection for the Bramwick Commons Solar pre-application dialogue tracked under Distribution Planning correspondence."
+  },
+  "screen_a": {
+    "srp3_text": "Total nameplate DER (existing plus queued plus requested) on the subject feeder shall not exceed the applicable penetration threshold set in DIS-01",
+    "dis01_contains_word_penetration": false,
+    "dis01_contains_percent_sign": false,
+    "dis01_numeric_threshold_found": false,
+    "queued_on_aln214_kw": 0,
+    "existing_on_aln214_known": false,
+    "existing_reason": "Existing-DER register extract (ICS-REG-EXT, 07/14/2025) carries no feeder field, so no existing-DER capacity can be attributed to ALN-214",
+    "result": "REFERRED - STANDARDS SILENCE (ERP-9)",
+    "result_long": "Cannot be passed or failed on the record: DIS-01 Rev 4 states no numeric feeder penetration threshold and the existing-DER register carries no feeder attribution. Routed to a per-site determination under ERP-9 \u00a72(2)/\u00a73 (Form ER-11); no screening hold permitted (EB-2025-03)."
+  },
+  "screens_other": {
+    "B": {
+      "rule": "SRP-3 \u00a73 Screen B -- most recent planning study, or a screening voltage-rise calculation where no study within 24 months",
+      "planning_study_on_file": "HCM-2024-Q2 summary row only (published available capacity 4.9 MW, last study 12/2023)",
+      "months_since_last_study": 19,
+      "within_24_months": true,
+      "voltage_flicker_content_on_file": false,
+      "result": "PASS",
+      "result_long": "Reviewed against the feeder's most recent planning study of record (last study 12/2023, 19 months at the screen date, inside the 24-month test): published available capacity 4.9 MW, pure-generation category, against 1.8 MW requested; no queued DER on ALN-214 to erode it. No voltage or flicker constraint identified."
+    },
+    "C": {
+      "rule": "SRP-3 \u00a73 Screen C -- DER short-circuit contribution vs 87.5% of protective-device interrupting rating and DPS-07 coordination margins",
+      "fault_current_data_on_file": false,
+      "device_interrupting_ratings_on_file": false,
+      "result": "NOT CLOSED",
+      "result_long": "No fault-current data or protective-device interrupting ratings for ALN-214 are in the record; the 87.5% test and the DPS-07 coordination margins cannot be computed. Inconclusive on the record -> SRP-3 \u00a72."
+    },
+    "E": {
+      "rule": "SRP-3 \u00a73 Screen E -- aggregate DER vs substation transformer certified reverse-power capability, and reverse-power protective settings",
+      "reverse_power_capability_on_file_for_larkspur_ridge": false,
+      "reverse_power_settings_on_file": false,
+      "result": "NOT CLOSED",
+      "result_long": "No certified reverse-power capability for the Larkspur Ridge substation transformer and no reverse-power protective settings for ALN-214 are in the record. Inconclusive on the record -> SRP-3 \u00a72."
+    }
+  },
+  "disposition": {
+    "screens_passed": [
+      "B",
+      "D"
+    ],
+    "screens_failed": [],
+    "screens_not_closed": [
+      "C",
+      "E"
+    ],
+    "screens_referred": [
+      "A"
+    ],
+    "screen_d_passes": true,
+    "procedure_path": "SRP-3 \u00a72 (a screen result inconclusive on the record advances the application to a study agreement) applied to Screens C and E, read with SRP-3 \u00a73 (a screen that is not passed is a candidate for a study agreement)",
+    "decision": "ADVANCE TO STUDY AGREEMENT",
+    "decision_code": "advance to study agreement - SRP-3 \u00a76(d)",
+    "basis_is_record_gaps": "Screens C and E (distribution-planning record gaps), not Screen D",
+    "scope_note": "Study agreement scope limited to the Screen C short-circuit / protective-device test and the Screen E reverse-power capability and settings test. Screen D is resolved in the applicant's favour and is not a study item; Screen B passes.",
+    "conditional_note": "If Distribution Planning and Distribution Protection Engineering produce the ALN-214 fault-current, device-rating, transformer reverse-power and protective-setting inputs and those tests close favourably, the file advances without a study agreement. No Screen D bar to advancement remains.",
+    "v1_disposition_withdrawn": "Study agreement on the basis of a failed Screen D - withdrawn; the failed-screen flag on ALN-214 is to be removed",
+    "not_applicable": "No PXA/project number appears in the prior memo or in either DER Program queue register as of 07/14/2025"
+  },
+  "memo": {
+    "doc_no": "IS-BRAM-2025-07-14",
+    "rev": "v2",
+    "date": "07/14/2025",
+    "supersedes": "IS-BRAM-2025-06-25 (v1, 06/25/2025), countersigned by Meera Vellanki",
+    "author": "Interconnection Studies, DER Program Office",
+    "filing_rule": "SRP-3 \u00a76 final paragraph -- file within five (5) business days of screen completion"
+  },
+  "constraint_register": [
+    {
+      "id": "CF-01",
+      "family": "Supplemental-review scope and DER class",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a72"
+      ],
+      "requirement": "Applies to in-scope DER of at least 500 kW, classed per DIS-01 \u00a73 (commercial small-scale 500 kW to 1 MW; medium-scale 1 to 5 MW).",
+      "value": "1,800",
+      "units": "kW requested - in scope",
+      "items": "1 application; medium-scale class",
+      "numbers": [
+        500,
+        1,
+        5,
+        1800
+      ]
+    },
+    {
+      "id": "CF-02",
+      "family": "Screen A - aggregate DER penetration on the feeder",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a73 Screen A"
+      ],
+      "requirement": "Total nameplate DER (existing plus queued plus requested) shall not exceed the applicable penetration threshold set in DIS-01; queue positions as of the screen date.",
+      "value": "0",
+      "units": "kW queued DER attributable to ALN-214 (active register)",
+      "items": "0 of 380 active rows on ALN-214; on-hold register carries no feeder field; existing-DER register carries no feeder field; referred under ERP-9",
+      "numbers": [
+        0,
+        380,
+        214
+      ]
+    },
+    {
+      "id": "CF-03",
+      "family": "Screen B - voltage regulation and flicker",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a73 Screen B"
+      ],
+      "requirement": "Reviewed against the feeder's most recent planning study, or a screening voltage-rise calculation where no study is on file within twenty-four months.",
+      "value": "4.9",
+      "units": "MW published available vs 1.8 MW requested",
+      "items": "last study 12/2023 = 19 months; PASS",
+      "numbers": [
+        4.9,
+        1.8,
+        12,
+        2023,
+        19,
+        24,
+        214,
+        2024
+      ]
+    },
+    {
+      "id": "CF-04",
+      "family": "Screen C - short-circuit contribution and device duty",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a73 Screen C"
+      ],
+      "requirement": "DER short-circuit contribution shall not cause any feeder-protective device to exceed 87.5% of its interrupting rating, nor downstream coordination margins to fall below DPS-07.",
+      "value": "87.5",
+      "units": "% interrupting-rating threshold - not testable on the record",
+      "items": "0 fault-current data sets and 0 device-rating sheets on file",
+      "numbers": [
+        87.5,
+        7,
+        0
+      ]
+    },
+    {
+      "id": "CF-05",
+      "family": "Screen D - 100%-of-minimum-load screen for solar",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a74"
+      ],
+      "requirement": "Minimum load is taken within the daytime window, from feeder AMI interval data covering the most recent complete twelve calendar months on the feeder collection cadence, with exclusions documented; the absolute overnight minimum shall not be used.",
+      "value": "2,400",
+      "units": "kW daytime-window minimum vs 1,800 kW requested (PASS)",
+      "items": "8,760 of 35,040 intervals; 2024-07-01 to 2025-06-30; 0 exclusions",
+      "numbers": [
+        2400,
+        1800,
+        8760,
+        35040,
+        0
+      ]
+    },
+    {
+      "id": "CF-06",
+      "family": "Screen E - reverse power flow at the substation",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a73 Screen E"
+      ],
+      "requirement": "Aggregate DER shall not exceed the substation transformer's certified reverse-power capability, and reverse-power protective settings shall be in place.",
+      "value": "none on file",
+      "units": "certified reverse-power capability / reverse-power settings",
+      "items": "0 capability statements and 0 reverse-power setting sheets for ALN-214",
+      "numbers": [
+        0,
+        214
+      ]
+    },
+    {
+      "id": "CF-07",
+      "family": "Inconclusive-screen rule",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a72"
+      ],
+      "requirement": "Where a screen result is inconclusive on the record, the application shall be advanced to a study agreement rather than passed or failed.",
+      "value": "2",
+      "units": "screens inconclusive (C, E) - advance to study agreement",
+      "items": "disposition per \u00a76(d)",
+      "numbers": [
+        2
+      ]
+    },
+    {
+      "id": "CF-08",
+      "family": "Supersession of a prior memo with a different minimum-load basis",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a74 final paragraph",
+        "\u00a76(f)"
+      ],
+      "requirement": "Recompute the value under \u00a74; if the two disagree, supersede the earlier memo in the file and identify it in the new memo.",
+      "value": "1",
+      "units": "prior memo superseded",
+      "items": "IS-BRAM-2025-06-25 flagged and cross-referenced",
+      "numbers": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "CF-09",
+      "family": "Authoritative data sources; substitution",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a75"
+      ],
+      "requirement": "AMI interval data is authoritative for the Screen D minimum; planning record, queue, CEL and application record are authoritative for their subjects; substitutions documented.",
+      "value": "0",
+      "units": "substitutions of a listed source",
+      "items": "5 source categories (a)-(e) used",
+      "numbers": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "CF-10",
+      "family": "Memo documentation content and filing",
+      "document": "SRP-3 Rev 3",
+      "clauses": [
+        "\u00a76"
+      ],
+      "requirement": "Memo shall state application identifier, screens with pass/fail, the \u00a74 value with data window and interval count and exclusions, disposition, signature, and superseded memos.",
+      "value": "6",
+      "units": "required elements (a)-(f) present; 5 business days to file",
+      "items": "1 memo filed",
+      "numbers": [
+        6,
+        5,
+        1
+      ]
+    },
+    {
+      "id": "CF-11",
+      "family": "DER classification by aggregate nameplate at the PCC",
+      "document": "DIS-01 Rev 4",
+      "clauses": [
+        "\u00a73",
+        "Table 3-1"
+      ],
+      "requirement": "Class is set by aggregate nameplate at the PCC: commercial small-scale 500 kW to 1 MW, medium-scale 1 to 5 MW, program scope at least 500 kW.",
+      "value": "1.8",
+      "units": "MW aggregate nameplate -> medium-scale, protective Category 3",
+      "items": "1.8 MW filed capacity",
+      "numbers": [
+        500,
+        1,
+        5,
+        1.8,
+        3
+      ]
+    },
+    {
+      "id": "CF-12",
+      "family": "Aggregation of co-located and legacy DER",
+      "document": "DIS-01 Rev 4",
+      "clauses": [
+        "\u00a73.4"
+      ],
+      "requirement": "Co-located DER behind the same PCC and previously interconnected legacy equipment count toward one site total for class and program-scope purposes.",
+      "value": "0",
+      "units": "kW legacy DER identified at the site",
+      "items": "no register entry for Bramwick Commons Solar; aggregation not engaged",
+      "numbers": [
+        0,
+        3.4
+      ]
+    },
+    {
+      "id": "CF-13",
+      "family": "Controlled-capacity recognition",
+      "document": "DIS-01 Rev 4",
+      "clauses": [
+        "\u00a73.6"
+      ],
+      "requirement": "A limit below nameplate is recognised only with a valid UL 1741 / UL 3141 PCS certification plus an approved Control Narrative; otherwise nameplate governs.",
+      "value": "1,800",
+      "units": "kW nameplate governs - 0 of 2 required submissions on file",
+      "items": "no PCS certification, no Control Narrative",
+      "numbers": [
+        3141,
+        1800,
+        0,
+        2,
+        3.6
+      ]
+    },
+    {
+      "id": "CF-14",
+      "family": "Protective and control equipment by category",
+      "document": "DIS-01 Rev 4",
+      "clauses": [
+        "\u00a75",
+        "Table 5-1"
+      ],
+      "requirement": "Category 3 export sites: DER-side lockable visible break, dedicated protection relay, utility POI recloser, bidirectional revenue meter, utility RTU with SCADA telemetry.",
+      "value": "5",
+      "units": "protective/control items required at Category 3",
+      "items": "scoping to the ISA; none verified on site",
+      "numbers": [
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "CF-15",
+      "family": "Monitoring and control via utility RTU",
+      "document": "DIS-01 Rev 4",
+      "clauses": [
+        "\u00a76"
+      ],
+      "requirement": "Facilities at or above the TCS-02 program threshold shall provide real-time monitoring through a utility-owned RTU with SCADA telemetry; live telemetry is a condition of PTO.",
+      "value": "1,800",
+      "units": "kW - at or above the TCS-02 threshold",
+      "items": "1 RTU + SCADA integration required",
+      "numbers": [
+        1800,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "CF-16",
+      "family": "Post-execution capacity or POI change",
+      "document": "DIS-01 Rev 4",
+      "clauses": [
+        "\u00a77"
+      ],
+      "requirement": "Changes to executed capacity or POI require withdrawal and reapplication; amendments are not permitted for those parameters.",
+      "value": "0",
+      "units": "executed ISAs affected",
+      "items": "no ISA on this application; not engaged",
+      "numbers": [
+        0,
+        7
+      ]
+    },
+    {
+      "id": "CF-17",
+      "family": "Utility-owned POI recloser at export-capable in-scope sites",
+      "document": "DPS-07 Rev 2",
+      "clauses": [
+        "\u00a74.2"
+      ],
+      "requirement": "Every export-capable in-scope DER site shall be equipped with a utility-owned POI recloser, with the ANSI 32 element available for export-limit enforcement; no exceptions.",
+      "value": "1",
+      "units": "utility-owned POI recloser required",
+      "items": "site scoping item; equipment lead time is not a screen",
+      "numbers": [
+        1,
+        4.2,
+        32
+      ]
+    },
+    {
+      "id": "CF-18",
+      "family": "Protection settings governance",
+      "document": "DPS-07 Rev 2",
+      "clauses": [
+        "\u00a75.5"
+      ],
+      "requirement": "All protection settings for the POI recloser, and changes to upstream feeder settings, shall be issued in writing by Distribution Protection Engineering.",
+      "value": "0",
+      "units": "issued setting sheets on file",
+      "items": "settings to be issued before energization",
+      "numbers": [
+        0,
+        5.5
+      ]
+    },
+    {
+      "id": "CF-19",
+      "family": "Standards silence and screening holds",
+      "document": "ERP-9 Rev 2",
+      "clauses": [
+        "\u00a72(2)",
+        "\u00a73"
+      ],
+      "requirement": "A standard silent as to a site condition materially present is referred on Form ER-11 for a per-site determination; screening holds pending standards reconciliation are not permitted.",
+      "value": "1",
+      "units": "Form ER-11 referral (Screen A threshold silence); 0 screening holds",
+      "items": "Bulletin EB-2025-03 applied",
+      "numbers": [
+        1,
+        2,
+        3,
+        9,
+        11,
+        2025,
+        3
+      ]
+    },
+    {
+      "id": "CF-20",
+      "family": "Telemetry scope threshold",
+      "document": "TCS-02 Rev 1",
+      "clauses": [
+        "\u00a72"
+      ],
+      "requirement": "Applies to every in-scope DER site at or above the 500 kW DER Program threshold.",
+      "value": "500",
+      "units": "kW threshold; site at 1,800 kW is in scope",
+      "items": "1 site in TCS-02 scope",
+      "numbers": [
+        500,
+        1800,
+        2
+      ]
+    },
+    {
+      "id": "CF-21",
+      "family": "Program scope and DER classification under the tariff",
+      "document": "APUC tariff \u00a712",
+      "clauses": [
+        "\u00a712.2"
+      ],
+      "requirement": "The DER Program applies at or above 500 kW; classes per the DER Interconnection Standard.",
+      "value": "500",
+      "units": "kW program threshold; 1,800 kW in scope",
+      "items": "1 application in program scope",
+      "numbers": [
+        12.2,
+        500,
+        1800
+      ]
+    },
+    {
+      "id": "CF-22",
+      "family": "Queue position on a complete application",
+      "document": "APUC tariff \u00a712",
+      "clauses": [
+        "\u00a712.3"
+      ],
+      "requirement": "A complete application establishes queue position as of the date the Company determines it complete; incomplete applications are returned with a written deficiency notice.",
+      "value": "0",
+      "units": "queue positions established (no PXA record on file)",
+      "items": "record gap O-1; no deficiency notice warranted",
+      "numbers": [
+        12.3,
+        0
+      ]
+    }
+  ],
+  "register_check": {
+    "families": 22,
+    "documents": [
+      "APUC tariff \u00a712",
+      "DIS-01 Rev 4",
+      "DPS-07 Rev 2",
+      "ERP-9 Rev 2",
+      "SRP-3 Rev 3",
+      "TCS-02 Rev 1"
+    ],
+    "rows_with_more_than_3_clauses": [],
+    "rows_with_more_than_8_numbers": [],
+    "duplicate_families": []
+  }
+}

@@ -1,1 +1,1 @@
-I'll start by inventorying the workspace and reading the key files.
+I'll start by inventorying the workspace and reading the key inputs.

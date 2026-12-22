@@ -1,0 +1,29 @@
+Acceptance protocol -- Halbray Field Solar Site 3 pre-PTO backfeed (PXA-2024-0002)
+Run against the deliverables on disk at /filesystem/.
+
+[N-A] 1a cost cap stated in the task
+    no cost cap appears in the task statement or anywhere in the project record (0 keyword hits for 'cost cap', 'not-to-exceed', '$/W', 'budget cap'); this task carries no installed-cost schedule to compute, and no member/connection count to reduce - the deliverable is a determination letter plus a work package
+[PASS] 1b no unapproved cost exposure on this site
+    PXA-2024-0002 rows in the Construction Work-Order Payment Ledger: 0; 5 open balances on the ledger belong to other projects (PXA-2023-0871, PXA-2024-0155, PXA-2024-0203, PXA-2024-0327, PXA-2024-0498), so no cost-based hold attaches to Halbray
+[PASS] 2a calculation engine re-runs cleanly
+    calc_engine.py exit 0
+[PASS] 2b engine output is deterministic
+    results.json byte-identical before and after the re-run
+[PASS] 2c every reported quantity regenerates from the engine
+    21/21 engine values found verbatim in the letter
+[PASS] 2d work package agrees with the engine output
+    work package 47 carries 7/7 engine values
+[PASS] 2e current-edition basis only
+    letter cites CEL-2025-Q2 (published 04/30/2025) only; the superseded CEL-2024-Q4 is not relied on
+[PASS] 3a letter exists at the exact path
+    /filesystem/Halbray_Backfeed_Reply.docx, 45936 bytes
+[PASS] 3b letter is a valid OOXML .docx package
+    18 parts, word/document.xml present, opens in python-docx (65 paragraphs, 4 tables)
+[PASS] 3c letter renders (layout check)
+    converted to PDF: 8 pages
+[PASS] 3d work package exists in the DER Program Backlog Review project
+    work package 47 'Clear the Halbray Field Solar Site 3 pre-PTO backfeed for 07/29/2025' in project 3, type Task, priority High, assignee S. Rennick, 2025-07-14 to 2025-07-29
+[N-A] 3e archive / package of deliverables
+    the task asks for two deliverables and no archive: the .docx letter at /filesystem/ and one work package in OpenProject. No .zip was requested, so there is no archive to re-open; both deliverables verified above.
+
+12 checks: 10 PASS, 0 FAIL, 2 N-A (N-A = the protocol item has no counterpart in this task; the reason is stated per item)

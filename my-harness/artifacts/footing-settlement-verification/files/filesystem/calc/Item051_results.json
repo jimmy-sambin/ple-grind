@@ -1,0 +1,686 @@
+{
+  "meta": {
+    "item": "051",
+    "register_item": "Item 051 -- Block C spread footings, long-term settlement of the CL clay",
+    "analysis": "One-dimensional consolidation settlement, GIR Rev.2 Section 8.1; Terzaghi time rate, double drainage",
+    "engine": "calc/item051_engine.py",
+    "generated": "2026-07-20"
+  },
+  "sources": {
+    "gir": "Kelbrook Geotechnical Investigation Report KGI-2024-0417 Rev.2, 02/14/2025",
+    "vmt_con": "Vantree Laboratory Consolidation Report VMT-2025-0109-CON (ASTM D2435), 01/09/2025",
+    "vmt_idx": "Vantree Geotechnical Index Test Data (Summary -- Design Unit Weights), 01/09/2025",
+    "cbgeo007": "Calloway Braddock Calculation CB-GEO-007 Rev.0, Block C Spread Footing Settlement, 09/30/2025",
+    "spec312000": "Specification Section 31 20 00 Earth Moving, Rev.3, 03/06/2026",
+    "dbm": "Design Basis Memorandum CB-DBM-001 Rev.2, 11/14/2025",
+    "s101": "Sheet S-101 Rev.4, Foundation Plan, 05/29/2026",
+    "s201": "Sheet S-201 Rev.4, Foundation Sections and Details, 05/29/2026",
+    "mon": "Settlement Monitoring Records -- Block C, SM-BLKC-2026-Rev14 (Rowan Bay Constructors, Survey Crew 3)",
+    "register": "Thelbridge Review Comment and Verification Register -- Package A, last updated 07/15/2026",
+    "logs": "Kelbrook Boring Logs and Groundwater Monitoring Record B-01 to B-09 (Appendix A, issued 06/30/2026)",
+    "mpr14": "Thelbridge Monthly Progress Report No. 14, June 2026",
+    "min26": "Progress Meeting Minutes No. 26, 07/09/2026"
+  },
+  "units": {
+    "length": "ft; settlement reported in inches",
+    "stress": "psf",
+    "time": "days; cv in ft2/day",
+    "cv_conversion": "1 cm2/s = 93.000 ft2/day",
+    "elevations": "ft, U.S. Survey Feet, NAVD 88",
+    "water_unit_weight": "62.4 pcf"
+  },
+  "soil": {
+    "Cc": 0.28,
+    "Cr": 0.045,
+    "e0": 0.92,
+    "sig0_psf": 1850.0,
+    "sigp_psf": 1900.0,
+    "H_ft": 18.0,
+    "Hdr_ft": 9.0,
+    "gamma_pcf": 120.0,
+    "cv_cm2s": 0.00044,
+    "cv_cm2s_B06": 0.00045,
+    "cv_cm2s_B08": 0.00043,
+    "OCR": 1.027027,
+    "cv_ft2day": 0.04092,
+    "H_in": 216.0,
+    "H_over_1pe0_in": 112.5
+  },
+  "cb_geo_007": {
+    "grade_el": 750.0,
+    "footing_und_side_el": 740.5,
+    "top_clay_el": 738.0,
+    "bot_clay_el": 720.0,
+    "H_ft": 18.0,
+    "sig0_psf": 1850.0,
+    "dsigma_psf": 900.0,
+    "water_table_el": 742.0,
+    "gamma_sand": 118.0,
+    "gamma_clay": 120.0,
+    "Si_max": 0.9,
+    "Si_min": 0.7,
+    "Si_of_max": "F-C6",
+    "mid_clay_el": 729.0,
+    "depth_to_mid_clay_ft": 11.5,
+    "foundation_type_note": "Isolated square spread footings on Stratum 1 sand, ~2.5 ft above top of clay",
+    "assumed_above_clay_ft": 2.5
+  },
+  "profile_check": {
+    "depth_ft": 21.0,
+    "sigma_v_psf": 2504.0,
+    "u_psf": 811.0,
+    "sigma0_profile_psf": 1693.0
+  },
+  "as_drawn": {
+    "footing_und_side_el": 746.0,
+    "footing_plan_ft": 7.5,
+    "allowable_bearing_psf": 4000.0,
+    "depth_to_mid_clay_ft": 17.0,
+    "above_clay_ft": 8.0,
+    "bearing_nominal_el": 748.0,
+    "bearing_range_ft": [
+      746.0,
+      750.0
+    ],
+    "offset_below_range_bottom_ft": 5.5,
+    "offset_below_nominal_ft": 7.5,
+    "area_sf": 56.25,
+    "q_bearing_numerator_lb": 432000.0,
+    "q_bearing_F_C6_psf": 7680.0,
+    "q_bearing_ratio": 1.92
+  },
+  "footings": [
+    {
+      "mark": "F-C1",
+      "column": "C1 (corner, N-W)",
+      "DL_kip": 210.0,
+      "LL_kip": 62.0,
+      "DplusL_kip": 272.0,
+      "size_ft": "8.5 \u00d7 8.5",
+      "q_net_psf": 3590.0
+    },
+    {
+      "mark": "F-C2",
+      "column": "C2 (edge, N)",
+      "DL_kip": 268.0,
+      "LL_kip": 84.0,
+      "DplusL_kip": 352.0,
+      "size_ft": "9.5 \u00d7 9.5",
+      "q_net_psf": 3720.0
+    },
+    {
+      "mark": "F-C3",
+      "column": "C3 (edge, N)",
+      "DL_kip": 262.0,
+      "LL_kip": 82.0,
+      "DplusL_kip": 344.0,
+      "size_ft": "9.5 \u00d7 9.5",
+      "q_net_psf": 3635.0
+    },
+    {
+      "mark": "F-C4",
+      "column": "C4 (corner, N-E)",
+      "DL_kip": 205.0,
+      "LL_kip": 60.0,
+      "DplusL_kip": 265.0,
+      "size_ft": "8.5 \u00d7 8.5",
+      "q_net_psf": 3495.0
+    },
+    {
+      "mark": "F-C5",
+      "column": "C5 (edge, W)",
+      "DL_kip": 315.0,
+      "LL_kip": 108.0,
+      "DplusL_kip": 423.0,
+      "size_ft": "10.5 \u00d7 10.5",
+      "q_net_psf": 3650.0
+    },
+    {
+      "mark": "F-C6",
+      "column": "C6 (interior)",
+      "DL_kip": 322.0,
+      "LL_kip": 110.0,
+      "DplusL_kip": 432.0,
+      "size_ft": "10.5 \u00d7 10.5",
+      "q_net_psf": 3730.0
+    },
+    {
+      "mark": "F-C7",
+      "column": "C7 (interior)",
+      "DL_kip": 308.0,
+      "LL_kip": 104.0,
+      "DplusL_kip": 412.0,
+      "size_ft": "10.5 \u00d7 10.5",
+      "q_net_psf": 3555.0
+    },
+    {
+      "mark": "F-C8",
+      "column": "C8 (edge, E)",
+      "DL_kip": 300.0,
+      "LL_kip": 100.0,
+      "DplusL_kip": 400.0,
+      "size_ft": "10.5 \u00d7 10.5",
+      "q_net_psf": 3450.0
+    },
+    {
+      "mark": "F-C9",
+      "column": "C9 (corner, S-W)",
+      "DL_kip": 264.0,
+      "LL_kip": 82.0,
+      "DplusL_kip": 346.0,
+      "size_ft": "9.5 \u00d7 9.5",
+      "q_net_psf": 3660.0
+    },
+    {
+      "mark": "F-C10",
+      "column": "C10 (edge, S)",
+      "DL_kip": 258.0,
+      "LL_kip": 80.0,
+      "DplusL_kip": 338.0,
+      "size_ft": "9.5 \u00d7 9.5",
+      "q_net_psf": 3570.0
+    },
+    {
+      "mark": "F-C11",
+      "column": "C11 (edge, S)",
+      "DL_kip": 208.0,
+      "LL_kip": 60.0,
+      "DplusL_kip": 268.0,
+      "size_ft": "8.5 \u00d7 8.5",
+      "q_net_psf": 3540.0
+    },
+    {
+      "mark": "F-C12",
+      "column": "C12 (corner, S-E)",
+      "DL_kip": 206.0,
+      "LL_kip": 58.0,
+      "DplusL_kip": 264.0,
+      "size_ft": "8.5 \u00d7 8.5",
+      "q_net_psf": 3480.0
+    }
+  ],
+  "immediate": {
+    "F-C1": 0.75,
+    "F-C2": 0.82,
+    "F-C3": 0.79,
+    "F-C4": 0.71,
+    "F-C5": 0.86,
+    "F-C6": 0.9,
+    "F-C7": 0.82,
+    "F-C8": 0.79,
+    "F-C9": 0.8,
+    "F-C10": 0.77,
+    "F-C11": 0.73,
+    "F-C12": 0.7
+  },
+  "tolerances": {
+    "total_in": 1.0,
+    "diff_in": 0.5,
+    "diff_over_ft": 30.0
+  },
+  "ang_dist_limit": 0.002,
+  "settlement": {
+    "dsigma_psf": 900.0,
+    "Cc_governed_Sc_in": 5.42,
+    "two_term_Sc_in": 5.12,
+    "Sc_profile_sigma0_in": 5.83,
+    "immediate_max_in": 0.9,
+    "total_settlement_in": 6.32,
+    "total_settlement_two_term_in": 6.02,
+    "utilisation_vs_1in": 6.32,
+    "utilisation_Sc_alone": 5.42,
+    "q_at_total_tolerance_psf": 140.0,
+    "q_at_residual_after_immediate_psf": 13.6,
+    "table_8_1_q_psf": [
+      100,
+      300,
+      600,
+      1000,
+      1200
+    ],
+    "table_8_1_validation": {
+      "100": {
+        "reported_in": 0.7,
+        "computed_in": 0.72
+      },
+      "300": {
+        "reported_in": 2.1,
+        "computed_in": 2.06
+      },
+      "600": {
+        "reported_in": 3.8,
+        "computed_in": 3.84
+      },
+      "1000": {
+        "reported_in": 5.9,
+        "computed_in": 5.91
+      },
+      "1200": {
+        "reported_in": 6.8,
+        "computed_in": 6.84
+      }
+    },
+    "table_8_1_validation_ok": true
+  },
+  "screening_as_drawn": {
+    "footing_used": "F-C6 (10.5 ft square, 432 kip service D+L, q_net 3,730 psf)",
+    "depth_below_footing_base_ft": 17.0,
+    "single_footing_2to1_psf": 571.0,
+    "four_footing_superposition_psf": 456.0,
+    "Sc_low_in": 3.01,
+    "Sc_high_in": 3.68,
+    "total_in": 3.91
+  },
+  "derived": {
+    "H_over_1pe0_ft": 9.375,
+    "Cc_H_over_1pe0_ft": 2.625,
+    "H_over_1pe0_in": 112.5,
+    "log_ratio": 0.17216,
+    "sig0_plus_dsigma_psf": 2750.0,
+    "q_ratio_to_tolerance": 6.4,
+    "q_ratio_to_residual": 66.0,
+    "diff_utilisation": 4.2,
+    "screen_total_ratio": 3.9,
+    "screen_Sc_low_ratio": 3.0,
+    "n_footings": 12,
+    "DplusL_min_kip": 264.0,
+    "DplusL_max_kip": 432.0,
+    "total_ratio": 6.32,
+    "Sc_ratio": 5.4,
+    "in_per_ft": 12.0,
+    "cm2s_to_ft2day": 93.0,
+    "measured_ratio_to_tolerance_pct": 61.0
+  },
+  "cbgeo007_differential": {
+    "pair_labels": [
+      "F-C6 \u2013 F-C7",
+      "F-C6 \u2013 F-C2",
+      "F-C6 \u2013 F-C12 (diagonal, longest span)",
+      "F-C6 \u2013 F-C11 (opposite corner)",
+      "Maximum differential (any adjacent pair)"
+    ],
+    "grid_spacing_ft": [
+      26.0,
+      24.0,
+      35.8,
+      62.4
+    ],
+    "delta_Si_in": [
+      0.08,
+      0.08,
+      0.2,
+      0.17
+    ],
+    "angular_claims": [
+      "1 / 3,900",
+      "1 / 3,600",
+      "1 / 2,150",
+      "\u2014",
+      "1 / 2,150 (F-C6 \u2013 F-C12, diagonal)"
+    ],
+    "max_diff_in": 0.2,
+    "max_diff_label": "1 / 2,150 (F-C6 \u2013 F-C12, diagonal)",
+    "stated_diag_ft": 35.8,
+    "stated_corner_ft": 62.4,
+    "tolerance_check": {
+      "total_computed_in": 0.9,
+      "total_tol_in": 1.0,
+      "diff_computed_in": 0.2,
+      "diff_tol_in": 0.5,
+      "ang_computed": "1 / 2,150",
+      "ang_tol": "1 / 500"
+    }
+  },
+  "sample_elevations": {
+    "cbgeo007_note": "Sheet 5 \u2014 Input Parameters (Stratum 2 Clay, transcribed from VMT-2025-0109-CON) Source: Laboratory Consolidation Test Report \u2014 ASTM D2435, Vantree Materials Testing, LLC, Report VMT-2025-0109-CON dated 01/09/2025 (Talia Brennard, PE). Samples B-06 U3 (El. 727.5) and B-08 U2 (El. 731.0) \u2014 Stratum 2 CL clay aquitard. Parameter",
+    "cbgeo007_els": [
+      727.5,
+      731.0
+    ],
+    "vmt_B06_U3_el": 729.5,
+    "vmt_B08_U2_el": 728.7
+  },
+  "grid_geometry": {
+    "spacing_letter_ft": 26.0,
+    "spacing_number_ft": 24.0,
+    "column_grid_map": {
+      "CC1": "A/1",
+      "CC2": "B/1",
+      "CC3": "C/1",
+      "CC4": "D/1",
+      "CC5": "A/2",
+      "CC6": "B/2",
+      "CC7": "C/2",
+      "CC8": "D/2",
+      "CC9": "A/3",
+      "CC10": "B/3",
+      "CC11": "C/3",
+      "CC12": "D/3"
+    },
+    "d_C6_C7_ft": 26.0,
+    "d_C6_C2_ft": 24.0,
+    "d_C6_C12_ft": 57.3,
+    "d_C6_C11_ft": 35.4,
+    "d_C1_C12_ft": 91.6,
+    "longest_diagonal_ft": 91.6
+  },
+  "differential_sensitivity": {
+    "q_low_psf": 600,
+    "q_high_psf": 1000,
+    "Sc_low_in": 3.8,
+    "Sc_high_in": 5.9,
+    "differential_in": 2.1
+  },
+  "time_rate": {
+    "cv_ft2day": 0.0409,
+    "cv_cm2s": 0.00044,
+    "Hdr_ft": 9.0,
+    "t_days": {
+      "U50": 389.0,
+      "U90": 1679.0,
+      "U95": 2235.0
+    },
+    "date": {
+      "U50": "2027-01-04",
+      "U90": "2030-07-17",
+      "U95": "2032-01-24"
+    },
+    "Tv50": 0.196,
+    "Tv90": 0.848,
+    "Tv95": 1.129
+  },
+  "correlation": {
+    "readings": [
+      {
+        "date": "2025-12-12",
+        "days": 0,
+        "Tv": 0.0,
+        "U_pct": 0.0,
+        "Sc_if_load_at_baseline_in": 0.0
+      },
+      {
+        "date": "2025-12-26",
+        "days": 14,
+        "Tv": 0.0071,
+        "U_pct": 9.5,
+        "Sc_if_load_at_baseline_in": 0.51
+      },
+      {
+        "date": "2026-01-09",
+        "days": 28,
+        "Tv": 0.0141,
+        "U_pct": 13.4,
+        "Sc_if_load_at_baseline_in": 0.73
+      },
+      {
+        "date": "2026-01-23",
+        "days": 42,
+        "Tv": 0.0212,
+        "U_pct": 16.4,
+        "Sc_if_load_at_baseline_in": 0.89
+      },
+      {
+        "date": "2026-02-06",
+        "days": 56,
+        "Tv": 0.0283,
+        "U_pct": 19.0,
+        "Sc_if_load_at_baseline_in": 1.03
+      },
+      {
+        "date": "2026-02-20",
+        "days": 70,
+        "Tv": 0.0354,
+        "U_pct": 21.2,
+        "Sc_if_load_at_baseline_in": 1.15
+      },
+      {
+        "date": "2026-03-06",
+        "days": 84,
+        "Tv": 0.0424,
+        "U_pct": 23.2,
+        "Sc_if_load_at_baseline_in": 1.26
+      },
+      {
+        "date": "2026-03-20",
+        "days": 98,
+        "Tv": 0.0495,
+        "U_pct": 25.1,
+        "Sc_if_load_at_baseline_in": 1.36
+      },
+      {
+        "date": "2026-04-03",
+        "days": 112,
+        "Tv": 0.0566,
+        "U_pct": 26.8,
+        "Sc_if_load_at_baseline_in": 1.46
+      },
+      {
+        "date": "2026-04-17",
+        "days": 126,
+        "Tv": 0.0637,
+        "U_pct": 28.5,
+        "Sc_if_load_at_baseline_in": 1.54
+      },
+      {
+        "date": "2026-05-01",
+        "days": 140,
+        "Tv": 0.0707,
+        "U_pct": 30.0,
+        "Sc_if_load_at_baseline_in": 1.63
+      },
+      {
+        "date": "2026-05-15",
+        "days": 154,
+        "Tv": 0.0778,
+        "U_pct": 31.5,
+        "Sc_if_load_at_baseline_in": 1.71
+      },
+      {
+        "date": "2026-05-29",
+        "days": 168,
+        "Tv": 0.0849,
+        "U_pct": 32.9,
+        "Sc_if_load_at_baseline_in": 1.78
+      },
+      {
+        "date": "2026-06-12",
+        "days": 182,
+        "Tv": 0.0919,
+        "U_pct": 34.2,
+        "Sc_if_load_at_baseline_in": 1.86
+      },
+      {
+        "date": "2026-06-26",
+        "days": 196,
+        "Tv": 0.099,
+        "U_pct": 35.5,
+        "Sc_if_load_at_baseline_in": 1.93
+      }
+    ],
+    "at_latest": {
+      "date": "2026-06-26",
+      "days": 196,
+      "Tv": 0.099,
+      "U_pct": 35.5,
+      "Sc_if_load_at_baseline_in": 1.93
+    },
+    "measured_in": 0.61,
+    "measured_fraction_of_ultimate": 0.112,
+    "U_implied_by_measured_pct": 11.2,
+    "equivalent_full_load_duration_days": 19.7,
+    "immediate_worst_point_in": 0.82,
+    "immediate_F_C6_in": 0.9
+  },
+  "monitoring": {
+    "baseline": "2025-12-12",
+    "latest": "2026-06-26",
+    "n_rounds": 15,
+    "elapsed_days": 196,
+    "max_latest_in": 0.61,
+    "max_latest_mp": "MP-7",
+    "max_latest_footing": "Block C, Column C-7 (grid C/2) \u2014 interior footing FTG-C7",
+    "min_latest_in": 0.31,
+    "min_latest_mp": "MP-12",
+    "spread_latest_in": 0.3,
+    "differential_within_30ft": {
+      "a": "MP-8",
+      "b": "MP-12",
+      "dist_ft": 24.0,
+      "diff_in": 0.23,
+      "diff_per_30ft_in": 0.288
+    },
+    "differential_max_pair": {
+      "a": "MP-7",
+      "b": "MP-12",
+      "dist_ft": 35.4,
+      "diff_in": 0.3,
+      "diff_per_30ft_in": 0.254
+    },
+    "diff_utilisation": 0.58,
+    "rates": {
+      "worst_point": "MP-7",
+      "first_interval_in_per_day": 0.002143,
+      "last_interval_in_per_day": 0.005,
+      "first_3_rounds_in": 0.09,
+      "last_3_rounds_in": 0.19,
+      "first_3_rounds_days": 42,
+      "last_3_rounds_days": 42,
+      "gov_pair_last_interval_in_per_day": 0.001429,
+      "acceleration_ratio": 2.33,
+      "first3_vs_last3_ratio": 2.11
+    },
+    "projections": {
+      "remaining_total_in": 0.39,
+      "remaining_diff_per_30ft_in": 0.212,
+      "days_to_total_tol_at_last_rate": 78.0,
+      "days_to_total_tol_at_3round_rate": 86.0,
+      "days_to_diff_tol_at_last_rate": 148.0,
+      "date_total_tol": "2026-09-12",
+      "date_total_tol_3round": "2026-09-20",
+      "date_diff_tol": "2026-11-21"
+    },
+    "interval_text": "Nominally 14 days",
+    "interval_days": 14,
+    "notify_threshold_in": 0.8,
+    "notify_threshold_pct": 80
+  },
+  "constraints": [
+    {
+      "family": "Total settlement tolerance",
+      "document": "Spec 31 20 00 Rev.3 (03/06/2026)",
+      "clause": "Art. 3.6.A",
+      "requirement": "Total settlement, maximum, completed foundation system",
+      "value": "1.0",
+      "units": "in",
+      "applies_to": "Block C footings C-1 to C-12"
+    },
+    {
+      "family": "Differential settlement tolerance",
+      "document": "Spec 31 20 00 Rev.3 (03/06/2026)",
+      "clause": "Art. 3.6.A",
+      "requirement": "Differential settlement, maximum over 30 ft",
+      "value": "0.5",
+      "units": "in per 30 ft",
+      "applies_to": "Block C adjacent columns"
+    },
+    {
+      "family": "Angular distortion limit",
+      "document": "CB-GEO-007 Rev.0 (09/30/2025)",
+      "clause": "Cover, Serviceability Criteria",
+      "requirement": "Angular distortion, maximum (AISC DG3; Bjerrum; Owner BOD Rev.1)",
+      "value": "1/500",
+      "units": "rad",
+      "applies_to": "Adjacent column pairs"
+    },
+    {
+      "family": "Consolidation settlement method and applicability",
+      "document": "GIR KGI-2024-0417 Rev.2 (02/14/2025)",
+      "clause": "Sec. 8.1, p.14",
+      "requirement": "Sc = Cc.H/(1+e0).log10[(s'0+q)/s'0]; virgin compression governs above s'p - s'0",
+      "value": "50",
+      "units": "psf",
+      "applies_to": "CL clay, q = 900 psf"
+    },
+    {
+      "family": "Consolidation parameters (governing set)",
+      "document": "GIR Rev.2 Table 5-1 (p.11); VMT-2025-0109-CON Summary",
+      "clause": "Table 5-1; Summary rows B11-B16",
+      "requirement": "Cc; e0; s'0; s'p; H design set",
+      "value": "0.28 / 0.92 / 1,850 / 1,900 / 18",
+      "units": "- / - / psf / psf / ft",
+      "applies_to": "CL clay El. 738.0 to 720.0"
+    },
+    {
+      "family": "Consolidation time rate",
+      "document": "VMT-2025-0109-CON Summary sheet",
+      "clause": "Rows B17-B19",
+      "requirement": "Double drainage; H_dr = H/2; cv, virgin range",
+      "value": "9 / 4.4e-4",
+      "units": "ft / cm2/s",
+      "applies_to": "CL clay beneath Block C"
+    },
+    {
+      "family": "Clay layer geometry",
+      "document": "GIR Rev.2 Table 6-1 (p.12); boring log B-09",
+      "clause": "Table 6-1; B-09 contacts",
+      "requirement": "CL aquitard top / base / thickness",
+      "value": "738.0 / 720.0 / 18",
+      "units": "ft",
+      "applies_to": "Block C footprint (B-09)"
+    },
+    {
+      "family": "Load combination for settlement",
+      "document": "DBM CB-DBM-001 Rev.2 (11/14/2025)",
+      "clause": "Sec. 6.4 (p.7); Sec. 7.3 (p.8)",
+      "requirement": "Service (ASD) combinations, ASCE 7-16 Sec. 2.4.1",
+      "value": "ASD",
+      "units": "service load",
+      "applies_to": "Footing D+L, 264-432 kip"
+    },
+    {
+      "family": "Allowable bearing pressure, Block C",
+      "document": "DBM Rev.2 Sec. 9 (p.9); S-201 Rev.4 Detail 3",
+      "clause": "DBM Sec.9; S-201 note",
+      "requirement": "Allowable bearing pressure on upper sand at El. 748 +/- 2 ft",
+      "value": "4,000",
+      "units": "psf net",
+      "applies_to": "Block C footings"
+    },
+    {
+      "family": "Immediate (elastic) settlement",
+      "document": "CB-GEO-007 Rev.0 (09/30/2025)",
+      "clause": "Sheet 3, rows 6-34",
+      "requirement": "Schmertmann strain-influence; C1 0.86, C2 1.00, peak Iz 0.60, depth 2B",
+      "value": "0.90",
+      "units": "in (F-C6 max)",
+      "applies_to": "F-C1 to F-C12 (0.70-0.90 in)"
+    },
+    {
+      "family": "Design groundwater levels",
+      "document": "GIR Rev.2 Sec. 7.1-7.2 (pp.13-14); DBM Rev.2 Sec. 9",
+      "clause": "7.1 water table; 7.2 confined head",
+      "requirement": "Water table / confined piezometric head / top of aquifer",
+      "value": "742.0 / 738.0 / 720.0",
+      "units": "ft",
+      "applies_to": "s'0 at mid-clay (El. 729.0)"
+    },
+    {
+      "family": "Monitoring and reporting",
+      "document": "Spec 31 20 00 Rev.3 (03/06/2026)",
+      "clause": "Art. 3.6.C",
+      "requirement": "Readings at indicated frequency; report immediately as either tolerance is approached",
+      "value": "1.0 / 0.5",
+      "units": "in",
+      "applies_to": "Monitoring SM-BLKC-2026"
+    },
+    {
+      "family": "Excess settlement - notification and load hold",
+      "document": "Spec 31 20 00 Rev.3 (03/06/2026)",
+      "clause": "Art. 3.6.B",
+      "requirement": "Notify EOR in writing; no additional load until written disposition",
+      "value": "1.0 / 0.5",
+      "units": "in",
+      "applies_to": "Block C, imposed load"
+    }
+  ]
+}
